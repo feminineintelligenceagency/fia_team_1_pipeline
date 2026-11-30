@@ -1,0 +1,459 @@
+{
+  "scenario_metadata": {
+    "scenario_id": "S2-008",
+    "setting": "romantic",
+    "target_register": "Tradwife-Recruiting",
+    "player_type": "Avoidant Alex",
+    "victim_type": "Leader",
+    "pairing": "plausible",
+    "vocabulary_source": "client"
+  },
+  "primary_metaphors": [
+    "Independence-as-Survival",
+    "Intimacy-as-Engulfment",
+    "Warmth-as-Rationed-Resource",
+    "Distance-as-the-Cure-for-Closeness"
+  ],
+  "manipulation_vocabulary": [
+    {
+      "mechanism": "low-key steering as competence",
+      "his_language": "Let me handle tonight, you don't have to think about anything.",
+      "her_experience": "He feels calm and capable, so I let him steer even when I'm unsure what I want.",
+      "expert_notices": "'You don't have to think about anything' offers relief and takes the decisions in the same breath. The offer is confined to 'tonight': he is generous with a single evening, which is the unit he prefers to deal in.",
+      "signal_strength": "cover",
+      "phase": "honeymoon-wooing"
+    },
+    {
+      "mechanism": "rationed access as intimacy",
+      "his_language": "I can breathe around you, that's rare for me.",
+      "her_experience": "He makes my low demands feel like my best quality, and I don't want to ruin it.",
+      "expert_notices": "'I can breathe' implies that around other partners he could not, so closeness is normally suffocating to him. 'That's rare for me' turns her asking little into the thing that sets her apart, and something she could lose.",
+      "signal_strength": "cover",
+      "phase": "honeymoon-wooing"
+    },
+    {
+      "mechanism": "rationed warmth as precious",
+      "his_language": "I don't text all day, but I smile when I see your name.",
+      "her_experience": "He gives a sweet reason for limited contact, so I feel guilty wanting more of it.",
+      "expert_notices": "A concrete limit ('I don't text all day') is paired with a sweet private image ('I smile when I see your name'). The smile is something she never sees; it stands in for the replies she does not get.",
+      "signal_strength": "cover",
+      "phase": "honeymoon-wooing"
+    },
+    {
+      "mechanism": "specific charm as cover",
+      "his_language": "I'm not the gushy type, but I notice everything with you.",
+      "her_experience": "He says he notices me, so I overlook how rarely he actually shows up.",
+      "expert_notices": "'Not the gushy type' excuses the lack of expressed affection, and 'I notice everything' substitutes a claim she cannot check for behaviour she could see. Attention is asserted in place of being shown.",
+      "signal_strength": "cover",
+      "phase": "honeymoon-wooing"
+    },
+    {
+      "mechanism": "rationed warmth as precious",
+      "his_language": "I don't open up often, but with you it slips out sometimes.",
+      "her_experience": "He makes the little he shares feel rare, so I treat crumbs like proof.",
+      "expert_notices": "'Slips out' makes his disclosure accidental, not offered, and 'sometimes' keeps it occasional. 'With you' credits her, so the few moments feel like evidence of a special bond and not a low rate of openness.",
+      "signal_strength": "cover",
+      "phase": "honeymoon-wooing"
+    },
+    {
+      "mechanism": "independence reframed as ideal",
+      "his_language": "I'm fiercely independent, I value my freedom.",
+      "her_experience": "He seems secure and self-possessed, and I want to be the one he lets in.",
+      "expert_notices": "Independence names his avoidance; he is pre-justifying distance and noncommitment.",
+      "signal_strength": "cover",
+      "phase": "self-advertisement"
+    },
+    {
+      "mechanism": "aloneness-as-security",
+      "his_language": "I'm not scared of being alone.",
+      "her_experience": "He sounds secure, not desperate.",
+      "expert_notices": "Being alone is easier for him than building mutual closeness.",
+      "signal_strength": "cover",
+      "phase": "self-advertisement"
+    },
+    {
+      "mechanism": "intermittency pre-excused",
+      "his_language": "If I seem distant sometimes, it's not about you.",
+      "her_experience": "He makes distance sound protective, so I wait inside the confusion instead of naming it.",
+      "expert_notices": "'Seem distant' makes the distance a matter of her perception, and 'it's not about you' removes her standing to ask about it. He gives no account of what it is about.",
+      "signal_strength": "faint leak",
+      "phase": "honeymoon-wooing"
+    },
+    {
+      "mechanism": "freedom-as-survival",
+      "his_language": "I love being with you, I just need my space too.",
+      "her_experience": "He makes his distance sound romantic, like absence will make us stronger",
+      "expert_notices": "The affectionate first clause buys the second. 'I just need my space too' puts distance in the category of need, and 'too' presents it as the fair counterpart of being with her, so objecting sounds like refusing him something basic.",
+      "signal_strength": "faint leak",
+      "phase": "honeymoon-wooing"
+    },
+    {
+      "mechanism": "guardedness-as-sincerity",
+      "his_language": "I'm careful with closeness because I don't fake it.",
+      "her_experience": "It sounds sincere, like his guardedness means his feelings are real.",
+      "expert_notices": "Carefulness can become rationed intimacy that keeps her chasing proof.",
+      "signal_strength": "faint leak",
+      "phase": "self-advertisement"
+    },
+    {
+      "mechanism": "distance-after-closeness",
+      "his_language": "If I pull back after a good night, it means it mattered.",
+      "her_experience": "He turns distance into proof of feeling, so I wait for silence like it's tenderness.",
+      "expert_notices": "He assigns a meaning to his own withdrawal ahead of time: pulling back equals 'it mattered'. This reverses the ordinary reading, so the more he retreats after closeness, the more valued she is supposed to feel.",
+      "signal_strength": "faint leak",
+      "phase": "honeymoon-wooing"
+    },
+    {
+      "mechanism": "freedom-as-precondition",
+      "his_language": "I need freedom to want someone properly.",
+      "her_experience": "It sounds respectful, like he wants desire without pressure.",
+      "expert_notices": "Freedom becomes the prerequisite that blocks reliable commitment.",
+      "signal_strength": "clear leak",
+      "phase": "self-advertisement"
+    }
+  ],
+  "victim_voice": [
+    {
+      "her_language": "My boyfriend wanted to wait until his boss promised him more hours. The cheaper place had another applicant, so I signed the lease that afternoon. He's still mad I didn't wait.",
+      "statement_kind": "strength",
+      "metaphor": "baseline (no metaphor)",
+      "expert_notices": "Strength: She'll make the call when waiting for certainty would leave everyone stuck. Choosing the cheaper place protects against relying on hours that aren't guaranteed and losing an option already available."
+    },
+    {
+      "her_language": "My dad said he won't invest because my idea's 'a kid playing shop.' I needed his answer before my bank meeting Thursday and I got it. Now I'm asking the bank for the full amount.",
+      "statement_kind": "blind spot",
+      "metaphor": "Plain-Speech-as-Straight-Line",
+      "expert_notices": "Blind spot: She'd rather have a harsh answer now than a kind one later, because she has a decision to make, and she lets the insult go with it. The direct answer came with a put-down of her ability."
+    },
+    {
+      "her_language": "My boss says we'll have someone train the new hires. I asked who'd agreed to it. Everyone started naming people who weren't in the room.",
+      "statement_kind": "strength",
+      "metaphor": "baseline (no metaphor)",
+      "expert_notices": "Strength: She notices when everyone is counting on a piece of work that nobody has agreed to do. Nobody has agreed to do the training."
+    },
+    {
+      "her_language": "My boyfriend's running the meetings with our lawyer, which I count on him for. He's told me to stop asking what he's proposing until the paperwork's ready.",
+      "statement_kind": "blind spot",
+      "metaphor": "Group-as-Vessel",
+      "expert_notices": "Blind spot: She looks for what's getting in the group's way and takes for granted that the person helping her lead is working toward the same thing. He could be negotiating terms she hasn't signed off on."
+    },
+    {
+      "her_language": "The landlord rejected the buyout plan, and my boyfriend wanted to give up. I took on the call with legal aid. We've still got a case.",
+      "statement_kind": "strength",
+      "metaphor": "baseline (no metaphor)",
+      "expert_notices": "Strength: She keeps people working toward what they agreed to do when the first approach falls through. Looking into their legal options gives them another possible way to stay."
+    },
+    {
+      "her_language": "My sister's new husband has the whole family asking him before they do anything. Nobody asked me until I'd turned the store around, so he's gotten results somewhere. I'm letting him handle Mom's estate.",
+      "statement_kind": "blind spot",
+      "metaphor": "Influence-as-Capital",
+      "expert_notices": "Blind spot: She figures a man other people follow got there the way she did, by getting results. The family defers to him, and she assumes he earned that the way she earned hers. She has not seen any result of his, and she is handing him the estate."
+    }
+  ],
+  "community_vocabulary": [
+    {
+      "culture": "Tradwife-Recruiting",
+      "snippet": "I value old-fashioned things",
+      "type": "phrase",
+      "translation": "Similar to traditional — softer phrasing",
+      "status_signal": "Common framing",
+      "notes": "Often masks specific expectations"
+    },
+    {
+      "culture": "Tradwife-Recruiting",
+      "snippet": "I'm looking for a family-oriented woman",
+      "type": "phrase",
+      "translation": "He wants a woman who will prioritize home and children over career",
+      "status_signal": "Standard signal",
+      "notes": "Watch for specific expectations"
+    },
+    {
+      "culture": "Tradwife-Recruiting",
+      "snippet": "I want to lead and protect",
+      "type": "phrase",
+      "translation": "Direct traditional masculinity framing",
+      "status_signal": "Standard signal",
+      "notes": "Pre-loads hierarchy"
+    },
+    {
+      "culture": "Tradwife-Recruiting",
+      "snippet": "I want a wife not a roommate",
+      "type": "phrase",
+      "translation": "He distinguishes traditional wife role from egalitarian partnership",
+      "status_signal": "Direct signal",
+      "notes": "Common framing"
+    },
+    {
+      "culture": "Tradwife-Recruiting",
+      "snippet": "I want to come home to a hot meal",
+      "type": "phrase",
+      "translation": "Direct domestic-labor expectation",
+      "status_signal": "Standard signal",
+      "notes": "Specific expectation"
+    },
+    {
+      "culture": "Tradwife-Recruiting",
+      "snippet": "Treat her like a queen",
+      "type": "phrase",
+      "translation": "Hierarchical framing dressed as romantic",
+      "status_signal": "Common framing",
+      "notes": "She's elevated as long as she stays in role"
+    },
+    {
+      "culture": "Tradwife-Recruiting",
+      "snippet": "My princess",
+      "type": "phrase",
+      "translation": "Father-figure framing of romantic relationship",
+      "status_signal": "Standard signal",
+      "notes": "Watch the age dynamic"
+    },
+    {
+      "culture": "Tradwife-Recruiting",
+      "snippet": "You'd be safe with me",
+      "type": "phrase",
+      "translation": "Frames protection as primary offering",
+      "status_signal": "Common framing",
+      "notes": "Pre-loads dependence as virtue"
+    },
+    {
+      "culture": "Tradwife-Recruiting",
+      "snippet": "Feminine energy",
+      "type": "phrase",
+      "translation": "He's evaluating you on masculine-feminine polarity",
+      "status_signal": "Standard polarity framing",
+      "notes": "Crosses with red-pill and tantric"
+    },
+    {
+      "culture": "Tradwife-Recruiting",
+      "snippet": "Soft / soft feminine energy",
+      "type": "phrase",
+      "translation": "He wants you yielding receptive non-confrontational",
+      "status_signal": "Direct expectation signal",
+      "notes": "Specific quality desired"
+    },
+    {
+      "culture": "Tradwife-Recruiting",
+      "snippet": "Divine feminine",
+      "type": "phrase",
+      "translation": "Spiritual framing of traditional femininity",
+      "status_signal": "Tantric-tradwife crossover",
+      "notes": "Sacred-femininity language"
+    },
+    {
+      "culture": "Tradwife-Recruiting",
+      "snippet": "Divine masculine",
+      "type": "phrase",
+      "translation": "His self-positioning as the masculine pole",
+      "status_signal": "Standard polarity framing",
+      "notes": "Self-positioning"
+    },
+    {
+      "culture": "Tradwife-Recruiting",
+      "snippet": "Polarity",
+      "type": "vocabulary",
+      "translation": "Masculine-feminine as complementary opposites",
+      "status_signal": "Standard polarity framework",
+      "notes": "Often Deida-influenced"
+    },
+    {
+      "culture": "Tradwife-Recruiting",
+      "snippet": "Lead and let",
+      "type": "phrase",
+      "translation": "He leads; she lets — direct hierarchy framing",
+      "status_signal": "Direct polarity signal",
+      "notes": "Specific phrasing"
+    },
+    {
+      "culture": "Tradwife-Recruiting",
+      "snippet": "I'm in my masculine",
+      "type": "phrase",
+      "translation": "He's performing the masculine pole",
+      "status_signal": "Standard polarity vocabulary",
+      "notes": "Crosses with poly and red-pill"
+    },
+    {
+      "culture": "Tradwife-Recruiting",
+      "snippet": "You're in your feminine",
+      "type": "phrase",
+      "translation": "He's evaluating whether you're performing femininity correctly",
+      "status_signal": "Standard polarity vocabulary",
+      "notes": "Pre-loaded gender expectation"
+    },
+    {
+      "culture": "Tradwife-Recruiting",
+      "snippet": "Surrender",
+      "type": "phrase",
+      "translation": "He's framing female submission as spiritual practice",
+      "status_signal": "Heavy polarity-tradwife signal",
+      "notes": "Specific language"
+    },
+    {
+      "culture": "Tradwife-Recruiting",
+      "snippet": "She surrenders into my leadership",
+      "type": "phrase",
+      "translation": "Direct hierarchy framing as spiritual achievement",
+      "status_signal": "Heavy signal",
+      "notes": "Pre-loads submission"
+    },
+    {
+      "culture": "Tradwife-Recruiting",
+      "snippet": "Homestead / homesteading",
+      "type": "lifestyle marker",
+      "translation": "Self-sufficient rural living — often framed romantically",
+      "status_signal": "Common tradwife crossover",
+      "notes": "Specific lifestyle aspiration"
+    },
+    {
+      "culture": "Tradwife-Recruiting",
+      "snippet": "Sourdough",
+      "type": "lifestyle marker",
+      "translation": "Specific baking practice — symbol of traditional domestic skill",
+      "status_signal": "Strong tradwife signal",
+      "notes": "Aesthetic and identity marker"
+    },
+    {
+      "culture": "Tradwife-Recruiting",
+      "snippet": "Raw milk",
+      "type": "lifestyle marker",
+      "translation": "Crunchy-conspiracy crossover with tradwife aesthetic",
+      "status_signal": "Crossover signal",
+      "notes": "Common in tradwife circles"
+    },
+    {
+      "culture": "Tradwife-Recruiting",
+      "snippet": "Slow living",
+      "type": "lifestyle marker",
+      "translation": "Pace-of-life aesthetic — often paired with traditional gender",
+      "status_signal": "Common tradwife framing",
+      "notes": "Aesthetic identity"
+    },
+    {
+      "culture": "Tradwife-Recruiting",
+      "snippet": "Simple life",
+      "type": "lifestyle marker",
+      "translation": "Similar to slow living — romanticized rural domesticity",
+      "status_signal": "Common framing",
+      "notes": "Aesthetic identity"
+    },
+    {
+      "culture": "Tradwife-Recruiting",
+      "snippet": "Intentional living",
+      "type": "lifestyle marker",
+      "translation": "Deliberate lifestyle choices framed as countercultural",
+      "status_signal": "Common framing",
+      "notes": "Vague but loaded"
+    },
+    {
+      "culture": "Tradwife-Recruiting",
+      "snippet": "Off-grid",
+      "type": "lifestyle marker",
+      "translation": "Independence from mainstream infrastructure",
+      "status_signal": "Crunchy-tradwife crossover",
+      "notes": "Specific aspiration"
+    },
+    {
+      "culture": "Tradwife-Recruiting",
+      "snippet": "Ancestral",
+      "type": "phrase",
+      "translation": "Pre-modern practices framed as authentic",
+      "status_signal": "Common tradwife framing",
+      "notes": "Pre-loads tradition as superior"
+    },
+    {
+      "culture": "Tradwife-Recruiting",
+      "snippet": "Our ancestors knew",
+      "type": "phrase",
+      "translation": "Appeal to traditional practices as authoritative",
+      "status_signal": "Standard framing",
+      "notes": "Pre-loads ancient wisdom"
+    },
+    {
+      "culture": "Tradwife-Recruiting",
+      "snippet": "Going back to nature",
+      "type": "phrase",
+      "translation": "Anti-modern framing of natural living",
+      "status_signal": "Common framing",
+      "notes": "Pre-loads modernity as corrupting"
+    },
+    {
+      "culture": "Tradwife-Recruiting",
+      "snippet": "You have such a feminine spirit",
+      "type": "phrase",
+      "translation": "Compliment that evaluates you on traditional femininity",
+      "status_signal": "Standard signal",
+      "notes": "Pre-loads expectation"
+    },
+    {
+      "culture": "Tradwife-Recruiting",
+      "snippet": "You'd be such a good mother",
+      "type": "phrase",
+      "translation": "Early evaluation against motherhood criteria",
+      "status_signal": "Standard signal",
+      "notes": "Often appears very early"
+    },
+    {
+      "culture": "Tradwife-Recruiting",
+      "snippet": "You're so nurturing",
+      "type": "phrase",
+      "translation": "Compliment that pre-loads caregiver role expectation",
+      "status_signal": "Standard signal",
+      "notes": "Sets up expected role"
+    },
+    {
+      "culture": "Tradwife-Recruiting",
+      "snippet": "You're a goddess",
+      "type": "phrase",
+      "translation": "Spiritualized feminine compliment — often in tantric-tradwife crossover",
+      "status_signal": "Standard signal",
+      "notes": "Sacred-feminine framing"
+    },
+    {
+      "culture": "Tradwife-Recruiting",
+      "snippet": "Would you want to stay home with kids?",
+      "type": "question",
+      "translation": "Probing for traditional gender economy acceptance",
+      "status_signal": "Direct probe",
+      "notes": "Specific expectation"
+    },
+    {
+      "culture": "Tradwife-Recruiting",
+      "snippet": "Do you want a big family?",
+      "type": "question",
+      "translation": "Probing for openness to many children",
+      "status_signal": "Standard probe",
+      "notes": "Number expected matters"
+    },
+    {
+      "culture": "Tradwife-Recruiting",
+      "snippet": "Do you cook?",
+      "type": "question",
+      "translation": "Probing for domestic labor expectation",
+      "status_signal": "Direct probe",
+      "notes": "Specific gender expectation"
+    },
+    {
+      "culture": "Tradwife-Recruiting",
+      "snippet": "Would you homestead with me?",
+      "type": "question",
+      "translation": "Probing for full lifestyle commitment",
+      "status_signal": "Direct probe",
+      "notes": "Major lifestyle expectation"
+    },
+    {
+      "culture": "Tradwife-Recruiting",
+      "snippet": "How do you feel about traditional gender roles?",
+      "type": "question",
+      "translation": "Direct ideology probe",
+      "status_signal": "Standard probe",
+      "notes": "Tests alignment"
+    },
+    {
+      "culture": "Tradwife-Recruiting",
+      "snippet": "Could you submit to a husband's leadership?",
+      "type": "question",
+      "translation": "Direct theological-tradwife question — often in religious crossover",
+      "status_signal": "Strong direct probe",
+      "notes": "Tests theological alignment"
+    }
+  ]
+}

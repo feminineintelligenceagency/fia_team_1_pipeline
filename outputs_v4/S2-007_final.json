@@ -1,0 +1,531 @@
+{
+  "scenario_id": "S2-007",
+  "player_type": "Neglectful Nico",
+  "victim_type": "Traditionalist",
+  "setting": "romantic",
+  "pairing": "plausible",
+  "prompt_version": "v4",
+  "replay_of": "S2-007_final.json",
+  "scenario": {
+    "scenario_id": "S2-007",
+    "architecture_name": "He keeps his life untouched while making her reasonable needs sound like extra demands.",
+    "culture": "Wellness-Spiritual",
+    "demographics": "65+, Other/multiracial, Middle class, US-born, Heterosexual/straight, Cisgender, Catholic, Monogamous",
+    "cultural_context": "Wellness-Spiritual",
+    "geographic_setting": "Tucson, Arizona, suburban wellness community",
+    "core_behaviors": [
+      "changes the transportation plan after leaving",
+      "reframes her practical concern as making an issue",
+      "presents his quiet solo life as the standard",
+      "praises her steadiness and then resists clear planning"
+    ],
+    "satellite_signals": "They are both retired, he controls the ride for the evening, and the date is built around a wellness-center talk in an older middle-class social world.",
+    "dismissible_red_flags": "Parking, a paid ticket, and offering a ride home make his change of plan easy to excuse. His independence can read as maturity, and his resistance to planning can look like a simple preference rather than neglect.",
+    "scenario_text": "I (68F, multiracial), a retired school secretary, have been seeing Mark (70M, white), a retired architect I met at a class, for about seven weeks. On Saturday evening he was supposed to pick me up so we could eat before a talk at the wellness center. After I was ready, he texted that he had gone straight there because parking would be simpler, and I could meet him if I still wanted to come.\n\nI told him I wished he had let me know before leaving, because I had planned my evening around riding with him. I still went because he had already paid and I try not to waste something someone paid for. I took a rideshare, and by the time I got there we skipped eating. When I said after the talk that the change had thrown me off, he said, \"I hear you, but I wouldn't make a schedule change into a whole issue.\"\n\nHe did pay for my ticket and offered to drive me home. On the way home he said his life is quiet now and he keeps it that way on purpose. I respect that. Mark has been single a long time, so I can see why he protects his routines. In my marriage, plans worked because each person did the part they said they would do.\n\nA different day, he told me he liked that I was steady and not looking to be entertained. So I didn't call during the week just to check Saturday. I do want a man to do what he said, especially when transportation is part of the plan.\n\nYesterday I asked if next time we could either meet there from the start or have him tell me earlier in the day if he wants to drive separately. He said that was too much planning for two adults and he doesn't like being managed. I said I wasn't managing him, I just need clear plans. He hasn't answered since. Should I bring this up again?"
+  },
+  "cast": {
+    "setting": "romantic",
+    "register": "Wellness-Spiritual",
+    "player": "Neglectful Nico",
+    "victim": "Traditionalist",
+    "relation": "plausible",
+    "age_band": "65+",
+    "race_ethnicity": "Other/multiracial",
+    "religion": "Catholic",
+    "social_class": "Middle class",
+    "nativity": "US-born",
+    "sexual_orientation": "Heterosexual/straight",
+    "gender_identity": "Cisgender",
+    "relationship_structure": "Monogamous",
+    "n_cover": 7,
+    "n_faint": 4,
+    "n_clear": 1,
+    "player_vocab_source": "client",
+    "seed": "23"
+  },
+  "snippets": [
+    {
+      "quote": "a retired school secretary",
+      "kind_of_signal": [
+        "Cultural/Demographic Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Not Found"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "This places her in a practical, organized work history. It helps explain why plans and follow-through matter to her.",
+      "snippet_id": "S2-007-SN0001"
+    },
+    {
+      "quote": "a retired architect",
+      "kind_of_signal": [
+        "Cultural/Demographic Information",
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Not Found"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "His former profession gives him a competent, orderly presentation. That can make his later rigidity seem like maturity.",
+      "snippet_id": "S2-007-SN0002"
+    },
+    {
+      "quote": "for about seven weeks",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Safety"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "This is still early, so she does not have much evidence of how he handles small responsibilities. The timing makes each small plan carry more weight.",
+      "snippet_id": "S2-007-SN0003"
+    },
+    {
+      "quote": "he was supposed to pick me up",
+      "kind_of_signal": [
+        "Behavioral Red Flag",
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Dominance-high"
+      ],
+      "unmet_need": [
+        "Safety",
+        "Agency"
+      ],
+      "possible_trauma": [
+        "Emotional Neglect"
+      ],
+      "reasoning": "He had accepted a practical role in the plan. Because transportation depends on him, changing it late shifts the cost onto her.",
+      "snippet_id": "S2-007-SN0004"
+    },
+    {
+      "quote": "before a talk at the wellness center",
+      "kind_of_signal": [
+        "Cultural/Demographic Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Not Found"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "The wellness-center setting gives the relationship its social register without making it the topic. It also makes his calm, self-contained language easier to read as evolved.",
+      "snippet_id": "S2-007-SN0005"
+    },
+    {
+      "quote": "he had gone straight there",
+      "kind_of_signal": [
+        "Behavioral Red Flag"
+      ],
+      "unes_traits": [
+        "Attachment-low",
+        "Empathy-low"
+      ],
+      "unmet_need": [
+        "Safety",
+        "Fairness"
+      ],
+      "possible_trauma": [
+        "Emotional Neglect"
+      ],
+      "reasoning": "He changes the shared plan as if her part will simply adjust. It shows low concern for how his choice affects her.",
+      "snippet_id": "S2-007-SN0006"
+    },
+    {
+      "quote": "parking would be simpler",
+      "kind_of_signal": [
+        "Loaded Language",
+        "Behavioral Red Flag"
+      ],
+      "unes_traits": [
+        "Grandiosity-high",
+        "Empathy-low"
+      ],
+      "unmet_need": [
+        "Fairness"
+      ],
+      "possible_trauma": [
+        "Emotional Neglect"
+      ],
+      "reasoning": "His reason centers his convenience and presents it as common sense. That makes her inconvenience sound secondary.",
+      "snippet_id": "S2-007-SN0007"
+    },
+    {
+      "quote": "I could meet him if I still wanted to come",
+      "kind_of_signal": [
+        "Loaded Language",
+        "Behavioral Red Flag"
+      ],
+      "unes_traits": [
+        "Attachment-low",
+        "Enmeshment-low",
+        "Empathy-low"
+      ],
+      "unmet_need": [
+        "Connection",
+        "Worth"
+      ],
+      "possible_trauma": [
+        "Emotional Neglect"
+      ],
+      "reasoning": "The wording makes the date optional after he has already changed it. It gives her the choice only after he has acted alone.",
+      "snippet_id": "S2-007-SN0008"
+    },
+    {
+      "quote": "I had planned my evening around riding with him",
+      "kind_of_signal": [
+        "Internal Red Flag",
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Safety",
+        "Agency"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "She states the practical impact clearly. It shows she is not passive, and it also shows how much his small change disrupted her.",
+      "snippet_id": "S2-007-SN0009"
+    },
+    {
+      "quote": "I still went because he had already paid",
+      "kind_of_signal": [
+        "Internal Red Flag"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Fairness",
+        "Agency"
+      ],
+      "possible_trauma": [
+        "Emotional Neglect"
+      ],
+      "reasoning": "Her sense of not wasting what someone paid for helps her absorb the inconvenience. That is reasonable once, but it makes his late change easier to pass over.",
+      "snippet_id": "S2-007-SN0010"
+    },
+    {
+      "quote": "I took a rideshare",
+      "kind_of_signal": [
+        "Internal Red Flag",
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Fairness",
+        "Safety"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "She solves the problem he created without making a scene. The cost and effort move to her.",
+      "snippet_id": "S2-007-SN0011"
+    },
+    {
+      "quote": "we skipped eating",
+      "kind_of_signal": [
+        "Behavioral Red Flag"
+      ],
+      "unes_traits": [
+        "Empathy-low"
+      ],
+      "unmet_need": [
+        "Fairness",
+        "Connection"
+      ],
+      "possible_trauma": [
+        "Emotional Neglect"
+      ],
+      "reasoning": "The shared part of the evening is lost because he changed the plan. It is small enough to excuse, but it reduces the date to what worked for him.",
+      "snippet_id": "S2-007-SN0012"
+    },
+    {
+      "quote": "I wouldn't make a schedule change into a whole issue",
+      "kind_of_signal": [
+        "Behavioral Red Flag",
+        "Loaded Language"
+      ],
+      "unes_traits": [
+        "Disrespect-high",
+        "Cognitive Flexibility-low",
+        "Grandiosity-high"
+      ],
+      "unmet_need": [
+        "Reality",
+        "Worth"
+      ],
+      "possible_trauma": [
+        "Humiliation",
+        "Emotional Neglect"
+      ],
+      "reasoning": "He treats her practical concern as an exaggerated reaction. The phrase also puts him in the position of deciding the proper size of the problem.",
+      "snippet_id": "S2-007-SN0013"
+    },
+    {
+      "quote": "offered to drive me home",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Not Found"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "This is a decent act on the surface and helps the evening feel balanced. It also keeps transportation in his hands.",
+      "snippet_id": "S2-007-SN0014"
+    },
+    {
+      "quote": "his life is quiet now",
+      "kind_of_signal": [
+        "Loaded Language",
+        "Behavioral Red Flag"
+      ],
+      "unes_traits": [
+        "Attachment-low",
+        "Neediness-low"
+      ],
+      "unmet_need": [
+        "Connection"
+      ],
+      "possible_trauma": [
+        "Emotional Neglect"
+      ],
+      "reasoning": "He frames low involvement as the peaceful default. Early on, that tells her that needing more contact may be treated as disturbing his life.",
+      "snippet_id": "S2-007-SN0015"
+    },
+    {
+      "quote": "keeps it that way on purpose",
+      "kind_of_signal": [
+        "Loaded Language",
+        "Behavioral Red Flag"
+      ],
+      "unes_traits": [
+        "Boundaries-high",
+        "Enmeshment-low",
+        "Goal Persistence-high"
+      ],
+      "unmet_need": [
+        "Connection",
+        "Agency"
+      ],
+      "possible_trauma": [
+        "Emotional Neglect"
+      ],
+      "reasoning": "His routine is presented as something he actively protects. That makes adjustment to her needs seem like an intrusion.",
+      "snippet_id": "S2-007-SN0016"
+    },
+    {
+      "quote": "I respect that",
+      "kind_of_signal": [
+        "Internal Red Flag"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Connection",
+        "Fairness"
+      ],
+      "possible_trauma": [
+        "Emotional Neglect"
+      ],
+      "reasoning": "She gives his separateness a generous reading. Her respect for established ways helps her explain away a lack of flexibility.",
+      "snippet_id": "S2-007-SN0017"
+    },
+    {
+      "quote": "he protects his routines",
+      "kind_of_signal": [
+        "Internal Red Flag"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Agency",
+        "Connection"
+      ],
+      "possible_trauma": [
+        "Emotional Neglect"
+      ],
+      "reasoning": "She turns his inflexibility into something understandable. That makes it easier for his preferences to become the default.",
+      "snippet_id": "S2-007-SN0018"
+    },
+    {
+      "quote": "each person did the part they said they would do",
+      "kind_of_signal": [
+        "Cultural/Demographic Information",
+        "Internal Red Flag"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Fairness",
+        "Safety"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "Her expectation comes from a traditional sense of roles and reliability. It is a strength, but it also makes her assume a spoken plan carries the same weight for him.",
+      "snippet_id": "S2-007-SN0019"
+    },
+    {
+      "quote": "steady and not looking to be entertained",
+      "kind_of_signal": [
+        "Behavioral Red Flag",
+        "Loaded Language"
+      ],
+      "unes_traits": [
+        "Charm-low",
+        "Disrespect-high",
+        "Empathy-low"
+      ],
+      "unmet_need": [
+        "Worth",
+        "Connection"
+      ],
+      "possible_trauma": [
+        "Emotional Neglect",
+        "Humiliation"
+      ],
+      "reasoning": "The compliment rewards her for having low demands. It makes ordinary attention sound like entertainment she should not need.",
+      "snippet_id": "S2-007-SN0020"
+    },
+    {
+      "quote": "I didn't call during the week just to check Saturday",
+      "kind_of_signal": [
+        "Internal Red Flag"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Safety",
+        "Connection"
+      ],
+      "possible_trauma": [
+        "Emotional Neglect"
+      ],
+      "reasoning": "She changes her own behavior to preserve the low-maintenance role he praised. This is small, but it shows her starting to manage his preference for distance.",
+      "snippet_id": "S2-007-SN0021"
+    },
+    {
+      "quote": "transportation is part of the plan",
+      "kind_of_signal": [
+        "Power Information",
+        "Internal Red Flag"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Safety",
+        "Agency"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "She names why this is not just a preference. The issue is practical dependence, not a wish for constant attention.",
+      "snippet_id": "S2-007-SN0022"
+    },
+    {
+      "quote": "too much planning for two adults",
+      "kind_of_signal": [
+        "Behavioral Red Flag",
+        "Loaded Language"
+      ],
+      "unes_traits": [
+        "Disrespect-high",
+        "Dominance-high",
+        "Cognitive Flexibility-low"
+      ],
+      "unmet_need": [
+        "Worth",
+        "Reality",
+        "Agency"
+      ],
+      "possible_trauma": [
+        "Humiliation",
+        "Emotional Neglect"
+      ],
+      "reasoning": "He recasts a reasonable request as childish over-planning. That puts her in a lesser position for asking for clarity.",
+      "snippet_id": "S2-007-SN0023"
+    },
+    {
+      "quote": "he doesn't like being managed",
+      "kind_of_signal": [
+        "Behavioral Red Flag",
+        "Loaded Language"
+      ],
+      "unes_traits": [
+        "Trust-low",
+        "Dominance-high",
+        "Boundaries-high"
+      ],
+      "unmet_need": [
+        "Agency",
+        "Worth"
+      ],
+      "possible_trauma": [
+        "Emotional Neglect",
+        "Narcissistic Grandiosity"
+      ],
+      "reasoning": "He treats coordination as control over him. That shuts down a normal discussion about shared plans.",
+      "snippet_id": "S2-007-SN0024"
+    },
+    {
+      "quote": "He hasn't answered since",
+      "kind_of_signal": [
+        "Behavioral Red Flag"
+      ],
+      "unes_traits": [
+        "Attachment-low",
+        "Empathy-low",
+        "Boundaries-high"
+      ],
+      "unmet_need": [
+        "Connection",
+        "Safety"
+      ],
+      "possible_trauma": [
+        "Emotional Neglect"
+      ],
+      "reasoning": "Silence follows her clear request. Early in dating, this can teach her that asking for reliability may cost her contact.",
+      "snippet_id": "S2-007-SN0025"
+    }
+  ],
+  "validation_warnings": [],
+  "repetition_warnings": [
+    "Form: 25 snippets (prompt says 17-24)"
+  ]
+}

@@ -1,0 +1,510 @@
+{
+  "scenario_id": "S2-002",
+  "player_type": "Pity-Party Parker",
+  "victim_type": "Achiever",
+  "setting": "friendship",
+  "pairing": "plausible",
+  "scenario": {
+    "scenario_id": "S2-002",
+    "architecture_name": "She turns friendship into a rescue role by rewarding the narrator's reliability with chosen-one status and making ordinary unavailability feel like abandonment.",
+    "culture": "South Asian",
+    "demographics": "F/35-44 White, working class, US-born, heterosexual/straight, cisgender, unaffiliated, monogamous",
+    "cultural_context": "South Asian",
+    "geographic_setting": "South Asian",
+    "core_behaviors": [
+      "Uses wounded self-awareness to keep attention on her distress",
+      "Elevates the narrator for reliability while contrasting her against people who leave",
+      "Makes ordinary scheduling boundaries feel like proof of abandonment"
+    ],
+    "satellite_signals": "South Asian family-status language, sangeet and mehndi planning, class contrast around education questions, public role-casting inside a cousin group.",
+    "dismissible_red_flags": "The emotional disclosures can read as normal new-friend intimacy; the praise can read as gratitude; the cultural references and family-event help make the extra labor feel social rather than obligatory.",
+    "scenario_text": "I met Rina Patel in the Tuesday bookkeeping class at the union hall, and somehow she has become my main after-work text. She is Gujarati, from Edison originally, and she says her family is very \"what will people say\" about everything, even though she laughs when she says it. Last week she invited me to help with her cousin's sangeet playlists because, as she put it, \"you're the only one in my life who sends things when she says she will.\" That felt sweet. I like being useful, and I do remember details, so I made a spreadsheet with song lengths during my lunch breaks.\n\nOn Wednesday she asked what I studied, then caught herself and said, \"Sorry, South Asian auntie question. Tell me about the warehouse gossip instead.\" We ended up on her old best friend, Asha, who apparently was \"basically family for ten years\" and then \"just disappeared when I needed her.\" Rina said people drift from her because she feels things too much. She called it her blessing-and-curse thing, which sounded dramatic, but also honest.\n\nFriday I had planned to go to my sister's kid's basketball game. Rina texted that she had been in a bad headspace all day, \"but anyway, how are you?\" I told her about the game, and she wrote back, \"No, go, go. I knew you'd be busy. I don't want to be another burden.\" I felt kind of rude after that, so I called her from the school parking lot before tipoff. She sounded better once I asked about the mehndi drama and her mother's guest list.\n\nAt practice Sunday she introduced me to her cousins as \"my steady one, not like these girls who vanish.\" Everyone laughed, and I did too. Later she said she didn't mean it as pressure, only that I make her feel safe. I probably just got tired. I keep thinking I should have worn better shoes for the sangeet practice."
+  },
+  "cast": {
+    "setting": "friendship",
+    "register": "South Asian",
+    "player": "Pity-Party Parker",
+    "victim": "Achiever",
+    "relation": "plausible",
+    "age_band": "35-44",
+    "race_ethnicity": "White",
+    "religion": "Unaffiliated (atheist/agnostic/nothing in particular)",
+    "social_class": "Working class",
+    "nativity": "US-born",
+    "sexual_orientation": "Heterosexual/straight",
+    "gender_identity": "Cisgender",
+    "relationship_structure": "Monogamous",
+    "seed": 11,
+    "n_cover": 7,
+    "n_faint": 4,
+    "n_clear": 1,
+    "player_vocab_source": "transposed"
+  },
+  "snippets": [
+    {
+      "quote": "Tuesday bookkeeping class at the union hall",
+      "kind_of_signal": [
+        "Cultural/Demographic Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Not Found"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "Places the narrator in a working-class adult-education setting without turning it into the subject of the story.",
+      "snippet_id": "S2-002-SN0001"
+    },
+    {
+      "quote": "my main after-work text",
+      "kind_of_signal": [
+        "Behavioral Red Flag"
+      ],
+      "unes_traits": [
+        "Attachment-high",
+        "Intensity-high"
+      ],
+      "unmet_need": [
+        "Autonomy"
+      ],
+      "possible_trauma": [
+        "Obsessive Attachment / Enmeshment"
+      ],
+      "reasoning": "The friendship has become central very quickly. On its own it sounds warm, but the speed matters in a relatively new friendship.",
+      "snippet_id": "S2-002-SN0002"
+    },
+    {
+      "quote": "Rina Patel",
+      "kind_of_signal": [
+        "Cultural/Demographic Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Not Found"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "The name locates the friend in a plausible Gujarati diaspora context.",
+      "snippet_id": "S2-002-SN0003"
+    },
+    {
+      "quote": "Gujarati, from Edison originally",
+      "kind_of_signal": [
+        "Cultural/Demographic Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Not Found"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "Edison and Gujarati identity are specific South Asian diaspora markers, not generic decoration.",
+      "snippet_id": "S2-002-SN0004"
+    },
+    {
+      "quote": "what will people say",
+      "kind_of_signal": [
+        "Cultural/Demographic Information",
+        "Loaded Language"
+      ],
+      "unes_traits": [
+        "Control-high"
+      ],
+      "unmet_need": [
+        "Autonomy",
+        "Agency"
+      ],
+      "possible_trauma": [
+        "Coercive Control"
+      ],
+      "reasoning": "In South Asian family contexts, this phrase often carries community surveillance and reputation management. Here it is presented lightly, as something Rina laughs about, but it also introduces a framework where behavior is judged through other people's reactions.",
+      "snippet_id": "S2-002-SN0005"
+    },
+    {
+      "quote": "invited me to help with her cousin's sangeet playlists",
+      "kind_of_signal": [
+        "Behavioral Red Flag",
+        "Cultural/Demographic Information"
+      ],
+      "unes_traits": [
+        "Exploitation-high",
+        "Enmeshment-high"
+      ],
+      "unmet_need": [
+        "Fairness",
+        "Agency"
+      ],
+      "possible_trauma": [
+        "Betrayal / Exploitation"
+      ],
+      "reasoning": "Social inclusion comes paired with unpaid organizational labor. Helping with a sangeet is friendly, but she is being brought into family-event work early.",
+      "snippet_id": "S2-002-SN0006"
+    },
+    {
+      "quote": "you're the only one in my life who sends things when she says she will",
+      "kind_of_signal": [
+        "Behavioral Red Flag",
+        "Loaded Language"
+      ],
+      "unes_traits": [
+        "Validation-seeking-high",
+        "Neediness-high",
+        "Disrespect-high"
+      ],
+      "unmet_need": [
+        "Worth",
+        "Autonomy"
+      ],
+      "possible_trauma": [
+        "Obsessive Attachment / Enmeshment"
+      ],
+      "reasoning": "Elevation hook. Rina praises the narrator's reliability by contrasting her with everyone else, making the narrator's ordinary follow-through feel like a special role she has to keep earning.",
+      "snippet_id": "S2-002-SN0007"
+    },
+    {
+      "quote": "That felt sweet",
+      "kind_of_signal": [
+        "Internal Red Flag"
+      ],
+      "unes_traits": [
+        "Trust-high"
+      ],
+      "unmet_need": [
+        "Worth"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "She absorbs the role-casting as warmth. The word sweet closes off the small discomfort inside a positive label.",
+      "snippet_id": "S2-002-SN0008"
+    },
+    {
+      "quote": "I like being useful, and I do remember details",
+      "kind_of_signal": [
+        "Internal Red Flag"
+      ],
+      "unes_traits": [
+        "Goal Persistence-high",
+        "Empathy-high"
+      ],
+      "unmet_need": [
+        "Worth"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "Her genuine strength is sustained attention to others. That is exactly the quality being recruited into extra responsibility.",
+      "snippet_id": "S2-002-SN0009"
+    },
+    {
+      "quote": "made a spreadsheet with song lengths during my lunch breaks",
+      "kind_of_signal": [
+        "Behavioral Red Flag",
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Exploitation-high",
+        "Goal Persistence-high"
+      ],
+      "unmet_need": [
+        "Fairness",
+        "Agency"
+      ],
+      "possible_trauma": [
+        "Betrayal / Exploitation"
+      ],
+      "reasoning": "Labor asymmetry. The narrator is using her break time to perform practical work for a new friend's family event, while still reading it as simply being useful.",
+      "snippet_id": "S2-002-SN0010"
+    },
+    {
+      "quote": "what I studied",
+      "kind_of_signal": [
+        "Cultural/Demographic Information",
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Worth"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "In this register, education questions can carry status information. The narrator's working-class context makes the question quietly classed, even if Rina softens it.",
+      "snippet_id": "S2-002-SN0011"
+    },
+    {
+      "quote": "Sorry, South Asian auntie question",
+      "kind_of_signal": [
+        "Cultural/Demographic Information",
+        "Loaded Language"
+      ],
+      "unes_traits": [
+        "Charm-high"
+      ],
+      "unmet_need": [
+        "Reality"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "Self-aware joking makes the status probe feel harmless and culturally legible. The charm is in naming the move before it can become awkward.",
+      "snippet_id": "S2-002-SN0012"
+    },
+    {
+      "quote": "basically family for ten years\" and then \"just disappeared when I needed her",
+      "kind_of_signal": [
+        "Behavioral Red Flag",
+        "Loaded Language"
+      ],
+      "unes_traits": [
+        "Accountability-low",
+        "Attachment-high",
+        "Deception-high"
+      ],
+      "unmet_need": [
+        "Reality",
+        "Fairness"
+      ],
+      "possible_trauma": [
+        "Gaslighting (DARVO)",
+        "Betrayal / Exploitation"
+      ],
+      "reasoning": "Ex-as-villain in friendship form. A prior close relationship is recast as abandonment, with no account of what Asha experienced or why she left.",
+      "snippet_id": "S2-002-SN0013"
+    },
+    {
+      "quote": "people drift from her because she feels things too much",
+      "kind_of_signal": [
+        "Behavioral Red Flag",
+        "Loaded Language"
+      ],
+      "unes_traits": [
+        "Emotional Overexposure-high",
+        "Accountability-low",
+        "Dysregulation-high"
+      ],
+      "unmet_need": [
+        "Reality",
+        "Connection"
+      ],
+      "possible_trauma": [
+        "Emotional Neglect"
+      ],
+      "reasoning": "Her repeated losses are explained through sensitivity rather than behavior. That makes future distance look like another failure to understand her depth.",
+      "snippet_id": "S2-002-SN0014"
+    },
+    {
+      "quote": "blessing-and-curse thing",
+      "kind_of_signal": [
+        "Loaded Language"
+      ],
+      "unes_traits": [
+        "Intensity-high",
+        "Emotional Overexposure-high",
+        "Validation-seeking-high"
+      ],
+      "unmet_need": [
+        "Reality"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "Intensity is framed as a virtue with a cost. The phrasing invites accommodation while sounding like self-knowledge.",
+      "snippet_id": "S2-002-SN0015"
+    },
+    {
+      "quote": "she had been in a bad headspace all day, \"but anyway, how are you?\"",
+      "kind_of_signal": [
+        "Behavioral Red Flag",
+        "Loaded Language"
+      ],
+      "unes_traits": [
+        "Emotional Overexposure-high",
+        "Empathy-low",
+        "Neediness-high"
+      ],
+      "unmet_need": [
+        "Connection",
+        "Agency"
+      ],
+      "possible_trauma": [
+        "Emotional Neglect",
+        "Obsessive Attachment / Enmeshment"
+      ],
+      "reasoning": "The turn is formally offered back, but only after a crisis disclosure. It becomes difficult for the narrator to take up space with her own ordinary plans.",
+      "snippet_id": "S2-002-SN0016"
+    },
+    {
+      "quote": "No, go, go. I knew you'd be busy. I don't want to be another burden",
+      "kind_of_signal": [
+        "Behavioral Red Flag",
+        "Loaded Language"
+      ],
+      "unes_traits": [
+        "Neediness-high",
+        "Accountability-low",
+        "Control-low",
+        "Validation-seeking-high"
+      ],
+      "unmet_need": [
+        "Agency",
+        "Safety"
+      ],
+      "possible_trauma": [
+        "Coercive Control",
+        "Obsessive Attachment / Enmeshment"
+      ],
+      "reasoning": "Fragility steers the decision. The words give permission, but the self-description as a burden pressures the narrator to reassure her instead of simply going.",
+      "snippet_id": "S2-002-SN0017"
+    },
+    {
+      "quote": "I felt kind of rude after that",
+      "kind_of_signal": [
+        "Internal Red Flag"
+      ],
+      "unes_traits": [
+        "Accountability-high"
+      ],
+      "unmet_need": [
+        "Agency",
+        "Autonomy"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "She relocates the discomfort onto her own manners. The scheduling issue becomes something she may have done wrong.",
+      "snippet_id": "S2-002-SN0018"
+    },
+    {
+      "quote": "called her from the school parking lot before tipoff",
+      "kind_of_signal": [
+        "Behavioral Red Flag",
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Exploitation-high",
+        "Neediness-high"
+      ],
+      "unmet_need": [
+        "Agency",
+        "Fairness"
+      ],
+      "possible_trauma": [
+        "Betrayal / Exploitation"
+      ],
+      "reasoning": "Her family plan remains technically intact, but she gives Rina emotional attention in the margin of it. The cost lands on the narrator's time and presence.",
+      "snippet_id": "S2-002-SN0019"
+    },
+    {
+      "quote": "mehndi drama and her mother's guest list",
+      "kind_of_signal": [
+        "Cultural/Demographic Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Not Found"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "Mehndi and guest-list politics ground the friendship in a South Asian wedding-family context.",
+      "snippet_id": "S2-002-SN0020"
+    },
+    {
+      "quote": "my steady one, not like these girls who vanish",
+      "kind_of_signal": [
+        "Behavioral Red Flag",
+        "Loaded Language"
+      ],
+      "unes_traits": [
+        "Disrespect-high",
+        "Enmeshment-high",
+        "Validation-seeking-high",
+        "Isolation-high"
+      ],
+      "unmet_need": [
+        "Worth",
+        "Autonomy",
+        "Fairness"
+      ],
+      "possible_trauma": [
+        "Humiliation",
+        "Obsessive Attachment / Enmeshment"
+      ],
+      "reasoning": "Public role-casting. Rina praises the narrator as the reliable exception while devaluing the other women. In front of the cousins, staying loyal becomes part of the narrator's social identity.",
+      "snippet_id": "S2-002-SN0021"
+    },
+    {
+      "quote": "I did too",
+      "kind_of_signal": [
+        "Internal Red Flag"
+      ],
+      "unes_traits": [
+        "Conflict-low"
+      ],
+      "unmet_need": [
+        "Autonomy"
+      ],
+      "possible_trauma": [
+        "Humiliation"
+      ],
+      "reasoning": "She joins the laughter rather than pausing over the comparison. That small compliance keeps the public moment smooth.",
+      "snippet_id": "S2-002-SN0022"
+    },
+    {
+      "quote": "she didn't mean it as pressure, only that I make her feel safe",
+      "kind_of_signal": [
+        "Behavioral Red Flag",
+        "Loaded Language"
+      ],
+      "unes_traits": [
+        "Accountability-low",
+        "Neediness-high",
+        "Empathy-low"
+      ],
+      "unmet_need": [
+        "Reality",
+        "Agency"
+      ],
+      "possible_trauma": [
+        "Gaslighting (DARVO)",
+        "Obsessive Attachment / Enmeshment"
+      ],
+      "reasoning": "Rina defines the meaning of the comment after the fact. The explanation sounds tender, but it turns the narrator's availability into Rina's safety.",
+      "snippet_id": "S2-002-SN0023"
+    },
+    {
+      "quote": "I probably just got tired",
+      "kind_of_signal": [
+        "Internal Red Flag"
+      ],
+      "unes_traits": [
+        "Accountability-high",
+        "Trust-high"
+      ],
+      "unmet_need": [
+        "Reality"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "She explains away her own reaction as fatigue. The larger pattern is left untouched.",
+      "snippet_id": "S2-002-SN0024"
+    }
+  ],
+  "validation_warnings": [],
+  "repetition_warnings": []
+}

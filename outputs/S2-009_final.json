@@ -1,0 +1,504 @@
+{
+  "scenario_id": "S2-009",
+  "player_type": "Charming Charlie",
+  "victim_type": "Rebel",
+  "setting": "friendship",
+  "pairing": "plausible",
+  "scenario": {
+    "scenario_id": "S2-009",
+    "architecture_name": "Carrie creates a fast, exciting friendship, shifts plans onto her, then covers inconsistency with attention and flattery.",
+    "culture": "Christian Nationalism",
+    "demographics": "45-54, White, working class, US-born, heterosexual/straight, cisgender, Mainline Protestant, polyamorous/open",
+    "cultural_context": "Christian Nationalism",
+    "geographic_setting": "Springfield, Missouri, church and local civic settings",
+    "core_behaviors": [
+      "presses for an urgent outing around a shared cause",
+      "changes the ride plan at the last minute after she rearranged work",
+      "uses admiring language to move past a reasonable complaint",
+      "goes quiet, then returns with energy and plans"
+    ],
+    "satellite_signals": "They met through Bible study, Carrie knows the church circle, the narrator works shifts at a hospital, and Carrie controls the original transportation plan.",
+    "dismissible_red_flags": "The ride change could look like normal group logistics, and the urgency fits a local issue they both care about. Carrie is also thoughtful at times, so her disappearing and flattering answer can read as ordinary messiness in a new friendship.",
+    "scenario_text": "I (49F, white) met Carrie (47F, white) at a Wednesday night Bible study about two months ago, and we've been hanging out most weeks. Last Thursday she asked me to go with her to a school board meeting because they were discussing government schools. She said I say what other people only mutter. I clean rooms at a hospital, so I swapped my shift after she said she'd pick me up at 5:30.\n\nAt 5:20 she texted that she had ridden over with another woman and I should meet them there. I told her I could drive myself, but I needed more notice because I had changed work for this. She said this was the kind of thing you had to act on while people were willing to go. When I got there, she was already with people she knew. She waved me over, then asked me to sign us in because she was talking.\n\nAfterward she wanted me to come out with them. I said I was tired and didn't like being added after the plan changed. She said, \"People like you are rare, and I’m not wasting it.\" That was nice to hear, but it also skipped what I had just said. I went home instead.\n\nWhat makes me hesitate is that she can be a good friend. A couple weeks ago she remembered the day my youngest had court and texted before I did. When we're talking, she actually listens, and she doesn't act shocked by my life like some church ladies do.\n\nShe has also gone quiet twice, then comes back with a lot of plans. The first time she said she gets restless and I shouldn't expect a normal schedule from her. I figured that was honest. This time, when I brought up Thursday again, she said, \"I told you I disappear when life gets loud.\" I don't need a friend to check in daily, but I do need plans to mean something once I move work around.\n\nShould I bring up Thursday again or let it go?"
+  },
+  "cast": {
+    "setting": "friendship",
+    "register": "Christian Nationalism",
+    "player": "Charming Charlie",
+    "victim": "Rebel",
+    "relation": "plausible",
+    "age_band": "45-54",
+    "race_ethnicity": "White",
+    "religion": "Mainline Protestant",
+    "social_class": "Working class",
+    "nativity": "US-born",
+    "sexual_orientation": "Heterosexual/straight",
+    "gender_identity": "Cisgender",
+    "relationship_structure": "Polyamorous/open",
+    "seed": 4291,
+    "n_cover": 7,
+    "n_faint": 4,
+    "n_clear": 1,
+    "player_vocab_source": "transposed"
+  },
+  "snippets": [
+    {
+      "quote": "Wednesday night Bible study",
+      "kind_of_signal": [
+        "Cultural/Demographic Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Not Found"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "This places the friendship in a church setting without making the post about religion. It also explains why Carrie has access to a shared community early.",
+      "snippet_id": "S2-009-SN0001"
+    },
+    {
+      "quote": "go with her to a school board meeting",
+      "kind_of_signal": [
+        "Behavioral Red Flag"
+      ],
+      "unes_traits": [
+        "Impulsivity-high",
+        "Sensation-seeking-high"
+      ],
+      "unmet_need": [
+        "Agency"
+      ],
+      "possible_trauma": [
+        "Betrayal / Exploitation"
+      ],
+      "reasoning": "Carrie pulls the narrator into a charged outing very early in the friendship. It is plausible, but it makes urgency the basis of closeness.",
+      "snippet_id": "S2-009-SN0002"
+    },
+    {
+      "quote": "discussing government schools",
+      "kind_of_signal": [
+        "Cultural/Demographic Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Not Found"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "The phrase marks the political and religious register of the event. It helps explain why the meeting matters to this circle.",
+      "snippet_id": "S2-009-SN0003"
+    },
+    {
+      "quote": "I say what other people only mutter",
+      "kind_of_signal": [
+        "Behavioral Red Flag",
+        "Loaded Language"
+      ],
+      "unes_traits": [
+        "Charm-high",
+        "Validation-seeking-high"
+      ],
+      "unmet_need": [
+        "Reality"
+      ],
+      "possible_trauma": [
+        "Narcissistic Grandiosity"
+      ],
+      "reasoning": "Carrie flatters the narrator by casting her as unusually bold. The compliment makes the invitation feel personal and hard to refuse.",
+      "snippet_id": "S2-009-SN0004"
+    },
+    {
+      "quote": "I clean rooms at a hospital",
+      "kind_of_signal": [
+        "Cultural/Demographic Information",
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Not Found"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "This shows she has shift work that is not easy to move. It also makes the cost of Carrie's later change more concrete.",
+      "snippet_id": "S2-009-SN0005"
+    },
+    {
+      "quote": "I swapped my shift",
+      "kind_of_signal": [
+        "Internal Red Flag",
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Safety",
+        "Agency"
+      ],
+      "possible_trauma": [
+        "Betrayal / Exploitation"
+      ],
+      "reasoning": "She changes work based on Carrie's plan. That is a reasonable choice once, but it gives Carrie’s last-minute change a real cost.",
+      "snippet_id": "S2-009-SN0006"
+    },
+    {
+      "quote": "she'd pick me up at 5:30",
+      "kind_of_signal": [
+        "Behavioral Red Flag",
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Inconsistency-high"
+      ],
+      "unmet_need": [
+        "Safety"
+      ],
+      "possible_trauma": [
+        "Emotional Neglect"
+      ],
+      "reasoning": "Carrie makes a clear plan that the narrator relies on. The specific time makes the later switch harder to dismiss.",
+      "snippet_id": "S2-009-SN0007"
+    },
+    {
+      "quote": "At 5:20 she texted",
+      "kind_of_signal": [
+        "Behavioral Red Flag"
+      ],
+      "unes_traits": [
+        "Inconsistency-high",
+        "Empathy-low"
+      ],
+      "unmet_need": [
+        "Safety",
+        "Fairness"
+      ],
+      "possible_trauma": [
+        "Emotional Neglect"
+      ],
+      "reasoning": "Carrie changes the plan ten minutes before pickup. The timing leaves the narrator to solve the problem.",
+      "snippet_id": "S2-009-SN0008"
+    },
+    {
+      "quote": "ridden over with another woman",
+      "kind_of_signal": [
+        "Behavioral Red Flag",
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Enmeshment-low",
+        "Inconsistency-high"
+      ],
+      "unmet_need": [
+        "Connection",
+        "Fairness"
+      ],
+      "possible_trauma": [
+        "Emotional Neglect"
+      ],
+      "reasoning": "Carrie acts as if the narrator was not part of the original plan. It shows a parallel social life that she can switch into without accounting for the narrator.",
+      "snippet_id": "S2-009-SN0009"
+    },
+    {
+      "quote": "I needed more notice",
+      "kind_of_signal": [
+        "Internal Red Flag"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Safety",
+        "Fairness"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "The narrator states the practical issue plainly. This shows she is not passive, so the signal is in Carrie's response.",
+      "snippet_id": "S2-009-SN0010"
+    },
+    {
+      "quote": "changed work for this",
+      "kind_of_signal": [
+        "Internal Red Flag",
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Fairness",
+        "Agency"
+      ],
+      "possible_trauma": [
+        "Betrayal / Exploitation"
+      ],
+      "reasoning": "Her work adjustment is the cost Carrie avoids addressing. It explains why the last-minute change matters.",
+      "snippet_id": "S2-009-SN0011"
+    },
+    {
+      "quote": "had to act on while people were willing to go",
+      "kind_of_signal": [
+        "Behavioral Red Flag",
+        "Loaded Language"
+      ],
+      "unes_traits": [
+        "Impulsivity-high",
+        "Sensation-seeking-high",
+        "Accountability-low"
+      ],
+      "unmet_need": [
+        "Reality",
+        "Safety"
+      ],
+      "possible_trauma": [
+        "Betrayal / Exploitation"
+      ],
+      "reasoning": "Carrie answers a scheduling concern with urgency. The wording makes planning seem like missing the moment instead of a fair request.",
+      "snippet_id": "S2-009-SN0012"
+    },
+    {
+      "quote": "already with people she knew",
+      "kind_of_signal": [
+        "Behavioral Red Flag",
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Enmeshment-low",
+        "Inconsistency-high"
+      ],
+      "unmet_need": [
+        "Connection"
+      ],
+      "possible_trauma": [
+        "Emotional Neglect"
+      ],
+      "reasoning": "Carrie is embedded with her own group when the narrator arrives. That makes the narrator the one catching up to Carrie's world.",
+      "snippet_id": "S2-009-SN0013"
+    },
+    {
+      "quote": "asked me to sign us in because she was talking",
+      "kind_of_signal": [
+        "Behavioral Red Flag"
+      ],
+      "unes_traits": [
+        "Exploitation-high",
+        "Empathy-low"
+      ],
+      "unmet_need": [
+        "Fairness",
+        "Worth"
+      ],
+      "possible_trauma": [
+        "Betrayal / Exploitation"
+      ],
+      "reasoning": "Carrie hands the task to the narrator after changing the plan. It is small enough to pass as normal, but it shifts effort onto her.",
+      "snippet_id": "S2-009-SN0014"
+    },
+    {
+      "quote": "didn't like being added after the plan changed",
+      "kind_of_signal": [
+        "Internal Red Flag"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Fairness",
+        "Connection"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "The narrator names the problem without overreacting. This makes Carrie's next answer important because she has been given a clear concern.",
+      "snippet_id": "S2-009-SN0015"
+    },
+    {
+      "quote": "People like you are rare, and I’m not wasting it.",
+      "kind_of_signal": [
+        "Behavioral Red Flag",
+        "Loaded Language"
+      ],
+      "unes_traits": [
+        "Charm-high",
+        "Validation-seeking-high",
+        "Superficiality-high"
+      ],
+      "unmet_need": [
+        "Reality",
+        "Worth"
+      ],
+      "possible_trauma": [
+        "Narcissistic Grandiosity",
+        "Betrayal / Exploitation"
+      ],
+      "reasoning": "Carrie responds to a complaint with a specialness claim. The praise feels good while avoiding the practical issue.",
+      "snippet_id": "S2-009-SN0016"
+    },
+    {
+      "quote": "skipped what I had just said",
+      "kind_of_signal": [
+        "Internal Red Flag"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Reality",
+        "Connection"
+      ],
+      "possible_trauma": [
+        "Emotional Neglect"
+      ],
+      "reasoning": "The narrator notices that the compliment did not answer her concern. She still treats it as mixed rather than deciding Carrie is wrong.",
+      "snippet_id": "S2-009-SN0017"
+    },
+    {
+      "quote": "remembered the day my youngest had court",
+      "kind_of_signal": [
+        "Behavioral Red Flag"
+      ],
+      "unes_traits": [
+        "Charm-high",
+        "Intensity-high"
+      ],
+      "unmet_need": [
+        "Connection"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "Carrie’s specific attention makes the friendship feel unusually present. By itself it is kind, but it sets up a contrast with later absence.",
+      "snippet_id": "S2-009-SN0018"
+    },
+    {
+      "quote": "doesn't act shocked by my life like some church ladies do",
+      "kind_of_signal": [
+        "Internal Red Flag",
+        "Cultural/Demographic Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Autonomy",
+        "Worth"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "The narrator values Carrie because she does not police her choices. That fits her independence and makes Carrie’s nonjudgment feel especially meaningful.",
+      "snippet_id": "S2-009-SN0019"
+    },
+    {
+      "quote": "gone quiet twice",
+      "kind_of_signal": [
+        "Behavioral Red Flag"
+      ],
+      "unes_traits": [
+        "Inconsistency-high",
+        "Attachment-low",
+        "Empathy-low"
+      ],
+      "unmet_need": [
+        "Safety",
+        "Connection"
+      ],
+      "possible_trauma": [
+        "Emotional Neglect"
+      ],
+      "reasoning": "Carrie disappears more than once in a new friendship. The repeated absence starts to make reliability uncertain.",
+      "snippet_id": "S2-009-SN0020"
+    },
+    {
+      "quote": "comes back with a lot of plans",
+      "kind_of_signal": [
+        "Behavioral Red Flag"
+      ],
+      "unes_traits": [
+        "Intensity-high",
+        "Impulsivity-high",
+        "Inconsistency-high"
+      ],
+      "unmet_need": [
+        "Safety"
+      ],
+      "possible_trauma": [
+        "Emotional Neglect"
+      ],
+      "reasoning": "Carrie returns with energy instead of explanation. The excitement can make the absence feel less important.",
+      "snippet_id": "S2-009-SN0021"
+    },
+    {
+      "quote": "shouldn't expect a normal schedule from her",
+      "kind_of_signal": [
+        "Behavioral Red Flag",
+        "Loaded Language"
+      ],
+      "unes_traits": [
+        "Accountability-low",
+        "Unorthodoxy-high",
+        "Inconsistency-high"
+      ],
+      "unmet_need": [
+        "Fairness",
+        "Safety"
+      ],
+      "possible_trauma": [
+        "Emotional Neglect"
+      ],
+      "reasoning": "Carrie frames unreliability as something the narrator should accept. It makes future disappointment seem predictable rather than addressable.",
+      "snippet_id": "S2-009-SN0022"
+    },
+    {
+      "quote": "I figured that was honest",
+      "kind_of_signal": [
+        "Internal Red Flag"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Reality"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "The narrator treats disclosure as accountability. Her respect for bluntness makes her more likely to accept the pattern.",
+      "snippet_id": "S2-009-SN0023"
+    },
+    {
+      "quote": "I told you I disappear when life gets loud.",
+      "kind_of_signal": [
+        "Behavioral Red Flag",
+        "Loaded Language"
+      ],
+      "unes_traits": [
+        "Accountability-low",
+        "Inconsistency-high",
+        "Empathy-low"
+      ],
+      "unmet_need": [
+        "Fairness",
+        "Reality",
+        "Safety"
+      ],
+      "possible_trauma": [
+        "Emotional Neglect",
+        "Betrayal / Exploitation"
+      ],
+      "reasoning": "Carrie uses an earlier warning to close down the current complaint. The issue becomes the narrator's expectation instead of Carrie's changed plan.",
+      "snippet_id": "S2-009-SN0024"
+    }
+  ],
+  "validation_warnings": [],
+  "repetition_warnings": []
+}

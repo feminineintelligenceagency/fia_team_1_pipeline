@@ -1,0 +1,892 @@
+{
+  "scenario_metadata": {
+    "scenario_id": "S2-006",
+    "setting": "workplace",
+    "target_register": "Black Professional",
+    "player_type": "Conspiratorial Corey",
+    "victim_type": "Rebel",
+    "pairing": "canon",
+    "vocabulary_source": "transposed"
+  },
+  "primary_metaphors": [
+    "discernment-as-depth",
+    "us-against-world",
+    "loyalty-pact",
+    "fated-read",
+    "total-attention"
+  ],
+  "manipulation_vocabulary": [
+    {
+      "mechanism": "discernment-as-depth",
+      "his_language": "Read the subtext of that email again. It's not about the deadline.",
+      "her_experience": "",
+      "expert_notices": "Trains her to find hidden meaning in ordinary communication from others.",
+      "signal_strength": "cover",
+      "phase": "relational"
+    },
+    {
+      "mechanism": "us-against-world",
+      "his_language": "I wouldn't put that in writing if I were you. Not with this lot.",
+      "her_experience": "",
+      "expert_notices": "Protective-sounding advice that quietly discourages a written record.",
+      "signal_strength": "cover",
+      "phase": "relational"
+    },
+    {
+      "mechanism": "discernment-as-depth",
+      "his_language": "You see what's actually going on here. Most people just see the org chart.",
+      "her_experience": "",
+      "expert_notices": "Flatters her perception while installing his reading of the organisation as the deep one.",
+      "signal_strength": "cover",
+      "phase": "target-search"
+    },
+    {
+      "mechanism": "loyalty-pact",
+      "his_language": "Whatever happens with this restructure, we look out for each other. Agreed?",
+      "her_experience": "",
+      "expert_notices": "Secures a commitment before any specific situation exists to apply it to.",
+      "signal_strength": "cover",
+      "phase": "relational"
+    },
+    {
+      "mechanism": "fated-read",
+      "his_language": "I knew within about a week that you'd be the one I could actually talk to here.",
+      "her_experience": "",
+      "expert_notices": "Retroactive certainty presented as perception rather than decision.",
+      "signal_strength": "cover",
+      "phase": "target-search"
+    },
+    {
+      "mechanism": "total-attention",
+      "his_language": "Sorry, say that again properly. I want to actually hear this one.",
+      "her_experience": "",
+      "expert_notices": "Intense focused attention that is genuinely pleasant and establishes his attention as a resource.",
+      "signal_strength": "cover",
+      "phase": "honeymoon-wooing"
+    },
+    {
+      "mechanism": "us-against-world",
+      "his_language": "Between us. I don't think the rest of them actually understand what we're building.",
+      "her_experience": "",
+      "expert_notices": "Creates an in-group of two inside the team and makes her a confidante by default.",
+      "signal_strength": "cover",
+      "phase": "relational"
+    },
+    {
+      "mechanism": "fated-read",
+      "his_language": "You and I ended up on this project for a reason. I don't really believe in coincidence.",
+      "her_experience": "",
+      "expert_notices": "Converts a staffing decision into destiny to raise the cost of distance.",
+      "signal_strength": "faint leak",
+      "phase": "relational"
+    },
+    {
+      "mechanism": "total-attention",
+      "his_language": "I notice everything about how you work. It's not a criticism, I just pay attention.",
+      "her_experience": "",
+      "expert_notices": "Discloses sustained observation and pre-empts the obvious objection to it.",
+      "signal_strength": "faint leak",
+      "phase": "relational"
+    },
+    {
+      "mechanism": "loyalty-pact",
+      "his_language": "If you'd told me first, I could have handled it before it got to her.",
+      "her_experience": "",
+      "expert_notices": "Frames her ordinary reporting line as a breach of a private agreement.",
+      "signal_strength": "faint leak",
+      "phase": "relational"
+    },
+    {
+      "mechanism": "us-against-world",
+      "his_language": "They'll be perfectly nice to your face. That's the thing about this place.",
+      "her_experience": "",
+      "expert_notices": "Pre-poisons her future positive interactions with colleagues.",
+      "signal_strength": "faint leak",
+      "phase": "relational"
+    },
+    {
+      "mechanism": "loyalty-pact",
+      "his_language": "I've been completely straight with you from day one. I'd hope that counts for something now.",
+      "her_experience": "",
+      "expert_notices": "Calls in the pact explicitly and converts past candour into present obligation.",
+      "signal_strength": "clear leak",
+      "phase": "relational"
+    }
+  ],
+  "victim_voice": [
+    {
+      "her_language": "I'll ask why we do it that way. Someone has to.",
+      "statement_kind": "strength",
+      "metaphor": "baseline (no metaphor)",
+      "expert_notices": "Independent scrutiny that organisations genuinely need."
+    },
+    {
+      "her_language": "I can spot a manipulator a mile off. He's just blunt.",
+      "statement_kind": "blind spot",
+      "metaphor": "Skepticism-as-Armour",
+      "expert_notices": "Confidence in her detection treated as proof that detection has occurred."
+    },
+    {
+      "her_language": "I said no to it and I'd say no again.",
+      "statement_kind": "strength",
+      "metaphor": "baseline (no metaphor)",
+      "expert_notices": "Demonstrated willingness to refuse and to stand by it."
+    },
+    {
+      "her_language": "He's the only one here who doesn't try to manage me. That's why I listen to him.",
+      "statement_kind": "blind spot",
+      "metaphor": "Autonomy-as-Territory",
+      "expert_notices": "Absence of overt control read as safety, which is precisely the opening."
+    },
+    {
+      "her_language": "I don't need to be liked by everyone here to do my job.",
+      "statement_kind": "strength",
+      "metaphor": "baseline (no metaphor)",
+      "expert_notices": "Low susceptibility to ordinary social pressure."
+    },
+    {
+      "her_language": "Everyone else wants me to fall in line. He actually gets why I won't.",
+      "statement_kind": "blind spot",
+      "metaphor": "Autonomy-as-Territory",
+      "expert_notices": "Being understood in her resistance makes him the exception to it."
+    }
+  ],
+  "community_vocabulary": [
+    {
+      "culture": "Black Professional",
+      "snippet": "Where did you go to school?",
+      "type": "question",
+      "translation": "He's asking which college specifically — HBCU signals one path PWI signals another",
+      "status_signal": "Howard signals DC elite often political; Spelman signals Black women's elite; Morehouse signals Black male leadership; Hampton signals Virginia tidewater elite; FAMU signals Florida HBCU pride",
+      "notes": "Major identity-formation probe"
+    },
+    {
+      "culture": "Black Professional",
+      "snippet": "Are you Greek?",
+      "type": "question",
+      "translation": "He's asking whether you joined a Divine Nine sorority or fraternity",
+      "status_signal": "Greek membership signals HBCU experience and middle-class trajectory and lifetime Black professional network",
+      "notes": "Major community-membership probe"
+    },
+    {
+      "culture": "Black Professional",
+      "snippet": "Where did you cross?",
+      "type": "question",
+      "translation": "He's asking when and where you joined your fraternity or sorority",
+      "status_signal": "Crossing date and chapter signal specific line and community",
+      "notes": "Specific Greek-life probe"
+    },
+    {
+      "culture": "Black Professional",
+      "snippet": "What chapter?",
+      "type": "question",
+      "translation": "He's asking which specific chapter of your fraternity or sorority",
+      "status_signal": "Specific chapter signals geographic and class community",
+      "notes": "Specific Greek-life probe"
+    },
+    {
+      "culture": "Black Professional",
+      "snippet": "Are you in Jack and Jill?",
+      "type": "question",
+      "translation": "He's asking whether you're a member of the elite Black children's social organization",
+      "status_signal": "Signals middle-to-upper-middle-class parenting and multigenerational Black professional class",
+      "notes": "Major class probe"
+    },
+    {
+      "culture": "Black Professional",
+      "snippet": "What chapter of Jack and Jill?",
+      "type": "question",
+      "translation": "He's asking which specific Jack and Jill chapter",
+      "status_signal": "Specific chapter signals geographic and class community",
+      "notes": "Specific class probe"
+    },
+    {
+      "culture": "Black Professional",
+      "snippet": "Are you in the Links?",
+      "type": "question",
+      "translation": "Asked of women — he's checking invitation-only Black women's service organization",
+      "status_signal": "Major top-tier Black professional women's signal",
+      "notes": "Specific elite probe"
+    },
+    {
+      "culture": "Black Professional",
+      "snippet": "Is your husband in the Boulé?",
+      "type": "question",
+      "translation": "Asked of married women — checking invitation-only top Black professional men's fraternity",
+      "status_signal": "Major top-tier Black professional men's signal",
+      "notes": "Specific elite probe"
+    },
+    {
+      "culture": "Black Professional",
+      "snippet": "Where do you summer?",
+      "type": "question",
+      "translation": "He's asking whether you have a vacation home and where",
+      "status_signal": "Significant resources signal and specific tradition",
+      "notes": "Major class probe"
+    },
+    {
+      "culture": "Black Professional",
+      "snippet": "Do y'all go to the Vineyard?",
+      "type": "question",
+      "translation": "He's asking whether you go to Martha's Vineyard specifically Oak Bluffs Inkwell Beach area",
+      "status_signal": "Black professional vacation-tradition signal",
+      "notes": "Major class-and-tradition probe"
+    },
+    {
+      "culture": "Black Professional",
+      "snippet": "Do you have a place up top?",
+      "type": "question",
+      "translation": "Up top' means Martha's Vineyard — he's asking if you own property there",
+      "status_signal": "Owning at the Vineyard signals significant wealth and 'old' standing in Black professional circles",
+      "notes": "Major wealth-and-standing probe"
+    },
+    {
+      "culture": "Black Professional",
+      "snippet": "Where did your parents go to school?",
+      "type": "question",
+      "translation": "He's asking about multigenerational education",
+      "status_signal": "Multigenerational HBCU signals legacy; first-generation college signals upward mobility",
+      "notes": "Family-legacy probe"
+    },
+    {
+      "culture": "Black Professional",
+      "snippet": "What does your father do?",
+      "type": "question",
+      "translation": "He's asking your father's specific profession — class signal",
+      "status_signal": "Doctor lawyer judge professor business owner executive signal different things",
+      "notes": "Family-class probe"
+    },
+    {
+      "culture": "Black Professional",
+      "snippet": "Where do your kids go to school?",
+      "type": "question",
+      "translation": "He's asking about your children's education",
+      "status_signal": "Private school public magnet or HBCU pipeline signals class trajectory",
+      "notes": "Class-trajectory probe"
+    },
+    {
+      "culture": "Black Professional",
+      "snippet": "Is your daughter doing debutante?",
+      "type": "question",
+      "translation": "He's asking about participation in formal Black-elite social rituals",
+      "status_signal": "Debutante participation signals Black social-elite engagement",
+      "notes": "Specific class ritual probe"
+    },
+    {
+      "culture": "Black Professional",
+      "snippet": "Howard University",
+      "type": "lifestyle marker",
+      "translation": "Specific HBCU in DC — major Black elite institution",
+      "status_signal": "Signals DC elite often political-class trajectory",
+      "notes": "Major institutional identity"
+    },
+    {
+      "culture": "Black Professional",
+      "snippet": "Spelman College",
+      "type": "lifestyle marker",
+      "translation": "Specific HBCU — Black women's elite institution",
+      "status_signal": "Signals Black women's elite formation often professional-class",
+      "notes": "Major institutional identity"
+    },
+    {
+      "culture": "Black Professional",
+      "snippet": "Morehouse College",
+      "type": "lifestyle marker",
+      "translation": "Specific HBCU — Black male leadership tradition",
+      "status_signal": "Signals Black male leadership formation often professional-class",
+      "notes": "Major institutional identity"
+    },
+    {
+      "culture": "Black Professional",
+      "snippet": "Hampton University",
+      "type": "lifestyle marker",
+      "translation": "Specific HBCU — Virginia tidewater elite",
+      "status_signal": "Signals tradition and tidewater Black elite",
+      "notes": "Major institutional identity"
+    },
+    {
+      "culture": "Black Professional",
+      "snippet": "FAMU / Florida A&M",
+      "type": "lifestyle marker",
+      "translation": "Specific HBCU — Florida HBCU pride",
+      "status_signal": "Signals Florida HBCU formation and pride",
+      "notes": "Major institutional identity"
+    },
+    {
+      "culture": "Black Professional",
+      "snippet": "AUC / Atlanta University Center",
+      "type": "lifestyle marker",
+      "translation": "The Atlanta HBCU complex (Morehouse Spelman Clark Atlanta)",
+      "status_signal": "Signals Atlanta Black-college-experience network",
+      "notes": "Specific institutional identity"
+    },
+    {
+      "culture": "Black Professional",
+      "snippet": "Tuskegee",
+      "type": "lifestyle marker",
+      "translation": "Specific HBCU with engineering and aviation legacy",
+      "status_signal": "Signals specific HBCU heritage",
+      "notes": "Specific institutional identity"
+    },
+    {
+      "culture": "Black Professional",
+      "snippet": "Xavier (Louisiana)",
+      "type": "lifestyle marker",
+      "translation": "Specific HBCU — Catholic and medical-pipeline reputation",
+      "status_signal": "Signals specific HBCU heritage often pre-med",
+      "notes": "Specific institutional identity"
+    },
+    {
+      "culture": "Black Professional",
+      "snippet": "AKA / Alpha Kappa Alpha",
+      "type": "lifestyle marker",
+      "translation": "Oldest Black sorority — Divine Nine",
+      "status_signal": "Carries stereotype (which insiders use as shorthand though members contest it) of respectability tradition middle-class background and historically lighter skin",
+      "notes": "Specific Greek organization"
+    },
+    {
+      "culture": "Black Professional",
+      "snippet": "Delta Sigma Theta",
+      "type": "lifestyle marker",
+      "translation": "Divine Nine sorority known for activism orientation",
+      "status_signal": "Carries reputation for civil rights tradition and broader skin-tone diversity",
+      "notes": "Specific Greek organization"
+    },
+    {
+      "culture": "Black Professional",
+      "snippet": "Zeta Phi Beta",
+      "type": "lifestyle marker",
+      "translation": "Divine Nine sorority",
+      "status_signal": "Carries reputation as more accessible and less stereotyped as elite",
+      "notes": "Specific Greek organization"
+    },
+    {
+      "culture": "Black Professional",
+      "snippet": "Sigma Gamma Rho",
+      "type": "lifestyle marker",
+      "translation": "Divine Nine sorority",
+      "status_signal": "Carries reputation as more accessible less elitist reputation",
+      "notes": "Specific Greek organization"
+    },
+    {
+      "culture": "Black Professional",
+      "snippet": "Alpha Phi Alpha",
+      "type": "lifestyle marker",
+      "translation": "Oldest Black fraternity — Divine Nine",
+      "status_signal": "Signals leadership and political tradition; MLK was Alpha",
+      "notes": "Specific Greek organization"
+    },
+    {
+      "culture": "Black Professional",
+      "snippet": "Kappa Alpha Psi / The Kappas",
+      "type": "lifestyle marker",
+      "translation": "Divine Nine fraternity",
+      "status_signal": "Carries reputation for style and aesthetic culture",
+      "notes": "Specific Greek organization"
+    },
+    {
+      "culture": "Black Professional",
+      "snippet": "Omega Psi Phi / The Ques",
+      "type": "lifestyle marker",
+      "translation": "Divine Nine fraternity",
+      "status_signal": "Carries reputation for rougher masculinity tradition",
+      "notes": "Specific Greek organization"
+    },
+    {
+      "culture": "Black Professional",
+      "snippet": "Phi Beta Sigma",
+      "type": "lifestyle marker",
+      "translation": "Divine Nine fraternity",
+      "status_signal": "Carries reputation as more accessible less elite-coded",
+      "notes": "Specific Greek organization"
+    },
+    {
+      "culture": "Black Professional",
+      "snippet": "Divine Nine",
+      "type": "vocabulary",
+      "translation": "The collective name for the nine historic Black Greek-letter organizations",
+      "status_signal": "Standard in-group term for Black Greek life",
+      "notes": "Foundational vocabulary"
+    },
+    {
+      "culture": "Black Professional",
+      "snippet": "My line",
+      "type": "vocabulary",
+      "translation": "The group of people who pledged together",
+      "status_signal": "Specific Greek-life vocabulary",
+      "notes": "Family-network signal"
+    },
+    {
+      "culture": "Black Professional",
+      "snippet": "My line sisters / line brothers",
+      "type": "vocabulary",
+      "translation": "Lifetime sisters and brothers from pledge process",
+      "status_signal": "Major lifetime-network signal",
+      "notes": "Network terminology"
+    },
+    {
+      "culture": "Black Professional",
+      "snippet": "Prophyte / neophyte",
+      "type": "vocabulary",
+      "translation": "Members who pledged before you / after you",
+      "status_signal": "Specific Greek-life hierarchy vocabulary",
+      "notes": "Greek terminology"
+    },
+    {
+      "culture": "Black Professional",
+      "snippet": "Crossed Spring 2010",
+      "type": "phrase",
+      "translation": "He joined his fraternity or sorority specifically in Spring 2010",
+      "status_signal": "Specific cohort identifier",
+      "notes": "Standard Greek dating"
+    },
+    {
+      "culture": "Black Professional",
+      "snippet": "The strolls",
+      "type": "lifestyle marker",
+      "translation": "Specific Greek-life synchronized walking performances",
+      "status_signal": "Standard Greek-life tradition",
+      "notes": "Cultural-tradition marker"
+    },
+    {
+      "culture": "Black Professional",
+      "snippet": "The calls",
+      "type": "lifestyle marker",
+      "translation": "Specific Greek-life vocal signals",
+      "status_signal": "Standard Greek-life tradition",
+      "notes": "Cultural-tradition marker"
+    },
+    {
+      "culture": "Black Professional",
+      "snippet": "Jack and Jill of America",
+      "type": "lifestyle marker",
+      "translation": "Invitation-only Black children's social organization",
+      "status_signal": "Major Black professional class signal often multigenerational",
+      "notes": "Major class organization"
+    },
+    {
+      "culture": "Black Professional",
+      "snippet": "The Boulé / Sigma Pi Phi",
+      "type": "lifestyle marker",
+      "translation": "Invitation-only top Black professional fraternity",
+      "status_signal": "Top tier Black professional class often older established families",
+      "notes": "Highest-status Black professional org"
+    },
+    {
+      "culture": "Black Professional",
+      "snippet": "The Links Incorporated",
+      "type": "lifestyle marker",
+      "translation": "Invitation-only Black professional women's service organization",
+      "status_signal": "Top tier Black professional women",
+      "notes": "Highest-status Black women's org"
+    },
+    {
+      "culture": "Black Professional",
+      "snippet": "Top Ladies of Distinction",
+      "type": "lifestyle marker",
+      "translation": "Specific Black women's professional service organization",
+      "status_signal": "Specific elite-women's-org signal",
+      "notes": "Specific organization"
+    },
+    {
+      "culture": "Black Professional",
+      "snippet": "Sigma Alpha Iota / specific music fraternities",
+      "type": "lifestyle marker",
+      "translation": "Specific professional Greek organizations",
+      "status_signal": "Specific professional-network signal",
+      "notes": "Specific organizations"
+    },
+    {
+      "culture": "Black Professional",
+      "snippet": "Martha's Vineyard",
+      "type": "lifestyle marker",
+      "translation": "Historic Black professional summer destination",
+      "status_signal": "Major Black middle-to-upper-class multigenerational vacation tradition",
+      "notes": "Major class-vacation signal"
+    },
+    {
+      "culture": "Black Professional",
+      "snippet": "Oak Bluffs",
+      "type": "lifestyle marker",
+      "translation": "Specific Vineyard town with historic Black community",
+      "status_signal": "Specific Black Vineyard signal — heart of the community",
+      "notes": "Specific neighborhood"
+    },
+    {
+      "culture": "Black Professional",
+      "snippet": "Inkwell Beach",
+      "type": "lifestyle marker",
+      "translation": "Historic Black beach at Oak Bluffs Martha's Vineyard",
+      "status_signal": "Direct Black Vineyard tradition signal",
+      "notes": "Specific in-group location"
+    },
+    {
+      "culture": "Black Professional",
+      "snippet": "Sag Harbor",
+      "type": "lifestyle marker",
+      "translation": "Historic Black summer community on Long Island NY",
+      "status_signal": "Multigenerational Black summer presence signal",
+      "notes": "Specific historic Black resort"
+    },
+    {
+      "culture": "Black Professional",
+      "snippet": "Highland Beach Maryland",
+      "type": "lifestyle marker",
+      "translation": "Historic Black resort in Maryland",
+      "status_signal": "Multigenerational Black vacation tradition signal",
+      "notes": "Specific historic Black resort"
+    },
+    {
+      "culture": "Black Professional",
+      "snippet": "Idlewild Michigan",
+      "type": "lifestyle marker",
+      "translation": "Historic Black resort in Michigan",
+      "status_signal": "Multigenerational Black vacation tradition signal",
+      "notes": "Specific historic Black resort"
+    },
+    {
+      "culture": "Black Professional",
+      "snippet": "American Beach Florida",
+      "type": "lifestyle marker",
+      "translation": "Historic Black beach community in Florida",
+      "status_signal": "Multigenerational Black vacation tradition signal",
+      "notes": "Specific historic Black resort"
+    },
+    {
+      "culture": "Black Professional",
+      "snippet": "The Polar Bears (Oak Bluffs morning swimmers)",
+      "type": "lifestyle marker",
+      "translation": "Specific Oak Bluffs morning swimming group",
+      "status_signal": "Insider Black Vineyard signal",
+      "notes": "Specific in-group reference"
+    },
+    {
+      "culture": "Black Professional",
+      "snippet": "The cottage",
+      "type": "lifestyle marker",
+      "translation": "Black professional family vacation property",
+      "status_signal": "Multigenerational vacation property signal",
+      "notes": "Specific class signal"
+    },
+    {
+      "culture": "Black Professional",
+      "snippet": "The family cottage",
+      "type": "lifestyle marker",
+      "translation": "Specifically inherited Black professional family vacation property",
+      "status_signal": "Major old-money Black professional signal",
+      "notes": "Specific in-group framing"
+    },
+    {
+      "culture": "Black Professional",
+      "snippet": "Sidwell Friends",
+      "type": "lifestyle marker",
+      "translation": "Quaker private school in DC — Obama daughters attended",
+      "status_signal": "Major coastal-elite signal for children",
+      "notes": "Specific elite school"
+    },
+    {
+      "culture": "Black Professional",
+      "snippet": "Dalton",
+      "type": "lifestyle marker",
+      "translation": "Manhattan elite private school",
+      "status_signal": "Major coastal-elite signal",
+      "notes": "Specific elite school"
+    },
+    {
+      "culture": "Black Professional",
+      "snippet": "Spence",
+      "type": "lifestyle marker",
+      "translation": "Manhattan elite girls school",
+      "status_signal": "Major coastal-elite signal",
+      "notes": "Specific elite school"
+    },
+    {
+      "culture": "Black Professional",
+      "snippet": "Trinity School",
+      "type": "lifestyle marker",
+      "translation": "Manhattan elite school",
+      "status_signal": "Major coastal-elite signal",
+      "notes": "Specific elite school"
+    },
+    {
+      "culture": "Black Professional",
+      "snippet": "Brearley",
+      "type": "lifestyle marker",
+      "translation": "Manhattan elite girls school",
+      "status_signal": "Major coastal-elite signal",
+      "notes": "Specific elite school"
+    },
+    {
+      "culture": "Black Professional",
+      "snippet": "Marin Country Day",
+      "type": "lifestyle marker",
+      "translation": "Bay Area elite Black-affirming private school",
+      "status_signal": "Bay Area Black-elite school signal",
+      "notes": "Specific elite school"
+    },
+    {
+      "culture": "Black Professional",
+      "snippet": "Hancock Park (Black sections)",
+      "type": "lifestyle marker",
+      "translation": "Historic Black wealthy LA neighborhood section",
+      "status_signal": "Black professional wealth signal in LA",
+      "notes": "Specific neighborhood"
+    },
+    {
+      "culture": "Black Professional",
+      "snippet": "Brookland (DC)",
+      "type": "lifestyle marker",
+      "translation": "Historic Black DC neighborhood",
+      "status_signal": "Specific DC Black community signal",
+      "notes": "Specific neighborhood"
+    },
+    {
+      "culture": "Black Professional",
+      "snippet": "LeDroit Park (DC)",
+      "type": "lifestyle marker",
+      "translation": "Historic Black DC neighborhood",
+      "status_signal": "Specific DC Black professional community",
+      "notes": "Specific neighborhood"
+    },
+    {
+      "culture": "Black Professional",
+      "snippet": "Cascade (Atlanta)",
+      "type": "lifestyle marker",
+      "translation": "Historic Black Atlanta wealthy neighborhood",
+      "status_signal": "Atlanta Black professional class signal",
+      "notes": "Specific neighborhood"
+    },
+    {
+      "culture": "Black Professional",
+      "snippet": "Hyde Park (Chicago)",
+      "type": "lifestyle marker",
+      "translation": "Historic Black Chicago middle-class neighborhood",
+      "status_signal": "Chicago Black professional community signal",
+      "notes": "Specific neighborhood"
+    },
+    {
+      "culture": "Black Professional",
+      "snippet": "We've been going for generations",
+      "type": "phrase",
+      "translation": "Multigenerational Black wealth and Vineyard or specific resort traditions",
+      "status_signal": "Major old-money Black professional signal",
+      "notes": "Standard in-group framing"
+    },
+    {
+      "culture": "Black Professional",
+      "snippet": "My grandmother had a cottage",
+      "type": "phrase",
+      "translation": "Specifically at the Vineyard or another historic Black resort",
+      "status_signal": "Major old Black wealth signal",
+      "notes": "Standard in-group framing"
+    },
+    {
+      "culture": "Black Professional",
+      "snippet": "My parents are both [profession]",
+      "type": "phrase about family",
+      "translation": "Both-parent professional families signal multigenerational middle-class stability",
+      "status_signal": "Major class signal",
+      "notes": "Standard family-status framing"
+    },
+    {
+      "culture": "Black Professional",
+      "snippet": "He went to an HBCU",
+      "type": "phrase about a man",
+      "translation": "Specific cultural and educational formation",
+      "status_signal": "Major identity-formation signal",
+      "notes": "Standard description"
+    },
+    {
+      "culture": "Black Professional",
+      "snippet": "He went to one of the good Black schools",
+      "type": "phrase about a man",
+      "translation": "Specifically elite HBCU not just any Black school",
+      "status_signal": "Major prestige signal",
+      "notes": "Specific in-group distinction"
+    },
+    {
+      "culture": "Black Professional",
+      "snippet": "She's Sidwell",
+      "type": "phrase about a woman",
+      "translation": "She went to or her kids go to Sidwell Friends",
+      "status_signal": "Specific elite school identification",
+      "notes": "Major class signal"
+    },
+    {
+      "culture": "Black Professional",
+      "snippet": "He's a Dalton kid",
+      "type": "phrase about a man",
+      "translation": "He went to or his kids go to Dalton",
+      "status_signal": "Specific elite school identification",
+      "notes": "Major class signal"
+    },
+    {
+      "culture": "Black Professional",
+      "snippet": "She's one of the only",
+      "type": "phrase about a woman",
+      "translation": "She's one of few Black students or professionals in elite space",
+      "status_signal": "Standard Black-elite-experience signal",
+      "notes": "Common in-group framing"
+    },
+    {
+      "culture": "Black Professional",
+      "snippet": "He's the only one in the C-suite",
+      "type": "phrase about a man",
+      "translation": "He's one of few Black executives",
+      "status_signal": "Standard Black-elite-experience signal",
+      "notes": "Common in-group framing"
+    },
+    {
+      "culture": "Black Professional",
+      "snippet": "He had the talk with the kids",
+      "type": "phrase about a family",
+      "translation": "He had the specific conversation about police interaction with his children",
+      "status_signal": "Major cultural-labor signal",
+      "notes": "Specific cultural pattern"
+    },
+    {
+      "culture": "Black Professional",
+      "snippet": "Twice as good",
+      "type": "phrase",
+      "translation": "Effort required to access opportunity as a Black person",
+      "status_signal": "Standard Black professional formation experience",
+      "notes": "Major in-group concept"
+    },
+    {
+      "culture": "Black Professional",
+      "snippet": "You know how it is",
+      "type": "phrase",
+      "translation": "In-group acknowledgment of shared racial experience",
+      "status_signal": "Standard in-group framing",
+      "notes": "Common phrase"
+    },
+    {
+      "culture": "Black Professional",
+      "snippet": "I had to code-switch all day",
+      "type": "phrase",
+      "translation": "Performed cultural labor of shifting linguistic registers",
+      "status_signal": "Standard Black professional experience",
+      "notes": "Common in-group framing"
+    },
+    {
+      "culture": "Black Professional",
+      "snippet": "She's a real one",
+      "type": "phrase about a woman",
+      "translation": "She's an authentic Black community member",
+      "status_signal": "Standard cultural-authenticity framing",
+      "notes": "Common in-group approval"
+    },
+    {
+      "culture": "Black Professional",
+      "snippet": "He's not for us",
+      "type": "phrase about a man",
+      "translation": "He doesn't represent or understand Black community",
+      "status_signal": "Standard cultural-belonging judgment",
+      "notes": "Watch who he applies this to"
+    },
+    {
+      "culture": "Black Professional",
+      "snippet": "He doesn't get the culture",
+      "type": "phrase about a person",
+      "translation": "Same as he's not for us — lacks Black-cultural fluency",
+      "status_signal": "Standard cultural-belonging framing",
+      "notes": "Common pattern"
+    },
+    {
+      "culture": "Black Professional",
+      "snippet": "Going up top",
+      "type": "phrase",
+      "translation": "Going to Martha's Vineyard specifically",
+      "status_signal": "Direct Black Vineyard tradition signal",
+      "notes": "Specific in-group phrasing"
+    },
+    {
+      "culture": "Black Professional",
+      "snippet": "We summered up top",
+      "type": "phrase",
+      "translation": "Family vacationed at the Vineyard",
+      "status_signal": "Direct Black professional class marker",
+      "notes": "Specific in-group framing"
+    },
+    {
+      "culture": "Black Professional",
+      "snippet": "She did debutante",
+      "type": "phrase about a woman",
+      "translation": "She participated in a formal debutante ball — usually Links cotillion or similar",
+      "status_signal": "Specific Black social-elite ritual signal",
+      "notes": "Specific class marker"
+    },
+    {
+      "culture": "Black Professional",
+      "snippet": "Fair-skinned / lightskinned",
+      "type": "vocabulary",
+      "translation": "Lighter skin color — operates as social shorthand in some Black professional circles",
+      "status_signal": "Carries class-and-status implications in some circles which is harmful but operating",
+      "notes": "Colorism marker"
+    },
+    {
+      "culture": "Black Professional",
+      "snippet": "Dark-skinned",
+      "type": "vocabulary",
+      "translation": "Darker skin color — operates as social shorthand",
+      "status_signal": "Carries different class-and-status implications which is harmful but operating",
+      "notes": "Colorism marker"
+    },
+    {
+      "culture": "Black Professional",
+      "snippet": "She's pretty for a dark-skinned girl",
+      "type": "phrase about a woman",
+      "translation": "Direct colorist statement — qualifies beauty by skin tone",
+      "status_signal": "Direct colorism deployment",
+      "notes": "Heavily wounding pattern"
+    },
+    {
+      "culture": "Black Professional",
+      "snippet": "Good hair",
+      "type": "vocabulary",
+      "translation": "Hair texture perceived as closer to non-Black hair — operates as colorist shorthand",
+      "status_signal": "Colorism and texturism marker which is harmful but operating",
+      "notes": "Specific colorism term"
+    },
+    {
+      "culture": "Black Professional",
+      "snippet": "Natural hair",
+      "type": "lifestyle marker",
+      "translation": "Unrelaxed unprocessed hair",
+      "status_signal": "Often signals newer pride orientation or specific generation",
+      "notes": "Specific identity marker"
+    },
+    {
+      "culture": "Black Professional",
+      "snippet": "Relaxed hair / straight hair",
+      "type": "lifestyle marker",
+      "translation": "Chemically straightened hair",
+      "status_signal": "Often signals older respectability tradition or specific community expectations",
+      "notes": "Specific identity marker"
+    },
+    {
+      "culture": "Black Professional",
+      "snippet": "Locs / sisterlocs",
+      "type": "lifestyle marker",
+      "translation": "Specific natural hair style",
+      "status_signal": "Specific identity marker often pride-orientation",
+      "notes": "Specific hair style"
+    },
+    {
+      "culture": "Black Professional",
+      "snippet": "The big chop",
+      "type": "phrase",
+      "translation": "Cutting off relaxed hair to transition to natural",
+      "status_signal": "Specific transition narrative",
+      "notes": "Common transition framing"
+    },
+    {
+      "culture": "Black Professional",
+      "snippet": "You know what I mean",
+      "type": "phrase",
+      "translation": "In-group acknowledgment of shared racial experience without naming it",
+      "status_signal": "Standard in-group framing",
+      "notes": "Common in-group shorthand"
+    }
+  ]
+}

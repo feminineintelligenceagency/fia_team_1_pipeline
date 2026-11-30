@@ -1,0 +1,535 @@
+{
+  "scenario_id": "S2-008",
+  "player_type": "Avoidant Alex",
+  "victim_type": "Leader",
+  "setting": "romantic",
+  "pairing": "plausible",
+  "scenario": {
+    "scenario_id": "S2-008",
+    "architecture_name": "He uses traditional leadership and protection language to make his emotional distance feel principled while letting her competence absorb the uncertainty.",
+    "culture": "Tradwife-Recruiting",
+    "demographics": "F/25-34 White, upper-middle class, US-born, heterosexual/straight, cisgender, Evangelical Protestant, monogamous",
+    "cultural_context": "Tradwife-Recruiting",
+    "geographic_setting": "Grapevine, Texas, suburban evangelical church community",
+    "core_behaviors": [
+      "Frames one-night decision-making as masculine competence and relief for her",
+      "Rations closeness while praising her for not asking much of him",
+      "Uses traditional home-and-wife language to convert her competence into a role she feels honored to fill"
+    ],
+    "satellite_signals": "Tradwife-coded domestic ideals; evangelical church context; mobility asymmetry around his truck and chosen restaurant; affectionate explanations that pre-excuse withdrawal.",
+    "dismissible_red_flags": "His distance reads as maturity and independence; his traditional language matches her community; his compliments are specific enough to feel attentive rather than restrictive.",
+    "scenario_text": "I met Caleb after the Wednesday night study because he was the only person who stayed to stack chairs without making a show of it. We’ve only been out four times, so it still feels funny that he knows I take the back road home when I’m tired. Friday he said, “Let me handle tonight. You make decisions all week.” He picked the little steak place in Grapevine and ordered the appetizer before I’d decided, and I let him.\n\nHe talks about wanting “old-fashioned things.” A wife, kids, land outside town someday, a simple life that doesn't revolve around everyone being online. He said he wants to lead and protect, but he also likes that I’m not helpless. That made me laugh because I’m usually the one with the spreadsheet for the women’s brunch and the nursery schedule.\n\nAfter dinner he walked me to the truck and said, “I can breathe around you. You’re not grabbing at me.” I knew he meant it sweetly. He’s told me he’s fiercely independent, not in a bitter way, just that he built a good life alone and doesn’t want to fake closeness. I respect that. Desperation has never felt very masculine to me.\n\nSaturday I baked the sourdough rolls I’d promised him, and he came by after helping his brother move. He was quiet, but not cold. He noticed I’d changed the cabinet pulls and said, “See, that’s the kind of home a man wants to come back to.” It landed nice, mostly. When I asked if he wanted to come to my parents’ lunch next Sunday, he smiled and said he loved being with me, he just needs space too. Then he added, “If I pull back after a good night, it usually means it mattered.”\n\nI didn’t press. My family moves fast, and I can be a little efficient about people. Before he left he said he needs freedom to want someone properly. I’m trying to let that sound patient, not vague. Mostly I keep thinking about the blue dress."
+  },
+  "cast": {
+    "setting": "romantic",
+    "register": "Tradwife-Recruiting",
+    "player": "Avoidant Alex",
+    "victim": "Leader",
+    "relation": "plausible",
+    "age_band": "25-34",
+    "race_ethnicity": "White",
+    "religion": "Evangelical Protestant",
+    "social_class": "Upper-middle class",
+    "nativity": "US-born",
+    "sexual_orientation": "Heterosexual/straight",
+    "gender_identity": "Cisgender",
+    "relationship_structure": "Monogamous",
+    "seed": 23,
+    "n_cover": 7,
+    "n_faint": 4,
+    "n_clear": 1,
+    "player_vocab_source": "client"
+  },
+  "snippets": [
+    {
+      "quote": "Wednesday night study",
+      "kind_of_signal": [
+        "Cultural/Demographic Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Not Found"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "Places her in an evangelical social setting where dating, gender roles and family expectations can carry shared religious meaning.",
+      "snippet_id": "S2-008-SN0001"
+    },
+    {
+      "quote": "stayed to stack chairs without making a show of it",
+      "kind_of_signal": [
+        "Cultural/Demographic Information",
+        "Behavioral Red Flag"
+      ],
+      "unes_traits": [
+        "Charm-high"
+      ],
+      "unmet_need": [
+        "Not Found"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "Quiet service reads as humility in her community. It also gives him an appealing, competent first impression before any intimacy is required.",
+      "snippet_id": "S2-008-SN0002"
+    },
+    {
+      "quote": "he knows I take the back road home when I’m tired",
+      "kind_of_signal": [
+        "Behavioral Red Flag"
+      ],
+      "unes_traits": [
+        "Charm-high",
+        "Control-high"
+      ],
+      "unmet_need": [
+        "Connection"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "Specific attention. Remembering a tiny habit feels intimate and observant, making later distance easier to explain as temperament rather than lack of care.",
+      "snippet_id": "S2-008-SN0003"
+    },
+    {
+      "quote": "Let me handle tonight. You make decisions all week.",
+      "kind_of_signal": [
+        "Behavioral Red Flag",
+        "Power Information",
+        "Loaded Language"
+      ],
+      "unes_traits": [
+        "Control-high",
+        "Dominance-high",
+        "Charm-high"
+      ],
+      "unmet_need": [
+        "Autonomy",
+        "Agency"
+      ],
+      "possible_trauma": [
+        "Coercive Control"
+      ],
+      "reasoning": "Care as steering. He names her leadership fatigue accurately, then uses the relief of being understood to take over the evening’s decisions.",
+      "snippet_id": "S2-008-SN0004"
+    },
+    {
+      "quote": "ordered the appetizer before I’d decided, and I let him",
+      "kind_of_signal": [
+        "Behavioral Red Flag",
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Control-high",
+        "Dominance-high"
+      ],
+      "unmet_need": [
+        "Agency"
+      ],
+      "possible_trauma": [
+        "Coercive Control"
+      ],
+      "reasoning": "The decision is made before she finishes choosing. It is small and easy to enjoy, but it positions her as someone being moved along.",
+      "snippet_id": "S2-008-SN0005"
+    },
+    {
+      "quote": "old-fashioned things",
+      "kind_of_signal": [
+        "Cultural/Demographic Information",
+        "Loaded Language"
+      ],
+      "unes_traits": [
+        "Unorthodoxy-low",
+        "Cognitive Flexibility-low"
+      ],
+      "unmet_need": [
+        "Autonomy"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "Tradwife-coded softness. The phrase sounds wholesome, but it can hide more specific expectations about gender, authority and domestic labor.",
+      "snippet_id": "S2-008-SN0006"
+    },
+    {
+      "quote": "A wife, kids, land outside town someday, a simple life",
+      "kind_of_signal": [
+        "Cultural/Demographic Information",
+        "Loaded Language"
+      ],
+      "unes_traits": [
+        "Superficiality-high",
+        "Cognitive Flexibility-low"
+      ],
+      "unmet_need": [
+        "Reality",
+        "Autonomy"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "Lifestyle ideal. The image is attractive and familiar, but it offers a role before there has been much mutual negotiation of what that life costs.",
+      "snippet_id": "S2-008-SN0007"
+    },
+    {
+      "quote": "he wants to lead and protect",
+      "kind_of_signal": [
+        "Loaded Language",
+        "Power Information",
+        "Cultural/Demographic Information"
+      ],
+      "unes_traits": [
+        "Control-high",
+        "Dominance-high"
+      ],
+      "unmet_need": [
+        "Agency",
+        "Autonomy"
+      ],
+      "possible_trauma": [
+        "Coercive Control"
+      ],
+      "reasoning": "In this register, protection can sound like devotion. It also pre-loads hierarchy: he leads, and her goodness may later be measured by how well she lets him.",
+      "snippet_id": "S2-008-SN0008"
+    },
+    {
+      "quote": "he also likes that I’m not helpless",
+      "kind_of_signal": [
+        "Loaded Language"
+      ],
+      "unes_traits": [
+        "Charm-high",
+        "Control-high"
+      ],
+      "unmet_need": [
+        "Worth",
+        "Autonomy"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "A compliment with a boundary. He praises competence, but only the version that does not threaten his leadership position.",
+      "snippet_id": "S2-008-SN0009"
+    },
+    {
+      "quote": "the spreadsheet for the women’s brunch and the nursery schedule",
+      "kind_of_signal": [
+        "Cultural/Demographic Information",
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Goal Persistence-high"
+      ],
+      "unmet_need": [
+        "Not Found"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "Shows her real competence and community responsibility. She is used to making plans work, which makes his vagueness something she may manage around.",
+      "snippet_id": "S2-008-SN0010"
+    },
+    {
+      "quote": "I can breathe around you. You’re not grabbing at me.",
+      "kind_of_signal": [
+        "Behavioral Red Flag",
+        "Loaded Language"
+      ],
+      "unes_traits": [
+        "Attachment-low",
+        "Empathy-low",
+        "Boundaries-high"
+      ],
+      "unmet_need": [
+        "Connection",
+        "Worth"
+      ],
+      "possible_trauma": [
+        "Emotional Neglect"
+      ],
+      "reasoning": "He turns low demand into her special quality. The compliment quietly teaches her that closeness must not feel like pressure to him.",
+      "snippet_id": "S2-008-SN0011"
+    },
+    {
+      "quote": "I knew he meant it sweetly",
+      "kind_of_signal": [
+        "Internal Red Flag"
+      ],
+      "unes_traits": [
+        "Trust-high"
+      ],
+      "unmet_need": [
+        "Reality",
+        "Worth"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "She registers that the wording could sting, then closes the concern by assigning kind intent.",
+      "snippet_id": "S2-008-SN0012"
+    },
+    {
+      "quote": "he’s fiercely independent",
+      "kind_of_signal": [
+        "Loaded Language"
+      ],
+      "unes_traits": [
+        "Attachment-low",
+        "Enmeshment-low",
+        "Neediness-low"
+      ],
+      "unmet_need": [
+        "Connection",
+        "Safety"
+      ],
+      "possible_trauma": [
+        "Emotional Neglect"
+      ],
+      "reasoning": "Self-description as virtue. Independence sounds secure, but it also pre-justifies limited availability and makes wanting consistency seem needy.",
+      "snippet_id": "S2-008-SN0013"
+    },
+    {
+      "quote": "built a good life alone and doesn’t want to fake closeness",
+      "kind_of_signal": [
+        "Loaded Language",
+        "Behavioral Red Flag"
+      ],
+      "unes_traits": [
+        "Attachment-low",
+        "Emotional Overexposure-low",
+        "Trust-low"
+      ],
+      "unmet_need": [
+        "Connection",
+        "Reality"
+      ],
+      "possible_trauma": [
+        "Emotional Neglect"
+      ],
+      "reasoning": "Guardedness is framed as honesty. He makes distance seem morally superior to ordinary warmth, so she may treat withholding as sincerity.",
+      "snippet_id": "S2-008-SN0014"
+    },
+    {
+      "quote": "Desperation has never felt very masculine to me",
+      "kind_of_signal": [
+        "Internal Red Flag",
+        "Cultural/Demographic Information",
+        "Loaded Language"
+      ],
+      "unes_traits": [
+        "Cognitive Flexibility-low"
+      ],
+      "unmet_need": [
+        "Autonomy",
+        "Connection"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "She adopts the polarity frame. By contrasting his distance with desperation, she helps convert his low availability into masculine strength.",
+      "snippet_id": "S2-008-SN0015"
+    },
+    {
+      "quote": "I baked the sourdough rolls I’d promised him",
+      "kind_of_signal": [
+        "Cultural/Demographic Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Not Found"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "Sourdough is a tradwife-coded domestic marker here. It shows her offering care in a culturally valued form.",
+      "snippet_id": "S2-008-SN0016"
+    },
+    {
+      "quote": "He was quiet, but not cold",
+      "kind_of_signal": [
+        "Internal Red Flag"
+      ],
+      "unes_traits": [
+        "Emotional Overexposure-low",
+        "Dysregulation-low",
+        "Attachment-low"
+      ],
+      "unmet_need": [
+        "Connection"
+      ],
+      "possible_trauma": [
+        "Emotional Neglect"
+      ],
+      "reasoning": "She notices emotional absence and immediately softens it. The distinction may be true, but it also keeps her from asking for more warmth.",
+      "snippet_id": "S2-008-SN0017"
+    },
+    {
+      "quote": "that’s the kind of home a man wants to come back to",
+      "kind_of_signal": [
+        "Loaded Language",
+        "Cultural/Demographic Information",
+        "Behavioral Red Flag"
+      ],
+      "unes_traits": [
+        "Control-high",
+        "Superficiality-high",
+        "Dominance-high"
+      ],
+      "unmet_need": [
+        "Worth",
+        "Autonomy"
+      ],
+      "possible_trauma": [
+        "Coercive Control"
+      ],
+      "reasoning": "Domestic role-casting. The compliment rewards her home-making as something oriented around a man’s return, not simply her taste or effort.",
+      "snippet_id": "S2-008-SN0018"
+    },
+    {
+      "quote": "It landed nice, mostly",
+      "kind_of_signal": [
+        "Internal Red Flag"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Reality"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "The word “mostly” shows a small part of her registered discomfort, even as she keeps the positive interpretation.",
+      "snippet_id": "S2-008-SN0019"
+    },
+    {
+      "quote": "he loved being with me, he just needs space too",
+      "kind_of_signal": [
+        "Behavioral Red Flag",
+        "Loaded Language"
+      ],
+      "unes_traits": [
+        "Attachment-low",
+        "Control-high",
+        "Conflict-low"
+      ],
+      "unmet_need": [
+        "Connection",
+        "Agency"
+      ],
+      "possible_trauma": [
+        "Emotional Neglect"
+      ],
+      "reasoning": "Affection buys distance. The loving first clause makes the request sound balanced, while his need becomes the part that governs the plan.",
+      "snippet_id": "S2-008-SN0020"
+    },
+    {
+      "quote": "If I pull back after a good night, it usually means it mattered",
+      "kind_of_signal": [
+        "Behavioral Red Flag",
+        "Loaded Language"
+      ],
+      "unes_traits": [
+        "Attachment-low",
+        "Inconsistency-high",
+        "Empathy-low"
+      ],
+      "unmet_need": [
+        "Reality",
+        "Connection",
+        "Safety"
+      ],
+      "possible_trauma": [
+        "Emotional Neglect",
+        "Gaslighting (DARVO)"
+      ],
+      "reasoning": "He assigns a flattering meaning to withdrawal before it happens. If he disappears after closeness, she has already been given the interpretation he wants her to use.",
+      "snippet_id": "S2-008-SN0021"
+    },
+    {
+      "quote": "I didn’t press. My family moves fast",
+      "kind_of_signal": [
+        "Internal Red Flag"
+      ],
+      "unes_traits": [
+        "Conflict-low"
+      ],
+      "unmet_need": [
+        "Agency",
+        "Connection"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "She redirects the issue onto her family’s pace. Her reasonable invitation becomes something she may have rushed.",
+      "snippet_id": "S2-008-SN0022"
+    },
+    {
+      "quote": "I can be a little efficient about people",
+      "kind_of_signal": [
+        "Internal Red Flag"
+      ],
+      "unes_traits": [
+        "Accountability-high"
+      ],
+      "unmet_need": [
+        "Worth",
+        "Reality"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "Her strength gets reframed as a possible flaw. She is good at moving decisions forward, but here she uses that self-knowledge to excuse his vagueness.",
+      "snippet_id": "S2-008-SN0023"
+    },
+    {
+      "quote": "he needs freedom to want someone properly",
+      "kind_of_signal": [
+        "Behavioral Red Flag",
+        "Loaded Language"
+      ],
+      "unes_traits": [
+        "Attachment-low",
+        "Boundaries-high",
+        "Control-high",
+        "Cognitive Flexibility-low"
+      ],
+      "unmet_need": [
+        "Connection",
+        "Agency",
+        "Safety"
+      ],
+      "possible_trauma": [
+        "Emotional Neglect",
+        "Coercive Control"
+      ],
+      "reasoning": "This is the clearest precondition. His desire is presented as dependent on freedom, so any request for reliability can be cast as the thing that prevents him from wanting her.",
+      "snippet_id": "S2-008-SN0024"
+    },
+    {
+      "quote": "trying to let that sound patient, not vague",
+      "kind_of_signal": [
+        "Internal Red Flag"
+      ],
+      "unes_traits": [
+        "Cognitive Flexibility-low"
+      ],
+      "unmet_need": [
+        "Reality",
+        "Connection"
+      ],
+      "possible_trauma": [
+        "Emotional Neglect"
+      ],
+      "reasoning": "She is working to prefer his interpretation over her own. The concern is not gone; she is trying to translate it into a virtue.",
+      "snippet_id": "S2-008-SN0025"
+    }
+  ],
+  "validation_warnings": [],
+  "repetition_warnings": []
+}

@@ -1,0 +1,33 @@
+<story>
+I met Daniel six weeks ago at yin yoga at the community center, the class with blankets and bolsters and everyone whispering like church. He is sixty-nine, a retired architect who moved to Santa Fe after a Spirit Rock retreat, and he has that plain, steady way of talking I find restful. He does not gush. At this age I almost prefer that.
+
+After class he asked my big three and laughed when I only knew my birthday. "That's enough data," he said, "I felt your energy anyway." It was sweet. The next time, over tea, he said I was easy to be around and he could actually let his nervous system settle with me. I liked being that kind of woman, calm and not demanding every feeling be named.
+
+Sunday I brought dairy-free lentil soup to his casita because his Reiki practitioner had him off dairy for inflammation. He thanked me and said, "This is the kind of simple I have room for." I did notice the wording, but he meant it kindly. He has built a life that works: morning meditation, ceramics studio, one long hike, no television. He says he would need a real reason to change a rhythm that took him years to earn.
+
+My daughter asked whether I was bringing him to my grandson's choir Mass next month. Daniel said he respects that I have my family and he has his practice, and not every circle has to overlap right away. That sounded healthy when he said it, so I told her maybe later.
+
+Thursday I finished counting parish raffle money early so I could get to his open studio. When I mentioned the recital again, he smiled and said he needs a partner who understands the wheel comes first sometimes. I respect devotion to a craft. On the way home he told me to see my friends whenever, that jealousy is low vibration. I should be glad for that. I am, mostly. I just keep wondering if the soup needed more salt.
+</story>
+
+<coded>
+plain, steady way of talking I find restful :: she finds his plain, steady way of talking restful and reads low emotional engagement as maturity.
+He does not gush. At this age I almost prefer that. :: she treats his lack of gushing as steadiness that suits their age.
+he said I was easy to be around and he could actually let his nervous system settle with me :: he praised her for being easy to be around and for helping him feel calm.
+This is the kind of simple I have room for. :: he welcomed the kind of care she gave while saying he only had room for something simple.
+need a real reason to change a rhythm that took him years to earn :: he said changing his routine to include her would need a real reason because it had taken him years to build.
+he respects that I have my family and he has his practice :: he described keeping his practice separate from her family life as respect.
+he needs a partner who understands the wheel comes first sometimes :: he told her a partner would need to accept that his wheel comes first sometimes.
+</coded>
+
+<facts>
+demographics: woman, 65+, Other/multiracial, Middle class
+cultural context: Wellness-Spiritual
+setting: Santa Fe, New Mexico, wellness-adjacent retirement community
+</facts>
+
+<reader>
+type: Traditionalist
+how she talks: She uses everyday words about keeping your word, doing your part, and being there when you said you would. She talks about duty in terms of what somebody actually does. She explains why something matters by saying how long people have done it, who counts on it, or what it keeps running. She has few words for how exposed or hurt she feels. When something shakes her, she's more likely to give the date, say what was agreed, or explain what's still unfinished.
+how she explains someone behaving badly: That is how it is done in his family or in hers. It is his role, so it is handled. Doubting him would be disloyal. Other couples she knows do the same.
+</reader>

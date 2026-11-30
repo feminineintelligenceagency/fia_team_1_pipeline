@@ -1,0 +1,473 @@
+{
+  "scenario_id": "S2-001",
+  "player_type": "Tornado Toby",
+  "victim_type": "Achiever",
+  "setting": "workplace",
+  "pairing": "benign-control",
+  "prompt_version": "v4",
+  "replay_of": "S2-001_final.json",
+  "scenario": {
+    "scenario_id": "S2-001",
+    "architecture_name": "A fast-moving senior colleague creates work disruption, but owns the cost and repairs it himself.",
+    "culture": "Evangelical",
+    "demographics": "35-44, White, Upper-middle class, US-born, Bisexual, Cisgender, Unaffiliated (atheist/agnostic/nothing in particular), Monogamous",
+    "cultural_context": "Evangelical",
+    "geographic_setting": "Nashville, Tennessee, professional software workplace",
+    "core_behaviors": [
+      "Changed a design direction close to a client review and took the delay himself",
+      "Forgot a vendor call he had offered to handle and then handled it himself",
+      "Interrupted with new ideas and returned the floor without argument",
+      "Created planning uncertainty without shifting the work onto her"
+    ],
+    "satellite_signals": "She is newer to the company, he is senior, the work involves church software, and her numbers depend on his design screens.",
+    "dismissible_red_flags": "Each problem is annoying but ordinary because Toby names what he got wrong, takes the visible cost, and does not make her finish his work. His behavior is disruptive, but there is no hidden benefit to him beyond his own scattered work rhythm.",
+    "scenario_text": "I (41F, white) started at a church software company five months ago. Toby (38M, white) is the senior product designer on my team.\n\nThis week we had a client review for a small group signups feature. Toby was supposed to send me the final screens by 10 so I could match my usage numbers to them. Right before the review, he posted a different version in our project channel and said he had chased a better path after spotting a problem. The new version was probably better, but I had built my part around the old one.\n\nI told him I needed the agreed version or an earlier warning because I don't like presenting numbers I haven't checked. He said, \"I made the wrong call on timing, and I'll clean it up.\" He asked me to send only the two numbers I trusted. Then he cut his own section from the review, told the client the design update wasn't ready, and put the follow-up on his own calendar for Friday. I did not have to stay late, but it still made me look less prepared than I usually am.\n\nThis is not the first weird work rhythm with him. Recently he forgot a vendor call he had offered to handle. When I reminded him, he called them himself and sent me the notes with an apology before end of day. In another meeting he interrupted me twice with new ideas, then stopped and said, \"Finish your thought.\" He did put my point into the decision doc.\n\nI care a lot about doing clean work. I went back through the quarter's numbers on my own last weekend because I wanted to understand the drop before anyone asked. Toby seems honest about his messes, and he doesn't make me fix them. I just don't know if I can keep planning around someone whose timing changes this much.\n\nShould I ask my manager to set clearer handoffs?"
+  },
+  "cast": {
+    "setting": "workplace",
+    "register": "Evangelical",
+    "player": "Tornado Toby",
+    "victim": "Achiever",
+    "relation": "benign-control",
+    "age_band": "35-44",
+    "race_ethnicity": "White",
+    "religion": "Unaffiliated (atheist/agnostic/nothing in particular)",
+    "social_class": "Upper-middle class",
+    "nativity": "US-born",
+    "sexual_orientation": "Bisexual",
+    "gender_identity": "Cisgender",
+    "relationship_structure": "Monogamous",
+    "n_cover": 0,
+    "n_faint": 0,
+    "n_clear": 0,
+    "player_vocab_source": "transposed",
+    "seed": "7"
+  },
+  "snippets": [
+    {
+      "quote": "started at a church software company",
+      "kind_of_signal": [
+        "Cultural/Demographic Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Not Found"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "The workplace places the story in a Christian-adjacent professional setting. It explains why church-specific product language would be normal at work.",
+      "snippet_id": "S2-001-SN0001"
+    },
+    {
+      "quote": "five months ago",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Safety"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "She is still relatively new to the company. That makes reliable handoffs more important because she is still learning how the team works.",
+      "snippet_id": "S2-001-SN0002"
+    },
+    {
+      "quote": "senior product designer",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Not Found"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "Toby has more seniority and controls part of the work she depends on. The difference matters even though he is not using it against her.",
+      "snippet_id": "S2-001-SN0003"
+    },
+    {
+      "quote": "client review",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Safety"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "The issue happens in front of a client, not in a private draft. That raises the stakes for her preparedness.",
+      "snippet_id": "S2-001-SN0004"
+    },
+    {
+      "quote": "small group signups feature",
+      "kind_of_signal": [
+        "Cultural/Demographic Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Not Found"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "This is an ordinary church-software detail that fits the register. It is part of the work rather than a side comment about belief.",
+      "snippet_id": "S2-001-SN0005"
+    },
+    {
+      "quote": "supposed to send me the final screens by 10",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Safety"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "Her work depends on his deliverable arriving when agreed. The phrase shows a clear handoff rather than a vague preference.",
+      "snippet_id": "S2-001-SN0006"
+    },
+    {
+      "quote": "Right before the review",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Safety"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "The timing gives her little room to adjust. In this benign case it is still disruptive because she plans from the agreed sequence.",
+      "snippet_id": "S2-001-SN0007"
+    },
+    {
+      "quote": "posted a different version",
+      "kind_of_signal": [
+        "Behavioral Red Flag"
+      ],
+      "unes_traits": [
+        "Impulsivity-high",
+        "Inconsistency-high"
+      ],
+      "unmet_need": [
+        "Safety",
+        "Reality"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "Changing the version at the last moment looks like unreliable workplace behavior. The later repair keeps it from becoming a transfer of responsibility to her.",
+      "snippet_id": "S2-001-SN0008"
+    },
+    {
+      "quote": "had chased a better path",
+      "kind_of_signal": [
+        "Loaded Language"
+      ],
+      "unes_traits": [
+        "Sensation-seeking-high",
+        "Unorthodoxy-high"
+      ],
+      "unmet_need": [
+        "Safety"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "The phrase shows his pull toward a new direction once it interests him. It explains the disruption without making it sound planned against her.",
+      "snippet_id": "S2-001-SN0009"
+    },
+    {
+      "quote": "I had built my part around the old one",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Fairness",
+        "Safety"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "Her work was already tied to the earlier design. That makes his change consequential even though he does not ask her to rescue it.",
+      "snippet_id": "S2-001-SN0010"
+    },
+    {
+      "quote": "I told him I needed the agreed version",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Agency",
+        "Safety"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "She makes a direct, reasonable request about the workflow. This shows competence rather than passivity.",
+      "snippet_id": "S2-001-SN0011"
+    },
+    {
+      "quote": "I made the wrong call on timing, and I'll clean it up.",
+      "kind_of_signal": [
+        "Loaded Language"
+      ],
+      "unes_traits": [
+        "Deception-low",
+        "Grandiosity-low"
+      ],
+      "unmet_need": [
+        "Fairness",
+        "Reality"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "He names the mistake plainly and says he will take the next step. In a benign contrast, the important signal is that he does not reframe the problem as hers.",
+      "snippet_id": "S2-001-SN0012"
+    },
+    {
+      "quote": "send only the two numbers I trusted",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Exploitation-low"
+      ],
+      "unmet_need": [
+        "Agency",
+        "Reality"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "He limits what he asks from her instead of pushing her to invent support for his change. That keeps the cost from landing on her.",
+      "snippet_id": "S2-001-SN0013"
+    },
+    {
+      "quote": "cut his own section from the review",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Grandiosity-low",
+        "Exploitation-low"
+      ],
+      "unmet_need": [
+        "Fairness"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "He removes his own visible contribution rather than making her cover for it. The cost is professional and falls on him.",
+      "snippet_id": "S2-001-SN0014"
+    },
+    {
+      "quote": "told the client the design update wasn't ready",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Deception-low"
+      ],
+      "unmet_need": [
+        "Reality"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "He gives the client the plain state of the work. That prevents a confusing story from being built around her numbers.",
+      "snippet_id": "S2-001-SN0015"
+    },
+    {
+      "quote": "put the follow-up on his own calendar for Friday",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Exploitation-low",
+        "Control-low"
+      ],
+      "unmet_need": [
+        "Fairness"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "He takes the next appointment himself. The phrase matters because he does not leave her to chase the unfinished item.",
+      "snippet_id": "S2-001-SN0016"
+    },
+    {
+      "quote": "made me look less prepared than I usually am",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Worth",
+        "Fairness"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "Even without bad intent, his timing affects how she appears at work. Her concern is about professional reliability, not diagnosing him.",
+      "snippet_id": "S2-001-SN0017"
+    },
+    {
+      "quote": "forgot a vendor call",
+      "kind_of_signal": [
+        "Behavioral Red Flag"
+      ],
+      "unes_traits": [
+        "Inconsistency-high"
+      ],
+      "unmet_need": [
+        "Safety"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "Forgetting a call he volunteered for looks like a reliability problem. It remains benign here because he fixes it himself after being reminded.",
+      "snippet_id": "S2-001-SN0018"
+    },
+    {
+      "quote": "he had offered to handle",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Impulsivity-high"
+      ],
+      "unmet_need": [
+        "Fairness"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "He was the one who volunteered for the task. That makes the missed call his responsibility, not a job she failed to manage.",
+      "snippet_id": "S2-001-SN0019"
+    },
+    {
+      "quote": "he called them himself",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Exploitation-low"
+      ],
+      "unmet_need": [
+        "Fairness"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "He contacts the vendor rather than asking her to repair the miss. The action keeps the consequence with him.",
+      "snippet_id": "S2-001-SN0020"
+    },
+    {
+      "quote": "sent me the notes with an apology",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Deception-low"
+      ],
+      "unmet_need": [
+        "Reality",
+        "Fairness"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "He gives her the information she needs and includes an apology. This is a repair, not a pressure move.",
+      "snippet_id": "S2-001-SN0021"
+    },
+    {
+      "quote": "interrupted me twice with new ideas",
+      "kind_of_signal": [
+        "Behavioral Red Flag"
+      ],
+      "unes_traits": [
+        "Impulsivity-high",
+        "Dysregulation-high"
+      ],
+      "unmet_need": [
+        "Worth",
+        "Connection"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "The interruption is disruptive and could look dismissive on the surface. The later return of the floor makes it a correctable work habit rather than a power play.",
+      "snippet_id": "S2-001-SN0022"
+    },
+    {
+      "quote": "Finish your thought.",
+      "kind_of_signal": [
+        "Loaded Language"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Worth"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "The words return the turn to her after he interrupts. They matter because he repairs the moment instead of taking over the meeting.",
+      "snippet_id": "S2-001-SN0023"
+    },
+    {
+      "quote": "put my point into the decision doc",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Exploitation-low"
+      ],
+      "unmet_need": [
+        "Worth",
+        "Reality"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "Her contribution is recorded in the shared document. That keeps credit and decisions clear after a messy exchange.",
+      "snippet_id": "S2-001-SN0024"
+    }
+  ],
+  "validation_warnings": [],
+  "repetition_warnings": []
+}

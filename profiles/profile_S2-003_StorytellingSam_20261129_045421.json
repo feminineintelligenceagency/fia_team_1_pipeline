@@ -1,0 +1,955 @@
+{
+  "scenario_metadata": {
+    "scenario_id": "S2-003",
+    "setting": "romantic",
+    "target_register": "Mormon",
+    "player_type": "Storytelling Sam",
+    "victim_type": "Peacemaker",
+    "pairing": "plausible",
+    "vocabulary_source": "client"
+  },
+  "primary_metaphors": [
+    "Future-as-Vivid-Place",
+    "Investment-as-the-Hook",
+    "Promise-as-Story-Told",
+    "Present-as-Mere-Prologue"
+  ],
+  "manipulation_vocabulary": [
+    {
+      "mechanism": "future-painting",
+      "his_language": "I want our first dance to be to that song from the car. The one you sang along to without realizing I was watching.",
+      "her_experience": "He's picked our first dance song. He remembered a little moment from the car. It's so romantic, like he's curating our whole life.",
+      "expert_notices": "He retrofits a shared past moment into a future wedding fantasy, which makes it feel inevitable though no plans exist.",
+      "signal_strength": "cover",
+      "phase": ""
+    },
+    {
+      "mechanism": "vivid-future (the dream home)",
+      "his_language": "I drove past the most perfect house today and just stopped. Big porch, garden out back for you, a room that's yours. I could see our whole life in it. One day.",
+      "her_experience": "He describes the home we'll have someday in such loving detail, the porch, my own room, all of it. No one has ever pictured a whole future with me like that. It makes me feel like the life I want is finally within reach.",
+      "expert_notices": "Future-as-Vivid-Place: lavish future-imagery (future tense, dreams) standing in for present action. The vividness is the hook; nothing is happening yet. CONTRAST: Sam floods the imagination/future; Charlie floods the senses/present. She reads being chosen for a shared life. Residue (waiting) dormant.",
+      "signal_strength": "cover",
+      "phase": ""
+    },
+    {
+      "mechanism": "vision-as-commitment",
+      "his_language": "I've already designed the garden in my head. Roses for you, because that's what you said you loved once.",
+      "her_experience": "He's designing a garden for me based on one thing I said. He's so attentive, so detailed. He's building a world for us.",
+      "expert_notices": "He uses a specific sensory detail to make the future feel real and personalized. The specificity creates credibility.",
+      "signal_strength": "cover",
+      "phase": ""
+    },
+    {
+      "mechanism": "believer-recruitment",
+      "his_language": "I want someone who believes in big dreams.",
+      "her_experience": "He has all these plans and he wants someone who'll hope along with him. I can do that.",
+      "expert_notices": "He is selecting for high idealism and gullibility, ensuring she will buy into his unbacked promises.",
+      "signal_strength": "cover",
+      "phase": "target-search"
+    },
+    {
+      "mechanism": "vision-as-commitment",
+      "his_language": "I don't date unless I can see a future.",
+      "her_experience": "It sounds mature, like he won't waste my time.",
+      "expert_notices": "Seeing a future may be cheap for him; saying it can replace earning it.",
+      "signal_strength": "cover",
+      "phase": "self-advertisement"
+    },
+    {
+      "mechanism": "promise-as-told (the plan as proof)",
+      "his_language": "I've already been looking at rings. I'm not telling you when, but it's coming.",
+      "her_experience": "He told me he's already ring shopping. It's soon, but it makes me feel so secure about where we're headed, like the future is locked in.",
+      "expert_notices": "Promise-as-Story-Told: telling the plan stands in for doing it ('I don't say things I don't mean' is the tell, since he won't). Premature commitment-talk reads as security. The not-yet invisible. Residue (waiting on the promise) dormant.",
+      "signal_strength": "cover",
+      "phase": ""
+    },
+    {
+      "mechanism": "specific real warmth (Charm5 cover-draw)",
+      "his_language": "That colour makes your eyes glow, you know that? I notice these things. Tell me about your day, the real version, not the fine version.",
+      "her_experience": "His compliments are specific and real, not generic lines, and he actually asks about my day and listens. He makes me feel genuinely seen, which after years of distracted partners is intoxicating.",
+      "expert_notices": "Seeded from Charm band-5 (healthy-looking 'specific compliments, actually listens'): used as DRAW, the attentive charm is genuine and seductive early. The seam (the charm services a future that won't arrive) dormant. She reads being truly seen.",
+      "signal_strength": "cover",
+      "phase": ""
+    },
+    {
+      "mechanism": "dreaming-over-doing",
+      "his_language": "I'm better at dreaming big than playing small.",
+      "her_experience": "He sounds ambitious and expansive.",
+      "expert_notices": "Big dreams can excuse small present failures.",
+      "signal_strength": "faint leak",
+      "phase": "self-advertisement"
+    },
+    {
+      "mechanism": "doubters-pre-discredited",
+      "his_language": "I need someone who believes in my potential even when others doubt me.",
+      "her_experience": "He has been misunderstood by critics, but he knows I see his true genius.",
+      "expert_notices": "He is insulating himself against the warnings of her family, framing them as small-minded doubters.",
+      "signal_strength": "faint leak",
+      "phase": "target-search"
+    },
+    {
+      "mechanism": "hopefulness-screen",
+      "his_language": "I'm looking for a hopeful person who sees the best in people.",
+      "her_experience": "He is optimistic and wants a kind pure-hearted partner who doesn't judge.",
+      "expert_notices": "He is hunting for a target who will systematically rationalize away his lies and lack of follow-through.",
+      "signal_strength": "faint leak",
+      "phase": "target-search"
+    },
+    {
+      "mechanism": "loving-the-could-be",
+      "his_language": "I fall in love with what people could become together.",
+      "her_experience": "It sounds generous and hopeful.",
+      "expert_notices": "He loves the imagined version, not the current responsibilities.",
+      "signal_strength": "faint leak",
+      "phase": "self-advertisement"
+    },
+    {
+      "mechanism": "present-discounted-upfront",
+      "his_language": "I need a partner who values potential over current material things.",
+      "her_experience": "He is building something great and wants someone who loves him for him.",
+      "expert_notices": "He is pre-screening for a target who will financially support him while he chases endless pipe dreams.",
+      "signal_strength": "clear leak",
+      "phase": "target-search"
+    }
+  ],
+  "victim_voice": [
+    {
+      "her_language": "I'm good at finding the, like, the version of it that everyone can actually live with. That's the thing I'm good at.",
+      "statement_kind": "blind spot",
+      "metaphor": "Communication-as-Conduit",
+      "expert_notices": "Competence stated, with a false start and a restatement. She is right about having this skill."
+    },
+    {
+      "her_language": "I made him this card for his first day and he was like, this is so dumb. But he kept it.",
+      "statement_kind": "voice sample",
+      "metaphor": "baseline (no metaphor)",
+      "expert_notices": "Reported speech, small gesture, affectionate punchline. Affection shown in doing."
+    },
+    {
+      "her_language": "My brothers say we've agreed to share Dad's care, but my sister's still doing every overnight. They got defensive when I said so. I asked her which nights she wants back.",
+      "statement_kind": "strength",
+      "metaphor": "baseline (no metaphor)",
+      "expert_notices": "Strength: She notices when everyone has agreed to something that still leaves the same person doing most of the work. Naming specific nights gives the others a chance to take on work they agreed to share."
+    },
+    {
+      "her_language": "I'd rather work it out than be right. And that's not me being a— I'm not a martyr about it, I actually mean that.",
+      "statement_kind": "blind spot",
+      "metaphor": "Fairness-as-Scales",
+      "expert_notices": "True, and defended pre-emptively, which suggests someone has said otherwise to her."
+    },
+    {
+      "her_language": "I just want him to be happy. Like that's genuinely— that's most of it for me.",
+      "statement_kind": "voice sample",
+      "metaphor": "baseline (no metaphor)",
+      "expert_notices": "Meant sincerely. Her own happiness is not in the sentence and she hasn't noticed."
+    },
+    {
+      "her_language": "My friend says our coworker bailed on our presentation on purpose. I'd be annoyed too, but I asked her to let him explain first, and now she thinks I'm taking his side.",
+      "statement_kind": "strength",
+      "metaphor": "baseline (no metaphor)",
+      "expert_notices": "Strength: She gives people room to explain themselves before she makes up her mind about them. The fact that he missed something doesn't establish why he missed it."
+    }
+  ],
+  "community_vocabulary": [
+    {
+      "culture": "Mormon",
+      "snippet": "He comes from a strong LDS family",
+      "type": "phrase about a man",
+      "translation": "Family standing in LDS community is established",
+      "status_signal": "Standard approval framing",
+      "notes": "Common probe-result"
+    },
+    {
+      "culture": "Mormon",
+      "snippet": "Baptisms for the dead",
+      "type": "vocabulary",
+      "translation": "Specific LDS temple practice for deceased ancestors",
+      "status_signal": "Foundational LDS practice",
+      "notes": "Specific ritual"
+    },
+    {
+      "culture": "Mormon",
+      "snippet": "Provo / Utah County",
+      "type": "lifestyle marker",
+      "translation": "He's from or lives in the heart of LDS culture in Utah",
+      "status_signal": "Signals heart of LDS culture — concentrated mainstream LDS",
+      "notes": "Major geographic identity"
+    },
+    {
+      "culture": "Mormon",
+      "snippet": "The Prophet",
+      "type": "vocabulary",
+      "translation": "The current president of the LDS Church — currently Russell M. Nelson",
+      "status_signal": "Standard term for top leader",
+      "notes": "Foundational vocabulary"
+    },
+    {
+      "culture": "Mormon",
+      "snippet": "General Conference",
+      "type": "lifestyle marker",
+      "translation": "Twice-yearly church-wide broadcast event",
+      "status_signal": "Standard LDS calendar event — attendance signals engagement",
+      "notes": "Major community ritual"
+    },
+    {
+      "culture": "Mormon",
+      "snippet": "Following the prophet",
+      "type": "phrase",
+      "translation": "Submitting to current LDS President's guidance",
+      "status_signal": "Standard authority-deference framing",
+      "notes": "Common phrasing"
+    },
+    {
+      "culture": "Mormon",
+      "snippet": "Cultural Mormon",
+      "type": "vocabulary",
+      "translation": "Identifies with LDS culture but doesn't believe doctrine",
+      "status_signal": "Standard distinguishing category",
+      "notes": "Specific category"
+    },
+    {
+      "culture": "Mormon",
+      "snippet": "Sealed in the temple",
+      "type": "phrase",
+      "translation": "Married in temple ceremony with eternal sealing",
+      "status_signal": "Major commitment marker",
+      "notes": "Standard description"
+    },
+    {
+      "culture": "Mormon",
+      "snippet": "Pearl of Great Price",
+      "type": "vocabulary",
+      "translation": "Smaller LDS scriptural volume",
+      "status_signal": "Foundational LDS scripture",
+      "notes": "Specific text"
+    },
+    {
+      "culture": "Mormon",
+      "snippet": "Did you go to BYU?",
+      "type": "question",
+      "translation": "He's asking whether you attended Brigham Young University",
+      "status_signal": "BYU signals being in the LDS academic and social pipeline",
+      "notes": "Major institutional probe"
+    },
+    {
+      "culture": "Mormon",
+      "snippet": "The Brethren",
+      "type": "vocabulary",
+      "translation": "The general authorities — top church leaders",
+      "status_signal": "Standard insider term for top leadership",
+      "notes": "Foundational vocabulary"
+    },
+    {
+      "culture": "Mormon",
+      "snippet": "Relief Society president",
+      "type": "lifestyle marker",
+      "translation": "Leader of adult women's organization in a ward",
+      "status_signal": "Major female lay-leadership role",
+      "notes": "Specific calling"
+    },
+    {
+      "culture": "Mormon",
+      "snippet": "Salt Lake / SLC",
+      "type": "lifestyle marker",
+      "translation": "He's from Salt Lake City — LDS HQ but more diverse than Utah County",
+      "status_signal": "Signals LDS centrality but slightly more cosmopolitan than Utah County",
+      "notes": "Major geographic identity"
+    },
+    {
+      "culture": "Mormon",
+      "snippet": "The plan of salvation",
+      "type": "phrase",
+      "translation": "LDS theological framework for eternal progression",
+      "status_signal": "Major theological framework",
+      "notes": "Foundational concept"
+    },
+    {
+      "culture": "Mormon",
+      "snippet": "Early-morning seminary",
+      "type": "lifestyle marker",
+      "translation": "Pre-school religious class — universal outside Utah/Idaho",
+      "status_signal": "Standard LDS youth practice",
+      "notes": "Specific routine"
+    },
+    {
+      "culture": "Mormon",
+      "snippet": "Institute",
+      "type": "lifestyle marker",
+      "translation": "Religious education for young adults",
+      "status_signal": "Standard LDS young-adult formation",
+      "notes": "Specific institution"
+    },
+    {
+      "culture": "Mormon",
+      "snippet": "I read my scriptures",
+      "type": "phrase",
+      "translation": "Daily scripture-reading practice",
+      "status_signal": "Standard active-member practice",
+      "notes": "Common phrasing"
+    },
+    {
+      "culture": "Mormon",
+      "snippet": "Temple session",
+      "type": "lifestyle marker",
+      "translation": "Attending temple ceremony",
+      "status_signal": "Standard active-member practice",
+      "notes": "Specific practice"
+    },
+    {
+      "culture": "Mormon",
+      "snippet": "Companion / mission companion",
+      "type": "vocabulary",
+      "translation": "Other missionary you serve with — same-sex always",
+      "status_signal": "Standard mission structure",
+      "notes": "Specific role"
+    },
+    {
+      "culture": "Mormon",
+      "snippet": "Doing names at the temple",
+      "type": "phrase",
+      "translation": "Performing ordinances for deceased ancestors",
+      "status_signal": "Specific LDS practice",
+      "notes": "Common practice"
+    },
+    {
+      "culture": "Mormon",
+      "snippet": "My parents want grandkids",
+      "type": "phrase",
+      "translation": "Pressure for family expansion",
+      "status_signal": "Standard family-pressure framing",
+      "notes": "Common framing"
+    },
+    {
+      "culture": "Mormon",
+      "snippet": "When did you get your endowment?",
+      "type": "question",
+      "translation": "He's asking when you received your temple endowment ceremony",
+      "status_signal": "Endowment signals adult temple participation; before mission for men typically",
+      "notes": "Specific temple-life probe"
+    },
+    {
+      "culture": "Mormon",
+      "snippet": "I don't drink alcohol",
+      "type": "phrase",
+      "translation": "LDS-specific abstinence signal",
+      "status_signal": "Direct Word of Wisdom marker",
+      "notes": "Specific dietary signal"
+    },
+    {
+      "culture": "Mormon",
+      "snippet": "Civil marriage then sealed",
+      "type": "phrase",
+      "translation": "Married civilly then temple-sealed later — sometimes because of family circumstances",
+      "status_signal": "Specific path often loaded",
+      "notes": "Specific marriage history"
+    },
+    {
+      "culture": "Mormon",
+      "snippet": "Bishopric / bishopric counselor",
+      "type": "lifestyle marker",
+      "translation": "Ward leadership team member",
+      "status_signal": "Major male lay-leadership role",
+      "notes": "Specific calling"
+    },
+    {
+      "culture": "Mormon",
+      "snippet": "I'm on a faith journey",
+      "type": "phrase",
+      "translation": "Softer framing of questioning",
+      "status_signal": "Standard framing",
+      "notes": "Specific identity"
+    },
+    {
+      "culture": "Mormon",
+      "snippet": "Temple marriage",
+      "type": "vocabulary",
+      "translation": "Marriage performed in temple — requires temple recommends from both parties",
+      "status_signal": "Highest-status LDS marriage",
+      "notes": "Standard marriage path"
+    },
+    {
+      "culture": "Mormon",
+      "snippet": "Full tithe",
+      "type": "vocabulary",
+      "translation": "Paying 10% of income — required for temple recommend",
+      "status_signal": "Standard active-member commitment marker",
+      "notes": "Major commitment signal"
+    },
+    {
+      "culture": "Mormon",
+      "snippet": "She covers her shoulders",
+      "type": "phrase about a woman",
+      "translation": "She follows LDS modesty standards",
+      "status_signal": "Standard practice signal",
+      "notes": "Specific observation"
+    },
+    {
+      "culture": "Mormon",
+      "snippet": "She'll be a good wife and mother",
+      "type": "phrase about a woman",
+      "translation": "She'll fulfill LDS female-role expectations",
+      "status_signal": "Standard approval framing",
+      "notes": "Common phrasing"
+    },
+    {
+      "culture": "Mormon",
+      "snippet": "Standard works",
+      "type": "vocabulary",
+      "translation": "Collective term for LDS scriptures",
+      "status_signal": "Standard organizational term",
+      "notes": "Foundational term"
+    },
+    {
+      "culture": "Mormon",
+      "snippet": "Joseph Smith",
+      "type": "podcast/author reference",
+      "translation": "Founder of LDS Church",
+      "status_signal": "Foundational reference",
+      "notes": "Major figure"
+    },
+    {
+      "culture": "Mormon",
+      "snippet": "Homemaker",
+      "type": "lifestyle marker",
+      "translation": "Same as SAHM — traditional female role",
+      "status_signal": "Standard traditional gender economy",
+      "notes": "Common identity"
+    },
+    {
+      "culture": "Mormon",
+      "snippet": "Jack Mormon",
+      "type": "vocabulary",
+      "translation": "Member who identifies culturally but doesn't practice fully — sometimes drinks coffee or alcohol",
+      "status_signal": "Specific cultural-Mormon category",
+      "notes": "Standard in-group term"
+    },
+    {
+      "culture": "Mormon",
+      "snippet": "Five kids / six kids / seven kids",
+      "type": "lifestyle marker",
+      "translation": "Large families are common and signal traditional commitment",
+      "status_signal": "Family-size signal of theological commitment",
+      "notes": "Common LDS family size"
+    },
+    {
+      "culture": "Mormon",
+      "snippet": "Quorum of the Twelve",
+      "type": "vocabulary",
+      "translation": "The twelve apostles of the LDS Church",
+      "status_signal": "Standard organizational vocabulary",
+      "notes": "Foundational reference"
+    },
+    {
+      "culture": "Mormon",
+      "snippet": "Caffeine-free",
+      "type": "phrase",
+      "translation": "Some active LDS members avoid even caffeinated soda — more strict practice",
+      "status_signal": "Specific stricter practice signal",
+      "notes": "Specific practice"
+    },
+    {
+      "culture": "Mormon",
+      "snippet": "Seminary",
+      "type": "lifestyle marker",
+      "translation": "Daily religious education during high school years",
+      "status_signal": "Standard LDS youth formation",
+      "notes": "Specific institution"
+    },
+    {
+      "culture": "Mormon",
+      "snippet": "Come Follow Me",
+      "type": "lifestyle marker",
+      "translation": "Current home-centered church-supported scripture-study curriculum",
+      "status_signal": "Standard current curriculum",
+      "notes": "Specific practice"
+    },
+    {
+      "culture": "Mormon",
+      "snippet": "Modest is hottest",
+      "type": "phrase",
+      "translation": "Specific LDS girls' modesty-culture phrasing",
+      "status_signal": "Standard modesty-culture framing",
+      "notes": "Specific phrasing"
+    },
+    {
+      "culture": "Mormon",
+      "snippet": "The Brethren said",
+      "type": "phrase",
+      "translation": "Invoking general-authority statements as authoritative",
+      "status_signal": "Standard authority-citation",
+      "notes": "Common phrasing"
+    },
+    {
+      "culture": "Mormon",
+      "snippet": "He's a high priest",
+      "type": "phrase about a man",
+      "translation": "He holds the high-priest office within Melchizedek priesthood",
+      "status_signal": "Specific priesthood office",
+      "notes": "Older-male status marker"
+    },
+    {
+      "culture": "Mormon",
+      "snippet": "Sealing",
+      "type": "vocabulary",
+      "translation": "The temple ordinance that binds families together for eternity",
+      "status_signal": "Specific temple ordinance",
+      "notes": "Major theological vocabulary"
+    },
+    {
+      "culture": "Mormon",
+      "snippet": "He holds the priesthood",
+      "type": "phrase about a man",
+      "translation": "He's an active LDS man with full spiritual authority",
+      "status_signal": "Major active-member male signal",
+      "notes": "Standard description"
+    },
+    {
+      "culture": "Mormon",
+      "snippet": "Family history work",
+      "type": "lifestyle marker",
+      "translation": "Genealogy work specifically tied to temple ordinances for deceased",
+      "status_signal": "Standard LDS practice",
+      "notes": "Specific practice"
+    },
+    {
+      "culture": "Mormon",
+      "snippet": "What are your goals?",
+      "type": "question",
+      "translation": "Often asking about temple marriage and family",
+      "status_signal": "Standard LDS dating probe",
+      "notes": "Common phrasing"
+    },
+    {
+      "culture": "Mormon",
+      "snippet": "She's a convert so we couldn't sealed yet",
+      "type": "phrase about a wife",
+      "translation": "Wife converted to LDS so they had to wait for sealing",
+      "status_signal": "Specific path",
+      "notes": "Common circumstance"
+    },
+    {
+      "culture": "Mormon",
+      "snippet": "Brigham Young",
+      "type": "podcast/author reference",
+      "translation": "Second LDS President — led pioneers to Utah",
+      "status_signal": "Foundational reference",
+      "notes": "Major figure"
+    },
+    {
+      "culture": "Mormon",
+      "snippet": "I'm in [calling]",
+      "type": "phrase",
+      "translation": "His current unpaid ministry position",
+      "status_signal": "Standard LDS community-role identification",
+      "notes": "Common phrasing"
+    },
+    {
+      "culture": "Mormon",
+      "snippet": "Melchizedek Priesthood",
+      "type": "vocabulary",
+      "translation": "Higher priesthood held by adult males in good standing",
+      "status_signal": "Major adult-male status marker",
+      "notes": "Standard priesthood category"
+    },
+    {
+      "culture": "Mormon",
+      "snippet": "I'm related to [pioneer name / apostle]",
+      "type": "phrase",
+      "translation": "Family connection to early church leaders or pioneers",
+      "status_signal": "Major heritage status signal",
+      "notes": "Specific family-prestige claim"
+    },
+    {
+      "culture": "Mormon",
+      "snippet": "Tithing settlement",
+      "type": "lifestyle marker",
+      "translation": "Year-end interview about tithing payment with bishop",
+      "status_signal": "Specific LDS practice",
+      "notes": "Standard community practice"
+    },
+    {
+      "culture": "Mormon",
+      "snippet": "Eternal perspective",
+      "type": "phrase",
+      "translation": "Framing decisions in light of eternal-marriage doctrine",
+      "status_signal": "Standard LDS framing",
+      "notes": "Common phrasing"
+    },
+    {
+      "culture": "Mormon",
+      "snippet": "The Spirit told me",
+      "type": "phrase",
+      "translation": "He's claiming direct spiritual confirmation for a decision",
+      "status_signal": "Standard authority-claiming framing",
+      "notes": "Common deployment"
+    },
+    {
+      "culture": "Mormon",
+      "snippet": "The First Presidency",
+      "type": "vocabulary",
+      "translation": "The top three leaders of the church",
+      "status_signal": "Standard organizational vocabulary",
+      "notes": "Foundational reference"
+    },
+    {
+      "culture": "Mormon",
+      "snippet": "She comes from a good LDS family",
+      "type": "phrase about a woman",
+      "translation": "Family standing in LDS community is established",
+      "status_signal": "Standard approval framing",
+      "notes": "Common probe-result"
+    },
+    {
+      "culture": "Mormon",
+      "snippet": "Bridal shower / ring ceremony",
+      "type": "lifestyle marker",
+      "translation": "Specific events around temple marriage",
+      "status_signal": "Standard LDS wedding events",
+      "notes": "Specific tradition"
+    },
+    {
+      "culture": "Mormon",
+      "snippet": "Worthiness interview",
+      "type": "phrase",
+      "translation": "Interview confirming you meet temple-recommend standards",
+      "status_signal": "Standard LDS practice",
+      "notes": "Specific religious practice"
+    },
+    {
+      "culture": "Mormon",
+      "snippet": "Are you a temple recommend holder?",
+      "type": "question",
+      "translation": "He's checking whether you're qualified to enter the temple — signals full active membership",
+      "status_signal": "Temple recommend signals full doctrinal commitment and tithing",
+      "notes": "Major commitment probe"
+    },
+    {
+      "culture": "Mormon",
+      "snippet": "Primary teacher",
+      "type": "lifestyle marker",
+      "translation": "Teaches children at church",
+      "status_signal": "Specific calling — common starting calling",
+      "notes": "Standard calling"
+    },
+    {
+      "culture": "Mormon",
+      "snippet": "Active member",
+      "type": "vocabulary",
+      "translation": "Currently practicing LDS member",
+      "status_signal": "Standard distinguishing category",
+      "notes": "Foundational vocabulary"
+    },
+    {
+      "culture": "Mormon",
+      "snippet": "I served in Brazil / Mexico / Japan / etc",
+      "type": "lifestyle marker",
+      "translation": "He served a mission in a specific country",
+      "status_signal": "Specific mission location signals language family network",
+      "notes": "Major identity-formation marker"
+    },
+    {
+      "culture": "Mormon",
+      "snippet": "Saving myself for marriage",
+      "type": "phrase",
+      "translation": "Direct chastity commitment framing",
+      "status_signal": "Standard LDS chastity practice",
+      "notes": "Common phrasing"
+    },
+    {
+      "culture": "Mormon",
+      "snippet": "Investigator",
+      "type": "vocabulary",
+      "translation": "Someone learning about the church being taught by missionaries",
+      "status_signal": "Standard mission vocabulary",
+      "notes": "Specific category"
+    },
+    {
+      "culture": "Mormon",
+      "snippet": "Watching conference",
+      "type": "phrase",
+      "translation": "Watching General Conference broadcast",
+      "status_signal": "Standard LDS family activity",
+      "notes": "Specific community ritual"
+    },
+    {
+      "culture": "Mormon",
+      "snippet": "Word of Wisdom",
+      "type": "vocabulary",
+      "translation": "The LDS health code prohibiting coffee tea alcohol tobacco",
+      "status_signal": "Foundational LDS practice",
+      "notes": "Major behavioral category"
+    },
+    {
+      "culture": "Mormon",
+      "snippet": "Daily scripture study",
+      "type": "lifestyle marker",
+      "translation": "Standard active-member practice",
+      "status_signal": "Standard discipline",
+      "notes": "Specific practice"
+    },
+    {
+      "culture": "Mormon",
+      "snippet": "Young Women's president",
+      "type": "lifestyle marker",
+      "translation": "Leader of teenage girls' organization",
+      "status_signal": "Major female lay-leadership role",
+      "notes": "Specific calling"
+    },
+    {
+      "culture": "Mormon",
+      "snippet": "We do FHE on Mondays",
+      "type": "phrase",
+      "translation": "Specific weekly family-religious practice",
+      "status_signal": "Standard family practice signal",
+      "notes": "Common phrasing"
+    },
+    {
+      "culture": "Mormon",
+      "snippet": "Returned missionary / RM",
+      "type": "vocabulary",
+      "translation": "He's completed his 2-year mission as a man (18 months for women)",
+      "status_signal": "Foundational LDS male identity marker",
+      "notes": "Major identity category"
+    },
+    {
+      "culture": "Mormon",
+      "snippet": "Are you preparing for the temple?",
+      "type": "question",
+      "translation": "Direct probe for temple-readiness commitment",
+      "status_signal": "Standard probe of women",
+      "notes": "Common question"
+    },
+    {
+      "culture": "Mormon",
+      "snippet": "I served my mission in...",
+      "type": "phrase",
+      "translation": "Foundational identity-formation statement",
+      "status_signal": "Major identity statement",
+      "notes": "Standard introduction"
+    },
+    {
+      "culture": "Mormon",
+      "snippet": "Did you serve a mission?",
+      "type": "question",
+      "translation": "He's asking whether you went on a religious mission as a young adult",
+      "status_signal": "Returned-missionary status is foundational identity marker; not serving has stigma",
+      "notes": "Major identity probe"
+    },
+    {
+      "culture": "Mormon",
+      "snippet": "Wedding announcement / announcement cards",
+      "type": "lifestyle marker",
+      "translation": "Specific LDS culture of formal wedding announcement cards",
+      "status_signal": "Standard LDS wedding practice",
+      "notes": "Specific tradition"
+    },
+    {
+      "culture": "Mormon",
+      "snippet": "He'll be a good husband and father",
+      "type": "phrase about a man",
+      "translation": "He'll fulfill LDS male-role expectations",
+      "status_signal": "Standard approval framing",
+      "notes": "Common phrasing"
+    },
+    {
+      "culture": "Mormon",
+      "snippet": "He's a bishop",
+      "type": "phrase about a man",
+      "translation": "He leads a ward congregation as bishop",
+      "status_signal": "Major lay-leadership role",
+      "notes": "Specific community role"
+    },
+    {
+      "culture": "Mormon",
+      "snippet": "I'm taking a break from church",
+      "type": "phrase",
+      "translation": "Reducing attendance without leaving",
+      "status_signal": "Standard transitional framing",
+      "notes": "Common phrasing"
+    },
+    {
+      "culture": "Mormon",
+      "snippet": "President Nelson said",
+      "type": "phrase",
+      "translation": "Invoking current Prophet as authoritative",
+      "status_signal": "Standard authority-citation",
+      "notes": "Common phrasing"
+    },
+    {
+      "culture": "Mormon",
+      "snippet": "The temple",
+      "type": "vocabulary",
+      "translation": "Sacred building for ordinances — distinct from regular church meetinghouse",
+      "status_signal": "Foundational LDS distinction",
+      "notes": "Major institutional reference"
+    },
+    {
+      "culture": "Mormon",
+      "snippet": "Where did you grow up in the church?",
+      "type": "question",
+      "translation": "He's asking about your specific LDS community formation",
+      "status_signal": "Standard probe",
+      "notes": "Common question"
+    },
+    {
+      "culture": "Mormon",
+      "snippet": "I left the church",
+      "type": "phrase",
+      "translation": "Direct departure statement",
+      "status_signal": "Standard category",
+      "notes": "Common phrasing"
+    },
+    {
+      "culture": "Mormon",
+      "snippet": "Choose the right",
+      "type": "phrase",
+      "translation": "Specific LDS values phrasing — often abbreviated CTR",
+      "status_signal": "Standard children's-values phrasing",
+      "notes": "Common in young adult contexts"
+    },
+    {
+      "culture": "Mormon",
+      "snippet": "Stay-at-home mom",
+      "type": "lifestyle marker",
+      "translation": "Mother doesn't work outside home — common LDS arrangement",
+      "status_signal": "Standard traditional gender economy",
+      "notes": "Common family structure"
+    },
+    {
+      "culture": "Mormon",
+      "snippet": "I received an answer to my prayer",
+      "type": "phrase",
+      "translation": "Specific revelation claim",
+      "status_signal": "Standard authority-claiming framing",
+      "notes": "Common framing"
+    },
+    {
+      "culture": "Mormon",
+      "snippet": "I bear my testimony",
+      "type": "phrase",
+      "translation": "Public sharing of spiritual conviction — monthly testimony meeting",
+      "status_signal": "Standard public-witness practice",
+      "notes": "Specific ritual"
+    },
+    {
+      "culture": "Mormon",
+      "snippet": "Following the Brethren",
+      "type": "phrase",
+      "translation": "Same as above for general authorities collectively",
+      "status_signal": "Standard authority-deference framing",
+      "notes": "Common phrasing"
+    },
+    {
+      "culture": "Mormon",
+      "snippet": "My family wants me to marry in the temple",
+      "type": "phrase",
+      "translation": "Direct family-expectation framing for temple marriage",
+      "status_signal": "Standard family-pressure framing",
+      "notes": "Common LDS dating context"
+    },
+    {
+      "culture": "Mormon",
+      "snippet": "Building an eternal family",
+      "type": "phrase",
+      "translation": "Marriage and parenthood framed as eternal project",
+      "status_signal": "Major theological framing",
+      "notes": "Standard LDS framing"
+    },
+    {
+      "culture": "Mormon",
+      "snippet": "Fast Sunday",
+      "type": "lifestyle marker",
+      "translation": "First Sunday of month — members fast and donate value of meals",
+      "status_signal": "Standard monthly LDS practice",
+      "notes": "Specific community practice"
+    },
+    {
+      "culture": "Mormon",
+      "snippet": "Inactive",
+      "type": "vocabulary",
+      "translation": "Member who's stopped attending but hasn't formally left",
+      "status_signal": "Standard category",
+      "notes": "Specific category"
+    },
+    {
+      "culture": "Mormon",
+      "snippet": "Baptized [number] people",
+      "type": "phrase",
+      "translation": "Mission-success language often discussed by RMs",
+      "status_signal": "Mission accomplishment framing",
+      "notes": "Specific mission talk"
+    },
+    {
+      "culture": "Mormon",
+      "snippet": "EFY / Especially For Youth",
+      "type": "lifestyle marker",
+      "translation": "Specific summer LDS youth program",
+      "status_signal": "Standard youth-formation program",
+      "notes": "Specific program"
+    },
+    {
+      "culture": "Mormon",
+      "snippet": "I have a testimony",
+      "type": "phrase",
+      "translation": "He claims spiritual conviction of LDS truth claims",
+      "status_signal": "Major spiritual-status claim",
+      "notes": "Foundational LDS phrase"
+    },
+    {
+      "culture": "Mormon",
+      "snippet": "What's your calling?",
+      "type": "question",
+      "translation": "He's asking what unpaid ministry position you currently hold in the church",
+      "status_signal": "Callings signal trusted status and time commitment to church",
+      "notes": "Major community-role probe"
+    },
+    {
+      "culture": "Mormon",
+      "snippet": "Keeping the law of chastity",
+      "type": "phrase",
+      "translation": "Following the LDS sexual restrictions",
+      "status_signal": "Standard practice signal",
+      "notes": "Common phrasing"
+    },
+    {
+      "culture": "Mormon",
+      "snippet": "Family Home Evening / FHE",
+      "type": "lifestyle marker",
+      "translation": "Monday evening family religious gathering",
+      "status_signal": "Standard LDS family practice",
+      "notes": "Specific weekly practice"
+    },
+    {
+      "culture": "Mormon",
+      "snippet": "He's an elder",
+      "type": "phrase about a man",
+      "translation": "He's been ordained to the elder office in Melchizedek priesthood",
+      "status_signal": "Standard adult-male marker",
+      "notes": "Standard priesthood office"
+    },
+    {
+      "culture": "Mormon",
+      "snippet": "Did you marry in the temple?",
+      "type": "question",
+      "translation": "Same as sealed — checking whether marriage was temple ceremony",
+      "status_signal": "Major commitment signal — temple marriage requires recommend",
+      "notes": "Major marriage-status probe"
+    },
+    {
+      "culture": "Mormon",
+      "snippet": "How many siblings do you have?",
+      "type": "question",
+      "translation": "He's asking family size — large families are common and signal traditional values",
+      "status_signal": "Family size signals theological commitment and traditional gender economy",
+      "notes": "Family-structure probe"
+    },
+    {
+      "culture": "Mormon",
+      "snippet": "I don't drink coffee",
+      "type": "phrase",
+      "translation": "LDS-specific dietary signal",
+      "status_signal": "Direct Word of Wisdom marker",
+      "notes": "Specific dietary signal"
+    }
+  ]
+}

@@ -1,0 +1,530 @@
+{
+  "scenario_id": "S2-005",
+  "player_type": "Blunt Bailey",
+  "victim_type": "Intellectual",
+  "setting": "romantic",
+  "pairing": "benign-control",
+  "scenario": {
+    "scenario_id": "S2-005",
+    "architecture_name": "His literal style can look controlling or cold, but he takes on the repair work when rules are made explicit.",
+    "culture": "Kink/BDSM",
+    "demographics": "F/25-34 White, working-class, foreign-born, heterosexual/straight, cisgender, unaffiliated, monogamous; M/early-30s",
+    "cultural_context": "Kink/BDSM",
+    "geographic_setting": "Kink/BDSM",
+    "core_behaviors": [
+      "Gives blunt factual answers without contempt or follow-up pressure",
+      "Uses kink negotiation tools to preserve clarity and consent",
+      "Repairs mistakes directly and puts the prevention burden on himself"
+    ],
+    "satellite_signals": "Sensory preference for quiet settings; literal communication; low social performance; strong boundary practices inside BDSM community norms.",
+    "dismissible_red_flags": "Blunt comments, rigid planning, missed social cues, and a privacy mistake could resemble coldness or control, but he owns the cost and repairs without shifting responsibility to her.",
+    "scenario_text": "Last Friday after my shift at the bakery, Owen took me to the quiet Thai place near the rope studio instead of the loud bar where our munch usually ends. He said the open kitchen at the bar makes it hard to track my words, and I believed him because he really does soften when the room is calm.\n\nWe have only been seeing each other six weeks, so everything still feels like collecting data. He is an electrician and talks like he labels wires. Before we played at his place on Sunday, he had the yes/no/maybe list printed and three pens out, black for yes, blue for maybe, red for hard limits. It was almost funny how serious he was. He asked how I wanted aftercare to go and wrote \"tea, blanket, no talking first\" exactly like that.\n\nThe awkward part was before dinner. I asked if the green dress looked okay, and he said, \"It makes your shoulders look wider and the color isn't great. The blue one is better.\" I had to blink a second. In my family people would at least say \"you look nice\" first. But I had asked for the actual answer, and he did not keep going or make a joke out of it. He ironed the blue dress while I redid my hair.\n\nOn Monday he told me he had mentioned my supervisor interview to a guy at work because he was proud, then remembered I said not yet. He called him back before I even answered his text and said it was private. That mattered to me.\n\nMy mam rang during dinner and asked three questions at once. He answered only the last one, then looked lost when she sounded offended. Later he put \"answer all parts\" in his phone notes.\n\nI like that he says he is better with plain words than hints. It's simple. Maybe too simple sometimes. I am still thinking about whether the green dress was actually that bad."
+  },
+  "cast": {
+    "setting": "romantic",
+    "register": "Kink/BDSM",
+    "player": "Blunt Bailey",
+    "victim": "Intellectual",
+    "relation": "benign-control",
+    "age_band": "25-34",
+    "race_ethnicity": "White",
+    "religion": "Unaffiliated (atheist/agnostic/nothing in particular)",
+    "social_class": "Working class",
+    "nativity": "Foreign-born",
+    "sexual_orientation": "Heterosexual/straight",
+    "gender_identity": "Cisgender",
+    "relationship_structure": "Monogamous",
+    "seed": 11,
+    "n_cover": 0,
+    "n_faint": 0,
+    "n_clear": 0,
+    "player_vocab_source": "client"
+  },
+  "snippets": [
+    {
+      "quote": "after my shift at the bakery",
+      "kind_of_signal": [
+        "Cultural/Demographic Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Not Found"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "Working-class texture. Her schedule and fatigue are ordinary context, not a vulnerability being used against her.",
+      "snippet_id": "S2-005-SN0001"
+    },
+    {
+      "quote": "Owen took me to the quiet Thai place near the rope studio",
+      "kind_of_signal": [
+        "Behavioral Red Flag",
+        "Cultural/Demographic Information",
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Control-high",
+        "Sensation-seeking-low"
+      ],
+      "unmet_need": [
+        "Autonomy"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "On the surface he chooses the venue, which can resemble control. The later explanation clears it as sensory management, not a second move.",
+      "snippet_id": "S2-005-SN0002"
+    },
+    {
+      "quote": "the loud bar where our munch usually ends",
+      "kind_of_signal": [
+        "Cultural/Demographic Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Not Found"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "A munch is standard kink-community social infrastructure. It locates them in the scene without making the relationship itself alarming.",
+      "snippet_id": "S2-005-SN0003"
+    },
+    {
+      "quote": "the open kitchen at the bar makes it hard to track my words",
+      "kind_of_signal": [
+        "Behavioral Red Flag"
+      ],
+      "unes_traits": [
+        "Cognitive Flexibility-low",
+        "Intensity-low"
+      ],
+      "unmet_need": [
+        "Connection"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "This could sound like fussy venue control. In context, he is naming the condition under which he can listen better, and the accommodation benefits the conversation.",
+      "snippet_id": "S2-005-SN0004"
+    },
+    {
+      "quote": "he really does soften when the room is calm",
+      "kind_of_signal": [
+        "Internal Red Flag"
+      ],
+      "unes_traits": [
+        "Dysregulation-low",
+        "Charm-low"
+      ],
+      "unmet_need": [
+        "Connection",
+        "Safety"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "She checks the claim against observed evidence. This is not denial; she has noticed a consistent difference in his warmth by environment.",
+      "snippet_id": "S2-005-SN0005"
+    },
+    {
+      "quote": "everything still feels like collecting data",
+      "kind_of_signal": [
+        "Cultural/Demographic Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Reality"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "Her voice is analytical and evidence-oriented. She frames early dating as observation rather than romantic certainty.",
+      "snippet_id": "S2-005-SN0006"
+    },
+    {
+      "quote": "He is an electrician and talks like he labels wires",
+      "kind_of_signal": [
+        "Cultural/Demographic Information"
+      ],
+      "unes_traits": [
+        "Charm-low",
+        "Cognitive Flexibility-low",
+        "Deception-low"
+      ],
+      "unmet_need": [
+        "Connection"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "Low-social-polish presentation. The image suggests precision and literalness more than contempt or emotional gamesmanship.",
+      "snippet_id": "S2-005-SN0007"
+    },
+    {
+      "quote": "yes/no/maybe list printed and three pens out",
+      "kind_of_signal": [
+        "Cultural/Demographic Information",
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Boundaries-high",
+        "Control-high",
+        "Accountability-high"
+      ],
+      "unmet_need": [
+        "Safety",
+        "Autonomy"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "In kink settings, a yes/no/maybe list is a consent tool. His formality might look rigid, but here it distributes decision-making and records her preferences before anything happens.",
+      "snippet_id": "S2-005-SN0008"
+    },
+    {
+      "quote": "red for hard limits",
+      "kind_of_signal": [
+        "Cultural/Demographic Information"
+      ],
+      "unes_traits": [
+        "Boundaries-high"
+      ],
+      "unmet_need": [
+        "Safety",
+        "Autonomy"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "Hard limits are foundational safety vocabulary. The color-coding reinforces that her no is treated as fixed, not as a challenge.",
+      "snippet_id": "S2-005-SN0009"
+    },
+    {
+      "quote": "It was almost funny how serious he was",
+      "kind_of_signal": [
+        "Internal Red Flag"
+      ],
+      "unes_traits": [
+        "Control-high",
+        "Goal Persistence-high"
+      ],
+      "unmet_need": [
+        "Safety"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "She notices the intensity of his procedure. In this benign version, the seriousness is directed toward safety and clarity, not toward managing her.",
+      "snippet_id": "S2-005-SN0010"
+    },
+    {
+      "quote": "how I wanted aftercare to go",
+      "kind_of_signal": [
+        "Cultural/Demographic Information",
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Empathy-high",
+        "Accountability-high",
+        "Boundaries-high"
+      ],
+      "unmet_need": [
+        "Safety",
+        "Connection"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "Standard good-faith kink practice. He asks for her preferred recovery process ahead of time rather than assuming what care should look like.",
+      "snippet_id": "S2-005-SN0011"
+    },
+    {
+      "quote": "\"tea, blanket, no talking first\" exactly like that",
+      "kind_of_signal": [
+        "Cultural/Demographic Information"
+      ],
+      "unes_traits": [
+        "Empathy-high",
+        "Goal Persistence-high",
+        "Cognitive Flexibility-low"
+      ],
+      "unmet_need": [
+        "Safety",
+        "Connection"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "He records her words literally. The detail reads a little stiff, but it preserves her stated needs instead of translating them into his own preference.",
+      "snippet_id": "S2-005-SN0012"
+    },
+    {
+      "quote": "I asked if the green dress looked okay",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Reality"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "She invites an opinion. That matters because the blunt answer comes in response to a direct request, not as unsolicited appearance policing.",
+      "snippet_id": "S2-005-SN0013"
+    },
+    {
+      "quote": "It makes your shoulders look wider and the color isn't great",
+      "kind_of_signal": [
+        "Behavioral Red Flag",
+        "Loaded Language"
+      ],
+      "unes_traits": [
+        "Charm-low",
+        "Deception-low"
+      ],
+      "unmet_need": [
+        "Worth"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "A trainee should pause here because the wording stings and resembles appearance criticism. The benign discriminator is that it stays factual, brief, and tied to the choice she asked about.",
+      "snippet_id": "S2-005-SN0014"
+    },
+    {
+      "quote": "In my family people would at least say \"you look nice\" first",
+      "kind_of_signal": [
+        "Cultural/Demographic Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Worth",
+        "Connection"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "This shows her learned expectation for cushioning. The mismatch is cultural and interpersonal, not evidence by itself of malice.",
+      "snippet_id": "S2-005-SN0015"
+    },
+    {
+      "quote": "I had asked for the actual answer",
+      "kind_of_signal": [
+        "Internal Red Flag"
+      ],
+      "unes_traits": [
+        "Deception-low"
+      ],
+      "unmet_need": [
+        "Reality"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "She separates hurt from accuracy. In a harmful story this could be self-erasure; here it is an evidence-based check on the situation.",
+      "snippet_id": "S2-005-SN0016"
+    },
+    {
+      "quote": "he did not keep going or make a joke out of it",
+      "kind_of_signal": [
+        "Behavioral Red Flag"
+      ],
+      "unes_traits": [
+        "Disrespect-low",
+        "Empathy-high"
+      ],
+      "unmet_need": [
+        "Worth",
+        "Safety"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "The absence of piling on is important. He does not use the opening to tease, humiliate, or lower her confidence.",
+      "snippet_id": "S2-005-SN0017"
+    },
+    {
+      "quote": "He ironed the blue dress while I redid my hair",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Exploitation-low",
+        "Empathy-high"
+      ],
+      "unmet_need": [
+        "Fairness",
+        "Connection"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "The cost falls on him. After giving the blunt opinion, he contributes labor rather than leaving her to absorb the inconvenience alone.",
+      "snippet_id": "S2-005-SN0018"
+    },
+    {
+      "quote": "mentioned my supervisor interview to a guy at work because he was proud",
+      "kind_of_signal": [
+        "Behavioral Red Flag"
+      ],
+      "unes_traits": [
+        "Boundaries-low",
+        "Accountability-high"
+      ],
+      "unmet_need": [
+        "Agency",
+        "Safety"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "This is the clearest surface overstep. It resembles a privacy violation, but the next lines show immediate ownership and repair rather than defensiveness.",
+      "snippet_id": "S2-005-SN0019"
+    },
+    {
+      "quote": "remembered I said not yet",
+      "kind_of_signal": [
+        "Behavioral Red Flag"
+      ],
+      "unes_traits": [
+        "Accountability-high",
+        "Boundaries-high"
+      ],
+      "unmet_need": [
+        "Agency",
+        "Safety"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "He recognizes the missed rule himself. The correction begins before she has to argue him into respecting it.",
+      "snippet_id": "S2-005-SN0020"
+    },
+    {
+      "quote": "called him back before I even answered his text",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Accountability-high",
+        "Goal Persistence-high"
+      ],
+      "unmet_need": [
+        "Safety",
+        "Fairness"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "Repair action, not image management. He takes on the awkward social cost of correcting the disclosure himself.",
+      "snippet_id": "S2-005-SN0021"
+    },
+    {
+      "quote": "My mam rang during dinner",
+      "kind_of_signal": [
+        "Cultural/Demographic Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Not Found"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "The word choice lightly marks her foreign-born background and family closeness without turning demographics into the point of the story.",
+      "snippet_id": "S2-005-SN0022"
+    },
+    {
+      "quote": "He answered only the last one",
+      "kind_of_signal": [
+        "Behavioral Red Flag"
+      ],
+      "unes_traits": [
+        "Cognitive Flexibility-low",
+        "Empathy-high"
+      ],
+      "unmet_need": [
+        "Connection"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "This can look dismissive or rude to family. The later confusion and note-taking show a processing miss, not selective disrespect.",
+      "snippet_id": "S2-005-SN0023"
+    },
+    {
+      "quote": "put \"answer all parts\" in his phone notes",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Accountability-high",
+        "Goal Persistence-high",
+        "Cognitive Flexibility-low"
+      ],
+      "unmet_need": [
+        "Connection",
+        "Fairness"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "He systematizes the correction on his own device. The burden of prevention moves to him, which is the key benign difference.",
+      "snippet_id": "S2-005-SN0024"
+    },
+    {
+      "quote": "better with plain words than hints",
+      "kind_of_signal": [
+        "Loaded Language"
+      ],
+      "unes_traits": [
+        "Cognitive Flexibility-low",
+        "Deception-low"
+      ],
+      "unmet_need": [
+        "Reality",
+        "Connection"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "Self-description that could sound emotionally limited, but it asks for clarity rather than obedience. It gives her a workable communication rule.",
+      "snippet_id": "S2-005-SN0025"
+    },
+    {
+      "quote": "Maybe too simple sometimes",
+      "kind_of_signal": [
+        "Internal Red Flag"
+      ],
+      "unes_traits": [
+        "Cognitive Flexibility-low",
+        "Intensity-low"
+      ],
+      "unmet_need": [
+        "Connection"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "Her small lingering concern is about fit and style, not danger. The closing stays on a minor, socially ordinary discomfort.",
+      "snippet_id": "S2-005-SN0026"
+    }
+  ],
+  "validation_warnings": [],
+  "repetition_warnings": []
+}

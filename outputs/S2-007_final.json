@@ -1,0 +1,529 @@
+{
+  "scenario_id": "S2-007",
+  "player_type": "Neglectful Nico",
+  "victim_type": "Traditionalist",
+  "setting": "romantic",
+  "pairing": "plausible",
+  "scenario": {
+    "scenario_id": "S2-007",
+    "architecture_name": "He presents emotional non-engagement as wellness and hard-earned peace, so her wish for ordinary closeness starts to feel like pressure on him.",
+    "culture": "Wellness-Spiritual",
+    "demographics": "F/65+ Other/multiracial, Catholic, middle class, US-born, heterosexual/straight, cisgender, monogamous; M/65+ white",
+    "cultural_context": "Wellness-Spiritual",
+    "geographic_setting": "Santa Fe, New Mexico, wellness-adjacent retirement community",
+    "core_behaviors": [
+      "Praises her for being calming rather than needing anything from him",
+      "Frames separateness as health, practice and nervous system regulation",
+      "Announces his priorities as fixed while her adjustments are treated as natural"
+    ],
+    "satellite_signals": "Wellness language gives emotional distance a virtuous frame; Catholic family and parish commitments show what she quietly rearranges; his calmness carries a mild hierarchy around whose needs count as mature.",
+    "dismissible_red_flags": "His independence can read as healthy after later-life dating and past caretaking. His devotion to ceramics and practice can read as discipline. The low-jealousy language sounds freeing rather than disengaged.",
+    "scenario_text": "I met Daniel six weeks ago at yin yoga at the community center, the class with blankets and bolsters and everyone whispering like church. He is sixty-nine, a retired architect who moved to Santa Fe after a Spirit Rock retreat, and he has that plain, steady way of talking I find restful. He does not gush. At this age I almost prefer that.\n\nAfter class he asked my big three and laughed when I only knew my birthday. \"That's enough data,\" he said, \"I felt your energy anyway.\" It was sweet. The next time, over tea, he said I was easy to be around and he could actually let his nervous system settle with me. I liked being that kind of woman, calm and not demanding every feeling be named.\n\nSunday I brought dairy-free lentil soup to his casita because his Reiki practitioner had him off dairy for inflammation. He thanked me and said, \"This is the kind of simple I have room for.\" I did notice the wording, but he meant it kindly. He has built a life that works: morning meditation, ceramics studio, one long hike, no television. He says he would need a real reason to change a rhythm that took him years to earn.\n\nMy daughter asked whether I was bringing him to my grandson's choir Mass next month. Daniel said he respects that I have my family and he has his practice, and not every circle has to overlap right away. That sounded healthy when he said it, so I told her maybe later.\n\nThursday I finished counting parish raffle money early so I could get to his open studio. When I mentioned the recital again, he smiled and said he needs a partner who understands the wheel comes first sometimes. I respect devotion to a craft. On the way home he told me to see my friends whenever, that jealousy is low vibration. I should be glad for that. I am, mostly. I just keep wondering if the soup needed more salt."
+  },
+  "cast": {
+    "setting": "romantic",
+    "register": "Wellness-Spiritual",
+    "player": "Neglectful Nico",
+    "victim": "Traditionalist",
+    "relation": "plausible",
+    "age_band": "65+",
+    "race_ethnicity": "Other/multiracial",
+    "religion": "Catholic",
+    "social_class": "Middle class",
+    "nativity": "US-born",
+    "sexual_orientation": "Heterosexual/straight",
+    "gender_identity": "Cisgender",
+    "relationship_structure": "Monogamous",
+    "seed": 23,
+    "n_cover": 7,
+    "n_faint": 4,
+    "n_clear": 1,
+    "player_vocab_source": "client"
+  },
+  "snippets": [
+    {
+      "quote": "yin yoga at the community center",
+      "kind_of_signal": [
+        "Cultural/Demographic Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Not Found"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "Wellness setting. The relationship begins inside a community where spiritual-health language can sound normal and authoritative.",
+      "snippet_id": "S2-007-SN0001"
+    },
+    {
+      "quote": "whispering like church",
+      "kind_of_signal": [
+        "Cultural/Demographic Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Not Found"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "Her comparison shows a Catholic frame without making it the subject. Quiet reverence is familiar and reassuring to her.",
+      "snippet_id": "S2-007-SN0002"
+    },
+    {
+      "quote": "moved to Santa Fe after a Spirit Rock retreat",
+      "kind_of_signal": [
+        "Cultural/Demographic Information"
+      ],
+      "unes_traits": [
+        "Unorthodoxy-high"
+      ],
+      "unmet_need": [
+        "Not Found"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "Spirit Rock and Santa Fe place him in a recognizable wellness-spiritual world, with retreat experience as a kind of status marker.",
+      "snippet_id": "S2-007-SN0003"
+    },
+    {
+      "quote": "plain, steady way of talking I find restful",
+      "kind_of_signal": [
+        "Internal Red Flag"
+      ],
+      "unes_traits": [
+        "Charm-low",
+        "Dysregulation-low",
+        "Intensity-low"
+      ],
+      "unmet_need": [
+        "Connection"
+      ],
+      "possible_trauma": [
+        "Emotional Neglect"
+      ],
+      "reasoning": "She experiences flatness as restfulness. That may be genuinely appealing, but it also shows how low emotional engagement is being read as maturity.",
+      "snippet_id": "S2-007-SN0004"
+    },
+    {
+      "quote": "He does not gush. At this age I almost prefer that.",
+      "kind_of_signal": [
+        "Internal Red Flag"
+      ],
+      "unes_traits": [
+        "Charm-low",
+        "Emotional Overexposure-low",
+        "Intensity-low"
+      ],
+      "unmet_need": [
+        "Connection",
+        "Worth"
+      ],
+      "possible_trauma": [
+        "Emotional Neglect"
+      ],
+      "reasoning": "She pre-accepts a lack of warmth as age-appropriate steadiness. The phrase makes less responsiveness sound like wisdom.",
+      "snippet_id": "S2-007-SN0005"
+    },
+    {
+      "quote": "asked my big three",
+      "kind_of_signal": [
+        "Cultural/Demographic Information"
+      ],
+      "unes_traits": [
+        "Unorthodoxy-high"
+      ],
+      "unmet_need": [
+        "Reality"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "Astrology fluency marks the wellness-spiritual register and gives him a ready-made framework for reading her.",
+      "snippet_id": "S2-007-SN0006"
+    },
+    {
+      "quote": "I felt your energy anyway",
+      "kind_of_signal": [
+        "Loaded Language",
+        "Cultural/Demographic Information"
+      ],
+      "unes_traits": [
+        "Grandiosity-high",
+        "Cognitive Flexibility-low"
+      ],
+      "unmet_need": [
+        "Reality",
+        "Autonomy"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "He claims intuitive access to her without needing ordinary information. In the register it sounds playful, but it also lets him position his perception as sufficient.",
+      "snippet_id": "S2-007-SN0007"
+    },
+    {
+      "quote": "It was sweet.",
+      "kind_of_signal": [
+        "Internal Red Flag"
+      ],
+      "unes_traits": [
+        "Trust-high"
+      ],
+      "unmet_need": [
+        "Reality"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "Closure word. She settles the moment with a benign label instead of lingering on his claim to know her energy.",
+      "snippet_id": "S2-007-SN0008"
+    },
+    {
+      "quote": "he said I was easy to be around and he could actually let his nervous system settle with me",
+      "kind_of_signal": [
+        "Loaded Language",
+        "Behavioral Red Flag",
+        "Cultural/Demographic Information"
+      ],
+      "unes_traits": [
+        "Attachment-low",
+        "Neediness-low",
+        "Empathy-low",
+        "Intensity-low"
+      ],
+      "unmet_need": [
+        "Connection",
+        "Worth",
+        "Autonomy"
+      ],
+      "possible_trauma": [
+        "Emotional Neglect"
+      ],
+      "reasoning": "Role-casting through wellness language. He praises her for the effect she has on his regulation, not for being known or met. Being “easy” becomes the condition under which he can relax, so future needs risk feeling like a disruption to his peace.",
+      "snippet_id": "S2-007-SN0009"
+    },
+    {
+      "quote": "being that kind of woman, calm and not demanding every feeling be named",
+      "kind_of_signal": [
+        "Internal Red Flag",
+        "Loaded Language"
+      ],
+      "unes_traits": [
+        "Attachment-low",
+        "Disrespect-high",
+        "Empathy-low",
+        "Emotional Overexposure-low"
+      ],
+      "unmet_need": [
+        "Connection",
+        "Worth",
+        "Autonomy"
+      ],
+      "possible_trauma": [
+        "Emotional Neglect"
+      ],
+      "reasoning": "She adopts the role he rewarded. Wanting feelings named is quietly recoded as demanding, which makes emotional clarity feel like a flaw in her.",
+      "snippet_id": "S2-007-SN0010"
+    },
+    {
+      "quote": "dairy-free lentil soup to his casita",
+      "kind_of_signal": [
+        "Cultural/Demographic Information",
+        "Behavioral Red Flag"
+      ],
+      "unes_traits": [
+        "Exploitation-high"
+      ],
+      "unmet_need": [
+        "Fairness"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "Caregiving gesture. It is ordinary kindness, but it also shows her adapting to his needs early and specifically.",
+      "snippet_id": "S2-007-SN0011"
+    },
+    {
+      "quote": "his Reiki practitioner had him off dairy",
+      "kind_of_signal": [
+        "Cultural/Demographic Information"
+      ],
+      "unes_traits": [
+        "Unorthodoxy-high",
+        "Cognitive Flexibility-low"
+      ],
+      "unmet_need": [
+        "Reality"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "Reiki and dietary restriction deepen the wellness register. His routines come with practitioner-backed authority.",
+      "snippet_id": "S2-007-SN0012"
+    },
+    {
+      "quote": "This is the kind of simple I have room for.",
+      "kind_of_signal": [
+        "Loaded Language",
+        "Behavioral Red Flag"
+      ],
+      "unes_traits": [
+        "Boundaries-high",
+        "Attachment-low",
+        "Control-high",
+        "Empathy-low"
+      ],
+      "unmet_need": [
+        "Connection",
+        "Worth",
+        "Autonomy"
+      ],
+      "possible_trauma": [
+        "Emotional Neglect"
+      ],
+      "reasoning": "Conditional welcome. He thanks her by defining the version of care he can accommodate. The compliment lands because she helped him, but the wording also tells her that more complex needs may not have “room” in his life.",
+      "snippet_id": "S2-007-SN0013"
+    },
+    {
+      "quote": "I did notice the wording, but he meant it kindly.",
+      "kind_of_signal": [
+        "Internal Red Flag"
+      ],
+      "unes_traits": [
+        "Trust-high",
+        "Accountability-high"
+      ],
+      "unmet_need": [
+        "Reality",
+        "Autonomy"
+      ],
+      "possible_trauma": [
+        "Emotional Neglect"
+      ],
+      "reasoning": "She registers the small sting, then supplies a charitable interpretation. Her loyalty and fairness close the issue for him.",
+      "snippet_id": "S2-007-SN0014"
+    },
+    {
+      "quote": "morning meditation, ceramics studio, one long hike, no television",
+      "kind_of_signal": [
+        "Cultural/Demographic Information",
+        "Loaded Language"
+      ],
+      "unes_traits": [
+        "Boundaries-high",
+        "Cognitive Flexibility-low",
+        "Sensation-seeking-low",
+        "Sense of Self-high"
+      ],
+      "unmet_need": [
+        "Connection",
+        "Agency"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "His disciplined life reads attractive and peaceful. It also establishes that his routines are settled before she enters the picture.",
+      "snippet_id": "S2-007-SN0015"
+    },
+    {
+      "quote": "need a real reason to change a rhythm that took him years to earn",
+      "kind_of_signal": [
+        "Loaded Language",
+        "Behavioral Red Flag"
+      ],
+      "unes_traits": [
+        "Boundaries-high",
+        "Control-high",
+        "Attachment-low",
+        "Goal Persistence-high"
+      ],
+      "unmet_need": [
+        "Agency",
+        "Connection",
+        "Fairness"
+      ],
+      "possible_trauma": [
+        "Emotional Neglect"
+      ],
+      "reasoning": "Applicant framing. Any adjustment to include her must clear the bar of a “real reason,” while his current arrangement is treated as earned and therefore not easily questioned.",
+      "snippet_id": "S2-007-SN0016"
+    },
+    {
+      "quote": "he respects that I have my family and he has his practice",
+      "kind_of_signal": [
+        "Loaded Language",
+        "Behavioral Red Flag",
+        "Cultural/Demographic Information"
+      ],
+      "unes_traits": [
+        "Attachment-low",
+        "Enmeshment-low",
+        "Boundaries-high",
+        "Empathy-low"
+      ],
+      "unmet_need": [
+        "Connection",
+        "Worth"
+      ],
+      "possible_trauma": [
+        "Emotional Neglect"
+      ],
+      "reasoning": "Separateness is framed as respect. For a woman who values family structure, this makes it harder to say she wants him included, because his distance is presented as mature regard for her life.",
+      "snippet_id": "S2-007-SN0017"
+    },
+    {
+      "quote": "not every circle has to overlap right away",
+      "kind_of_signal": [
+        "Loaded Language"
+      ],
+      "unes_traits": [
+        "Attachment-low",
+        "Enmeshment-low",
+        "Boundaries-high"
+      ],
+      "unmet_need": [
+        "Connection"
+      ],
+      "possible_trauma": [
+        "Emotional Neglect"
+      ],
+      "reasoning": "The line is reasonable on its face, especially early on. It also gives him language for keeping her family life outside the relationship.",
+      "snippet_id": "S2-007-SN0018"
+    },
+    {
+      "quote": "That sounded healthy when he said it, so I told her maybe later.",
+      "kind_of_signal": [
+        "Internal Red Flag"
+      ],
+      "unes_traits": [
+        "Trust-high",
+        "Attachment-low"
+      ],
+      "unmet_need": [
+        "Connection",
+        "Agency"
+      ],
+      "possible_trauma": [
+        "Emotional Neglect"
+      ],
+      "reasoning": "She defers her family’s natural bid for inclusion because his framing sounded evolved. The cost of distance lands on her and her daughter, not on him.",
+      "snippet_id": "S2-007-SN0019"
+    },
+    {
+      "quote": "I finished counting parish raffle money early so I could get to his open studio",
+      "kind_of_signal": [
+        "Behavioral Red Flag",
+        "Cultural/Demographic Information",
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Goal Persistence-high",
+        "Exploitation-high"
+      ],
+      "unmet_need": [
+        "Fairness",
+        "Agency"
+      ],
+      "possible_trauma": [
+        "Betrayal / Exploitation"
+      ],
+      "reasoning": "Asymmetric adjustment. She moves her parish obligation around his event. The sentence is quiet, but it shows whose schedule is already bending.",
+      "snippet_id": "S2-007-SN0020"
+    },
+    {
+      "quote": "he needs a partner who understands the wheel comes first sometimes",
+      "kind_of_signal": [
+        "Loaded Language",
+        "Behavioral Red Flag"
+      ],
+      "unes_traits": [
+        "Attachment-low",
+        "Dominance-high",
+        "Disrespect-high",
+        "Goal Persistence-high",
+        "Empathy-low"
+      ],
+      "unmet_need": [
+        "Connection",
+        "Worth",
+        "Fairness"
+      ],
+      "possible_trauma": [
+        "Emotional Neglect",
+        "Narcissistic Grandiosity"
+      ],
+      "reasoning": "Second place is announced as a compatibility requirement. Because it is attached to a craft, it can sound like healthy devotion, but the phrasing asks her to accept his priority structure in advance. Her needs are not negotiated; they are screened for whether they can tolerate coming after his work.",
+      "snippet_id": "S2-007-SN0021"
+    },
+    {
+      "quote": "I respect devotion to a craft.",
+      "kind_of_signal": [
+        "Internal Red Flag"
+      ],
+      "unes_traits": [
+        "Trust-high",
+        "Accountability-high"
+      ],
+      "unmet_need": [
+        "Fairness",
+        "Worth"
+      ],
+      "possible_trauma": [
+        "Emotional Neglect"
+      ],
+      "reasoning": "She converts a demotion into a virtue she can admire. Her respectfulness protects him from having to reciprocate.",
+      "snippet_id": "S2-007-SN0022"
+    },
+    {
+      "quote": "jealousy is low vibration",
+      "kind_of_signal": [
+        "Loaded Language",
+        "Cultural/Demographic Information"
+      ],
+      "unes_traits": [
+        "Attachment-low",
+        "Neediness-low",
+        "Grandiosity-high",
+        "Disrespect-high"
+      ],
+      "unmet_need": [
+        "Connection",
+        "Reality"
+      ],
+      "possible_trauma": [
+        "Emotional Neglect"
+      ],
+      "reasoning": "Wellness hierarchy. Lack of jealousy may be genuinely freeing, but calling jealousy “low vibration” also lets him recast emotional investment as spiritual inferiority.",
+      "snippet_id": "S2-007-SN0023"
+    },
+    {
+      "quote": "I should be glad for that. I am, mostly.",
+      "kind_of_signal": [
+        "Internal Red Flag"
+      ],
+      "unes_traits": [
+        "Trust-high",
+        "Conflict-low"
+      ],
+      "unmet_need": [
+        "Reality",
+        "Connection",
+        "Autonomy"
+      ],
+      "possible_trauma": [
+        "Emotional Neglect"
+      ],
+      "reasoning": "Her own hesitation remains, but she instructs herself toward gratitude. “Mostly” is the small leak that something in the freedom feels lonely.",
+      "snippet_id": "S2-007-SN0024"
+    }
+  ],
+  "validation_warnings": [],
+  "repetition_warnings": []
+}

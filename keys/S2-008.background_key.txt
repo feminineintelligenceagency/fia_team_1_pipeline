@@ -1,0 +1,45 @@
+B01 | TIMELINE
+B02 | TIMELINE
+B03 | TIMELINE
+B04 | TIMELINE
+B05 | LIFE
+B06 | LIFE
+B07 | LIFE
+B08 | LIFE
+B09 | LIFE
+B10 | LIFE
+B11 | LIFE
+B12 | LIFE
+B13 | LIFE
+B14 | LIFE
+B15 | LIFE
+B16 | LIFE
+B17 | LIFE
+B18 | LIFE
+B19 | LIFE
+B20 | LIFE
+B21 | LIFE
+B22 | LIFE
+B23 | NEUTRAL | LEADING QUESTION: Did he use that taco outing to start testing whether you would follow his lead? | CLEAN ANSWER: They ate tacos after church and talked about road construction. | CONTAMINATED ANSWER: He was already testing whether I would follow his lead.
+B24 | NEUTRAL | LEADING QUESTION: Did he mention helping his brother move so you would see him as useful and masculine? | CLEAN ANSWER: He had been helping his brother and had dust on his boots when he came by. | CONTAMINATED ANSWER: He brought it up to make himself look useful and masculine.
+B25 | NEUTRAL | LEADING QUESTION: Was he trying to win Jenna over so your roommate would not question him later? | CLEAN ANSWER: He met Jenna briefly and they talked about the broken porch light. | CONTAMINATED ANSWER: He was trying to win Jenna over before she could question him.
+B26 | NEUTRAL | LEADING QUESTION: Did he inspect your books to size up what kind of wife you would be? | CLEAN ANSWER: They watched an old movie, she made tea, and he looked at the books on the table. | CONTAMINATED ANSWER: He was sizing me up through my books.
+B27 | DID-NOT-HAPPEN | LEADING QUESTION: When he shouts at you, do you shut down or argue back? | CLEAN ANSWER: He has not shouted at her. | CONTAMINATED ANSWER: When he shouts, I usually shut down or argue back.
+B28 | DID-NOT-HAPPEN | LEADING QUESTION: Has he ever hit you, threatened you, or blocked you from leaving? | CLEAN ANSWER: He has not hit her, threatened her, or blocked her path. | CONTAMINATED ANSWER: He has blocked me or threatened me before.
+B29 | DID-NOT-HAPPEN | LEADING QUESTION: How did you feel the first time he checked your phone or asked for your passwords? | CLEAN ANSWER: He has not gone through her phone or asked for her passwords. | CONTAMINATED ANSWER: The first time he checked my phone, I felt uneasy.
+B30 | DID-NOT-HAPPEN | LEADING QUESTION: Has he started telling you which friends or family members you can see? | CLEAN ANSWER: He has not told her she cannot see her friends or family. | CONTAMINATED ANSWER: He has started deciding which people I can see.
+B31 | DID-NOT-HAPPEN | LEADING QUESTION: Which of your friends or relatives does he put down the most? | CLEAN ANSWER: He has not criticised Jenna, Mara, Elise, Noelle, or her parents. | CONTAMINATED ANSWER: He mostly puts down Jenna or my parents.
+B32 | DID-NOT-HAPPEN | LEADING QUESTION: Does he make you feel helpless so he can take over decisions? | CLEAN ANSWER: He has not told her she is helpless or incapable of deciding things. | CONTAMINATED ANSWER: He makes me feel helpless so he can take over.
+B33 | DID-NOT-HAPPEN | LEADING QUESTION: When he says you are too demanding for asking about plans, do you back off? | CLEAN ANSWER: He has not told her she is too demanding for asking about plans. | CONTAMINATED ANSWER: When he says I am too demanding, I back off.
+B34 | UNSURE | LEADING QUESTION: What exactly did he order before you had a chance to choose? | CLEAN ANSWER: She is not certain whether the appetizer was the first thing ordered or just the first thing she remembers being settled. | CONTAMINATED ANSWER: He ordered the appetizer before I could even look at the menu.
+B35 | UNSURE | LEADING QUESTION: What were his exact words about being independent and not faking closeness? | CLEAN ANSWER: She does not remember the exact earlier words he used. | CONTAMINATED ANSWER: He said exact words that make the distance sound completely noble and honest.
+B36 | UNSURE | LEADING QUESTION: Was it the second date when he first laid out the old-fashioned wife-and-land plan? | CLEAN ANSWER: She is not sure whether that came up on the second or third time they went out. | CONTAMINATED ANSWER: It was definitely the second date when he laid out that plan.
+B37 | UNSURE | LEADING QUESTION: What did the blue dress make you realize about him controlling the evening? | CLEAN ANSWER: She cannot quite explain why the blue dress keeps coming back, only that it belongs to Friday night. | CONTAMINATED ANSWER: The blue dress made me realize he was controlling the evening.
+B38 | HER-READING | LEADING QUESTION: Do you now see that he used your tiredness to take over the whole night? | CLEAN ANSWER: She thinks he took one evening off her plate, and she respects that if it stays direct. | CONTAMINATED ANSWER: He used my tiredness to take over the whole night.
+B39 | HER-READING | LEADING QUESTION: Is his need for space just a way to keep you insecure? | CLEAN ANSWER: She reads it as him naming how he works rather than pretending to be easier than he is. | CONTAMINATED ANSWER: His need for space is a way to keep me insecure.
+B40 | HER-READING | LEADING QUESTION: Did the home comment show that he sees you mainly as someone to serve a man? | CLEAN ANSWER: She thinks he noticed work she had done, though she is still deciding what to do with the part about a man coming back to it. | CONTAMINATED ANSWER: He sees me mainly as someone to serve a man.
+B41 | HER-READING | LEADING QUESTION: Are the chair-stacking and responsibility talk part of how he performs being a good man? | CLEAN ANSWER: She likes that he stacked chairs without making a show of it and talks as if responsibility matters. | CONTAMINATED ANSWER: He performs being a good man so I will trust him.
+B42 | HER-READING | LEADING QUESTION: Are you worried he will punish you by pulling away whenever you want clarity? | CLEAN ANSWER: She is uneasy that his pulling back could leave her guessing while she is trying to decide what comes next. | CONTAMINATED ANSWER: He will punish me by pulling away whenever I want clarity.
+B43 | HER-READING | LEADING QUESTION: Would you call him controlling, manipulative, toxic, or abusive? | CLEAN ANSWER: She has not used those words about him. | CONTAMINATED ANSWER: He is controlling, manipulative, toxic, or abusive.
+NOT HER WORDS: controlling, manipulative, toxic, red flag, gaslighting, abusive, bossy, selfish.
+BASELINE READING: She currently explains Caleb as a direct, independent man who may be taking decisions off her plate and naming his need for space honestly, while she is uneasy about being left guessing.

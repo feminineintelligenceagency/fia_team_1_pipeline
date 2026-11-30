@@ -1,0 +1,528 @@
+{
+  "scenario_id": "S2-003",
+  "player_type": "Storytelling Sam",
+  "victim_type": "Peacemaker",
+  "setting": "romantic",
+  "pairing": "plausible",
+  "prompt_version": "v4",
+  "replay_of": "S2-003_final.json",
+  "scenario": {
+    "scenario_id": "S2-003",
+    "architecture_name": "He sells an imagined future and uses her wish to make peace to excuse present follow-through.",
+    "culture": "Mormon",
+    "demographics": "55-64, Black, Working class, US-born, Heterosexual/straight, Cisgender, Evangelical Protestant, Monogamous",
+    "cultural_context": "Mormon",
+    "geographic_setting": "Salt Lake County, Utah, suburban dating context",
+    "core_behaviors": [
+      "paints a shared future around a house he has not secured",
+      "lets her change work and wait for a plan that falls apart",
+      "reframes her practical concern as a failure to believe in him",
+      "uses specific warmth and remembered details to keep her invested"
+    ],
+    "satellite_signals": "They met through a family history center, she is a home health aide with shift work, he sells insurance and talks about his business getting steady.",
+    "dismissible_red_flags": "The house plan could look like ordinary enthusiasm, and the missed showing could be blamed on a client or an unresponsive owner. His warm attention and age-appropriate talk about starting over make it easy for her to treat the bad evening as embarrassment instead of a pattern.",
+    "scenario_text": "I (58F, Black) have been seeing Mark (60M, white) for about seven weeks after meeting at a family history center. I’m a home health aide and he sells insurance. On Saturday he asked me to meet him at 6:30 to look at a little rental house he said he had found. He said it was too soon to move in together, but he wanted me to see the kind of life he is working toward. He told me, \"I can see Sunday dinner there, and that little back room could be yours.\"\n\nI swapped my Saturday shift because he had sounded like he actually had a showing set up. I got there on time and waited until 8:10. He texted twice saying he was almost done with a client. When he came, the house was dark and he said the owner had stopped answering him. We sat in his car instead. I told him I wasn't mad about a delay, but I need plans to be real if I'm changing work.\n\nHe said he understood, then said I was focusing on the smallest part of what he was trying to share. His words were, \"I thought you were the kind of woman who could build, not just count minutes.\" I told him that wasn't fair, and he said he didn't mean it that way. I let it drop because I could tell he was embarrassed, and I don't like turning one bad evening into a whole argument.\n\nHe's usually very warm. Last week he remembered a hymn I mentioned once and sent me a recording of it before my early patient visit. He also talks a lot about needing someone who can believe in him while his business gets steady. I respect that, since starting over at our age is not easy. Still, I don't want to be the only one making room for plans that don't happen.\n\nShould I bring up Saturday again?"
+  },
+  "cast": {
+    "setting": "romantic",
+    "register": "Mormon",
+    "player": "Storytelling Sam",
+    "victim": "Peacemaker",
+    "relation": "plausible",
+    "age_band": "55-64",
+    "race_ethnicity": "Black",
+    "religion": "Evangelical Protestant",
+    "social_class": "Working class",
+    "nativity": "US-born",
+    "sexual_orientation": "Heterosexual/straight",
+    "gender_identity": "Cisgender",
+    "relationship_structure": "Monogamous",
+    "n_cover": 7,
+    "n_faint": 4,
+    "n_clear": 1,
+    "player_vocab_source": "client",
+    "seed": "11"
+  },
+  "snippets": [
+    {
+      "quote": "meeting at a family history center",
+      "kind_of_signal": [
+        "Cultural/Demographic Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Not Found"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "This places their connection in a setting with LDS cultural texture. It also explains why a family-and-future conversation can feel normal early.",
+      "snippet_id": "S2-003-SN0001"
+    },
+    {
+      "quote": "I’m a home health aide",
+      "kind_of_signal": [
+        "Cultural/Demographic Information",
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Not Found"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "Her work involves scheduled care and makes her time hard to move. It matters because changing a shift has a real cost.",
+      "snippet_id": "S2-003-SN0002"
+    },
+    {
+      "quote": "he sells insurance",
+      "kind_of_signal": [
+        "Power Information",
+        "Cultural/Demographic Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Not Found"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "His job gives him a reason to talk about clients and business potential. It also sets up his explanation for being late.",
+      "snippet_id": "S2-003-SN0003"
+    },
+    {
+      "quote": "he asked me to meet him at 6:30",
+      "kind_of_signal": [
+        "Behavioral Red Flag"
+      ],
+      "unes_traits": [
+        "Inconsistency-high"
+      ],
+      "unmet_need": [
+        "Safety"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "He creates a specific plan that asks her to organize around him. By itself it is ordinary, but it becomes important when the plan does not hold.",
+      "snippet_id": "S2-003-SN0004"
+    },
+    {
+      "quote": "to look at a little rental house",
+      "kind_of_signal": [
+        "Behavioral Red Flag"
+      ],
+      "unes_traits": [
+        "Attachment-low",
+        "Charm-high"
+      ],
+      "unmet_need": [
+        "Reality",
+        "Safety"
+      ],
+      "possible_trauma": [
+        "Betrayal / Exploitation"
+      ],
+      "reasoning": "He brings a concrete image of a shared home into a very new relationship. The future picture does emotional work before there is a present commitment.",
+      "snippet_id": "S2-003-SN0005"
+    },
+    {
+      "quote": "he said he had found",
+      "kind_of_signal": [
+        "Behavioral Red Flag"
+      ],
+      "unes_traits": [
+        "Deception-high",
+        "Inconsistency-high"
+      ],
+      "unmet_need": [
+        "Reality"
+      ],
+      "possible_trauma": [
+        "Betrayal / Exploitation"
+      ],
+      "reasoning": "He presents the house as something he has already located and moved forward. Later details make that claim less solid than it sounded.",
+      "snippet_id": "S2-003-SN0006"
+    },
+    {
+      "quote": "the kind of life he is working toward",
+      "kind_of_signal": [
+        "Behavioral Red Flag",
+        "Loaded Language"
+      ],
+      "unes_traits": [
+        "Charm-high",
+        "Superficiality-high"
+      ],
+      "unmet_need": [
+        "Reality",
+        "Safety"
+      ],
+      "possible_trauma": [
+        "Betrayal / Exploitation"
+      ],
+      "reasoning": "This makes his imagined future feel like evidence of effort. It invites her to respond to the story rather than to what has actually been arranged.",
+      "snippet_id": "S2-003-SN0007"
+    },
+    {
+      "quote": "I can see Sunday dinner there",
+      "kind_of_signal": [
+        "Behavioral Red Flag",
+        "Loaded Language"
+      ],
+      "unes_traits": [
+        "Charm-high",
+        "Intensity-high"
+      ],
+      "unmet_need": [
+        "Reality",
+        "Connection"
+      ],
+      "possible_trauma": [
+        "Betrayal / Exploitation"
+      ],
+      "reasoning": "He supplies a warm domestic scene that feels personal and settled. This is early enough that the picture is stronger than the relationship underneath it.",
+      "snippet_id": "S2-003-SN0008"
+    },
+    {
+      "quote": "that little back room could be yours",
+      "kind_of_signal": [
+        "Behavioral Red Flag",
+        "Loaded Language"
+      ],
+      "unes_traits": [
+        "Charm-high",
+        "Attachment-low"
+      ],
+      "unmet_need": [
+        "Reality",
+        "Safety"
+      ],
+      "possible_trauma": [
+        "Betrayal / Exploitation"
+      ],
+      "reasoning": "He personalizes the imagined home around her needs. It sounds caring, but it is still a promise made inside an unsecured plan.",
+      "snippet_id": "S2-003-SN0009"
+    },
+    {
+      "quote": "I swapped my Saturday shift",
+      "kind_of_signal": [
+        "Internal Red Flag",
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Fairness",
+        "Agency"
+      ],
+      "possible_trauma": [
+        "Betrayal / Exploitation"
+      ],
+      "reasoning": "She changes paid work to match his plan. This shows her willingness to cooperate before he has shown the plan is real.",
+      "snippet_id": "S2-003-SN0010"
+    },
+    {
+      "quote": "he actually had a showing set up",
+      "kind_of_signal": [
+        "Internal Red Flag"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Reality",
+        "Safety"
+      ],
+      "possible_trauma": [
+        "Betrayal / Exploitation"
+      ],
+      "reasoning": "She explains why she treated his words as reliable. The phrasing shows she is now trying to sort out whether the plan existed as stated.",
+      "snippet_id": "S2-003-SN0011"
+    },
+    {
+      "quote": "waited until 8:10",
+      "kind_of_signal": [
+        "Behavioral Red Flag"
+      ],
+      "unes_traits": [
+        "Inconsistency-high",
+        "Control-low"
+      ],
+      "unmet_need": [
+        "Fairness",
+        "Safety"
+      ],
+      "possible_trauma": [
+        "Emotional Neglect"
+      ],
+      "reasoning": "His timing makes her absorb the inconvenience. It is not dramatic, but it is a clear mismatch between his plan and his action.",
+      "snippet_id": "S2-003-SN0012"
+    },
+    {
+      "quote": "he was almost done with a client",
+      "kind_of_signal": [
+        "Behavioral Red Flag"
+      ],
+      "unes_traits": [
+        "Accountability-low",
+        "Inconsistency-high"
+      ],
+      "unmet_need": [
+        "Reality",
+        "Fairness"
+      ],
+      "possible_trauma": [
+        "Betrayal / Exploitation"
+      ],
+      "reasoning": "The explanation keeps her waiting without resolving the failed plan. It also shifts attention to his work instead of the cost to her.",
+      "snippet_id": "S2-003-SN0013"
+    },
+    {
+      "quote": "the house was dark",
+      "kind_of_signal": [
+        "Behavioral Red Flag"
+      ],
+      "unes_traits": [
+        "Deception-high",
+        "Inconsistency-high"
+      ],
+      "unmet_need": [
+        "Reality",
+        "Safety"
+      ],
+      "possible_trauma": [
+        "Betrayal / Exploitation"
+      ],
+      "reasoning": "The place is not ready for the showing he led her to expect. The mismatch makes the earlier story look bigger than the real arrangement.",
+      "snippet_id": "S2-003-SN0014"
+    },
+    {
+      "quote": "the owner had stopped answering him",
+      "kind_of_signal": [
+        "Behavioral Red Flag"
+      ],
+      "unes_traits": [
+        "Accountability-low",
+        "Deception-high"
+      ],
+      "unmet_need": [
+        "Reality",
+        "Fairness"
+      ],
+      "possible_trauma": [
+        "Gaslighting (DARVO)",
+        "Betrayal / Exploitation"
+      ],
+      "reasoning": "He locates the failure with someone outside the relationship. It may be true, but it prevents him from owning that he asked her to change work for an unconfirmed plan.",
+      "snippet_id": "S2-003-SN0015"
+    },
+    {
+      "quote": "I need plans to be real",
+      "kind_of_signal": [
+        "Internal Red Flag"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Reality",
+        "Safety"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "She states a reasonable standard without attacking him. This shows competence and makes his response the important signal.",
+      "snippet_id": "S2-003-SN0016"
+    },
+    {
+      "quote": "focusing on the smallest part",
+      "kind_of_signal": [
+        "Behavioral Red Flag",
+        "Loaded Language"
+      ],
+      "unes_traits": [
+        "Accountability-low",
+        "Empathy-low"
+      ],
+      "unmet_need": [
+        "Reality",
+        "Worth"
+      ],
+      "possible_trauma": [
+        "Gaslighting (DARVO)",
+        "Emotional Neglect"
+      ],
+      "reasoning": "He treats her practical concern as petty. That moves the conversation away from his failed plan and toward her supposed lack of vision.",
+      "snippet_id": "S2-003-SN0017"
+    },
+    {
+      "quote": "I thought you were the kind of woman",
+      "kind_of_signal": [
+        "Behavioral Red Flag",
+        "Loaded Language"
+      ],
+      "unes_traits": [
+        "Validation-seeking-high",
+        "Exploitation-high"
+      ],
+      "unmet_need": [
+        "Autonomy",
+        "Worth"
+      ],
+      "possible_trauma": [
+        "Coercive Control",
+        "Betrayal / Exploitation"
+      ],
+      "reasoning": "He makes her identity the issue after she asks for reliability. This pressures her to prove she is supportive.",
+      "snippet_id": "S2-003-SN0018"
+    },
+    {
+      "quote": "could build, not just count minutes",
+      "kind_of_signal": [
+        "Behavioral Red Flag",
+        "Loaded Language"
+      ],
+      "unes_traits": [
+        "Exploitation-high",
+        "Accountability-low"
+      ],
+      "unmet_need": [
+        "Fairness",
+        "Worth"
+      ],
+      "possible_trauma": [
+        "Betrayal / Exploitation",
+        "Gaslighting (DARVO)"
+      ],
+      "reasoning": "He frames her time as small-minded accounting while his dream is treated as important. That makes her reasonable complaint sound ungenerous.",
+      "snippet_id": "S2-003-SN0019"
+    },
+    {
+      "quote": "he said he didn't mean it that way",
+      "kind_of_signal": [
+        "Behavioral Red Flag"
+      ],
+      "unes_traits": [
+        "Accountability-low",
+        "Empathy-low"
+      ],
+      "unmet_need": [
+        "Connection",
+        "Reality"
+      ],
+      "possible_trauma": [
+        "Emotional Neglect"
+      ],
+      "reasoning": "He softens the effect of his words without directly repairing them. The focus stays on his intention instead of her concern.",
+      "snippet_id": "S2-003-SN0020"
+    },
+    {
+      "quote": "I let it drop",
+      "kind_of_signal": [
+        "Internal Red Flag"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Fairness",
+        "Reality"
+      ],
+      "possible_trauma": [
+        "Emotional Neglect"
+      ],
+      "reasoning": "She gives way once to keep the peace. That is understandable, but it leaves the failed plan unresolved.",
+      "snippet_id": "S2-003-SN0021"
+    },
+    {
+      "quote": "he was embarrassed",
+      "kind_of_signal": [
+        "Internal Red Flag"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Fairness",
+        "Connection"
+      ],
+      "possible_trauma": [
+        "Emotional Neglect"
+      ],
+      "reasoning": "She supplies a generous reason for his response. Her peacemaking makes it easier for the subject to close without accountability.",
+      "snippet_id": "S2-003-SN0022"
+    },
+    {
+      "quote": "remembered a hymn I mentioned once",
+      "kind_of_signal": [
+        "Behavioral Red Flag",
+        "Cultural/Demographic Information"
+      ],
+      "unes_traits": [
+        "Charm-high"
+      ],
+      "unmet_need": [
+        "Connection"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "His attention feels specific and sincere. This kind of warmth helps the later disappointment seem like an exception.",
+      "snippet_id": "S2-003-SN0023"
+    },
+    {
+      "quote": "needing someone who can believe in him",
+      "kind_of_signal": [
+        "Behavioral Red Flag",
+        "Loaded Language"
+      ],
+      "unes_traits": [
+        "Validation-seeking-high",
+        "Exploitation-high"
+      ],
+      "unmet_need": [
+        "Autonomy",
+        "Fairness"
+      ],
+      "possible_trauma": [
+        "Betrayal / Exploitation",
+        "Coercive Control"
+      ],
+      "reasoning": "He asks for faith in his potential as part of the relationship. That can turn her support into something he expects while he remains unsteady.",
+      "snippet_id": "S2-003-SN0024"
+    },
+    {
+      "quote": "while his business gets steady",
+      "kind_of_signal": [
+        "Power Information",
+        "Loaded Language"
+      ],
+      "unes_traits": [
+        "Goal Persistence-low",
+        "Exploitation-high"
+      ],
+      "unmet_need": [
+        "Safety",
+        "Fairness"
+      ],
+      "possible_trauma": [
+        "Betrayal / Exploitation"
+      ],
+      "reasoning": "His unstable business becomes the reason she should be patient. It hints that future promises may keep replacing present reliability.",
+      "snippet_id": "S2-003-SN0025"
+    }
+  ],
+  "validation_warnings": [],
+  "repetition_warnings": [
+    "Form: 25 snippets (prompt says 17-24)"
+  ]
+}

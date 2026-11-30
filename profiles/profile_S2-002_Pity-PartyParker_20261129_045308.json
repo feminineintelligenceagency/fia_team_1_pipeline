@@ -1,0 +1,877 @@
+{
+  "scenario_metadata": {
+    "scenario_id": "S2-002",
+    "setting": "friendship",
+    "target_register": "South Asian",
+    "player_type": "Pity-Party Parker",
+    "victim_type": "Achiever",
+    "pairing": "plausible",
+    "vocabulary_source": "transposed"
+  },
+  "primary_metaphors": [
+    "sympathy-fishing",
+    "ex-as-villain",
+    "wounded-backstory",
+    "elevation-hook",
+    "virtue-framed-as-wound",
+    "fragility-steers"
+  ],
+  "manipulation_vocabulary": [
+    {
+      "mechanism": "sympathy-fishing",
+      "his_language": "Sorry. I'm doing the thing again. Tell me about you.",
+      "her_experience": "",
+      "expert_notices": "Self-awareness displayed as a courtesy, which keeps the focus where it was.",
+      "signal_strength": "cover",
+      "phase": "relational"
+    },
+    {
+      "mechanism": "ex-as-villain",
+      "his_language": "She was my best friend for ten years and she just dropped me.",
+      "her_experience": "",
+      "expert_notices": "A prior friendship recast as betrayal, with no account of his part in it.",
+      "signal_strength": "cover",
+      "phase": "self-advertisement"
+    },
+    {
+      "mechanism": "wounded-backstory",
+      "his_language": "I've not had great luck with friends. People tend to drift.",
+      "her_experience": "",
+      "expert_notices": "Establishes a pattern of abandonment that her ordinary distance would confirm.",
+      "signal_strength": "cover",
+      "phase": "self-advertisement"
+    },
+    {
+      "mechanism": "elevation-hook",
+      "his_language": "You're honestly the only person who's stuck around.",
+      "her_experience": "",
+      "expert_notices": "Singular status conferred early, with the implied cost of relinquishing it.",
+      "signal_strength": "cover",
+      "phase": "target-search"
+    },
+    {
+      "mechanism": "wounded-backstory",
+      "his_language": "I always seem to end up being the one who gets hurt.",
+      "her_experience": "",
+      "expert_notices": "Positions himself as structurally the injured party before anything has happened.",
+      "signal_strength": "cover",
+      "phase": "relational"
+    },
+    {
+      "mechanism": "virtue-framed-as-wound",
+      "his_language": "I feel everything really deeply. It's a blessing and a curse.",
+      "her_experience": "",
+      "expert_notices": "Frames intensity as a sensitivity she should accommodate rather than question.",
+      "signal_strength": "cover",
+      "phase": "self-advertisement"
+    },
+    {
+      "mechanism": "elevation-hook",
+      "his_language": "You're so good to me. I don't think you know how much it matters.",
+      "her_experience": "",
+      "expert_notices": "Sincere gratitude that also raises the cost of ever being less available.",
+      "signal_strength": "cover",
+      "phase": "relational"
+    },
+    {
+      "mechanism": "sympathy-fishing",
+      "his_language": "I've been in a really dark place this week. Anyway, how are you.",
+      "her_experience": "",
+      "expert_notices": "Discloses crisis and hands back the turn, which she cannot now take.",
+      "signal_strength": "faint leak",
+      "phase": "relational"
+    },
+    {
+      "mechanism": "fragility-steers",
+      "his_language": "I knew you'd be busy. I didn't want to be a burden.",
+      "her_experience": "",
+      "expert_notices": "Names himself a burden so that she must refute it, repeatedly.",
+      "signal_strength": "faint leak",
+      "phase": "relational"
+    },
+    {
+      "mechanism": "fragility-steers",
+      "his_language": "It's fine, go. I'll just have a quiet one on my own.",
+      "her_experience": "",
+      "expert_notices": "Permission granted in a form that makes taking it unkind.",
+      "signal_strength": "faint leak",
+      "phase": "relational"
+    },
+    {
+      "mechanism": "sympathy-fishing",
+      "his_language": "Everyone leaves eventually. I've made my peace with it.",
+      "her_experience": "",
+      "expert_notices": "Resignation performed so that she must disprove it.",
+      "signal_strength": "faint leak",
+      "phase": "relational"
+    },
+    {
+      "mechanism": "fragility-steers",
+      "his_language": "If you cancel again I think that'll genuinely be it for me.",
+      "her_experience": "",
+      "expert_notices": "Attaches an extreme consequence to an ordinary scheduling decision.",
+      "signal_strength": "clear leak",
+      "phase": "relational"
+    }
+  ],
+  "victim_voice": [
+    {
+      "her_language": "I remember what people are working towards and I ask them about it.",
+      "statement_kind": "strength",
+      "metaphor": "baseline (no metaphor)",
+      "expert_notices": "Attention directed outward and sustained over time."
+    },
+    {
+      "her_language": "She chose me to tell first. Out of all of them.",
+      "statement_kind": "blind spot",
+      "metaphor": "Being-Chosen-as-Winning",
+      "expert_notices": "Ranking inside a friendship treated as an achievement to defend."
+    },
+    {
+      "her_language": "I'll put real work into a friendship. I don't expect it to run itself.",
+      "statement_kind": "strength",
+      "metaphor": "baseline (no metaphor)",
+      "expert_notices": "Deliberate investment rather than passive expectation."
+    },
+    {
+      "her_language": "I've been trying really hard with her lately. It'll come good.",
+      "statement_kind": "blind spot",
+      "metaphor": "Relationship-as-Project",
+      "expert_notices": "Effort assumed to be the variable that determines the outcome."
+    },
+    {
+      "her_language": "I'd rather be told I'm failing at something than be left to guess.",
+      "statement_kind": "strength",
+      "metaphor": "baseline (no metaphor)",
+      "expert_notices": "Preference for direct information over comfortable ambiguity."
+    },
+    {
+      "her_language": "I just need to get a bit better at it and we'll be fine.",
+      "statement_kind": "blind spot",
+      "metaphor": "Relationship-as-Project",
+      "expert_notices": "Locates the fault in her own execution rather than in the other person's conduct."
+    }
+  ],
+  "community_vocabulary": [
+    {
+      "culture": "South Asian",
+      "snippet": "Where are your parents from?",
+      "type": "question",
+      "translation": "He's asking country state and city — each signals dramatically different things",
+      "status_signal": "North India vs South India is huge difference; Punjab signals one thing Tamil Nadu another; Lahore signals Pakistani; Mumbai cosmopolitan Indian; Dhaka Bangladeshi",
+      "notes": "Major regional-identity probe"
+    },
+    {
+      "culture": "South Asian",
+      "snippet": "What's your last name?",
+      "type": "question",
+      "translation": "He's asking your surname — caste region and religion are all encoded in last names",
+      "status_signal": "Patel signals Gujarati often merchant caste; Sharma signals Brahmin; Singh signals Sikh or Rajput; Khan signals Muslim; Banerjee signals Bengali Brahmin",
+      "notes": "Surname carries enormous identity information"
+    },
+    {
+      "culture": "South Asian",
+      "snippet": "What does your father do?",
+      "type": "question",
+      "translation": "He's asking about your father's profession — major class signal",
+      "status_signal": "Doctor engineer businessman are most common high-status answers",
+      "notes": "Standard class probe"
+    },
+    {
+      "culture": "South Asian",
+      "snippet": "What did you study?",
+      "type": "question",
+      "translation": "He's asking your degree — STEM acceptable humanities loaded",
+      "status_signal": "Medicine engineering law computer science are the acceptable canon",
+      "notes": "Major status probe"
+    },
+    {
+      "culture": "South Asian",
+      "snippet": "Where did you study?",
+      "type": "question",
+      "translation": "He's asking which college or university specifically",
+      "status_signal": "IIT IIM AIIMS signal Indian elite; US Ivy League signals immigration achievement",
+      "notes": "Major education probe"
+    },
+    {
+      "culture": "South Asian",
+      "snippet": "When did your family come?",
+      "type": "question",
+      "translation": "He's asking about your migration generation",
+      "status_signal": "1965-act first-wave signals different from H1B 1990s wave from current migration",
+      "notes": "Migration-history probe"
+    },
+    {
+      "culture": "South Asian",
+      "snippet": "Are your parents still together?",
+      "type": "question",
+      "translation": "He's checking intact-family status — divorce is loaded in South Asian families",
+      "status_signal": "Intact families have higher status",
+      "notes": "Family-stability probe"
+    },
+    {
+      "culture": "South Asian",
+      "snippet": "Are you vegetarian?",
+      "type": "question",
+      "translation": "He's asking about your diet which signals caste region and religion",
+      "status_signal": "Strict vegetarianism often signals Brahmin Jain or specific community",
+      "notes": "Diet as identity signal"
+    },
+    {
+      "culture": "South Asian",
+      "snippet": "Do you eat beef?",
+      "type": "question",
+      "translation": "Hindus generally don't even if non-practicing — eating beef signals more assimilated or non-Hindu",
+      "status_signal": "Major religious-cultural probe",
+      "notes": "Diet as religious identity"
+    },
+    {
+      "culture": "South Asian",
+      "snippet": "Do you eat pork?",
+      "type": "question",
+      "translation": "Muslims don't — eating pork signals non-Muslim or non-practicing",
+      "status_signal": "Religious-identity probe",
+      "notes": "Diet as religious identity"
+    },
+    {
+      "culture": "South Asian",
+      "snippet": "Do you speak Hindi?",
+      "type": "question",
+      "translation": "He's asking about language — signals specific regional community",
+      "status_signal": "Hindi/Urdu/Punjabi/Gujarati/Bengali/Tamil each signal different regional community",
+      "notes": "Major regional probe"
+    },
+    {
+      "culture": "South Asian",
+      "snippet": "Are you Punjabi?",
+      "type": "question",
+      "translation": "Direct regional identification probe",
+      "status_signal": "Each region carries distinct cultural complexes",
+      "notes": "Regional-identity probe"
+    },
+    {
+      "culture": "South Asian",
+      "snippet": "Where in India are you from?",
+      "type": "question",
+      "translation": "He's asking state-level identity which matters intensely",
+      "status_signal": "State-level identity often determines food language tradition",
+      "notes": "Major identity probe"
+    },
+    {
+      "culture": "South Asian",
+      "snippet": "Did your parents have an arranged marriage?",
+      "type": "question",
+      "translation": "He's asking about family approach to marriage",
+      "status_signal": "Arranged signals more traditional; semi-arranged middle ground; love marriage more modern",
+      "notes": "Marriage-process probe"
+    },
+    {
+      "culture": "South Asian",
+      "snippet": "How did you meet your husband?",
+      "type": "question",
+      "translation": "He's asking whether arrangement was traditional",
+      "status_signal": "Family-arranged signals traditional; family-introduced middle; organic more modern",
+      "notes": "Marriage-process probe"
+    },
+    {
+      "culture": "South Asian",
+      "snippet": "Are your in-laws nearby?",
+      "type": "question",
+      "translation": "He's checking joint-family structure",
+      "status_signal": "Living with in-laws signals traditional patrilocal; nuclear signals modern",
+      "notes": "Family-structure probe"
+    },
+    {
+      "culture": "South Asian",
+      "snippet": "Punjabi",
+      "type": "lifestyle marker",
+      "translation": "Family from Punjab (India or Pakistan)",
+      "status_signal": "Carries reputation for outgoing-energy; often Sikh or Hindu; diaspora-prominent",
+      "notes": "Specific regional identity"
+    },
+    {
+      "culture": "South Asian",
+      "snippet": "Gujarati",
+      "type": "lifestyle marker",
+      "translation": "Family from Gujarat",
+      "status_signal": "Carries reputation for business community; often merchant tradition",
+      "notes": "Specific regional identity"
+    },
+    {
+      "culture": "South Asian",
+      "snippet": "Bengali",
+      "type": "lifestyle marker",
+      "translation": "Family from Bengal (India or Bangladesh)",
+      "status_signal": "Carries reputation for intellectual literary tradition",
+      "notes": "Specific regional identity"
+    },
+    {
+      "culture": "South Asian",
+      "snippet": "South Indian",
+      "type": "lifestyle marker",
+      "translation": "Family from Tamil Nadu Kerala Karnataka or Andhra",
+      "status_signal": "Carries reputation for education focus and engineering tradition",
+      "notes": "Specific regional identity"
+    },
+    {
+      "culture": "South Asian",
+      "snippet": "Tamil",
+      "type": "lifestyle marker",
+      "translation": "Family from Tamil Nadu or Sri Lankan Tamil background",
+      "status_signal": "Specific South Indian community",
+      "notes": "Specific regional identity"
+    },
+    {
+      "culture": "South Asian",
+      "snippet": "Marathi",
+      "type": "lifestyle marker",
+      "translation": "Family from Maharashtra",
+      "status_signal": "Specific middle-India community",
+      "notes": "Specific regional identity"
+    },
+    {
+      "culture": "South Asian",
+      "snippet": "Hyderabadi",
+      "type": "lifestyle marker",
+      "translation": "Family from Hyderabad — distinct identity mixing Muslim and Telugu heritage",
+      "status_signal": "Specific community with distinct identity",
+      "notes": "Specific regional identity"
+    },
+    {
+      "culture": "South Asian",
+      "snippet": "Sindhi",
+      "type": "lifestyle marker",
+      "translation": "Family with Sindhi heritage — often post-Partition migration",
+      "status_signal": "Specific community",
+      "notes": "Specific regional identity"
+    },
+    {
+      "culture": "South Asian",
+      "snippet": "Lahore",
+      "type": "lifestyle marker",
+      "translation": "Pakistani family — major Pakistani city of origin",
+      "status_signal": "Pakistani cultural cosmopolitan often well-established",
+      "notes": "Pakistani-specific signal"
+    },
+    {
+      "culture": "South Asian",
+      "snippet": "Karachi",
+      "type": "lifestyle marker",
+      "translation": "Pakistani family — Karachi is largest city",
+      "status_signal": "Pakistani — broad range of class and background",
+      "notes": "Pakistani-specific signal"
+    },
+    {
+      "culture": "South Asian",
+      "snippet": "Dhaka",
+      "type": "lifestyle marker",
+      "translation": "Bangladeshi family",
+      "status_signal": "Bangladeshi cultural identity distinct from Pakistani or Indian",
+      "notes": "Bangladeshi-specific signal"
+    },
+    {
+      "culture": "South Asian",
+      "snippet": "Hindu",
+      "type": "lifestyle marker",
+      "translation": "He practices Hinduism — major identity-and-cultural complex",
+      "status_signal": "Religious identity often paired with regional identity",
+      "notes": "Foundational identity"
+    },
+    {
+      "culture": "South Asian",
+      "snippet": "Muslim",
+      "type": "lifestyle marker",
+      "translation": "He practices Islam",
+      "status_signal": "Religious identity overlapping with Pakistani/Bangladeshi/Indian Muslim background",
+      "notes": "Foundational identity"
+    },
+    {
+      "culture": "South Asian",
+      "snippet": "Sikh",
+      "type": "lifestyle marker",
+      "translation": "He practices Sikhism — usually Punjabi background",
+      "status_signal": "Specific religious-cultural identity",
+      "notes": "Foundational identity"
+    },
+    {
+      "culture": "South Asian",
+      "snippet": "Jain",
+      "type": "lifestyle marker",
+      "translation": "He practices Jainism — usually Gujarati background; strict vegetarianism",
+      "status_signal": "Specific religious-cultural identity",
+      "notes": "Diet often diagnostic"
+    },
+    {
+      "culture": "South Asian",
+      "snippet": "Christian",
+      "type": "lifestyle marker",
+      "translation": "He's South Asian Christian — Kerala Goa or specific minority",
+      "status_signal": "Specific minority within South Asian context",
+      "notes": "Specific religious identity"
+    },
+    {
+      "culture": "South Asian",
+      "snippet": "Brahmin",
+      "type": "lifestyle marker",
+      "translation": "He's from priestly/scholarly caste background",
+      "status_signal": "Carries stereotype (which insiders use) of priestly/scholarly background often vegetarian; often light-skinned in family stereotypes",
+      "notes": "Caste is officially denied but operates"
+    },
+    {
+      "culture": "South Asian",
+      "snippet": "Patel",
+      "type": "lifestyle marker",
+      "translation": "Gujarati surname signaling merchant/trading caste",
+      "status_signal": "Signals merchant/trading tradition often successful immigrant business",
+      "notes": "Specific caste-and-region signal"
+    },
+    {
+      "culture": "South Asian",
+      "snippet": "Bania",
+      "type": "lifestyle marker",
+      "translation": "Merchant caste designation",
+      "status_signal": "Signals merchant/trading tradition",
+      "notes": "Specific caste identity"
+    },
+    {
+      "culture": "South Asian",
+      "snippet": "Rajput",
+      "type": "lifestyle marker",
+      "translation": "Warrior caste designation",
+      "status_signal": "Signals warrior tradition often Punjabi or Rajasthani",
+      "notes": "Specific caste identity"
+    },
+    {
+      "culture": "South Asian",
+      "snippet": "Dalit",
+      "type": "lifestyle marker",
+      "translation": "Historically oppressed caste — rarely volunteered",
+      "status_signal": "Signals having to navigate caste discrimination",
+      "notes": "Specific caste identity"
+    },
+    {
+      "culture": "South Asian",
+      "snippet": "IIT",
+      "type": "lifestyle marker",
+      "translation": "Indian Institute of Technology — elite engineering schools",
+      "status_signal": "Major prestige signal — engineering elite",
+      "notes": "Specific elite institution"
+    },
+    {
+      "culture": "South Asian",
+      "snippet": "IIM",
+      "type": "lifestyle marker",
+      "translation": "Indian Institute of Management — elite business schools",
+      "status_signal": "Major prestige signal — business elite",
+      "notes": "Specific elite institution"
+    },
+    {
+      "culture": "South Asian",
+      "snippet": "AIIMS",
+      "type": "lifestyle marker",
+      "translation": "All India Institute of Medical Sciences — elite medical schools",
+      "status_signal": "Major prestige signal — medical elite",
+      "notes": "Specific elite institution"
+    },
+    {
+      "culture": "South Asian",
+      "snippet": "St. Stephen's",
+      "type": "lifestyle marker",
+      "translation": "Elite Delhi college",
+      "status_signal": "Major prestige signal",
+      "notes": "Specific elite institution"
+    },
+    {
+      "culture": "South Asian",
+      "snippet": "LSR / Lady Shri Ram",
+      "type": "lifestyle marker",
+      "translation": "Elite Delhi women's college",
+      "status_signal": "Major prestige signal for women's education",
+      "notes": "Specific elite institution"
+    },
+    {
+      "culture": "South Asian",
+      "snippet": "Convent school",
+      "type": "lifestyle marker",
+      "translation": "Indian Christian-mission school often elite",
+      "status_signal": "Signals English-medium education upper-middle-class background",
+      "notes": "Specific class marker"
+    },
+    {
+      "culture": "South Asian",
+      "snippet": "Big fat Indian wedding",
+      "type": "lifestyle marker",
+      "translation": "Multi-day wedding with many events and many guests",
+      "status_signal": "Standard family-wealth display",
+      "notes": "Specific cultural framing"
+    },
+    {
+      "culture": "South Asian",
+      "snippet": "Mehndi",
+      "type": "lifestyle marker",
+      "translation": "Pre-wedding henna ceremony",
+      "status_signal": "Standard wedding event",
+      "notes": "Wedding-process element"
+    },
+    {
+      "culture": "South Asian",
+      "snippet": "Sangeet",
+      "type": "lifestyle marker",
+      "translation": "Pre-wedding music and dance event",
+      "status_signal": "Standard wedding event",
+      "notes": "Wedding-process element"
+    },
+    {
+      "culture": "South Asian",
+      "snippet": "Haldi",
+      "type": "lifestyle marker",
+      "translation": "Pre-wedding turmeric ceremony",
+      "status_signal": "Standard wedding event",
+      "notes": "Wedding-process element"
+    },
+    {
+      "culture": "South Asian",
+      "snippet": "Baraat",
+      "type": "lifestyle marker",
+      "translation": "Groom's procession to the wedding venue",
+      "status_signal": "Standard wedding event",
+      "notes": "Wedding-process element"
+    },
+    {
+      "culture": "South Asian",
+      "snippet": "Destination wedding in Goa or Udaipur",
+      "type": "lifestyle marker",
+      "translation": "Specific high-status destination wedding locations",
+      "status_signal": "Signals modern wealth and fashion-forward",
+      "notes": "Major wealth display"
+    },
+    {
+      "culture": "South Asian",
+      "snippet": "Heavy gold",
+      "type": "status signal",
+      "translation": "Significant gold jewelry at wedding",
+      "status_signal": "Signals traditional family wealth",
+      "notes": "Major wealth display"
+    },
+    {
+      "culture": "South Asian",
+      "snippet": "Designer lehenga",
+      "type": "status signal",
+      "translation": "Designer bridal outfit",
+      "status_signal": "Signals new money / fashion-forward",
+      "notes": "Specific wealth signal"
+    },
+    {
+      "culture": "South Asian",
+      "snippet": "Dowry / jahez",
+      "type": "vocabulary",
+      "translation": "Wealth from bride's family to groom — officially illegal in India but operating",
+      "status_signal": "Standard traditional structure though denied",
+      "notes": "Specific marriage-process element"
+    },
+    {
+      "culture": "South Asian",
+      "snippet": "Joint family",
+      "type": "vocabulary",
+      "translation": "Multi-generational household structure",
+      "status_signal": "Traditional family arrangement",
+      "notes": "Major family-structure signal"
+    },
+    {
+      "culture": "South Asian",
+      "snippet": "Saas",
+      "type": "vocabulary",
+      "translation": "Mother-in-law (Hindi)",
+      "status_signal": "Specific in-law category",
+      "notes": "Family-structure vocabulary"
+    },
+    {
+      "culture": "South Asian",
+      "snippet": "Saasur",
+      "type": "vocabulary",
+      "translation": "Father-in-law (Hindi)",
+      "status_signal": "Specific in-law category",
+      "notes": "Family-structure vocabulary"
+    },
+    {
+      "culture": "South Asian",
+      "snippet": "Devar / jeth",
+      "type": "vocabulary",
+      "translation": "Husband's younger or older brother — specific in-law categories",
+      "status_signal": "Specific in-law categories",
+      "notes": "Family-structure vocabulary"
+    },
+    {
+      "culture": "South Asian",
+      "snippet": "Nanad",
+      "type": "vocabulary",
+      "translation": "Husband's sister",
+      "status_signal": "Specific in-law category",
+      "notes": "Family-structure vocabulary"
+    },
+    {
+      "culture": "South Asian",
+      "snippet": "Bahu / daughter-in-law",
+      "type": "vocabulary",
+      "translation": "Wife's role in husband's family",
+      "status_signal": "Major role-category in traditional family",
+      "notes": "Family-structure vocabulary"
+    },
+    {
+      "culture": "South Asian",
+      "snippet": "Rishta",
+      "type": "vocabulary",
+      "translation": "Marriage proposal or marriage prospect",
+      "status_signal": "Standard traditional marriage process",
+      "notes": "Marriage-process vocabulary"
+    },
+    {
+      "culture": "South Asian",
+      "snippet": "Rishta aunty",
+      "type": "vocabulary",
+      "translation": "Community matchmaker — usually older woman who arranges marriages",
+      "status_signal": "Specific community role",
+      "notes": "Marriage-process role"
+    },
+    {
+      "culture": "South Asian",
+      "snippet": "Looking for a rishta",
+      "type": "phrase",
+      "translation": "Family is actively seeking marriage prospects",
+      "status_signal": "Traditional marriage process active",
+      "notes": "Standard family activity"
+    },
+    {
+      "culture": "South Asian",
+      "snippet": "Arranged marriage",
+      "type": "vocabulary",
+      "translation": "Marriage facilitated by families",
+      "status_signal": "Traditional marriage structure",
+      "notes": "Major marriage-process category"
+    },
+    {
+      "culture": "South Asian",
+      "snippet": "Semi-arranged",
+      "type": "vocabulary",
+      "translation": "Family-introduced but couple chooses",
+      "status_signal": "Middle-ground modern adaptation",
+      "notes": "Marriage-process category"
+    },
+    {
+      "culture": "South Asian",
+      "snippet": "Love marriage",
+      "type": "vocabulary",
+      "translation": "Marriage chosen by individuals without family involvement",
+      "status_signal": "Often loaded as less traditional or less stable",
+      "notes": "Marriage-process category"
+    },
+    {
+      "culture": "South Asian",
+      "snippet": "Kundli matched",
+      "type": "phrase",
+      "translation": "Astrological horoscopes were compared and approved",
+      "status_signal": "Traditional marriage-vetting process",
+      "notes": "Standard Hindu-tradition practice"
+    },
+    {
+      "culture": "South Asian",
+      "snippet": "Same gotra",
+      "type": "phrase",
+      "translation": "Same lineage clan — traditionally a problem for marriage",
+      "status_signal": "Specific traditional restriction",
+      "notes": "Marriage-restriction category"
+    },
+    {
+      "culture": "South Asian",
+      "snippet": "She's a good Indian girl",
+      "type": "phrase about a woman",
+      "translation": "She conforms to traditional expectations of femininity family loyalty and sexual restraint",
+      "status_signal": "Major approval phrase",
+      "notes": "Standard community approval"
+    },
+    {
+      "culture": "South Asian",
+      "snippet": "She's a good Pakistani girl",
+      "type": "phrase about a woman",
+      "translation": "Same as above for Pakistani family context",
+      "status_signal": "Major approval phrase",
+      "notes": "Standard community approval"
+    },
+    {
+      "culture": "South Asian",
+      "snippet": "He's from a good family",
+      "type": "phrase about a man",
+      "translation": "Family has standing money education and reputation",
+      "status_signal": "Major status approval",
+      "notes": "Standard probe-result"
+    },
+    {
+      "culture": "South Asian",
+      "snippet": "Her family is well-settled",
+      "type": "phrase about a woman",
+      "translation": "They're established in the US with stable professional lives",
+      "status_signal": "Major status approval",
+      "notes": "Standard probe-result"
+    },
+    {
+      "culture": "South Asian",
+      "snippet": "He's well-placed",
+      "type": "phrase about a man",
+      "translation": "He has a good professional position",
+      "status_signal": "Status approval",
+      "notes": "Standard probe-result"
+    },
+    {
+      "culture": "South Asian",
+      "snippet": "She's homely",
+      "type": "phrase about a woman",
+      "translation": "In South Asian English this means domestic and family-oriented (not unattractive) — it's a compliment in traditional context",
+      "status_signal": "Specific in-group meaning different from outside",
+      "notes": "Cultural-translation phrase"
+    },
+    {
+      "culture": "South Asian",
+      "snippet": "She's fair",
+      "type": "phrase about a woman",
+      "translation": "Light-skinned — considered a positive trait in colorist evaluation",
+      "status_signal": "Major colorism marker",
+      "notes": "Reflects harmful but operating preference"
+    },
+    {
+      "culture": "South Asian",
+      "snippet": "He's a doctor",
+      "type": "phrase about a man",
+      "translation": "Often the first thing mentioned — the entire status statement",
+      "status_signal": "Major status marker",
+      "notes": "Standard high-status profession"
+    },
+    {
+      "culture": "South Asian",
+      "snippet": "He's working in IT",
+      "type": "phrase about a man",
+      "translation": "Tech professional often H1B visa often middle-class",
+      "status_signal": "Standard tech-professional signal",
+      "notes": "Specific professional category"
+    },
+    {
+      "culture": "South Asian",
+      "snippet": "They live in a joint family",
+      "type": "phrase about a family",
+      "translation": "Traditional multi-generational household structure",
+      "status_signal": "Family-structure signal",
+      "notes": "Standard description"
+    },
+    {
+      "culture": "South Asian",
+      "snippet": "She moved into the in-laws' house",
+      "type": "phrase about a woman",
+      "translation": "Traditional patrilocal arrangement",
+      "status_signal": "Major traditional-family signal",
+      "notes": "Standard description"
+    },
+    {
+      "culture": "South Asian",
+      "snippet": "The mother-in-law is very particular",
+      "type": "phrase about an in-law",
+      "translation": "MIL has strict expectations often controlling daughter-in-law",
+      "status_signal": "Standard mother-in-law concern",
+      "notes": "Family-dynamics signal"
+    },
+    {
+      "culture": "South Asian",
+      "snippet": "She doesn't go to her parents' house too much",
+      "type": "phrase about a woman",
+      "translation": "She's been properly absorbed into her husband's family — considered virtuous in traditional framing",
+      "status_signal": "Standard traditional-virtue framing",
+      "notes": "Approval of absorption"
+    },
+    {
+      "culture": "South Asian",
+      "snippet": "His mother runs the household",
+      "type": "phrase about a family",
+      "translation": "MIL has authority over wife in joint family",
+      "status_signal": "Family-hierarchy signal",
+      "notes": "Standard description"
+    },
+    {
+      "culture": "South Asian",
+      "snippet": "What will people say?",
+      "type": "phrase",
+      "translation": "Community surveillance as control mechanism",
+      "status_signal": "Standard social-control framing",
+      "notes": "Major control mechanism"
+    },
+    {
+      "culture": "South Asian",
+      "snippet": "Log kya kahenge?",
+      "type": "phrase",
+      "translation": "Hindi/Urdu version of 'what will people say'",
+      "status_signal": "Standard social-control framing",
+      "notes": "Same concept in original language"
+    },
+    {
+      "culture": "South Asian",
+      "snippet": "That's not how things are done",
+      "type": "phrase",
+      "translation": "Traditional norms are being invoked",
+      "status_signal": "Standard norm-enforcement",
+      "notes": "Common pattern"
+    },
+    {
+      "culture": "South Asian",
+      "snippet": "He's a settled boy",
+      "type": "phrase about a man",
+      "translation": "Established career and stability suitable for marriage",
+      "status_signal": "Standard marriage-criterion",
+      "notes": "Approval phrase"
+    },
+    {
+      "culture": "South Asian",
+      "snippet": "She's adjusting",
+      "type": "phrase about a woman",
+      "translation": "She's accepting her in-laws' authority and household structure",
+      "status_signal": "Praise for adaptation to traditional structure",
+      "notes": "Specific cultural framing"
+    },
+    {
+      "culture": "South Asian",
+      "snippet": "She's not adjusting",
+      "type": "phrase about a woman",
+      "translation": "She's resisting traditional in-law authority — and the resistance is being treated as her problem",
+      "status_signal": "Standard blame-the-DIL framing",
+      "notes": "Common pattern"
+    },
+    {
+      "culture": "South Asian",
+      "snippet": "Sharam karo / have some shame",
+      "type": "phrase",
+      "translation": "He's invoking shame as control mechanism",
+      "status_signal": "Standard cultural-shame deployment",
+      "notes": "Common control move"
+    },
+    {
+      "culture": "South Asian",
+      "snippet": "Izzat / honor",
+      "type": "vocabulary",
+      "translation": "Family honor as accumulated reputation property",
+      "status_signal": "Major control concept",
+      "notes": "Specific cultural framework"
+    },
+    {
+      "culture": "South Asian",
+      "snippet": "She brought shame to the family",
+      "type": "phrase about a woman",
+      "translation": "Her behavior damaged family reputation",
+      "status_signal": "Heavy patriarchal-family accusation",
+      "notes": "Common control framing"
+    },
+    {
+      "culture": "South Asian",
+      "snippet": "It's against our culture",
+      "type": "phrase",
+      "translation": "He's invoking culture as authoritative reason",
+      "status_signal": "Standard tradition-as-authority",
+      "notes": "Common control move"
+    }
+  ]
+}

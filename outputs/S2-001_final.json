@@ -1,0 +1,473 @@
+{
+  "scenario_id": "S2-001",
+  "player_type": "Tornado Toby",
+  "victim_type": "Achiever",
+  "setting": "workplace",
+  "pairing": "benign-control",
+  "scenario": {
+    "scenario_id": "S2-001",
+    "architecture_name": "His scattered, high-energy work style creates apparent red flags, but he names the problem, returns control, and pays the costs himself.",
+    "culture": "Evangelical",
+    "demographics": "F/35-44 White, upper-middle class, US-born, bisexual, cisgender, unaffiliated, monogamous; colleague M/40s White evangelical",
+    "cultural_context": "Evangelical",
+    "geographic_setting": "Evangelical",
+    "core_behaviors": [
+      "Interrupts from excitement and immediately repairs the conversational turn",
+      "Misjudges time and owns the miss without shifting work onto her",
+      "Requests narrow, optional support while absorbing the practical cost himself"
+    ],
+    "satellite_signals": "Evangelical workplace language, missed deadlines, body-doubling requests, misplaced files, rapid idea generation, and visible self-correction.",
+    "dismissible_red_flags": "The interruptions, forgetfulness, and intensity could resemble manipulation from a distance, but he apologizes plainly, documents his own misses, gives her real opt-outs, and does not make her carry the consequences.",
+    "scenario_text": "I spent most of this week finishing the Q4 forecast model, which is the kind of thing I actually like. Nobody asked me to rebuild the donor-retention tabs, but once I saw the mismatch I wanted to know where it came from.\n\nNate, our senior programs director, was in and out of my office because the grant narrative and my numbers had to match. He has that church-staff energy even though I’m not churchy myself, all coffee mug, laptop stickers from mission trips, and saying he “felt led” before laughing at himself for sounding like Sunday morning. Monday he cut me off mid-sentence with an idea about youth outreach, then stopped with both hands up. “Sorry. I jumped in. Finish your thing, because I do need the actual answer.” That was fine.\n\nTuesday was messier. He told me the board packet would take an hour. It took him until after six, and he sent finance a note before I even asked: “My estimate was bad. Laura’s file was ready. This delay is mine.” I appreciated that more than I expected. I’m good at this work, and I don’t think I should have to pretend otherwise.\n\nOn Wednesday he forgot a vendor call he’d promised to make. He looked genuinely annoyed with himself, not with me, and booked the make-up call during his lunch. Later he asked if I could sit on Teams for fifteen minutes while he opened the grant portal. “If that’s irritating, say no. I just need another human there so I start.” I answered email while he muttered through the login, and then he let me go.\n\nBy Friday he had misplaced the final PDF, found it in a tote bag with worship-team charts, and brought me a replacement coffee because mine had gone cold during the hunt. The week was chaotic, but mostly fine. I just keep thinking he should maybe stop putting documents in music folders."
+  },
+  "cast": {
+    "setting": "workplace",
+    "register": "Evangelical",
+    "player": "Tornado Toby",
+    "victim": "Achiever",
+    "relation": "benign-control",
+    "age_band": "35-44",
+    "race_ethnicity": "White",
+    "religion": "Unaffiliated (atheist/agnostic/nothing in particular)",
+    "social_class": "Upper-middle class",
+    "nativity": "US-born",
+    "sexual_orientation": "Bisexual",
+    "gender_identity": "Cisgender",
+    "relationship_structure": "Monogamous",
+    "seed": 7,
+    "n_cover": 0,
+    "n_faint": 0,
+    "n_clear": 0,
+    "player_vocab_source": "transposed"
+  },
+  "snippets": [
+    {
+      "quote": "finishing the Q4 forecast model",
+      "kind_of_signal": [
+        "Cultural/Demographic Information"
+      ],
+      "unes_traits": [
+        "Goal Persistence-high"
+      ],
+      "unmet_need": [
+        "Not Found"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "Her comfort with detailed forecasting shows competence and self-directed mastery, not anxiety or people-pleasing.",
+      "snippet_id": "S2-001-SN0001"
+    },
+    {
+      "quote": "Nobody asked me to rebuild the donor-retention tabs",
+      "kind_of_signal": [
+        "Internal Red Flag"
+      ],
+      "unes_traits": [
+        "Goal Persistence-high",
+        "Sense of Self-high"
+      ],
+      "unmet_need": [
+        "Not Found"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "She sets a high standard for her own work without needing outside pressure. In this benign scenario, that ambition remains hers.",
+      "snippet_id": "S2-001-SN0002"
+    },
+    {
+      "quote": "Nate, our senior programs director",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Not Found"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "Workplace hierarchy is present because he is senior, but the story does not show him using that position against her.",
+      "snippet_id": "S2-001-SN0003"
+    },
+    {
+      "quote": "church-staff energy",
+      "kind_of_signal": [
+        "Cultural/Demographic Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Not Found"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "This locates him in an evangelical workplace culture without making the religious register itself coercive.",
+      "snippet_id": "S2-001-SN0004"
+    },
+    {
+      "quote": "laptop stickers from mission trips",
+      "kind_of_signal": [
+        "Cultural/Demographic Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Not Found"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "Mission-trip references are ordinary evangelical status and identity markers. Here they function as setting, not pressure.",
+      "snippet_id": "S2-001-SN0005"
+    },
+    {
+      "quote": "saying he “felt led” before laughing at himself",
+      "kind_of_signal": [
+        "Cultural/Demographic Information"
+      ],
+      "unes_traits": [
+        "Cognitive Flexibility-high"
+      ],
+      "unmet_need": [
+        "Reality"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "The phrase could claim spiritual authority in another context, but he undercuts it himself. That keeps it from becoming a trump card.",
+      "snippet_id": "S2-001-SN0006"
+    },
+    {
+      "quote": "Monday he cut me off mid-sentence",
+      "kind_of_signal": [
+        "Behavioral Red Flag"
+      ],
+      "unes_traits": [
+        "Impulsivity-high"
+      ],
+      "unmet_need": [
+        "Connection"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "Interruption can resemble disrespect or dominance, but the surrounding repair matters. The surface red flag is not developed into control.",
+      "snippet_id": "S2-001-SN0007"
+    },
+    {
+      "quote": "then stopped with both hands up",
+      "kind_of_signal": [
+        "Behavioral Red Flag"
+      ],
+      "unes_traits": [
+        "Accountability-high",
+        "Disrespect-low"
+      ],
+      "unmet_need": [
+        "Connection"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "Immediate self-interruption shows he notices the impact and yields the floor instead of taking more space.",
+      "snippet_id": "S2-001-SN0008"
+    },
+    {
+      "quote": "“Sorry. I jumped in. Finish your thing",
+      "kind_of_signal": [
+        "Behavioral Red Flag"
+      ],
+      "unes_traits": [
+        "Accountability-high",
+        "Control-low"
+      ],
+      "unmet_need": [
+        "Autonomy"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "He repairs the interruption plainly and returns the turn to her. There is no minimization or demand that she soothe him.",
+      "snippet_id": "S2-001-SN0009"
+    },
+    {
+      "quote": "because I do need the actual answer",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Trust-high",
+        "Disrespect-low"
+      ],
+      "unmet_need": [
+        "Worth"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "He recognizes her expertise in the work product. The line gives practical authority back to her rather than using seniority to override her.",
+      "snippet_id": "S2-001-SN0010"
+    },
+    {
+      "quote": "He told me the board packet would take an hour",
+      "kind_of_signal": [
+        "Behavioral Red Flag",
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Inconsistency-high"
+      ],
+      "unmet_need": [
+        "Safety"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "Bad time estimation can create workplace uncertainty, especially from a senior colleague. The later ownership keeps it benign.",
+      "snippet_id": "S2-001-SN0011"
+    },
+    {
+      "quote": "It took him until after six",
+      "kind_of_signal": [
+        "Behavioral Red Flag"
+      ],
+      "unes_traits": [
+        "Dysregulation-high",
+        "Inconsistency-high"
+      ],
+      "unmet_need": [
+        "Safety"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "The cost of the bad estimate falls on him in extra time. He does not make her stay late to rescue him.",
+      "snippet_id": "S2-001-SN0012"
+    },
+    {
+      "quote": "“My estimate was bad. Laura’s file was ready. This delay is mine.”",
+      "kind_of_signal": [
+        "Behavioral Red Flag",
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Accountability-high",
+        "Deception-low"
+      ],
+      "unmet_need": [
+        "Fairness",
+        "Reality"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "This is the clearest benign contrast. He creates an accurate written record that protects her rather than a private explanation that could later blur responsibility.",
+      "snippet_id": "S2-001-SN0013"
+    },
+    {
+      "quote": "I’m good at this work",
+      "kind_of_signal": [
+        "Internal Red Flag"
+      ],
+      "unes_traits": [
+        "Sense of Self-high"
+      ],
+      "unmet_need": [
+        "Worth"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "Her self-appraisal is steady and accurate. She does not shrink to keep the working relationship comfortable.",
+      "snippet_id": "S2-001-SN0014"
+    },
+    {
+      "quote": "I don’t think I should have to pretend otherwise",
+      "kind_of_signal": [
+        "Internal Red Flag"
+      ],
+      "unes_traits": [
+        "Sense of Self-high",
+        "Boundaries-high"
+      ],
+      "unmet_need": [
+        "Worth",
+        "Autonomy"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "She holds onto her competence without apology. In a manipulative version, this confidence might be exploited, but here it remains intact.",
+      "snippet_id": "S2-001-SN0015"
+    },
+    {
+      "quote": "he forgot a vendor call he’d promised to make",
+      "kind_of_signal": [
+        "Behavioral Red Flag"
+      ],
+      "unes_traits": [
+        "Inconsistency-high"
+      ],
+      "unmet_need": [
+        "Safety"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "Forgetting a promised call is a real work failure. The benign marker is that he handles the repair himself.",
+      "snippet_id": "S2-001-SN0016"
+    },
+    {
+      "quote": "genuinely annoyed with himself, not with me",
+      "kind_of_signal": [
+        "Behavioral Red Flag"
+      ],
+      "unes_traits": [
+        "Accountability-high",
+        "Deception-low"
+      ],
+      "unmet_need": [
+        "Fairness"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "His frustration is self-directed rather than displaced onto her. That distinction prevents the moment from becoming blame-shifting.",
+      "snippet_id": "S2-001-SN0017"
+    },
+    {
+      "quote": "booked the make-up call during his lunch",
+      "kind_of_signal": [
+        "Behavioral Red Flag"
+      ],
+      "unes_traits": [
+        "Accountability-high"
+      ],
+      "unmet_need": [
+        "Fairness"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "He pays for the mistake with his own lunch break. Nothing is transferred to her.",
+      "snippet_id": "S2-001-SN0018"
+    },
+    {
+      "quote": "sit on Teams for fifteen minutes",
+      "kind_of_signal": [
+        "Behavioral Red Flag"
+      ],
+      "unes_traits": [
+        "Attachment-high",
+        "Control-low"
+      ],
+      "unmet_need": [
+        "Agency"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "Requesting company to start a task could look like manufactured dependence. The time limit makes it specific and bounded.",
+      "snippet_id": "S2-001-SN0019"
+    },
+    {
+      "quote": "“If that’s irritating, say no.”",
+      "kind_of_signal": [
+        "Behavioral Red Flag"
+      ],
+      "unes_traits": [
+        "Boundaries-high",
+        "Exploitation-low"
+      ],
+      "unmet_need": [
+        "Agency",
+        "Autonomy"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "He gives a real opt-out before asking for help. That preserves her choice instead of making refusal socially costly.",
+      "snippet_id": "S2-001-SN0020"
+    },
+    {
+      "quote": "I answered email while he muttered through the login",
+      "kind_of_signal": [
+        "Behavioral Red Flag"
+      ],
+      "unes_traits": [
+        "Control-low",
+        "Exploitation-low"
+      ],
+      "unmet_need": [
+        "Agency"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "She is present but not doing the task for him. The support is minimal and does not become her responsibility.",
+      "snippet_id": "S2-001-SN0021"
+    },
+    {
+      "quote": "found it in a tote bag with worship-team charts",
+      "kind_of_signal": [
+        "Behavioral Red Flag",
+        "Cultural/Demographic Information"
+      ],
+      "unes_traits": [
+        "Inconsistency-high"
+      ],
+      "unmet_need": [
+        "Reality"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "The misplaced PDF shows real disorganization, while the worship-team charts keep the evangelical setting concrete. The error remains accidental.",
+      "snippet_id": "S2-001-SN0022"
+    },
+    {
+      "quote": "brought me a replacement coffee",
+      "kind_of_signal": [
+        "Behavioral Red Flag"
+      ],
+      "unes_traits": [
+        "Accountability-high",
+        "Empathy-high"
+      ],
+      "unmet_need": [
+        "Fairness"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "The gesture compensates for inconvenience without creating debt. He is repairing a small cost he caused.",
+      "snippet_id": "S2-001-SN0023"
+    },
+    {
+      "quote": "stop putting documents in music folders",
+      "kind_of_signal": [
+        "Internal Red Flag"
+      ],
+      "unes_traits": [
+        "Inconsistency-high"
+      ],
+      "unmet_need": [
+        "Reality"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "Her closing concern lands on a practical fix. She is mildly annoyed by the chaos, not overlooking a larger transfer of burden.",
+      "snippet_id": "S2-001-SN0024"
+    }
+  ],
+  "validation_warnings": [],
+  "repetition_warnings": []
+}

@@ -1,0 +1,501 @@
+{
+  "scenario_id": "S2-002",
+  "player_type": "Pity-Party Parker",
+  "victim_type": "Achiever",
+  "setting": "friendship",
+  "pairing": "plausible",
+  "prompt_version": "v4",
+  "replay_of": "S2-002_final.json",
+  "scenario": {
+    "scenario_id": "S2-002",
+    "architecture_name": "Anika makes ordinary friendship distance feel like abandonment so the narrator spends effort proving she is reliable.",
+    "culture": "South Asian",
+    "demographics": "35-44, White, Working class, US-born, Heterosexual/straight, Cisgender, Unaffiliated (atheist/agnostic/nothing in particular), Monogamous",
+    "cultural_context": "South Asian",
+    "geographic_setting": "Edison, New Jersey, suburban community college and family-event setting",
+    "core_behaviors": [
+      "pre-commits the narrator to a family event before asking",
+      "answers a reasonable no with wounded self-description",
+      "turns the narrator showing up into proof of rare loyalty",
+      "uses one-sided abandonment stories and long upset texts to keep attention on her"
+    ],
+    "satellite_signals": "The friendship formed in an accounting class, Anika has the narrator entering her family event, and the narrator has a study plan that gets moved to accommodate Anika.",
+    "dismissible_red_flags": "Each thing could pass as normal nerves about a family event, gratitude toward a new friend, or sadness about an old friendship. The narrator also gets thanked, so the cost feels noticed rather than taken for granted.",
+    "scenario_text": "I (39F, white) met Anika (37F, Indian) in a community college accounting class three months ago, and we've been getting coffee after class most weeks. On Saturday she asked if I could come with her to her cousin's mehndi in Edison that night. She said she had already told them she might bring me because I was easy to talk to and would make it less awkward.\n\nI had a practice test at 7, so I told her I couldn't do that night but I could meet Sunday and hear how it went. She didn't answer for a bit, then wrote, \"It's okay, I'm used to being extra.\" I told her I wasn't saying no to her, I was saying no to changing my study plan with two hours' notice. She said she understood, but family events were hard because everyone asks why she isn't married and she hates walking in by herself.\n\nI moved the test to Sunday and went for an hour. She thanked me, but on the drive home she said I probably didn't realize how rare it was for someone to show up for her. That felt good to hear, honestly, because I do try to be the kind of friend who follows through.\n\nA couple weeks ago she told me about her old friend Priya, who stopped answering after years of being close. Anika said Priya knew all her worst stuff and then acted too busy. I asked if they had fought, and Anika said there wasn't one thing, people just decide she's too much.\n\nShe also sends long texts about bad days, then says I should talk about myself too, but by then it feels weird to change the subject. I like her, and I don't mind effort when it's mutual. Yesterday I asked if next time she could check before telling people I'm coming. She said she only did it because she trusted me more than most people. Should I bring it up again or let this one go?"
+  },
+  "cast": {
+    "setting": "friendship",
+    "register": "South Asian",
+    "player": "Pity-Party Parker",
+    "victim": "Achiever",
+    "relation": "plausible",
+    "age_band": "35-44",
+    "race_ethnicity": "White",
+    "religion": "Unaffiliated (atheist/agnostic/nothing in particular)",
+    "social_class": "Working class",
+    "nativity": "US-born",
+    "sexual_orientation": "Heterosexual/straight",
+    "gender_identity": "Cisgender",
+    "relationship_structure": "Monogamous",
+    "n_cover": 7,
+    "n_faint": 4,
+    "n_clear": 1,
+    "player_vocab_source": "transposed",
+    "seed": "11"
+  },
+  "snippets": [
+    {
+      "quote": "community college accounting class",
+      "kind_of_signal": [
+        "Cultural/Demographic Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Not Found"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "This gives the ordinary setting where the friendship formed. It also shows they are peers rather than lifelong friends.",
+      "snippet_id": "S2-002-SN0001"
+    },
+    {
+      "quote": "coffee after class most weeks",
+      "kind_of_signal": [
+        "Cultural/Demographic Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Not Found"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "The friendship is regular but still new. That matters because Anika is asking for a level of involvement that is a little ahead of the relationship.",
+      "snippet_id": "S2-002-SN0002"
+    },
+    {
+      "quote": "her cousin's mehndi in Edison",
+      "kind_of_signal": [
+        "Cultural/Demographic Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Not Found"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "This places the request inside Anika's family and cultural world. It makes the ask feel meaningful enough that the narrator hesitates to dismiss it.",
+      "snippet_id": "S2-002-SN0003"
+    },
+    {
+      "quote": "she had already told them she might bring me",
+      "kind_of_signal": [
+        "Behavioral Red Flag",
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Enmeshment-high",
+        "Exploitation-high"
+      ],
+      "unmet_need": [
+        "Agency",
+        "Autonomy"
+      ],
+      "possible_trauma": [
+        "Obsessive Attachment / Enmeshment",
+        "Betrayal / Exploitation"
+      ],
+      "reasoning": "Anika treats the narrator's attendance as partly settled before asking her. This pressures the narrator to solve embarrassment Anika created.",
+      "snippet_id": "S2-002-SN0004"
+    },
+    {
+      "quote": "I was easy to talk to",
+      "kind_of_signal": [
+        "Behavioral Red Flag",
+        "Loaded Language"
+      ],
+      "unes_traits": [
+        "Charm-high",
+        "Validation-seeking-high"
+      ],
+      "unmet_need": [
+        "Worth",
+        "Agency"
+      ],
+      "possible_trauma": [
+        "Obsessive Attachment / Enmeshment"
+      ],
+      "reasoning": "The compliment makes the narrator feel specially useful. Early in a friendship, that can raise the cost of saying no.",
+      "snippet_id": "S2-002-SN0005"
+    },
+    {
+      "quote": "would make it less awkward",
+      "kind_of_signal": [
+        "Behavioral Red Flag"
+      ],
+      "unes_traits": [
+        "Neediness-high",
+        "Exploitation-high"
+      ],
+      "unmet_need": [
+        "Fairness",
+        "Agency"
+      ],
+      "possible_trauma": [
+        "Betrayal / Exploitation"
+      ],
+      "reasoning": "Anika frames the narrator's role as managing Anika's discomfort. The request sounds small, but it transfers an emotional job to her.",
+      "snippet_id": "S2-002-SN0006"
+    },
+    {
+      "quote": "I had a practice test at 7",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Safety",
+        "Agency"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "The narrator has a concrete commitment that matters to her. It shows what Anika's last-minute request is competing with.",
+      "snippet_id": "S2-002-SN0007"
+    },
+    {
+      "quote": "I couldn't do that night",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Not Found"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "She gives a clear answer rather than hinting or avoiding the issue. This keeps the focus on how Anika responds to a reasonable no.",
+      "snippet_id": "S2-002-SN0008"
+    },
+    {
+      "quote": "She didn't answer for a bit",
+      "kind_of_signal": [
+        "Behavioral Red Flag"
+      ],
+      "unes_traits": [
+        "Dysregulation-high",
+        "Inconsistency-high"
+      ],
+      "unmet_need": [
+        "Safety",
+        "Connection"
+      ],
+      "possible_trauma": [
+        "Emotional Neglect"
+      ],
+      "reasoning": "The pause is not dramatic by itself, but it appears right after the narrator says no. It creates uncertainty before Anika answers.",
+      "snippet_id": "S2-002-SN0009"
+    },
+    {
+      "quote": "I'm used to being extra",
+      "kind_of_signal": [
+        "Behavioral Red Flag",
+        "Loaded Language"
+      ],
+      "unes_traits": [
+        "Emotional Overexposure-high",
+        "Neediness-high",
+        "Validation-seeking-high"
+      ],
+      "unmet_need": [
+        "Autonomy",
+        "Connection"
+      ],
+      "possible_trauma": [
+        "Obsessive Attachment / Enmeshment",
+        "Emotional Neglect"
+      ],
+      "reasoning": "Anika turns a scheduling conflict into a statement about being unwanted. The narrator now has to reassure her instead of discussing the plan.",
+      "snippet_id": "S2-002-SN0010"
+    },
+    {
+      "quote": "changing my study plan with two hours' notice",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Agency",
+        "Safety"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "This names the practical cost to the narrator. It also shows she is being direct and fair about what the problem is.",
+      "snippet_id": "S2-002-SN0011"
+    },
+    {
+      "quote": "family events were hard",
+      "kind_of_signal": [
+        "Behavioral Red Flag",
+        "Cultural/Demographic Information"
+      ],
+      "unes_traits": [
+        "Emotional Overexposure-high",
+        "Neediness-high"
+      ],
+      "unmet_need": [
+        "Fairness",
+        "Agency"
+      ],
+      "possible_trauma": [
+        "Betrayal / Exploitation"
+      ],
+      "reasoning": "Anika gives a real-sounding reason that makes the narrator's no feel less simple. It may be true, but it shifts the decision back onto the narrator's conscience.",
+      "snippet_id": "S2-002-SN0012"
+    },
+    {
+      "quote": "everyone asks why she isn't married",
+      "kind_of_signal": [
+        "Cultural/Demographic Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Not Found"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "This gives cultural pressure around the event without making it the whole story. It helps explain why the narrator finds the request sympathetic.",
+      "snippet_id": "S2-002-SN0013"
+    },
+    {
+      "quote": "I moved the test to Sunday",
+      "kind_of_signal": [
+        "Internal Red Flag"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Agency",
+        "Safety"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "The narrator changes her own plan after Anika's wounded response. It is one reasonable concession, but it shows the pressure worked.",
+      "snippet_id": "S2-002-SN0014"
+    },
+    {
+      "quote": "went for an hour",
+      "kind_of_signal": [
+        "Internal Red Flag"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Agency"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "She limits the concession, which makes her competent and not passive. Still, she is now spending her time to repair Anika's discomfort.",
+      "snippet_id": "S2-002-SN0015"
+    },
+    {
+      "quote": "how rare it was for someone to show up for her",
+      "kind_of_signal": [
+        "Behavioral Red Flag",
+        "Loaded Language"
+      ],
+      "unes_traits": [
+        "Validation-seeking-high",
+        "Neediness-high",
+        "Emotional Overexposure-high"
+      ],
+      "unmet_need": [
+        "Fairness",
+        "Autonomy"
+      ],
+      "possible_trauma": [
+        "Obsessive Attachment / Enmeshment"
+      ],
+      "reasoning": "Anika turns attendance into evidence of loyalty. That makes future normal limits feel like a personal failure.",
+      "snippet_id": "S2-002-SN0016"
+    },
+    {
+      "quote": "That felt good to hear",
+      "kind_of_signal": [
+        "Internal Red Flag"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Worth"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "The narrator is rewarded by being cast as unusually reliable. This fits why she might keep trying harder instead of stepping back.",
+      "snippet_id": "S2-002-SN0017"
+    },
+    {
+      "quote": "old friend Priya",
+      "kind_of_signal": [
+        "Cultural/Demographic Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Not Found"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "The named old friend gives ordinary background and makes Anika's story sound specific. It also introduces a prior relationship where Anika presents herself as left behind.",
+      "snippet_id": "S2-002-SN0018"
+    },
+    {
+      "quote": "stopped answering after years of being close",
+      "kind_of_signal": [
+        "Behavioral Red Flag"
+      ],
+      "unes_traits": [
+        "Emotional Overexposure-high",
+        "Deception-high"
+      ],
+      "unmet_need": [
+        "Reality",
+        "Safety"
+      ],
+      "possible_trauma": [
+        "Emotional Neglect"
+      ],
+      "reasoning": "Anika describes the old friendship as abandonment with no context. Early on, that invites the narrator to prove she is different.",
+      "snippet_id": "S2-002-SN0019"
+    },
+    {
+      "quote": "there wasn't one thing",
+      "kind_of_signal": [
+        "Behavioral Red Flag"
+      ],
+      "unes_traits": [
+        "Accountability-low",
+        "Deception-high"
+      ],
+      "unmet_need": [
+        "Reality"
+      ],
+      "possible_trauma": [
+        "Gaslighting (DARVO)"
+      ],
+      "reasoning": "When asked for specifics, Anika offers no shared conflict or her own part. The vagueness keeps her in the injured role.",
+      "snippet_id": "S2-002-SN0020"
+    },
+    {
+      "quote": "people just decide she's too much",
+      "kind_of_signal": [
+        "Behavioral Red Flag",
+        "Loaded Language"
+      ],
+      "unes_traits": [
+        "Accountability-low",
+        "Emotional Overexposure-high",
+        "Validation-seeking-high"
+      ],
+      "unmet_need": [
+        "Reality",
+        "Connection"
+      ],
+      "possible_trauma": [
+        "Obsessive Attachment / Enmeshment",
+        "Emotional Neglect"
+      ],
+      "reasoning": "This makes other people's distance sound like proof of cruelty. It sets up the narrator's ordinary limits as another possible rejection.",
+      "snippet_id": "S2-002-SN0021"
+    },
+    {
+      "quote": "sends long texts about bad days",
+      "kind_of_signal": [
+        "Behavioral Red Flag"
+      ],
+      "unes_traits": [
+        "Emotional Overexposure-high",
+        "Neediness-high",
+        "Dysregulation-high"
+      ],
+      "unmet_need": [
+        "Fairness",
+        "Connection"
+      ],
+      "possible_trauma": [
+        "Emotional Neglect",
+        "Betrayal / Exploitation"
+      ],
+      "reasoning": "Anika brings heavy feelings into the friendship often enough that the narrator notices. The amount of disclosure can crowd out reciprocity.",
+      "snippet_id": "S2-002-SN0022"
+    },
+    {
+      "quote": "it feels weird to change the subject",
+      "kind_of_signal": [
+        "Internal Red Flag"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Connection",
+        "Autonomy"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "The narrator's turn technically exists but does not feel usable. This shows how Anika's distress steers the conversation without an open demand.",
+      "snippet_id": "S2-002-SN0023"
+    },
+    {
+      "quote": "she trusted me more than most people",
+      "kind_of_signal": [
+        "Behavioral Red Flag",
+        "Loaded Language"
+      ],
+      "unes_traits": [
+        "Enmeshment-high",
+        "Attachment-high",
+        "Validation-seeking-high"
+      ],
+      "unmet_need": [
+        "Agency",
+        "Autonomy"
+      ],
+      "possible_trauma": [
+        "Obsessive Attachment / Enmeshment"
+      ],
+      "reasoning": "Anika answers a practical request with special status. That makes the narrator's simple ask feel like rejecting a privileged role.",
+      "snippet_id": "S2-002-SN0024"
+    }
+  ],
+  "validation_warnings": [],
+  "repetition_warnings": []
+}

@@ -1,0 +1,13 @@
+How to use this sheet — for Team 3
+
+"1. This is a starting sampling frame, not a finished one. It covers the general axes (race, religion, class, orientation, relationship structure, nativity) at real US population rates. It does NOT yet cover FIA's ~21 cultural overlays directly, because that list hasn't been handed over yet (tracker row GRID-01). Once it is, map each overlay to the closest row(s) here and check whether the overlay set as a whole over- or under-represents any category — e.g. if 'Old-Money WASP' is one of only ~21 overlays and gets drawn as often as any other, it is already being drawn at roughly 1/21 ≈ 4.8%, well above its real 2% population share."
+
+"2. Weight the draw by these percentages, don't sample uniformly across categories. If there are, say, 6 religion categories and the sampler picks one uniformly at random, Jewish (2% real) and Evangelical (23% real) are equally likely — that's already wrong before any overlay is even chosen. Use the percentages in the 'Base rates' tab as draw weights."
+
+"3. Watch current-identity vs lifetime-ever-done numbers — this is the specific thing that prompted this sheet. 'Currently polyamorous/open' and '34% prefer some non-monogamy' and '12% have ever had consensually non-monogamous sex' are three different numbers answering three different questions. Use the current-identity number (low single digits) for how often a character's stated identity should be polyamorous/open, not the larger preference or lifetime-behavior numbers. Same caution applies to LGBTQ+ (9.3% current identity, but as high as ~20% for Gen Z specifically — age matters) and to class (self-identified, not income-bracket, since those don't move in lockstep)."
+
+"4. Independent axes, correlated in reality — see the 'Combination rules' tab for how to handle this without hard-excluding anything (GRID-08 already found hard exclusions can be wrong)."
+
+"5. Track this at the batch level, not the scenario level. No single scenario is 'wrong' for having a rare character — rare people exist. The check is: across however many scenarios Team 3 generates in a batch (50, 100, whatever), do the category rates roughly track the 'US adult %' column? If 20% of a 100-scenario batch comes back polyamorous, something upstream is oversampling that trait, even though any one polyamorous character is individually fine."
+
+"6. This sheet is US-general-population data. If FIA wants the sampler to match the actual user base of the app (e.g. skewed younger, skewed toward people already in or leaving a relationship) rather than the general population, that's a different, deliberate choice — flag it to Lauren rather than silently substituting one for the other."

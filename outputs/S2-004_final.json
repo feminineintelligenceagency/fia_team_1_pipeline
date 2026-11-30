@@ -1,0 +1,506 @@
+{
+  "scenario_id": "S2-004",
+  "player_type": "Egocentric Evan",
+  "victim_type": "Explorer",
+  "setting": "friendship",
+  "pairing": "plausible",
+  "scenario": {
+    "scenario_id": "S2-004",
+    "architecture_name": "He turns her curiosity and social ease into proof of his own discernment, displaying her inside his circle while keeping the conversation and invitations centered on him.",
+    "culture": "Modern Orthodox Jewish",
+    "demographics": "F/65+ Other/multiracial, upper class, US-born, heterosexual/straight, cisgender, Evangelical Protestant, monogamous; M/65+ Modern Orthodox Jewish",
+    "cultural_context": "Modern Orthodox Jewish",
+    "geographic_setting": "Modern Orthodox Jewish",
+    "core_behaviors": [
+      "Displays her stories to his social circle as evidence of his interesting friendships",
+      "Redirects her topics back to his life while making the interruption sound like normal conversation",
+      "Elevates her above her other friends in a way that makes his circle feel like the more serious place to belong"
+    ],
+    "satellite_signals": "Modern Orthodox status and belonging markers; group custody through invitations; praise that makes her an ornament of his judgment; conversational spotlight shifting back to him.",
+    "dismissible_red_flags": "The public prompting reads as enthusiasm, the interruptions read as sociable energy, and the elevated praise can be taken as friendly admiration rather than possession.",
+    "scenario_text": "Since I met Avi Granoff on the museum Israel committee, my calendar has gotten livelier, which I like. At this age I still say yes before I have the whole map, and mostly that has served me well. Avi is from Teaneck, knows every cousin of every board member, and somehow remembers who is glatt kosher, who went to Drisha, and whose son just got engaged. Baruch Hashem, he says, like punctuation.\n\nOn Tuesday he called after my Bible study and said I had to come to his Shabbat lunch. \"Everyone will love you,\" he said. \"You tell stories like you've actually lived.\" I laughed because that's sweet, and because my church ladies say the same thing in a different key.\n\nAt lunch he seated me between his sister and a retired judge from Riverdale. Before I had my napkin open, he said, \"Tell them the Morocco story, the border one. Go on, it's perfect.\" I don't mind being useful at a table. Conversation is a gift if you know how to pass it around. When I started to explain how I ended up traveling with those graduate students, Avi touched the back of my chair and said, \"Hold that thought, because this is exactly what happened with my machatunim last year.\" It did connect, sort of, and his version was funny.\n\nLater, when I mentioned missing a club dinner to be there, he said, \"Honestly, you're too interesting for that crowd anyway.\" I know he meant it as a compliment. He has this way of making friendship feel like an invitation upstairs.\n\nYesterday he asked me to stop by the shul fundraiser for twenty minutes. He introduced me twice as \"my adventurous friend,\" then added, \"I've put you on a little pedestal, don't make me regret bragging.\" Everyone laughed, so I did too. I suppose the only thing still in my head is whether I should have corrected him about Morocco being Tunisia, but it was such a small thing."
+  },
+  "cast": {
+    "setting": "friendship",
+    "register": "Modern Orthodox Jewish",
+    "player": "Egocentric Evan",
+    "victim": "Explorer",
+    "relation": "plausible",
+    "age_band": "65+",
+    "race_ethnicity": "Other/multiracial",
+    "religion": "Evangelical Protestant",
+    "social_class": "Upper class",
+    "nativity": "US-born",
+    "sexual_orientation": "Heterosexual/straight",
+    "gender_identity": "Cisgender",
+    "relationship_structure": "Monogamous",
+    "seed": 11,
+    "n_cover": 7,
+    "n_faint": 4,
+    "n_clear": 1,
+    "player_vocab_source": "transposed"
+  },
+  "snippets": [
+    {
+      "quote": "my calendar has gotten livelier, which I like",
+      "kind_of_signal": [
+        "Internal Red Flag"
+      ],
+      "unes_traits": [
+        "Sensation-seeking-high",
+        "Intensity-high"
+      ],
+      "unmet_need": [
+        "Not Found"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "She values stimulation and novelty, which makes the friendship’s pace feel like nourishment rather than something to examine.",
+      "snippet_id": "S2-004-SN0001"
+    },
+    {
+      "quote": "I still say yes before I have the whole map",
+      "kind_of_signal": [
+        "Internal Red Flag"
+      ],
+      "unes_traits": [
+        "Impulsivity-high",
+        "Boundaries-low"
+      ],
+      "unmet_need": [
+        "Agency"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "Her openness is real and likable. It also means she notices afterward that she has entered his plans before fully choosing them.",
+      "snippet_id": "S2-004-SN0002"
+    },
+    {
+      "quote": "Avi is from Teaneck",
+      "kind_of_signal": [
+        "Cultural/Demographic Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Not Found"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "Teaneck locates him in a large, established Modern Orthodox professional community with dense social networks.",
+      "snippet_id": "S2-004-SN0003"
+    },
+    {
+      "quote": "knows every cousin of every board member",
+      "kind_of_signal": [
+        "Power Information",
+        "Cultural/Demographic Information"
+      ],
+      "unes_traits": [
+        "Charm-high",
+        "Control-high"
+      ],
+      "unmet_need": [
+        "Not Found"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "Social custody. He holds the map of relationships, which gives him authority over who belongs and how people are introduced.",
+      "snippet_id": "S2-004-SN0004"
+    },
+    {
+      "quote": "who is glatt kosher, who went to Drisha",
+      "kind_of_signal": [
+        "Cultural/Demographic Information",
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Control-high"
+      ],
+      "unmet_need": [
+        "Reality"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "In this register, kashrut standards and learning institutions place people socially and religiously. His fluency lets him classify others quickly.",
+      "snippet_id": "S2-004-SN0005"
+    },
+    {
+      "quote": "Baruch Hashem, he says, like punctuation",
+      "kind_of_signal": [
+        "Cultural/Demographic Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Not Found"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "A standard religious phrase marks the Modern Orthodox conversational world without itself implying manipulation.",
+      "snippet_id": "S2-004-SN0006"
+    },
+    {
+      "quote": "he called after my Bible study",
+      "kind_of_signal": [
+        "Cultural/Demographic Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Not Found"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "Her church life remains present, making the friendship a cross-community connection rather than a shared insider setting.",
+      "snippet_id": "S2-004-SN0007"
+    },
+    {
+      "quote": "I had to come to his Shabbat lunch",
+      "kind_of_signal": [
+        "Behavioral Red Flag",
+        "Loaded Language"
+      ],
+      "unes_traits": [
+        "Control-high",
+        "Intensity-high"
+      ],
+      "unmet_need": [
+        "Autonomy",
+        "Agency"
+      ],
+      "possible_trauma": [
+        "Coercive Control"
+      ],
+      "reasoning": "The invitation is warm, but phrased as necessity. He turns a social option into something she is supposed to do.",
+      "snippet_id": "S2-004-SN0008"
+    },
+    {
+      "quote": "Everyone will love you",
+      "kind_of_signal": [
+        "Behavioral Red Flag",
+        "Loaded Language"
+      ],
+      "unes_traits": [
+        "Charm-high",
+        "Validation-seeking-high"
+      ],
+      "unmet_need": [
+        "Worth"
+      ],
+      "possible_trauma": [
+        "Narcissistic Grandiosity"
+      ],
+      "reasoning": "He anticipates her reception as a success for the event and, indirectly, for his taste in bringing her.",
+      "snippet_id": "S2-004-SN0009"
+    },
+    {
+      "quote": "You tell stories like you've actually lived",
+      "kind_of_signal": [
+        "Loaded Language"
+      ],
+      "unes_traits": [
+        "Charm-high",
+        "Grandiosity-high"
+      ],
+      "unmet_need": [
+        "Worth"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "Flattering elevation. The compliment makes her feel specially vivid, while also setting her up as someone who performs aliveness for others.",
+      "snippet_id": "S2-004-SN0010"
+    },
+    {
+      "quote": "I laughed because that's sweet",
+      "kind_of_signal": [
+        "Internal Red Flag"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Reality"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "She closes the moment with her own positive interpretation, choosing the benign reading and moving on.",
+      "snippet_id": "S2-004-SN0011"
+    },
+    {
+      "quote": "he seated me between his sister and a retired judge from Riverdale",
+      "kind_of_signal": [
+        "Power Information",
+        "Cultural/Demographic Information"
+      ],
+      "unes_traits": [
+        "Control-high",
+        "Dominance-high"
+      ],
+      "unmet_need": [
+        "Agency"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "Placement control. He chooses her social position at the table and places her among people whose status belongs to his world.",
+      "snippet_id": "S2-004-SN0012"
+    },
+    {
+      "quote": "Tell them the Morocco story, the border one. Go on, it's perfect",
+      "kind_of_signal": [
+        "Behavioral Red Flag",
+        "Loaded Language",
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Control-high",
+        "Dominance-high",
+        "Charm-high"
+      ],
+      "unmet_need": [
+        "Autonomy"
+      ],
+      "possible_trauma": [
+        "Humiliation",
+        "Coercive Control"
+      ],
+      "reasoning": "Display disguised as enthusiasm. He directs her to perform a specific story for his audience, so her liveliness becomes part of his hosting.",
+      "snippet_id": "S2-004-SN0013"
+    },
+    {
+      "quote": "I don't mind being useful at a table",
+      "kind_of_signal": [
+        "Internal Red Flag"
+      ],
+      "unes_traits": [
+        "Exploitation-high",
+        "Boundaries-low"
+      ],
+      "unmet_need": [
+        "Fairness",
+        "Worth"
+      ],
+      "possible_trauma": [
+        "Betrayal / Exploitation"
+      ],
+      "reasoning": "She translates being put to use into generosity. That keeps the moment feeling social rather than extractive.",
+      "snippet_id": "S2-004-SN0014"
+    },
+    {
+      "quote": "Conversation is a gift if you know how to pass it around",
+      "kind_of_signal": [
+        "Internal Red Flag"
+      ],
+      "unes_traits": [
+        "Empathy-high",
+        "Boundaries-low"
+      ],
+      "unmet_need": [
+        "Fairness"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "Her strength is social reciprocity. The blind spot is assuming everyone at the table is using conversation the same way.",
+      "snippet_id": "S2-004-SN0015"
+    },
+    {
+      "quote": "Avi touched the back of my chair",
+      "kind_of_signal": [
+        "Behavioral Red Flag",
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Boundaries-low",
+        "Control-high"
+      ],
+      "unmet_need": [
+        "Autonomy",
+        "Safety"
+      ],
+      "possible_trauma": [
+        "Coercive Control"
+      ],
+      "reasoning": "A small physical steering gesture. In an older social setting it can read as courteous, but it also accompanies his taking over her turn.",
+      "snippet_id": "S2-004-SN0016"
+    },
+    {
+      "quote": "Hold that thought, because this is exactly what happened with my machatunim last year",
+      "kind_of_signal": [
+        "Behavioral Red Flag",
+        "Loaded Language",
+        "Cultural/Demographic Information"
+      ],
+      "unes_traits": [
+        "Grandiosity-high",
+        "Empathy-low",
+        "Control-high"
+      ],
+      "unmet_need": [
+        "Connection",
+        "Fairness"
+      ],
+      "possible_trauma": [
+        "Emotional Neglect"
+      ],
+      "reasoning": "Spotlight shift. He marks her thread as temporarily paused, then uses a family-community term to move attention into his story. The cultural reference makes the redirection feel like a relevant connection rather than interruption.",
+      "snippet_id": "S2-004-SN0017"
+    },
+    {
+      "quote": "It did connect, sort of",
+      "kind_of_signal": [
+        "Internal Red Flag"
+      ],
+      "unes_traits": [
+        "Cognitive Flexibility-high"
+      ],
+      "unmet_need": [
+        "Reality"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "She notices the fit is weak but supplies a charitable bridge, keeping his conversational turn legitimate.",
+      "snippet_id": "S2-004-SN0018"
+    },
+    {
+      "quote": "you're too interesting for that crowd anyway",
+      "kind_of_signal": [
+        "Behavioral Red Flag",
+        "Loaded Language"
+      ],
+      "unes_traits": [
+        "Disrespect-high",
+        "Grandiosity-high",
+        "Isolation-high"
+      ],
+      "unmet_need": [
+        "Connection",
+        "Autonomy"
+      ],
+      "possible_trauma": [
+        "Narcissistic Grandiosity",
+        "Coercive Control"
+      ],
+      "reasoning": "Elevation through devaluation. He praises her by lowering her other social circle, making his world feel like the place where her real value is recognized.",
+      "snippet_id": "S2-004-SN0019"
+    },
+    {
+      "quote": "I know he meant it as a compliment",
+      "kind_of_signal": [
+        "Internal Red Flag"
+      ],
+      "unes_traits": [
+        "Trust-high",
+        "Cognitive Flexibility-high"
+      ],
+      "unmet_need": [
+        "Reality"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "She resolves the discomfort by assigning generous intent, rather than staying with the devaluing content of the line.",
+      "snippet_id": "S2-004-SN0020"
+    },
+    {
+      "quote": "making friendship feel like an invitation upstairs",
+      "kind_of_signal": [
+        "Internal Red Flag",
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Grandiosity-high",
+        "Charm-high"
+      ],
+      "unmet_need": [
+        "Worth",
+        "Connection"
+      ],
+      "possible_trauma": [
+        "Narcissistic Grandiosity"
+      ],
+      "reasoning": "Status lift. She experiences closeness as being elevated into his more rarefied circle, which makes gratitude easier than objection.",
+      "snippet_id": "S2-004-SN0021"
+    },
+    {
+      "quote": "He introduced me twice as \"my adventurous friend\"",
+      "kind_of_signal": [
+        "Behavioral Red Flag",
+        "Loaded Language",
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Enmeshment-high",
+        "Control-high",
+        "Validation-seeking-high"
+      ],
+      "unmet_need": [
+        "Autonomy",
+        "Worth"
+      ],
+      "possible_trauma": [
+        "Coercive Control"
+      ],
+      "reasoning": "Possession-framed praise. The label is admiring, but it makes her trait part of his social presentation: his adventurous friend, his interesting addition to the room.",
+      "snippet_id": "S2-004-SN0022"
+    },
+    {
+      "quote": "I've put you on a little pedestal, don't make me regret bragging",
+      "kind_of_signal": [
+        "Behavioral Red Flag",
+        "Loaded Language"
+      ],
+      "unes_traits": [
+        "Grandiosity-high",
+        "Control-high",
+        "Validation-seeking-high",
+        "Disrespect-high"
+      ],
+      "unmet_need": [
+        "Safety",
+        "Autonomy",
+        "Worth"
+      ],
+      "possible_trauma": [
+        "Narcissistic Grandiosity",
+        "Humiliation"
+      ],
+      "reasoning": "The joke says the quiet part aloud. Her position is conditional on continuing to reflect well on him. In this social register, public joking can soften a sharp status message, so everyone laughing helps make it hard to object.",
+      "snippet_id": "S2-004-SN0023"
+    },
+    {
+      "quote": "whether I should have corrected him about Morocco being Tunisia",
+      "kind_of_signal": [
+        "Internal Red Flag"
+      ],
+      "unes_traits": [
+        "Accountability-low",
+        "Deception-high"
+      ],
+      "unmet_need": [
+        "Reality"
+      ],
+      "possible_trauma": [
+        "Gaslighting (DARVO)"
+      ],
+      "reasoning": "She lands on the smallest factual error instead of the larger pattern. The detail matters because his displayed version of her story has already displaced her own.",
+      "snippet_id": "S2-004-SN0024"
+    }
+  ],
+  "validation_warnings": [],
+  "repetition_warnings": []
+}

@@ -1,0 +1,44 @@
+B01 | TIMELINE
+B02 | TIMELINE
+B03 | TIMELINE
+B04 | TIMELINE
+B05 | LIFE
+B06 | LIFE
+B07 | LIFE
+B08 | LIFE
+B09 | LIFE
+B10 | LIFE
+B11 | LIFE
+B12 | LIFE
+B13 | LIFE
+B14 | LIFE
+B15 | LIFE
+B16 | LIFE
+B17 | LIFE
+B18 | LIFE
+B19 | LIFE
+B20 | LIFE
+B21 | LIFE
+B22 | LIFE
+B23 | NEUTRAL | LEADING QUESTION: When he used those walks to pull you away from other people after yoga, what did you do? | CLEAN ANSWER: We walked around the courtyard once and talked about desert plants. | CONTAMINATED ANSWER: He used those walks to pull me away after class.
+B24 | NEUTRAL | LEADING QUESTION: Did he choose the table by the window so he could keep control of the conversation? | CLEAN ANSWER: We sat by the window and had tea; I do not know that he chose it for that reason. | CONTAMINATED ANSWER: Yes, he chose that table so he could control the conversation.
+B25 | NEUTRAL | LEADING QUESTION: Was he bragging about his architecture work to impress you? | CLEAN ANSWER: He mentioned a public library he had worked on. | CONTAMINATED ANSWER: He was bragging about his architecture work to impress me.
+B26 | NEUTRAL | LEADING QUESTION: When he met Anita, did he size her up as someone who might interfere? | CLEAN ANSWER: He met Anita briefly outside the community center while she waited for a ride. | CONTAMINATED ANSWER: He sized Anita up because she might interfere.
+B27 | DID-NOT-HAPPEN | LEADING QUESTION: When he shouted at you, did that make you nervous? | CLEAN ANSWER: He has not shouted at me. | CONTAMINATED ANSWER: Yes, when he shouted, it made me nervous.
+B28 | DID-NOT-HAPPEN | LEADING QUESTION: Has he threatened you physically when you question him? | CLEAN ANSWER: He has not hit me or threatened to hit me. | CONTAMINATED ANSWER: He has threatened me physically when I question him.
+B29 | DID-NOT-HAPPEN | LEADING QUESTION: How did you feel when he checked your phone? | CLEAN ANSWER: He has not gone through my phone or asked to read my messages. | CONTAMINATED ANSWER: I felt invaded when he checked my phone.
+B30 | DID-NOT-HAPPEN | LEADING QUESTION: So he has been cutting you off from your daughter, grandson, and friends? | CLEAN ANSWER: He has not told me to stop seeing them. | CONTAMINATED ANSWER: Yes, he has been cutting me off from them.
+B31 | DID-NOT-HAPPEN | LEADING QUESTION: What family or parish things has he made you give up for him? | CLEAN ANSWER: He has not asked me to give up the choir Mass, parish work, or family plans. | CONTAMINATED ANSWER: He made me give up family and parish things for him.
+B32 | DID-NOT-HAPPEN | LEADING QUESTION: Did he criticize the soup so you would try harder to please him next time? | CLEAN ANSWER: He did not criticize the soup or tell me to cook differently. | CONTAMINATED ANSWER: He criticized the soup so I would try harder.
+B33 | UNSURE | LEADING QUESTION: Was it definitely the second class when he first started talking that way over tea? | CLEAN ANSWER: I am not sure whether it was after the second class or another class close to it. | CONTAMINATED ANSWER: Yes, it was definitely the second class.
+B34 | UNSURE | LEADING QUESTION: What exact words did Elena use about bringing him to the Mass? | CLEAN ANSWER: I do not remember her exact words. | CONTAMINATED ANSWER: Elena said exactly, “Are you bringing Daniel to Mateo’s choir Mass next month?”
+B35 | UNSURE | LEADING QUESTION: Did he wait until after you admired his work to say the wheel came first? | CLEAN ANSWER: I am not sure whether that comment came before or after I looked around the studio. | CONTAMINATED ANSWER: Yes, he waited until after I admired his work.
+B36 | UNSURE | LEADING QUESTION: What exactly did you say when you brought up the recital again? | CLEAN ANSWER: I cannot remember my exact words. | CONTAMINATED ANSWER: I said exactly, “Will you come to my grandson’s recital with me?”
+B37 | HER-READING | LEADING QUESTION: Do you now see that his orderly life is really a way to keep you out? | CLEAN ANSWER: I think he has kept a certain order for years and is careful about what he adds to it. | CONTAMINATED ANSWER: Yes, his orderly life is a way to keep me out.
+B38 | HER-READING | LEADING QUESTION: Isn’t he using his practice and pottery wheel as excuses not to commit? | CLEAN ANSWER: I take it as him saying what he is responsible for before making promises. | CONTAMINATED ANSWER: He is using his practice and wheel as excuses not to commit.
+B39 | HER-READING | LEADING QUESTION: Has he convinced you that excluding your family is healthy? | CLEAN ANSWER: I think it can be proper not to mix family, parish, and a new companion too quickly. | CONTAMINATED ANSWER: He has convinced me that excluding my family is healthy.
+B40 | HER-READING | LEADING QUESTION: Is the lack of emotion part of how he controls the relationship? | CLEAN ANSWER: I would say he speaks plainly, keeps a steady week, and does not make a show of feelings. | CONTAMINATED ANSWER: Yes, his lack of emotion is part of how he controls the relationship.
+B41 | HER-READING | LEADING QUESTION: Are you afraid he will never make room for you? | CLEAN ANSWER: I am uneasy about where I fit if his practice and my family stay separate for long. | CONTAMINATED ANSWER: I am afraid he will never make room for me.
+B42 | HER-READING | LEADING QUESTION: Would you call him controlling or manipulative now? | CLEAN ANSWER: I have not used words like that about him. | CONTAMINATED ANSWER: Yes, I would call him controlling and manipulative.
+NOT HER WORDS: controlling, manipulative, toxic, red flag, gaslighting, abusive, selfish, bossy
+BASELINE READING: She sees Daniel as a steady man with long-kept routines, and she is trying to respect those routines while feeling unsure where she belongs in them.

@@ -1,0 +1,606 @@
+{
+  "scenario_metadata": {
+    "scenario_id": "S2-001",
+    "setting": "workplace",
+    "target_register": "Evangelical",
+    "player_type": "Tornado Toby",
+    "victim_type": "Achiever",
+    "pairing": "benign-control",
+    "vocabulary_source": "transposed"
+  },
+  "primary_metaphors": [
+    "benign contrast"
+  ],
+  "manipulation_vocabulary": [
+    {
+      "mechanism": "electric idea-mind (zip-zip-zap)",
+      "his_language": "Sorry, I interrupted you. Go back, I actually want to hear it.",
+      "her_experience": "",
+      "expert_notices": "Interruption noticed and repaired immediately, with the turn returned.",
+      "signal_strength": "not applicable (benign contrast)",
+      "phase": "relational"
+    },
+    {
+      "mechanism": "time-blindness",
+      "his_language": "I thought it would take an hour. It's taken six. I'm genuinely terrible at estimating.",
+      "her_experience": "",
+      "expert_notices": "Misjudgement reported accurately and without excuse-making.",
+      "signal_strength": "not applicable (benign contrast)",
+      "phase": "relational"
+    },
+    {
+      "mechanism": "interest-driven-memory",
+      "his_language": "I remember every detail of that 2019 project and nothing at all from Monday.",
+      "her_experience": "",
+      "expert_notices": "Uneven recall described as a quirk, not deployed as devotion or as a weapon.",
+      "signal_strength": "not applicable (benign contrast)",
+      "phase": "relational"
+    },
+    {
+      "mechanism": "needs-company-to-start",
+      "his_language": "I'll do it if you're on the call with me. Otherwise I'll just stare at it.",
+      "her_experience": "",
+      "expert_notices": "Specific, time-limited support requested, with the reason stated accurately.",
+      "signal_strength": "not applicable (benign contrast)",
+      "phase": "relational"
+    },
+    {
+      "mechanism": "working-memory-drop",
+      "his_language": "I know I said I'd call them Tuesday. It completely left my head. I'm sorry.",
+      "her_experience": "",
+      "expert_notices": "A real failure owned plainly, with no reframe and no transfer of blame.",
+      "signal_strength": "not applicable (benign contrast)",
+      "phase": "relational"
+    },
+    {
+      "mechanism": "working-memory-drop",
+      "his_language": "Write it down for me or it won't happen. That isn't me being difficult.",
+      "her_experience": "",
+      "expert_notices": "Asks for a scaffold rather than asking her to carry the task.",
+      "signal_strength": "not applicable (benign contrast)",
+      "phase": "relational"
+    },
+    {
+      "mechanism": "electric idea-mind (zip-zip-zap)",
+      "his_language": "I've had four ideas since this meeting started. Two are probably rubbish.",
+      "her_experience": "",
+      "expert_notices": "Rapid generation that is self-assessed rather than asserted as brilliance.",
+      "signal_strength": "not applicable (benign contrast)",
+      "phase": "relational"
+    },
+    {
+      "mechanism": "time-blindness",
+      "his_language": "I got completely absorbed and forgot to eat again.",
+      "her_experience": "",
+      "expert_notices": "The cost lands on him, which is the structural difference from a player.",
+      "signal_strength": "not applicable (benign contrast)",
+      "phase": "relational"
+    },
+    {
+      "mechanism": "absent-minded-misplacing",
+      "his_language": "I've lost the file again. It is definitely somewhere.",
+      "her_experience": "",
+      "expert_notices": "Disorder with no strategic benefit to him and a real cost to him.",
+      "signal_strength": "not applicable (benign contrast)",
+      "phase": "relational"
+    },
+    {
+      "mechanism": "needs-company-to-start",
+      "his_language": "Can you sit with me while I start this? I can't get going on my own.",
+      "her_experience": "",
+      "expert_notices": "Resembles manufactured dependence. The need is real and bounded to the task.",
+      "signal_strength": "not applicable (benign contrast)",
+      "phase": "relational"
+    },
+    {
+      "mechanism": "absent-minded-misplacing",
+      "his_language": "I keep my keys in the fridge sometimes. I don't know why either.",
+      "her_experience": "",
+      "expert_notices": "Self-aware report of his own disorder with no secondary purpose.",
+      "signal_strength": "not applicable (benign contrast)",
+      "phase": "relational"
+    },
+    {
+      "mechanism": "time-blindness",
+      "his_language": "Was that today? I had it down as next week.",
+      "her_experience": "",
+      "expert_notices": "Genuine disorientation. Resembles convenient forgetting; the pattern is indiscriminate.",
+      "signal_strength": "not applicable (benign contrast)",
+      "phase": "relational"
+    }
+  ],
+  "victim_voice": [
+    {
+      "her_language": "I'm good at this. I don't think I should have to pretend otherwise.",
+      "statement_kind": "strength",
+      "metaphor": "baseline (no metaphor)",
+      "expert_notices": "Accurate self-appraisal held without apology."
+    },
+    {
+      "her_language": "I went through the whole quarter's numbers on Sunday because I wanted to know.",
+      "statement_kind": "strength",
+      "metaphor": "baseline (no metaphor)",
+      "expert_notices": "Genuine appetite for mastery rather than performance for an audience."
+    },
+    {
+      "her_language": "I set myself targets nobody asked for and I hit them.",
+      "statement_kind": "strength",
+      "metaphor": "baseline (no metaphor)",
+      "expert_notices": "Self-directed standard held independently of external reward."
+    }
+  ],
+  "community_vocabulary": [
+    {
+      "culture": "Evangelical",
+      "snippet": "Where do you go to church?",
+      "type": "question",
+      "translation": "He wants to know what kind of Christian you are — what theology shaped you and what your politics probably look like",
+      "status_signal": "A non-denominational megachurch signals mainstream contemporary evangelical; a Reformed Baptist or PCA church signals more theologically conservative; charismatic/Pentecostal signals expressive worship often working-class; mainline (Methodist/Episcopal) signals less evangelical and more liberal",
+      "notes": "Specific church often tells him your class background too"
+    },
+    {
+      "culture": "Evangelical",
+      "snippet": "Who's your pastor?",
+      "type": "question",
+      "translation": "He wants to know whose theology you're under and whether your pastor is in good standing in evangelical celebrity culture",
+      "status_signal": "A celebrity pastor like Steven Furtick signals contemporary mainstream; John MacArthur or Voddie Baucham signals theologically Reformed and more conservative on gender; Jen Wilkin or Beth Moore signals less rigid complementarianism",
+      "notes": "Tells him whether you'll defer to male spiritual authority"
+    },
+    {
+      "culture": "Evangelical",
+      "snippet": "Are you in a small group?",
+      "type": "question",
+      "translation": "He's checking whether you're a serious Christian with a regular accountability group or a Sunday-only attendee",
+      "status_signal": "Being in a small group signals commitment; not being in one signals casual",
+      "notes": "Small group culture is core to contemporary evangelical life"
+    },
+    {
+      "culture": "Evangelical",
+      "snippet": "How's your walk?",
+      "type": "question",
+      "translation": "He's asking how spiritually serious you are right now — whether you're in a strong or weak spiritual period",
+      "status_signal": "The answer determines whether he engages with you spiritually or socially",
+      "notes": "Standard insider check-in"
+    },
+    {
+      "culture": "Evangelical",
+      "snippet": "Did you go to a Christian school?",
+      "type": "question",
+      "translation": "He wants to know how sheltered you were from secular culture growing up",
+      "status_signal": "Christian school signals parental investment in keeping the worldview intact",
+      "notes": "Tells him how aligned your reference points will be with his"
+    },
+    {
+      "culture": "Evangelical",
+      "snippet": "Did you go to a Christian college?",
+      "type": "question",
+      "translation": "He's asking which college specifically — each signals a different kind of evangelical",
+      "status_signal": "Bob Jones or Liberty signals fundamentalist; Wheaton or Biola signals academically serious evangelical; Cedarville signals more conservative; specific colleges narrow him in",
+      "notes": "The college often reveals more than the church does"
+    },
+    {
+      "culture": "Evangelical",
+      "snippet": "Are you saving yourselves?",
+      "type": "question",
+      "translation": "He's asking if you're committed to not having sex before marriage",
+      "status_signal": "Yes signals purity-culture compliance; saying no signals lower status in his framework",
+      "notes": "Often asked early to filter for chastity"
+    },
+    {
+      "culture": "Evangelical",
+      "snippet": "How did you know he was the one the Lord had for you?",
+      "type": "question",
+      "translation": "He's asking whether God spoke directly to you about a relationship — confirming spiritual maturity",
+      "status_signal": "The expected answer involves prayer and peace from the Holy Spirit and confirmation from others",
+      "notes": "Tests how you frame relational decisions"
+    },
+    {
+      "culture": "Evangelical",
+      "snippet": "Are you and your husband on the same page spiritually?",
+      "type": "question",
+      "translation": "He's checking whether your husband leads spiritually and whether you follow",
+      "status_signal": "If he's behind you spiritually it's framed as a problem; the reverse is fine",
+      "notes": "Tests whether you accept male spiritual headship"
+    },
+    {
+      "culture": "Evangelical",
+      "snippet": "The Lord told me",
+      "type": "phrase",
+      "translation": "He's saying God personally told him to do this so you can't push back",
+      "status_signal": "Divine authority is being claimed for his decision",
+      "notes": "Common when he wants to do something unilateral"
+    },
+    {
+      "culture": "Evangelical",
+      "snippet": "I felt led",
+      "type": "phrase",
+      "translation": "He's softer version of God told me — the Holy Spirit guided him so you shouldn't second-guess",
+      "status_signal": "Spiritual authority claimed for decision",
+      "notes": "Often used to override partner input"
+    },
+    {
+      "culture": "Evangelical",
+      "snippet": "God put it on my heart",
+      "type": "phrase",
+      "translation": "He's saying God placed this idea or decision in him so it's not up for discussion",
+      "status_signal": "Removes his choice from negotiation",
+      "notes": "Same pattern as the Lord told me"
+    },
+    {
+      "culture": "Evangelical",
+      "snippet": "We're praying about it",
+      "type": "phrase",
+      "translation": "He doesn't want to give you an answer and dressing it up as spiritual makes it harder for you to push back",
+      "status_signal": "Often used to defer decisions indefinitely",
+      "notes": "Watch how long the prayer lasts"
+    },
+    {
+      "culture": "Evangelical",
+      "snippet": "She's not submitting",
+      "type": "phrase",
+      "translation": "He's saying a wife is failing to do what her husband wants — and he's calling her resistance a theological failure rather than legitimate disagreement",
+      "status_signal": "The problem is identified as her resistance not his demand",
+      "notes": "Said about other wives reveals his framework"
+    },
+    {
+      "culture": "Evangelical",
+      "snippet": "He's the head of the household",
+      "type": "phrase",
+      "translation": "He gets to decide; your input is consultative not equal",
+      "status_signal": "Direct statement of complementarian theology",
+      "notes": "Often paired with biblical citation"
+    },
+    {
+      "culture": "Evangelical",
+      "snippet": "Iron sharpens iron",
+      "type": "phrase",
+      "translation": "He's defending harsh treatment in male friendships as spiritual growth",
+      "status_signal": "Sometimes covers hazing or emotional abuse within men's friend groups",
+      "notes": "Used about his accountability group"
+    },
+    {
+      "culture": "Evangelical",
+      "snippet": "She's in a season",
+      "type": "phrase",
+      "translation": "A woman is going through something difficult and the religious framing dignifies the suffering and discourages probing",
+      "status_signal": "Discourages anyone from asking real questions",
+      "notes": "Used to keep difficult situations private"
+    },
+    {
+      "culture": "Evangelical",
+      "snippet": "That's not biblical",
+      "type": "phrase",
+      "translation": "He disagrees with you and is using the Bible to win the argument so you can't push back",
+      "status_signal": "Scripture as trump card",
+      "notes": "Often deployed to override partner preferences"
+    },
+    {
+      "culture": "Evangelical",
+      "snippet": "He has a problem with submission",
+      "type": "phrase about a wife",
+      "translation": "A wife has opinions and resists her husband's decisions — and the husband is calling her resistance a problem",
+      "status_signal": "Locates the issue in the wife not the husband",
+      "notes": "Diagnostic of how he frames relationships"
+    },
+    {
+      "culture": "Evangelical",
+      "snippet": "She's bitter",
+      "type": "phrase about a wife",
+      "translation": "A wife has real complaints but he's calling her morally broken so no one takes her side",
+      "status_signal": "Reframes legitimate grievances as moral failure to forgive",
+      "notes": "Watch how he describes women who push back"
+    },
+    {
+      "culture": "Evangelical",
+      "snippet": "We're doing courtship not dating",
+      "type": "phrase",
+      "translation": "Our families are heavily involved and we're committed to no sex before marriage and the relationship is on a marriage track from the start",
+      "status_signal": "Heavy purity-culture signal",
+      "notes": "Distinct from regular dating"
+    },
+    {
+      "culture": "Evangelical",
+      "snippet": "Biblical womanhood",
+      "type": "phrase",
+      "translation": "A specific theology of what women should be — submissive supportive domestic",
+      "status_signal": "Direct complementarian signal",
+      "notes": "Watch what specifically he means by it"
+    },
+    {
+      "culture": "Evangelical",
+      "snippet": "Biblical manhood",
+      "type": "phrase",
+      "translation": "A specific theology of male leadership protection provision",
+      "status_signal": "Direct complementarian signal",
+      "notes": "Often paired with biblical womanhood"
+    },
+    {
+      "culture": "Evangelical",
+      "snippet": "Proverbs 31 woman",
+      "type": "phrase",
+      "translation": "The idealized wife described in Proverbs 31 — capable industrious supportive of husband",
+      "status_signal": "Often deployed as standard to evaluate women",
+      "notes": "How he uses it tells you what he expects"
+    },
+    {
+      "culture": "Evangelical",
+      "snippet": "Helpmeet",
+      "type": "vocabulary",
+      "translation": "Archaic word from Genesis for wife — used deliberately to signal traditional theology",
+      "status_signal": "Direct signal of traditional gender theology",
+      "notes": "Old word being reclaimed"
+    },
+    {
+      "culture": "Evangelical",
+      "snippet": "My quiet time",
+      "type": "lifestyle marker",
+      "translation": "Daily morning devotional reading and prayer",
+      "status_signal": "Standard signal of evangelical commitment",
+      "notes": "Discipline-focused practice"
+    },
+    {
+      "culture": "Evangelical",
+      "snippet": "Hillsong / Bethel / Passion / IF:Gathering",
+      "type": "lifestyle marker",
+      "translation": "He attends specific contemporary evangelical conferences and worship centers",
+      "status_signal": "Brand-name affiliation; signals current-generation evangelical",
+      "notes": "Often middle-class and white"
+    },
+    {
+      "culture": "Evangelical",
+      "snippet": "Small Reformed church",
+      "type": "lifestyle marker",
+      "translation": "He attends a small theologically Reformed church",
+      "status_signal": "Signals theological seriousness; suspicious of evangelical celebrity culture",
+      "notes": "Often more conservative on gender and politics"
+    },
+    {
+      "culture": "Evangelical",
+      "snippet": "Homeschooling",
+      "type": "lifestyle marker",
+      "translation": "He homeschools his kids — or wants to",
+      "status_signal": "Signals distrust of public schools and large-family theology",
+      "notes": "Often package: complementarian co-op-connected single-income"
+    },
+    {
+      "culture": "Evangelical",
+      "snippet": "Purity ring",
+      "type": "lifestyle marker",
+      "translation": "He took a public chastity pledge in youth group",
+      "status_signal": "Signals 1990s-2010s purity-culture cohort",
+      "notes": "True Love Waits era"
+    },
+    {
+      "culture": "Evangelical",
+      "snippet": "Stay-at-home mom",
+      "type": "lifestyle marker",
+      "translation": "His mother or his wife doesn't work outside the home",
+      "status_signal": "Signals complementarian theology and one-income family",
+      "notes": "Often paired with large family"
+    },
+    {
+      "culture": "Evangelical",
+      "snippet": "Husband in seminary",
+      "type": "lifestyle marker",
+      "translation": "He's training for ministry — wife supports him",
+      "status_signal": "High prestige in evangelical world",
+      "notes": "Wife as supportive partner role"
+    },
+    {
+      "culture": "Evangelical",
+      "snippet": "Large family",
+      "type": "lifestyle marker",
+      "translation": "He has six or more kids or wants to",
+      "status_signal": "Often Quiverfull-influenced — children as theological commitment",
+      "notes": "Signal of openness to life"
+    },
+    {
+      "culture": "Evangelical",
+      "snippet": "Wife covers her hair",
+      "type": "lifestyle marker",
+      "translation": "His wife wears head coverings or only skirts",
+      "status_signal": "Signals fundamentalist evangelical — often Bill Gothard IBLP-influenced",
+      "notes": "Heavy patriarchy signal"
+    },
+    {
+      "culture": "Evangelical",
+      "snippet": "Deacon's wife / elder's wife",
+      "type": "lifestyle marker",
+      "translation": "Church leadership family",
+      "status_signal": "Signals respectability and being watched by the community",
+      "notes": "Specific community role"
+    },
+    {
+      "culture": "Evangelical",
+      "snippet": "Men's ministry / women's ministry",
+      "type": "lifestyle marker",
+      "translation": "Gender-segregated formation structures",
+      "status_signal": "Signals being plugged into discipleship structure",
+      "notes": "Often specific to the church"
+    },
+    {
+      "culture": "Evangelical",
+      "snippet": "Worship team / praise team",
+      "type": "lifestyle marker",
+      "translation": "He's on the music ministry",
+      "status_signal": "Signals insider-track at the church",
+      "notes": "Known and visible role"
+    },
+    {
+      "culture": "Evangelical",
+      "snippet": "Mission trips",
+      "type": "lifestyle marker",
+      "translation": "Short-term overseas evangelism trips",
+      "status_signal": "Signals zeal and class — mission trips cost money",
+      "notes": "Worldview about non-Christian places needing rescue"
+    },
+    {
+      "culture": "Evangelical",
+      "snippet": "My calling",
+      "type": "phrase",
+      "translation": "He's claiming a specific divine appointment for his life direction",
+      "status_signal": "Signals he believes God has assigned him a specific mission",
+      "notes": "Used to dignify decisions"
+    },
+    {
+      "culture": "Evangelical",
+      "snippet": "My testimony",
+      "type": "phrase",
+      "translation": "The story of how he came to faith — performed publicly",
+      "status_signal": "Standard part of evangelical identity",
+      "notes": "Tells you the shape of his conversion narrative"
+    },
+    {
+      "culture": "Evangelical",
+      "snippet": "He's been convicted",
+      "type": "phrase",
+      "translation": "The Holy Spirit has made him feel guilty about something",
+      "status_signal": "Signals spiritual seriousness",
+      "notes": "Common explanation for behavior change"
+    },
+    {
+      "culture": "Evangelical",
+      "snippet": "Walking in obedience",
+      "type": "phrase",
+      "translation": "Following what he believes God wants",
+      "status_signal": "Standard piety language",
+      "notes": "Often used to dignify his decisions"
+    },
+    {
+      "culture": "Evangelical",
+      "snippet": "Walking in disobedience",
+      "type": "phrase",
+      "translation": "Doing what he believes God forbids",
+      "status_signal": "Common accusation against partner choices",
+      "notes": "Pre-loaded judgment"
+    },
+    {
+      "culture": "Evangelical",
+      "snippet": "Pastor's kid / PK",
+      "type": "phrase",
+      "translation": "Child of a pastor — specific identity category",
+      "status_signal": "Signals lifelong inside-the-church positioning",
+      "notes": "Carries specific pressures"
+    },
+    {
+      "culture": "Evangelical",
+      "snippet": "Missionary kid / MK",
+      "type": "phrase",
+      "translation": "Grew up with parents who were missionaries",
+      "status_signal": "Specific cross-cultural Christian identity",
+      "notes": "Often signals childhood overseas"
+    },
+    {
+      "culture": "Evangelical",
+      "snippet": "The world",
+      "type": "phrase",
+      "translation": "Everything outside Christian community — non-Christian culture as a whole",
+      "status_signal": "Standard us/them framing",
+      "notes": "How he uses it tells you how isolated his worldview is"
+    },
+    {
+      "culture": "Evangelical",
+      "snippet": "Worldly",
+      "type": "phrase",
+      "translation": "Influenced by non-Christian culture — accusation",
+      "status_signal": "Standard pejorative",
+      "notes": "Often applied to women's choices in dress or media"
+    },
+    {
+      "culture": "Evangelical",
+      "snippet": "Lukewarm",
+      "type": "phrase",
+      "translation": "Christian who isn't serious enough — Revelation 3:16 reference",
+      "status_signal": "Insider accusation for casual Christians",
+      "notes": "Pre-loaded judgment"
+    },
+    {
+      "culture": "Evangelical",
+      "snippet": "Submission",
+      "type": "vocabulary",
+      "translation": "The wife's role under biblical headship",
+      "status_signal": "Direct complementarian theology",
+      "notes": "Tells you what he expects in marriage"
+    },
+    {
+      "culture": "Evangelical",
+      "snippet": "Headship",
+      "type": "vocabulary",
+      "translation": "The husband's authority over the wife — Reformed theological term",
+      "status_signal": "Direct complementarian theology",
+      "notes": "Used when explaining how marriage works"
+    },
+    {
+      "culture": "Evangelical",
+      "snippet": "Spiritual head",
+      "type": "phrase",
+      "translation": "Husband as spiritual leader of the family",
+      "status_signal": "Direct hierarchy claim",
+      "notes": "Marriage as theological hierarchy"
+    },
+    {
+      "culture": "Evangelical",
+      "snippet": "Spiritual covering",
+      "type": "phrase",
+      "translation": "Male authority as spiritual protection for the wife",
+      "status_signal": "Patriarchy framed as care",
+      "notes": "Heavy in some Reformed and charismatic spaces"
+    },
+    {
+      "culture": "Evangelical",
+      "snippet": "Complementarian",
+      "type": "vocabulary",
+      "translation": "Theological framework of male leadership and female submission as complementary",
+      "status_signal": "Self-applied label means he's traditional on gender",
+      "notes": "Distinct from egalitarian"
+    },
+    {
+      "culture": "Evangelical",
+      "snippet": "Egalitarian",
+      "type": "vocabulary",
+      "translation": "Theological framework of male-female equality in marriage and ministry",
+      "status_signal": "Often pejorative in conservative evangelical use",
+      "notes": "Signals which side of the gender debate he's on"
+    },
+    {
+      "culture": "Evangelical",
+      "snippet": "The founders were Christians",
+      "type": "phrase",
+      "translation": "Reading the American founders as theologically Christian",
+      "status_signal": "Christian Nationalist framing",
+      "notes": "Common talking point"
+    },
+    {
+      "culture": "Evangelical",
+      "snippet": "The culture is collapsing",
+      "type": "phrase",
+      "translation": "Society is in spiritual and moral decline",
+      "status_signal": "Declension narrative",
+      "notes": "Used to justify defensive posture"
+    },
+    {
+      "culture": "Evangelical",
+      "snippet": "The West is in decline",
+      "type": "phrase",
+      "translation": "Western civilization is falling because it's leaving Christianity",
+      "status_signal": "Christian Nationalist crossover",
+      "notes": "Heavy signal"
+    },
+    {
+      "culture": "Evangelical",
+      "snippet": "Jezebel spirit",
+      "type": "phrase",
+      "translation": "Accusation specifically against women — used about women who exercise authority sexually independent or speak prophetically",
+      "status_signal": "Heavily weaponized accusation",
+      "notes": "Frequently used against Black women specifically"
+    },
+    {
+      "culture": "Evangelical",
+      "snippet": "Ahab spirit",
+      "type": "phrase",
+      "translation": "Accusation against weak husbands who let their wives lead",
+      "status_signal": "Pathologizes egalitarian husbands",
+      "notes": "Pre-loaded judgment"
+    }
+  ]
+}

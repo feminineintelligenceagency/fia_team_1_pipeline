@@ -1,0 +1,953 @@
+{
+  "scenario_metadata": {
+    "scenario_id": "S2-004",
+    "setting": "friendship",
+    "target_register": "Modern Orthodox Jewish",
+    "player_type": "Egocentric Evan",
+    "victim_type": "Explorer",
+    "pairing": "plausible",
+    "vocabulary_source": "transposed"
+  },
+  "primary_metaphors": [
+    "spotlight-reserved",
+    "pedestal"
+  ],
+  "manipulation_vocabulary": [
+    {
+      "mechanism": "spotlight-reserved",
+      "his_language": "Anyway, that's enough about that. Did I tell you what happened with mine?",
+      "her_experience": "",
+      "expert_notices": "Closes her topic and opens his, presented as ordinary conversational turn-taking.",
+      "signal_strength": "cover",
+      "phase": "relational"
+    },
+    {
+      "mechanism": "pedestal (display to others)",
+      "his_language": "Tell them that story. The one about the interview. Go on.",
+      "her_experience": "",
+      "expert_notices": "Directs her performance for an audience, framed as enthusiasm for her.",
+      "signal_strength": "cover",
+      "phase": "relational"
+    },
+    {
+      "mechanism": "pedestal (she reflects his image)",
+      "his_language": "People always say we make sense as friends. I think that's a compliment to both of us.",
+      "her_experience": "",
+      "expert_notices": "Mutuality asserted while the benefit flows one way.",
+      "signal_strength": "cover",
+      "phase": "relational"
+    },
+    {
+      "mechanism": "pedestal (possession-framed praise)",
+      "his_language": "My friend. The clever one. I do like saying that.",
+      "her_experience": "",
+      "expert_notices": "Public framing in which her attribute belongs to the friendship as his asset.",
+      "signal_strength": "cover",
+      "phase": "relational"
+    },
+    {
+      "mechanism": "pedestal (display to others)",
+      "his_language": "I want you to come. Everyone's going to love you.",
+      "her_experience": "",
+      "expert_notices": "Anticipates her reception as a reflection on him, framed as warmth.",
+      "signal_strength": "cover",
+      "phase": "honeymoon-wooing"
+    },
+    {
+      "mechanism": "pedestal (idealization altitude)",
+      "his_language": "You're the most interesting person I know and I know a lot of people.",
+      "her_experience": "",
+      "expert_notices": "Superlative with a comparison set he controls.",
+      "signal_strength": "cover",
+      "phase": "honeymoon-wooing"
+    },
+    {
+      "mechanism": "pedestal (his discernment is the subject)",
+      "his_language": "I've always been good at picking people. You're proof of that.",
+      "her_experience": "",
+      "expert_notices": "Her worth presented as evidence of his judgement.",
+      "signal_strength": "cover",
+      "phase": "target-search"
+    },
+    {
+      "mechanism": "pedestal (possession-framed praise)",
+      "his_language": "You've got so much more confident since we've been friends.",
+      "her_experience": "",
+      "expert_notices": "Attributes her development to his influence.",
+      "signal_strength": "faint leak",
+      "phase": "relational"
+    },
+    {
+      "mechanism": "pedestal (his discernment is the subject)",
+      "his_language": "I said from the beginning she'd be a problem for you. Didn't I say that.",
+      "her_experience": "",
+      "expert_notices": "Claims predictive accuracy about her life as a credential.",
+      "signal_strength": "faint leak",
+      "phase": "relational"
+    },
+    {
+      "mechanism": "pedestal (idealization altitude)",
+      "his_language": "You're too good for that lot you were with at the weekend.",
+      "her_experience": "",
+      "expert_notices": "Elevation used to devalue her other friendships.",
+      "signal_strength": "faint leak",
+      "phase": "relational"
+    },
+    {
+      "mechanism": "spotlight-reserved",
+      "his_language": "Sorry, I know you were mid-thing. Go on. No, genuinely, go on.",
+      "her_experience": "",
+      "expert_notices": "Marks his interruption and then makes her resumption a favour he granted.",
+      "signal_strength": "faint leak",
+      "phase": "relational"
+    },
+    {
+      "mechanism": "pedestal (idealization altitude)",
+      "his_language": "I've put you on a bit of a pedestal, I know. Just don't make me regret it.",
+      "her_experience": "",
+      "expert_notices": "Names the pedestal and attaches an explicit condition to remaining on it.",
+      "signal_strength": "clear leak",
+      "phase": "relational"
+    }
+  ],
+  "victim_voice": [
+    {
+      "her_language": "I've got friends all over from all sorts of places.",
+      "statement_kind": "strength",
+      "metaphor": "baseline (no metaphor)",
+      "expert_notices": "A wide network that is itself a protective factor."
+    },
+    {
+      "her_language": "She's the only person I know who isn't completely predictable.",
+      "statement_kind": "blind spot",
+      "metaphor": "Novelty-as-Nourishment",
+      "expert_notices": "Unpredictability valued as a quality rather than examined as a pattern."
+    },
+    {
+      "her_language": "I'll say yes to things before I've thought them through, and mostly that's worked out.",
+      "statement_kind": "strength",
+      "metaphor": "baseline (no metaphor)",
+      "expert_notices": "Honest about the strategy and about its record."
+    },
+    {
+      "her_language": "I know it's a lot. I'd still rather have a lot than nothing.",
+      "statement_kind": "blind spot",
+      "metaphor": "Life-as-Open-Road",
+      "expert_notices": "A false choice she has accepted, which forecloses asking for less."
+    },
+    {
+      "her_language": "I don't need a plan to enjoy a weekend.",
+      "statement_kind": "strength",
+      "metaphor": "baseline (no metaphor)",
+      "expert_notices": "Comfort with open structure held as a genuine preference."
+    },
+    {
+      "her_language": "It's never dull with her. That counts for a lot with me.",
+      "statement_kind": "blind spot",
+      "metaphor": "Novelty-as-Nourishment",
+      "expert_notices": "Stimulation treated as the measure of the friendship's worth."
+    }
+  ],
+  "community_vocabulary": [
+    {
+      "culture": "Modern Orthodox Jewish",
+      "snippet": "She's modern",
+      "type": "phrase about a woman (disapproving)",
+      "translation": "She's too liberal in dress or behavior for the speaker's standards",
+      "status_signal": "Disapproval framing",
+      "notes": "Same word different valence"
+    },
+    {
+      "culture": "Modern Orthodox Jewish",
+      "snippet": "They're from a good family",
+      "type": "phrase about a family",
+      "translation": "Their parents are respected have status the marriage carries good yichus",
+      "status_signal": "Major status signal",
+      "notes": "Family-standing approval"
+    },
+    {
+      "culture": "Modern Orthodox Jewish",
+      "snippet": "They're modern",
+      "type": "phrase about a family",
+      "translation": "They're MO not Haredi/yeshivish",
+      "status_signal": "Community-positioning signal",
+      "notes": "Distinguishes from more strict communities"
+    },
+    {
+      "culture": "Modern Orthodox Jewish",
+      "snippet": "Her parents are very respected",
+      "type": "phrase about a woman",
+      "translation": "Her parents have community standing",
+      "status_signal": "Family-standing approval",
+      "notes": "Standard probe-result"
+    },
+    {
+      "culture": "Modern Orthodox Jewish",
+      "snippet": "Snood",
+      "type": "vocabulary",
+      "translation": "Specific knit hair-covering",
+      "status_signal": "Signals more yeshivish-influenced",
+      "notes": "Specific hair-covering signal"
+    },
+    {
+      "culture": "Modern Orthodox Jewish",
+      "snippet": "Where do you daven?",
+      "type": "question",
+      "translation": "He's asking which synagogue you pray at — specific shuls signal specific community within MO",
+      "status_signal": "Within one town there can be many MO shuls each signaling different things",
+      "notes": "Tests specific community"
+    },
+    {
+      "culture": "Modern Orthodox Jewish",
+      "snippet": "Frisch",
+      "type": "lifestyle marker",
+      "translation": "Specific Bergen County day school",
+      "status_signal": "Signals Bergen County mainstream MO",
+      "notes": "Major specific identifier"
+    },
+    {
+      "culture": "Modern Orthodox Jewish",
+      "snippet": "What does your father do?",
+      "type": "question",
+      "translation": "He's asking about class and family standing",
+      "status_signal": "Lawyers doctors finance signal middle/upper middle class; rebbe/rabbi signals religious lineage; diamond business signals specific Orthodox economic niche",
+      "notes": "Major class probe"
+    },
+    {
+      "culture": "Modern Orthodox Jewish",
+      "snippet": "Shidduch",
+      "type": "vocabulary",
+      "translation": "Matchmaking; the dating process arranged by community matchmakers",
+      "status_signal": "Standard MO marriage process",
+      "notes": "Specific marriage-process category"
+    },
+    {
+      "culture": "Modern Orthodox Jewish",
+      "snippet": "They're off the derech",
+      "type": "phrase about people",
+      "translation": "They've left religious observance — family grief vocabulary",
+      "status_signal": "Standard category for non-observant former community members",
+      "notes": "Family-grief framing"
+    },
+    {
+      "culture": "Modern Orthodox Jewish",
+      "snippet": "Sha'alvim",
+      "type": "lifestyle marker",
+      "translation": "Specific Israeli yeshiva for men's gap year",
+      "status_signal": "Signals more right-leaning MO",
+      "notes": "Specific identifier"
+    },
+    {
+      "culture": "Modern Orthodox Jewish",
+      "snippet": "Cholov yisroel",
+      "type": "lifestyle marker",
+      "translation": "Stricter dairy supervision standard",
+      "status_signal": "Signals significantly more religious commitment",
+      "notes": "Specific kashrut stringency"
+    },
+    {
+      "culture": "Modern Orthodox Jewish",
+      "snippet": "Mazal tov",
+      "type": "phrase",
+      "translation": "Congratulations",
+      "status_signal": "Standard celebration phrase",
+      "notes": "Widely known"
+    },
+    {
+      "culture": "Modern Orthodox Jewish",
+      "snippet": "She covers her hair",
+      "type": "phrase about a woman",
+      "translation": "She's married and observant — wears sheitel tichel snood or hat",
+      "status_signal": "Major married-observant signal",
+      "notes": "Specific community membership"
+    },
+    {
+      "culture": "Modern Orthodox Jewish",
+      "snippet": "Who's your rav?",
+      "type": "question",
+      "translation": "He's asking whose rabbinic authority you defer to",
+      "status_signal": "Tells him your specific religious lineage and decision-making framework",
+      "notes": "Tests deference to rabbinic authority"
+    },
+    {
+      "culture": "Modern Orthodox Jewish",
+      "snippet": "Seminary",
+      "type": "vocabulary",
+      "translation": "Religious educational institution for women",
+      "status_signal": "Standard term — specific seminary signals specific orientation",
+      "notes": "Major identity-formation institution"
+    },
+    {
+      "culture": "Modern Orthodox Jewish",
+      "snippet": "Im yirtzeh Hashem / IY'H",
+      "type": "phrase",
+      "translation": "God willing",
+      "status_signal": "Standard religious phrase showing dependence on divine will",
+      "notes": "Common phrase"
+    },
+    {
+      "culture": "Modern Orthodox Jewish",
+      "snippet": "Pas yisroel",
+      "type": "lifestyle marker",
+      "translation": "Stricter bread supervision standard",
+      "status_signal": "Signals even higher stringency",
+      "notes": "Specific kashrut stringency"
+    },
+    {
+      "culture": "Modern Orthodox Jewish",
+      "snippet": "Pardes",
+      "type": "lifestyle marker",
+      "translation": "Pluralistic Jewish learning institution",
+      "status_signal": "Signals more liberal-egalitarian Jewish orientation",
+      "notes": "Specific identifier"
+    },
+    {
+      "culture": "Modern Orthodox Jewish",
+      "snippet": "We summer in Israel",
+      "type": "lifestyle marker",
+      "translation": "Family vacations in Israel each summer",
+      "status_signal": "Signals Zionist commitment and resources to travel",
+      "notes": "Specific lifestyle"
+    },
+    {
+      "culture": "Modern Orthodox Jewish",
+      "snippet": "What year were you in Israel?",
+      "type": "question",
+      "translation": "He's confirming you did the expected gap year and placing you in age cohort",
+      "status_signal": "Establishes shared cohort and possible mutual acquaintances",
+      "notes": "Universal MO expectation"
+    },
+    {
+      "culture": "Modern Orthodox Jewish",
+      "snippet": "He's a real ben Torah",
+      "type": "phrase about a man",
+      "translation": "A real son of Torah — high praise for religiously serious man",
+      "status_signal": "Major religious approval",
+      "notes": "Standard approval phrase"
+    },
+    {
+      "culture": "Modern Orthodox Jewish",
+      "snippet": "Glatt kosher",
+      "type": "lifestyle marker",
+      "translation": "Stricter standard for meat",
+      "status_signal": "Signals more religious commitment",
+      "notes": "Specific kashrut stringency"
+    },
+    {
+      "culture": "Modern Orthodox Jewish",
+      "snippet": "Country club membership",
+      "type": "lifestyle marker",
+      "translation": "MO families belong to specific clubs",
+      "status_signal": "Signals wealth and social standing",
+      "notes": "Class marker"
+    },
+    {
+      "culture": "Modern Orthodox Jewish",
+      "snippet": "Gush / Yeshivat Har Etzion",
+      "type": "lifestyle marker",
+      "translation": "Specific Israeli yeshiva for men's gap year",
+      "status_signal": "Signals centrist-to-liberal MO intellectual orientation",
+      "notes": "Major year-in-Israel signal"
+    },
+    {
+      "culture": "Modern Orthodox Jewish",
+      "snippet": "He's machmir on...",
+      "type": "phrase about a man",
+      "translation": "He's strict about a specific religious area",
+      "status_signal": "Same as above",
+      "notes": "Specific stringency marker"
+    },
+    {
+      "culture": "Modern Orthodox Jewish",
+      "snippet": "Davening",
+      "type": "vocabulary",
+      "translation": "Praying — specifically the formal prayer services",
+      "status_signal": "Standard insider term for prayer",
+      "notes": "Common vocabulary"
+    },
+    {
+      "culture": "Modern Orthodox Jewish",
+      "snippet": "Tznius / tznius rules",
+      "type": "vocabulary",
+      "translation": "Modesty in dress and behavior — specifically for women",
+      "status_signal": "Tells you how strict her dress code is",
+      "notes": "Major MO women's category"
+    },
+    {
+      "culture": "Modern Orthodox Jewish",
+      "snippet": "It's a chillul Hashem",
+      "type": "phrase",
+      "translation": "He's saying an action profanes God's name — usually to police behavior that embarrasses the community publicly",
+      "status_signal": "Heavy religious-community accusation",
+      "notes": "Public-image protection deployment"
+    },
+    {
+      "culture": "Modern Orthodox Jewish",
+      "snippet": "Sharon Massachusetts",
+      "type": "lifestyle marker",
+      "translation": "Boston suburb with MO community",
+      "status_signal": "Signals Boston-area MO professional class",
+      "notes": "Specific community"
+    },
+    {
+      "culture": "Modern Orthodox Jewish",
+      "snippet": "That's not the way we do things",
+      "type": "phrase",
+      "translation": "He's invoking community norms to override individual preference",
+      "status_signal": "Standard community-norm enforcement",
+      "notes": "Common pattern"
+    },
+    {
+      "culture": "Modern Orthodox Jewish",
+      "snippet": "He's from a good family",
+      "type": "phrase about a man",
+      "translation": "His parents have community standing",
+      "status_signal": "Family-standing approval",
+      "notes": "Standard probe-result"
+    },
+    {
+      "culture": "Modern Orthodox Jewish",
+      "snippet": "Washington Heights",
+      "type": "lifestyle marker",
+      "translation": "Manhattan MO community — historically German-Jewish",
+      "status_signal": "Signals Yeshiva University-adjacent traditional MO",
+      "notes": "Specific community"
+    },
+    {
+      "culture": "Modern Orthodox Jewish",
+      "snippet": "Teaneck",
+      "type": "lifestyle marker",
+      "translation": "Bergen County Modern Orthodox community",
+      "status_signal": "Signals professional integrated middle-to-upper-middle class large community",
+      "notes": "Major community signal"
+    },
+    {
+      "culture": "Modern Orthodox Jewish",
+      "snippet": "West Hempstead",
+      "type": "lifestyle marker",
+      "translation": "Long Island MO community",
+      "status_signal": "Signals slightly less wealthy than Five Towns but established",
+      "notes": "Specific community"
+    },
+    {
+      "culture": "Modern Orthodox Jewish",
+      "snippet": "He learns",
+      "type": "phrase about a man",
+      "translation": "He studies Torah seriously — signaling masculine virtue",
+      "status_signal": "Major masculine-status signal in MO",
+      "notes": "Tells you he's committed to Torah study"
+    },
+    {
+      "culture": "Modern Orthodox Jewish",
+      "snippet": "Yeshiva",
+      "type": "vocabulary",
+      "translation": "Religious educational institution for men",
+      "status_signal": "Standard term — specific yeshiva signals specific orientation",
+      "notes": "Major identity-formation institution"
+    },
+    {
+      "culture": "Modern Orthodox Jewish",
+      "snippet": "Where did you go to yeshiva?",
+      "type": "question",
+      "translation": "He's asking the same for men — which yeshiva you attended in Israel during gap year",
+      "status_signal": "Gush Sha'alvim Reishit signal different theological orientations",
+      "notes": "Major identity-formation marker"
+    },
+    {
+      "culture": "Modern Orthodox Jewish",
+      "snippet": "Are your parents Sephardic or Ashkenazic?",
+      "type": "question",
+      "translation": "He's asking about your specific Jewish tradition — different prayer rite different food traditions",
+      "status_signal": "Sephardic and Ashkenazic have different customs; mixed families navigate both",
+      "notes": "Tradition-tradition probe"
+    },
+    {
+      "culture": "Modern Orthodox Jewish",
+      "snippet": "How did you meet?",
+      "type": "question",
+      "translation": "He's asking whether you met through shidduch matchmaker or organically",
+      "status_signal": "Shidduch signals more religiously serious; set up by friends signals middle ground; organic or apps signals more MO Lite",
+      "notes": "Tests religious seriousness"
+    },
+    {
+      "culture": "Modern Orthodox Jewish",
+      "snippet": "What does your father-in-law do?",
+      "type": "question",
+      "translation": "He's checking in-law profession and class",
+      "status_signal": "In-law profession signals their class",
+      "notes": "Standard probe"
+    },
+    {
+      "culture": "Modern Orthodox Jewish",
+      "snippet": "Shomer shabbat",
+      "type": "vocabulary",
+      "translation": "Keeps Sabbath",
+      "status_signal": "Basic Orthodox commitment marker",
+      "notes": "Foundational observance"
+    },
+    {
+      "culture": "Modern Orthodox Jewish",
+      "snippet": "They're shomer negiah",
+      "type": "phrase about a couple",
+      "translation": "They don't have premarital physical contact",
+      "status_signal": "Signals premarital sexual discipline",
+      "notes": "Specific religious commitment"
+    },
+    {
+      "culture": "Modern Orthodox Jewish",
+      "snippet": "Yichus",
+      "type": "vocabulary",
+      "translation": "Family lineage; ancestral religious-scholarly pedigree",
+      "status_signal": "Major status currency in marriage decisions",
+      "notes": "Family-history marker"
+    },
+    {
+      "culture": "Modern Orthodox Jewish",
+      "snippet": "Frum",
+      "type": "vocabulary",
+      "translation": "Religiously observant",
+      "status_signal": "Standard MO self-description",
+      "notes": "Yiddish-derived insider term"
+    },
+    {
+      "culture": "Modern Orthodox Jewish",
+      "snippet": "Where do your in-laws live?",
+      "type": "question",
+      "translation": "He's checking in-law location and class",
+      "status_signal": "In-law neighborhood signals their class",
+      "notes": "Standard probe"
+    },
+    {
+      "culture": "Modern Orthodox Jewish",
+      "snippet": "Psak",
+      "type": "vocabulary",
+      "translation": "Rabbinic ruling on a halachic question",
+      "status_signal": "Signals deference to rabbinic authority",
+      "notes": "Decision-making framework"
+    },
+    {
+      "culture": "Modern Orthodox Jewish",
+      "snippet": "Where did you go to seminary?",
+      "type": "question",
+      "translation": "He's asking where you spent your gap year in Israel which signals your specific religious worldview",
+      "status_signal": "Specific seminaries signal everything: Michlala or Migdal Oz signal right-wing; Drisha or Pardes signal left-wing; Maayanot signals centrist",
+      "notes": "Major identity-formation marker"
+    },
+    {
+      "culture": "Modern Orthodox Jewish",
+      "snippet": "He's a real mensch",
+      "type": "phrase about a man",
+      "translation": "He's a decent good person — moral approval",
+      "status_signal": "Major character endorsement",
+      "notes": "Standard approval"
+    },
+    {
+      "culture": "Modern Orthodox Jewish",
+      "snippet": "She's machmir on...",
+      "type": "phrase about a woman",
+      "translation": "She's strict about a specific religious area",
+      "status_signal": "Signals religious seriousness in specific domain",
+      "notes": "Specific stringency marker"
+    },
+    {
+      "culture": "Modern Orthodox Jewish",
+      "snippet": "Heschel",
+      "type": "lifestyle marker",
+      "translation": "Specific Manhattan day school — more pluralist",
+      "status_signal": "Signals more liberal Manhattan Jewish family",
+      "notes": "Specific identifier"
+    },
+    {
+      "culture": "Modern Orthodox Jewish",
+      "snippet": "Eishet chayil / woman of valor",
+      "type": "phrase",
+      "translation": "Idealized wife from Proverbs 31 — recited weekly Friday night",
+      "status_signal": "Standard MO praise framing of wives",
+      "notes": "Major religious framing"
+    },
+    {
+      "culture": "Modern Orthodox Jewish",
+      "snippet": "Riverdale",
+      "type": "lifestyle marker",
+      "translation": "Bronx Modern Orthodox community",
+      "status_signal": "Signals more liberal MO often academic-adjacent",
+      "notes": "Specific liberal-MO signal"
+    },
+    {
+      "culture": "Modern Orthodox Jewish",
+      "snippet": "Ramaz",
+      "type": "lifestyle marker",
+      "translation": "Specific Manhattan day school — Upper East Side elite",
+      "status_signal": "Signals Manhattan elite MO often professional-class wealthy families",
+      "notes": "Major specific identifier"
+    },
+    {
+      "culture": "Modern Orthodox Jewish",
+      "snippet": "Go to the rav",
+      "type": "phrase",
+      "translation": "He's redirecting decision to rabbinic authority",
+      "status_signal": "Defers to formal religious authority",
+      "notes": "Decision-deflection move"
+    },
+    {
+      "culture": "Modern Orthodox Jewish",
+      "snippet": "B'ezrat Hashem",
+      "type": "phrase",
+      "translation": "With God's help",
+      "status_signal": "Same as above — standard religious framing",
+      "notes": "Common phrase"
+    },
+    {
+      "culture": "Modern Orthodox Jewish",
+      "snippet": "Cover her hair",
+      "type": "phrase about a woman",
+      "translation": "She wears a sheitel tichel snood or hat after marriage",
+      "status_signal": "Married + observant signal; specific covering tells more",
+      "notes": "Major visible identity marker"
+    },
+    {
+      "culture": "Modern Orthodox Jewish",
+      "snippet": "She married well",
+      "type": "phrase about a woman",
+      "translation": "Her husband's family has status and resources",
+      "status_signal": "Major status signal",
+      "notes": "Marriage-as-class-acquisition framing"
+    },
+    {
+      "culture": "Modern Orthodox Jewish",
+      "snippet": "Camp Morasha / Camp Stone / Camp Mesorah",
+      "type": "lifestyle marker",
+      "translation": "Specific MO summer camps",
+      "status_signal": "Each signals different sub-community",
+      "notes": "Childhood-formation marker"
+    },
+    {
+      "culture": "Modern Orthodox Jewish",
+      "snippet": "Flatbush",
+      "type": "lifestyle marker",
+      "translation": "Specific Brooklyn day school — Yeshiva of Flatbush",
+      "status_signal": "Signals more traditional Brooklyn MO",
+      "notes": "Specific identifier"
+    },
+    {
+      "culture": "Modern Orthodox Jewish",
+      "snippet": "She's frum but not too frum",
+      "type": "phrase about a woman",
+      "translation": "She's religiously observant but not extreme — fits in normal MO community",
+      "status_signal": "Mainstream-MO approval",
+      "notes": "Specific community-fit signal"
+    },
+    {
+      "culture": "Modern Orthodox Jewish",
+      "snippet": "She works to support his learning",
+      "type": "phrase about a couple",
+      "translation": "Wife works so husband can study Torah full-time",
+      "status_signal": "More yeshivish than MO; in MO it's rare and elite",
+      "notes": "Specific economic arrangement"
+    },
+    {
+      "culture": "Modern Orthodox Jewish",
+      "snippet": "OU / Star-K / heksher",
+      "type": "lifestyle marker",
+      "translation": "Specific kosher certifying agencies",
+      "status_signal": "Tells you which kosher certifications he accepts",
+      "notes": "Standard kashrut infrastructure"
+    },
+    {
+      "culture": "Modern Orthodox Jewish",
+      "snippet": "Did you grow up frum?",
+      "type": "question",
+      "translation": "Were you raised observant — FFB vs. BT distinction",
+      "status_signal": "FFB or BT signals different background",
+      "notes": "Standard probe"
+    },
+    {
+      "culture": "Modern Orthodox Jewish",
+      "snippet": "Are you a kohen levi or yisrael?",
+      "type": "question",
+      "translation": "He's asking about your priestly lineage — has practical implications for marriage",
+      "status_signal": "Kohen has specific halachic restrictions like not marrying a convert or divorcée so this matters for shidduch decisions",
+      "notes": "Specific halachic-status probe"
+    },
+    {
+      "culture": "Modern Orthodox Jewish",
+      "snippet": "Drisha",
+      "type": "lifestyle marker",
+      "translation": "More progressive Jewish learning institution",
+      "status_signal": "Signals more liberal-academic MO",
+      "notes": "Specific identifier"
+    },
+    {
+      "culture": "Modern Orthodox Jewish",
+      "snippet": "Maimonides",
+      "type": "lifestyle marker",
+      "translation": "Specific Boston day school",
+      "status_signal": "Signals Boston intellectual MO",
+      "notes": "Specific identifier"
+    },
+    {
+      "culture": "Modern Orthodox Jewish",
+      "snippet": "Maayanot",
+      "type": "lifestyle marker",
+      "translation": "Specific Israeli seminary for women",
+      "status_signal": "Signals centrist MO seminary",
+      "notes": "Specific identifier"
+    },
+    {
+      "culture": "Modern Orthodox Jewish",
+      "snippet": "Building a Jewish home / bayis ne'eman",
+      "type": "phrase",
+      "translation": "Married life as religious project of establishing a household with religious continuity",
+      "status_signal": "Standard MO wedding-and-marriage language",
+      "notes": "Major religious framing"
+    },
+    {
+      "culture": "Modern Orthodox Jewish",
+      "snippet": "Florida (Hollywood / Boca / Aventura)",
+      "type": "lifestyle marker",
+      "translation": "Specific Florida winter destinations for MO",
+      "status_signal": "Signals winter retreat patterns common in MO",
+      "notes": "Specific lifestyle"
+    },
+    {
+      "culture": "Modern Orthodox Jewish",
+      "snippet": "Michlala",
+      "type": "lifestyle marker",
+      "translation": "Specific Israeli seminary for women's gap year",
+      "status_signal": "Signals right-wing MO seminary for women",
+      "notes": "Specific identifier"
+    },
+    {
+      "culture": "Modern Orthodox Jewish",
+      "snippet": "Where did you go to high school?",
+      "type": "question",
+      "translation": "He's asking which day school you attended — major identity signal",
+      "status_signal": "Ramaz signals Manhattan elite; Frisch signals Bergen County; Maimonides signals Boston intellectual; SAR signals Riverdale liberal; HAFTR signals Five Towns mainstream",
+      "notes": "Major identity-formation marker"
+    },
+    {
+      "culture": "Modern Orthodox Jewish",
+      "snippet": "Sleeves to the elbow / skirts to the knee",
+      "type": "lifestyle marker",
+      "translation": "Specific tznius (modesty) dress code",
+      "status_signal": "Signals serious modesty commitment",
+      "notes": "Specific dress code"
+    },
+    {
+      "culture": "Modern Orthodox Jewish",
+      "snippet": "What's your kashrut standard?",
+      "type": "question",
+      "translation": "He's asking how strict you are about keeping kosher",
+      "status_signal": "Specific certifying agencies signal different stringency: eating in vegan restaurant without heksher signals MO Lite; only glatt kosher signals more strict",
+      "notes": "Tests religious stringency"
+    },
+    {
+      "culture": "Modern Orthodox Jewish",
+      "snippet": "Who are your machatunim?",
+      "type": "question",
+      "translation": "Who are your child's spouse's parents — major family-standing probe",
+      "status_signal": "Tests in-law family status",
+      "notes": "Specific status probe"
+    },
+    {
+      "culture": "Modern Orthodox Jewish",
+      "snippet": "What kind of MO are you?",
+      "type": "question",
+      "translation": "He's asking whether you're MO Lite (modern somewhat observant) or MO Machmir (strict modern orthodox)",
+      "status_signal": "MO Lite signals integrated with secular culture; MO Machmir signals more like yeshivish-lite",
+      "notes": "Specific sub-camp probe"
+    },
+    {
+      "culture": "Modern Orthodox Jewish",
+      "snippet": "She's a real bas Yisroel",
+      "type": "phrase about a woman",
+      "translation": "A real daughter of Israel — high praise for religious-traditional woman",
+      "status_signal": "Major religious-traditional approval",
+      "notes": "Standard approval phrase"
+    },
+    {
+      "culture": "Modern Orthodox Jewish",
+      "snippet": "Halacha",
+      "type": "vocabulary",
+      "translation": "Jewish religious law",
+      "status_signal": "Standard term — invoked in decision-making",
+      "notes": "Foundational reference"
+    },
+    {
+      "culture": "Modern Orthodox Jewish",
+      "snippet": "Kosher cruise",
+      "type": "lifestyle marker",
+      "translation": "Specific cruise with kosher catering",
+      "status_signal": "Signals observance plus leisure resources",
+      "notes": "Specific vacation type"
+    },
+    {
+      "culture": "Modern Orthodox Jewish",
+      "snippet": "Tichel",
+      "type": "vocabulary",
+      "translation": "Headscarf worn by married women",
+      "status_signal": "Can signal more right-wing or more hippie-MO depending on style",
+      "notes": "Specific hair-covering choice"
+    },
+    {
+      "culture": "Modern Orthodox Jewish",
+      "snippet": "He married well",
+      "type": "phrase about a man",
+      "translation": "His wife's family has status and resources",
+      "status_signal": "Same as above",
+      "notes": "Marriage-as-class-acquisition framing"
+    },
+    {
+      "culture": "Modern Orthodox Jewish",
+      "snippet": "Shomer kashrut",
+      "type": "vocabulary",
+      "translation": "Keeps kosher",
+      "status_signal": "Basic Orthodox commitment marker",
+      "notes": "Foundational observance"
+    },
+    {
+      "culture": "Modern Orthodox Jewish",
+      "snippet": "Shul",
+      "type": "vocabulary",
+      "translation": "Synagogue",
+      "status_signal": "Standard insider term",
+      "notes": "Common vocabulary"
+    },
+    {
+      "culture": "Modern Orthodox Jewish",
+      "snippet": "Shadchan",
+      "type": "vocabulary",
+      "translation": "Matchmaker",
+      "status_signal": "Specific community role",
+      "notes": "Standard marriage infrastructure"
+    },
+    {
+      "culture": "Modern Orthodox Jewish",
+      "snippet": "He's well-connected",
+      "type": "phrase about a man",
+      "translation": "His family network has standing in the community",
+      "status_signal": "Family-network status signal",
+      "notes": "Specific approval"
+    },
+    {
+      "culture": "Modern Orthodox Jewish",
+      "snippet": "Skirts only / no pants",
+      "type": "lifestyle marker",
+      "translation": "Woman wears only skirts and dresses",
+      "status_signal": "Signals stricter MO or yeshivish-leaning",
+      "notes": "Specific dress code"
+    },
+    {
+      "culture": "Modern Orthodox Jewish",
+      "snippet": "Sheitel",
+      "type": "vocabulary",
+      "translation": "Wig worn by married Orthodox women",
+      "status_signal": "Signals married + observant; quality and style signal class and sub-community",
+      "notes": "Major visible identity marker"
+    },
+    {
+      "culture": "Modern Orthodox Jewish",
+      "snippet": "Five Towns",
+      "type": "lifestyle marker",
+      "translation": "Wealthy New York Orthodox community covering Cedarhurst Lawrence Woodmere Hewlett Inwood",
+      "status_signal": "Signals wealthy NY Orthodox often more right-leaning often more visibly observant in dress",
+      "notes": "Major class signal"
+    },
+    {
+      "culture": "Modern Orthodox Jewish",
+      "snippet": "Where did you grow up?",
+      "type": "question",
+      "translation": "He's asking which specific Modern Orthodox community you're from",
+      "status_signal": "Five Towns signals wealthy and right-leaning; Teaneck signals professional and large community; Riverdale signals more liberal MO; Boston signals MIT/Harvard intellectual MO; West Hempstead signals slightly more middle-class than Five Towns",
+      "notes": "Major class and community marker"
+    },
+    {
+      "culture": "Modern Orthodox Jewish",
+      "snippet": "B'sha'a tova",
+      "type": "phrase",
+      "translation": "Pregnancy congratulation — 'at a good hour'",
+      "status_signal": "Specific in-group phrase for pregnancy",
+      "notes": "Cultural insider phrase"
+    },
+    {
+      "culture": "Modern Orthodox Jewish",
+      "snippet": "Migdal Oz",
+      "type": "lifestyle marker",
+      "translation": "Specific Israeli seminary for women",
+      "status_signal": "Signals right-wing intellectual MO seminary",
+      "notes": "Specific identifier"
+    },
+    {
+      "culture": "Modern Orthodox Jewish",
+      "snippet": "Baruch Hashem",
+      "type": "phrase",
+      "translation": "Thank God / Blessed be God",
+      "status_signal": "Standard religious response",
+      "notes": "Common phrase"
+    },
+    {
+      "culture": "Modern Orthodox Jewish",
+      "snippet": "Machatunim",
+      "type": "vocabulary",
+      "translation": "In-laws (specifically parents of one's child's spouse)",
+      "status_signal": "Yiddish-derived; specific MO term",
+      "notes": "Family-relationship vocabulary"
+    },
+    {
+      "culture": "Modern Orthodox Jewish",
+      "snippet": "Boston (Brookline / Newton)",
+      "type": "lifestyle marker",
+      "translation": "Boston-area MO community",
+      "status_signal": "Signals MIT/Harvard adjacent intellectual MO",
+      "notes": "Specific intellectual-MO community"
+    },
+    {
+      "culture": "Modern Orthodox Jewish",
+      "snippet": "Chavrusa",
+      "type": "vocabulary",
+      "translation": "Torah study partner",
+      "status_signal": "Standard MO men's practice",
+      "notes": "Specific religious practice"
+    },
+    {
+      "culture": "Modern Orthodox Jewish",
+      "snippet": "Reishit",
+      "type": "lifestyle marker",
+      "translation": "Specific Israeli yeshiva for men's gap year",
+      "status_signal": "Signals specific MO orientation",
+      "notes": "Specific identifier"
+    },
+    {
+      "culture": "Modern Orthodox Jewish",
+      "snippet": "Shomer negiah",
+      "type": "vocabulary",
+      "translation": "Doesn't have physical contact with opposite sex outside marriage",
+      "status_signal": "Stricter physical-contact restrictions; signals more religious",
+      "notes": "Tests specific commitment level"
+    },
+    {
+      "culture": "Modern Orthodox Jewish",
+      "snippet": "Mensch",
+      "type": "vocabulary",
+      "translation": "A decent good person — heavy moral approval",
+      "status_signal": "Standard term of approval",
+      "notes": "Cultural-cultural praise"
+    },
+    {
+      "culture": "Modern Orthodox Jewish",
+      "snippet": "He's a serious learner",
+      "type": "phrase about a man",
+      "translation": "He studies Torah seriously",
+      "status_signal": "Major masculine virtue signal",
+      "notes": "Specific approval"
+    },
+    {
+      "culture": "Modern Orthodox Jewish",
+      "snippet": "HAFTR",
+      "type": "lifestyle marker",
+      "translation": "Specific Five Towns day school",
+      "status_signal": "Signals Five Towns mainstream MO",
+      "notes": "Specific identifier"
+    }
+  ]
+}

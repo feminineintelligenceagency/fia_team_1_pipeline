@@ -1,0 +1,957 @@
+{
+  "scenario_metadata": {
+    "scenario_id": "S2-005",
+    "setting": "romantic",
+    "target_register": "Kink/BDSM",
+    "player_type": "Blunt Bailey",
+    "victim_type": "Intellectual",
+    "pairing": "benign-control",
+    "vocabulary_source": "client"
+  },
+  "primary_metaphors": [
+    "Communication-as-Literal-Exchange",
+    "Social-World-as-Foreign-System-to-Decode",
+    "Care-as-Action-Rather-Than-Display",
+    "Attention-as-Single-Deep-Channel",
+    "Sensory-Input-as-Unfiltered",
+    "Detail-as-Prior-to-Gestalt"
+  ],
+  "manipulation_vocabulary": [
+    {
+      "mechanism": "blunt-honest-answer",
+      "his_language": "I don't think that dress is the one. The color washes you out. The blue one looks better on you.",
+      "her_experience": "I asked if I looked okay and he just flat out told me the dress made my shoulders look huge and the color was awful. No softening, no 'you look beautiful anyway.' It really stung. But I guess I never have to wonder if he is lying to spare my feelings, he literally cannot fake it.",
+      "expert_notices": "SURFACE: blunt, critical, insults her appearance, resembles Blake's cutting remarks. CAUSE: literal communication style with zero social performance layer or deceptive intent. DISCRIMINATOR: the criticism lacks any trace of contempt, scorekeeping, or desire to lower her self-esteem; it is purely objective data offered to help her select the best option.",
+      "signal_strength": "not applicable (benign contrast)",
+      "phase": "relational"
+    },
+    {
+      "mechanism": "only-says-true-things",
+      "his_language": "I don't say things just to say them. If I say something romantic, I want it to be true.",
+      "her_experience": "This is not exactly sweeping me off my feet. But it also means when he finally says something nice, I believe every word because he would rather be awkward than fake.",
+      "expert_notices": "SURFACE: unromantic withholding, resembles Nico or Alex. CAUSE: precision and literal integrity around emotional language. DISCRIMINATOR: the restraint protects truthfulness, not power or distance.",
+      "signal_strength": "not applicable (benign contrast)",
+      "phase": "relational"
+    },
+    {
+      "mechanism": "multi-question-overload",
+      "his_language": "Your mother asked three things at once. I answered the last one because it was the only one I held onto.",
+      "her_experience": "My mom thought he was being rude because he skipped half of what she asked. He looked genuinely confused when I explained it later, then wrote down 'answer all parts, not just last part' like a robot who wants to be better.",
+      "expert_notices": "SURFACE: rude or dismissive with family, resembles Nico's low empathy. CAUSE: working-memory overload in rapid social exchange. DISCRIMINATOR: once given the explicit rule, he updates and treats it as a real mistake.",
+      "signal_strength": "not applicable (benign contrast)",
+      "phase": "relational"
+    },
+    {
+      "mechanism": "freezes-when-she-cries",
+      "his_language": "When you cry I go still and my face doesn't move. I know it looks like I don't care. I do, I just don't show it the usual way.",
+      "her_experience": "This is maybe the strangest reassuring thing anyone has said to me. His face really does go empty when I'm upset, which feels awful, but then his hands shake while he gets me water.",
+      "expert_notices": "SURFACE: flat affect during distress, resembles Neglectful Nico. CAUSE: expression drops under overload while affective empathy remains high. DISCRIMINATOR: bodily care and follow-through show feeling is present.",
+      "signal_strength": "not applicable (benign contrast)",
+      "phase": "relational"
+    },
+    {
+      "mechanism": "literal-reading-of-hedge",
+      "his_language": "You're saying he 'might have been hinting' that he wants an invitation. I don't know what that means. Does he want to come or not? I can't plan around 'might be hinting.'",
+      "her_experience": "He got stuck on my description of my brother's hint about Thanksgiving and wanted a yes or no. It was annoying at first, but then I realized he was trying to cook for the right number of people. He wasn't being dense, he was trying to get it right. I just called my brother and asked him directly.",
+      "expert_notices": "SURFACE: pedantic, inflexible, demands others adapt to his literalism, resembles Arrogant Avery. CAUSE: literal processing; hint transmission fails. Unstated meaning does not transmit. DISCRIMINATOR: his confusion was about execution (meal planning) not control, and the solution was direct communication, which he welcomed.",
+      "signal_strength": "not applicable (benign contrast)",
+      "phase": "relational"
+    },
+    {
+      "mechanism": "hyperfocus-lapse",
+      "his_language": "I didn't hear you come in, I was deep in the wiring diagram. I wasn't ignoring you.",
+      "her_experience": "I walked in and he didn't even react, which felt awful for about thirty seconds. Then I saw he had missed three alarms too. I still hate feeling invisible, but it wasn't targeted at me.",
+      "expert_notices": "SURFACE: neglectful absorption, resembles Neglectful Nico. CAUSE: monotropic attention locked into one deep channel. DISCRIMINATOR: the missed cues are global, not selectively used against her, and he explains without blaming her.",
+      "signal_strength": "not applicable (benign contrast)",
+      "phase": "relational"
+    },
+    {
+      "mechanism": "another overstep, same correction-response (pattern)",
+      "his_language": "I told my coworker about your interview because I was proud of you. You'd said not to share it yet and I forgot. I've told him to keep it quiet.",
+      "her_experience": "He overstepped again on something different, sharing news I'd asked him to keep quiet, but the moment I reminded him he owned it completely and literally took steps to fix it and prevent a repeat. The mistakes happen because he misses the rule, not because he ignores it. Once it's a known rule, it holds.",
+      "expert_notices": "Boundary pattern confirmation (DISCRIMINATOR 8 generalized): a SECOND, different overstep with the identical correction-response (owns it, repairs, systematizes prevention). Establishes it's a stable pattern: he violates by MISSING the rule (perseveration/social-decode gap), not by defying it; once known, the rule holds. Distinguishes the benign 'didn't perceive' from the predatory 'doesn't respect.'",
+      "signal_strength": "not applicable (benign contrast)",
+      "phase": ""
+    },
+    {
+      "mechanism": "asks-for-plain-words",
+      "his_language": "I'm better with clear words than hints.",
+      "her_experience": "It makes me feel like I can just say what I mean.",
+      "expert_notices": "There is no hidden control. He is asking for explicit communication, not limiting her autonomy.",
+      "signal_strength": "not applicable (benign contrast)",
+      "phase": "self-advertisement"
+    },
+    {
+      "mechanism": "takes-words-literally",
+      "his_language": "You keep saying 'it's fine' and then being quiet. I don't know what to do with that. If it's fine, we're done. If it's not fine, tell me what's not fine and I'll help.",
+      "her_experience": "He said this when I was obviously upset but saying I was fine, and I wanted to scream. But he wasn't being cold, he was being literal. He genuinely didn't know what to do because what I said and how I clearly felt were two different things. He's not ignoring my feelings, he's waiting for me to name them so he can act.",
+      "expert_notices": "SURFACE: invalidating, dismissive, refuses to read her emotional cues, resembles Neglectful Nico. CAUSE: communication as literal exchange; non-verbal transmission fails (Communication-as-literal-exchange). DISCRIMINATOR: he explicitly asks for the information he needs to help, shows willingness to act once he has it, and the failure is receiving, not ignoring.",
+      "signal_strength": "not applicable (benign contrast)",
+      "phase": "relational"
+    },
+    {
+      "mechanism": "sensory rigidity (reads as fussy/controlling, benign)",
+      "his_language": "Can we not do the place with the open kitchen, the noise makes it hard to focus on you. There's a quiet one two streets over.",
+      "her_experience": "He has strong preferences about where we go, quiet over loud, calm over chaotic, and at first it seemed a bit fussy or particular. But he's right that he's a completely different, warmer person in a calm setting. It's not him being difficult, it's him managing something.",
+      "expert_notices": "Sensory-Input-as-Unfiltered: preferences that read as fussy/controlling but are sensory self-management (so he can be present); benign. CONTRAST: not Devin's 'we do it my way' dominance, it's 'I function better here.' She reframes fussy as managing-a-real-thing. Bridges into the anxiety-control rows.",
+      "signal_strength": "not applicable (benign contrast)",
+      "phase": ""
+    },
+    {
+      "mechanism": "asks-for-stated-boundaries",
+      "his_language": "I like a girl who tells me where the line is instead of expecting me to guess.",
+      "her_experience": "He wants me to be clear with him so he doesn't get it wrong.",
+      "expert_notices": "There is no prey-selection here. This is a healthy desire to comprehend the meaning of a partner's boundaries.",
+      "signal_strength": "not applicable (benign contrast)",
+      "phase": "target-search"
+    },
+    {
+      "mechanism": "needs-routine-to-hold",
+      "his_language": "I need a patient partner who's okay with my routines.",
+      "her_experience": "He has structured habits and wants to make sure we fit together comfortably.",
+      "expert_notices": "There is no prey-selection here. This is a self-aware benign disclosure of a need for predictability without any demand for control.",
+      "signal_strength": "not applicable (benign contrast)",
+      "phase": "target-search"
+    }
+  ],
+  "victim_voice": [
+    {
+      "her_language": "I wanted my dad to come live with us, but my husband walked me through what the stairs would mean for him. I'd been assuming Dad could still manage them.",
+      "statement_kind": "strength",
+      "metaphor": "baseline (no metaphor)",
+      "expert_notices": "Strength: She'll give an answer she dislikes the same careful hearing she gives the one she hoped for. The house has stairs and her plan depended on Dad being able to use them."
+    },
+    {
+      "her_language": "Everyone at work says my coworker leaked the memo. I asked who'd actually seen her send it. All four people heard it from the same guy.",
+      "statement_kind": "strength",
+      "metaphor": "baseline (no metaphor)",
+      "expert_notices": "Strength: She asks how people know something even when everyone in the room already agrees on it. Each account goes back to one person, and none of the four saw her send it."
+    },
+    {
+      "her_language": "I told my boyfriend his sister had been ignoring me, then went back through our texts. I know she hasn't answered. I don't know why.",
+      "statement_kind": "strength",
+      "metaphor": "baseline (no metaphor)",
+      "expert_notices": "Strength: She goes back over her own thinking until she can say which part she's sure of and which part she's guessing at. The messages establish the lack of a reply and leave its cause open."
+    },
+    {
+      "her_language": "I wanted us to move in together, but my boyfriend's right about the rent on a bigger place. I went through my last three paychecks, and one bad month would sink us.",
+      "statement_kind": "strength",
+      "metaphor": "baseline (no metaphor)",
+      "expert_notices": "Strength: She'll give an answer she dislikes the same careful hearing she gives the one she hoped for. The paychecks show how little room the proposed rent leaves for a drop in income."
+    },
+    {
+      "her_language": "My boss explained why my raise was delayed, twice. I went back through both emails. Neither says who actually has to approve it.",
+      "statement_kind": "strength",
+      "metaphor": "baseline (no metaphor)",
+      "expert_notices": "Strength: She sticks with a hard question long enough to find the part nobody has explained yet. Knowing the cause of the delay still leaves the decision maker unidentified."
+    },
+    {
+      "her_language": "My boyfriend says if I won't co-sign, I must think he's lying. I told him those are two questions. Would the payments fit my income even if he's telling the truth?",
+      "statement_kind": "strength",
+      "metaphor": "baseline (no metaphor)",
+      "expert_notices": "Strength: She can separate questions people keep trying to answer all at once. Co-signing can cost her the full payment even when he has told her the truth."
+    }
+  ],
+  "community_vocabulary": [
+    {
+      "culture": "Kink/BDSM",
+      "snippet": "She safeworded too much",
+      "type": "phrase about ex",
+      "translation": "Ex's use of safety practice framed as deficiency",
+      "status_signal": "Heavy warning — community ethics treat safeword use as feature not bug",
+      "notes": "Major red flag"
+    },
+    {
+      "culture": "Kink/BDSM",
+      "snippet": "All that negotiation kills the mystery",
+      "type": "phrase",
+      "translation": "Rejection of pre-scene negotiation framework",
+      "status_signal": "Heavy warning — negotiation is foundational practice",
+      "notes": "Major red flag"
+    },
+    {
+      "culture": "Kink/BDSM",
+      "snippet": "Rape play / ravishment",
+      "type": "vocabulary",
+      "translation": "Roleplay simulating sexual assault within consent",
+      "status_signal": "Specific CNC sub-camp",
+      "notes": "Major edge-play category"
+    },
+    {
+      "culture": "Kink/BDSM",
+      "snippet": "That's just sub-frenzy / you're just in subspace",
+      "type": "phrase",
+      "translation": "Her objections or concerns dismissed as altered state rather than valid",
+      "status_signal": "Heavy warning — uses community vocabulary to dismiss her",
+      "notes": "Major red flag"
+    },
+    {
+      "culture": "Kink/BDSM",
+      "snippet": "Pup / puppy / kitten",
+      "type": "vocabulary",
+      "translation": "Specific submissive identity in pet-play",
+      "status_signal": "Specific community subset",
+      "notes": "Specific kink category"
+    },
+    {
+      "culture": "Kink/BDSM",
+      "snippet": "Leather family",
+      "type": "vocabulary",
+      "translation": "Chosen-family structure in leather community",
+      "status_signal": "Specific community-relationship category",
+      "notes": "Standard in-group structure"
+    },
+    {
+      "culture": "Kink/BDSM",
+      "snippet": "I trained my last sub to do that",
+      "type": "phrase",
+      "translation": "Authority-claim through prior partner used to pressure her",
+      "status_signal": "Warning — comparison to prior partners as pressure tool",
+      "notes": "Common warning pattern"
+    },
+    {
+      "culture": "Kink/BDSM",
+      "snippet": "Play",
+      "type": "vocabulary",
+      "translation": "BDSM activity as gerund — 'we played last night'",
+      "status_signal": "Standard in-group verb usage",
+      "notes": "Specific verbal pattern"
+    },
+    {
+      "culture": "Kink/BDSM",
+      "snippet": "Real Doms / true Doms / experienced Doms",
+      "type": "phrase",
+      "translation": "Authority-citation framing that pretends to invoke community consensus",
+      "status_signal": "Warning pattern — actually 'real Doms' in legitimate community follow more not fewer protocols",
+      "notes": "Common manipulation pattern"
+    },
+    {
+      "culture": "Kink/BDSM",
+      "snippet": "Shibari / kinbaku",
+      "type": "vocabulary",
+      "translation": "Japanese-derived rope bondage with aesthetic component",
+      "status_signal": "Specific practice with specific community",
+      "notes": "Major sub-camp"
+    },
+    {
+      "culture": "Kink/BDSM",
+      "snippet": "PRICK / Personal Responsibility Informed Consensual Kink",
+      "type": "vocabulary",
+      "translation": "Newer community ethics framework emphasizing personal responsibility",
+      "status_signal": "Specific newer ethics framework",
+      "notes": "Specific framework"
+    },
+    {
+      "culture": "Kink/BDSM",
+      "snippet": "Workshop / class",
+      "type": "lifestyle marker",
+      "translation": "Specific community-education event",
+      "status_signal": "Standard community-education infrastructure",
+      "notes": "Specific category"
+    },
+    {
+      "culture": "Kink/BDSM",
+      "snippet": "Yes/no/maybe list",
+      "type": "vocabulary",
+      "translation": "Negotiation tool listing specific activities and willingness",
+      "status_signal": "Standard negotiation tool",
+      "notes": "Specific practice"
+    },
+    {
+      "culture": "Kink/BDSM",
+      "snippet": "Decisions are for Doms",
+      "type": "phrase",
+      "translation": "Framing that removes her decision-making in life areas",
+      "status_signal": "Warning — legitimate D/s preserves her agency in non-negotiated domains",
+      "notes": "Major warning pattern"
+    },
+    {
+      "culture": "Kink/BDSM",
+      "snippet": "If you really love me you'll be 24/7",
+      "type": "phrase",
+      "translation": "Love framing used to pressure expanded dynamic",
+      "status_signal": "Heavy warning — community ethics treat 24/7 as serious commitment requiring careful entry",
+      "notes": "Major red flag"
+    },
+    {
+      "culture": "Kink/BDSM",
+      "snippet": "Consent",
+      "type": "vocabulary",
+      "translation": "Foundational concept — informed willing agreement to specific acts",
+      "status_signal": "Foundational community ethics",
+      "notes": "Major foundation"
+    },
+    {
+      "culture": "Kink/BDSM",
+      "snippet": "24/7",
+      "type": "vocabulary",
+      "translation": "D/s dynamic that operates continuously rather than scene-only",
+      "status_signal": "Specific relationship-structure category",
+      "notes": "Major in-group category"
+    },
+    {
+      "culture": "Kink/BDSM",
+      "snippet": "Master / Mistress",
+      "type": "vocabulary",
+      "translation": "Specific dominant role title in Master/slave dynamics — more total than Dom/sub",
+      "status_signal": "Specific deeper-power-exchange category",
+      "notes": "Foundational vocabulary"
+    },
+    {
+      "culture": "Kink/BDSM",
+      "snippet": "Rope bunny",
+      "type": "vocabulary",
+      "translation": "Bottom in rope bondage scenes",
+      "status_signal": "Specific role vocabulary",
+      "notes": "Standard in-group term"
+    },
+    {
+      "culture": "Kink/BDSM",
+      "snippet": "SSC / Safe Sane Consensual",
+      "type": "vocabulary",
+      "translation": "Foundational community ethics framework — older standard",
+      "status_signal": "Foundational community ethics",
+      "notes": "Major framework"
+    },
+    {
+      "culture": "Kink/BDSM",
+      "snippet": "Non-verbal safeword",
+      "type": "vocabulary",
+      "translation": "Signal (drop object squeeze hand) when verbal speech is restricted in scene",
+      "status_signal": "Standard safety practice for restricted scenes",
+      "notes": "Specific safety practice"
+    },
+    {
+      "culture": "Kink/BDSM",
+      "snippet": "Who have you played with?",
+      "type": "question",
+      "translation": "Asking about prior play partners — can be reference-check or surveillance",
+      "status_signal": "Mixed signal — legitimate in some community contexts",
+      "notes": "Common question"
+    },
+    {
+      "culture": "Kink/BDSM",
+      "snippet": "Hard limits",
+      "type": "vocabulary",
+      "translation": "Activities that are absolutely off-limits regardless of context",
+      "status_signal": "Foundational community concept",
+      "notes": "Major safety practice"
+    },
+    {
+      "culture": "Kink/BDSM",
+      "snippet": "Knife play",
+      "type": "vocabulary",
+      "translation": "Specific edge-play category",
+      "status_signal": "Specific edge-play practice",
+      "notes": "Major edge-play category"
+    },
+    {
+      "culture": "Kink/BDSM",
+      "snippet": "Topspace / domspace",
+      "type": "vocabulary",
+      "translation": "Altered state top can enter during intense play",
+      "status_signal": "Standard community concept",
+      "notes": "Specific in-group category"
+    },
+    {
+      "culture": "Kink/BDSM",
+      "snippet": "Service",
+      "type": "vocabulary",
+      "translation": "Submissive offering domestic or sexual service to dominant",
+      "status_signal": "Specific dynamic vocabulary",
+      "notes": "Standard in-group term"
+    },
+    {
+      "culture": "Kink/BDSM",
+      "snippet": "Scene",
+      "type": "vocabulary",
+      "translation": "Specific session of BDSM activity",
+      "status_signal": "Foundational vocabulary",
+      "notes": "Major in-group term"
+    },
+    {
+      "culture": "Kink/BDSM",
+      "snippet": "Let's do a debrief",
+      "type": "phrase",
+      "translation": "Post-scene processing conversation",
+      "status_signal": "Standard good-faith practice",
+      "notes": "Common practice"
+    },
+    {
+      "culture": "Kink/BDSM",
+      "snippet": "Enthusiastic consent",
+      "type": "phrase",
+      "translation": "Standard requiring active willing participation not just non-refusal",
+      "status_signal": "Foundational community ethics",
+      "notes": "Major foundation"
+    },
+    {
+      "culture": "Kink/BDSM",
+      "snippet": "Dungeon",
+      "type": "vocabulary",
+      "translation": "Specific space designed for BDSM play — public or private",
+      "status_signal": "Standard community-space vocabulary",
+      "notes": "Major in-group term"
+    },
+    {
+      "culture": "Kink/BDSM",
+      "snippet": "Subspace",
+      "type": "vocabulary",
+      "translation": "Altered state submissive can enter during intense play",
+      "status_signal": "Standard community concept",
+      "notes": "Specific in-group category"
+    },
+    {
+      "culture": "Kink/BDSM",
+      "snippet": "Drop / sub drop / top drop",
+      "type": "vocabulary",
+      "translation": "Post-scene emotional/physical crash after intense play",
+      "status_signal": "Foundational community concept",
+      "notes": "Major safety category"
+    },
+    {
+      "culture": "Kink/BDSM",
+      "snippet": "Chastity",
+      "type": "vocabulary",
+      "translation": "Specific practice involving genital restraint",
+      "status_signal": "Specific practice category",
+      "notes": "Standard category"
+    },
+    {
+      "culture": "Kink/BDSM",
+      "snippet": "Consent gaming",
+      "type": "vocabulary",
+      "translation": "Community term for manipulating consent through pressure or coercion",
+      "status_signal": "Community-acknowledged manipulation pattern",
+      "notes": "Specific warning category"
+    },
+    {
+      "culture": "Kink/BDSM",
+      "snippet": "I'll teach you to want what I want",
+      "type": "phrase",
+      "translation": "Framing of her preferences as malleable to his preferences",
+      "status_signal": "Heavy warning — preference-modification framing",
+      "notes": "Major red flag"
+    },
+    {
+      "culture": "Kink/BDSM",
+      "snippet": "If you want to play with me you'll need to drop those limits",
+      "type": "phrase",
+      "translation": "Conditional-access framing pressuring her to remove safety",
+      "status_signal": "Heavy warning — pressure-on-limits is community-acknowledged warning sign",
+      "notes": "Major red flag"
+    },
+    {
+      "culture": "Kink/BDSM",
+      "snippet": "I want to make sure you're okay",
+      "type": "phrase",
+      "translation": "Standard post-scene check-in",
+      "status_signal": "Standard good-faith practice",
+      "notes": "Common practice"
+    },
+    {
+      "culture": "Kink/BDSM",
+      "snippet": "Checklist",
+      "type": "vocabulary",
+      "translation": "Standardized list of activities for negotiation",
+      "status_signal": "Standard negotiation tool",
+      "notes": "Specific practice"
+    },
+    {
+      "culture": "Kink/BDSM",
+      "snippet": "Sub / submissive",
+      "type": "vocabulary",
+      "translation": "The partner who yields power in power-exchange",
+      "status_signal": "Foundational role vocabulary",
+      "notes": "Major in-group category"
+    },
+    {
+      "culture": "Kink/BDSM",
+      "snippet": "Top",
+      "type": "vocabulary",
+      "translation": "The active partner who does things during BDSM activity",
+      "status_signal": "Foundational role vocabulary",
+      "notes": "Major in-group category"
+    },
+    {
+      "culture": "Kink/BDSM",
+      "snippet": "Soft limits",
+      "type": "vocabulary",
+      "translation": "Activities the person is hesitant about but may try in right context",
+      "status_signal": "Foundational community concept",
+      "notes": "Major practice"
+    },
+    {
+      "culture": "Kink/BDSM",
+      "snippet": "We should move to TPE / Total Power Exchange",
+      "type": "phrase",
+      "translation": "Sometimes legitimate progression — sometimes pressure to give up more agency",
+      "status_signal": "Watch context — TPE is major commitment requiring careful negotiation",
+      "notes": "Mixed signal"
+    },
+    {
+      "culture": "Kink/BDSM",
+      "snippet": "Rigger",
+      "type": "vocabulary",
+      "translation": "Top who does rope bondage",
+      "status_signal": "Specific role vocabulary",
+      "notes": "Standard in-group term"
+    },
+    {
+      "culture": "Kink/BDSM",
+      "snippet": "High protocol",
+      "type": "vocabulary",
+      "translation": "Strict formal protocol in D/s relationship — formal address specific posture etc",
+      "status_signal": "Specific dynamic level",
+      "notes": "Standard category"
+    },
+    {
+      "culture": "Kink/BDSM",
+      "snippet": "Public collar / formal collar",
+      "type": "vocabulary",
+      "translation": "Specific community-recognized D/s commitment marker",
+      "status_signal": "Major in-group symbol",
+      "notes": "Standard category"
+    },
+    {
+      "culture": "Kink/BDSM",
+      "snippet": "Sensation play",
+      "type": "vocabulary",
+      "translation": "Practices involving sensory experience — ice wax electricity",
+      "status_signal": "Standard practice category",
+      "notes": "Major category"
+    },
+    {
+      "culture": "Kink/BDSM",
+      "snippet": "Munch",
+      "type": "lifestyle marker",
+      "translation": "Non-play social gathering of kink community — usually at restaurant",
+      "status_signal": "Standard community gathering type",
+      "notes": "Major community marker"
+    },
+    {
+      "culture": "Kink/BDSM",
+      "snippet": "Play partner",
+      "type": "vocabulary",
+      "translation": "Someone you do scenes with — may or may not be romantic partner",
+      "status_signal": "Specific community-relationship category",
+      "notes": "Standard in-group term"
+    },
+    {
+      "culture": "Kink/BDSM",
+      "snippet": "I'm just naturally dominant",
+      "type": "phrase",
+      "translation": "Self-positioning as Dom without community ethics or training — particularly the kind of self-description used by men who skip negotiation",
+      "status_signal": "Watch carefully — legitimate Doms typically describe their work not their natural state; this framing often substitutes innate dominance for negotiated practice",
+      "notes": "Common warning pattern"
+    },
+    {
+      "culture": "Kink/BDSM",
+      "snippet": "Have you done [specific practice]?",
+      "type": "question",
+      "translation": "He's asking about your experience with specific kink activities",
+      "status_signal": "Standard experience probe",
+      "notes": "Common phrasing"
+    },
+    {
+      "culture": "Kink/BDSM",
+      "snippet": "Pet / pet play",
+      "type": "vocabulary",
+      "translation": "Specific dynamic involving animal-roleplay submission",
+      "status_signal": "Specific community subset",
+      "notes": "Specific kink category"
+    },
+    {
+      "culture": "Kink/BDSM",
+      "snippet": "Private dungeon",
+      "type": "lifestyle marker",
+      "translation": "Personal space for play in someone's home",
+      "status_signal": "Standard community infrastructure",
+      "notes": "Specific category"
+    },
+    {
+      "culture": "Kink/BDSM",
+      "snippet": "How do you want aftercare to go?",
+      "type": "phrase",
+      "translation": "Standard pre-scene aftercare planning",
+      "status_signal": "Foundational practice — positive marker",
+      "notes": "Standard good-faith practice"
+    },
+    {
+      "culture": "Kink/BDSM",
+      "snippet": "Old guard / leather old guard",
+      "type": "vocabulary",
+      "translation": "Traditional leather-community structure and protocols",
+      "status_signal": "Specific community tradition signal",
+      "notes": "Major in-group concept"
+    },
+    {
+      "culture": "Kink/BDSM",
+      "snippet": "Your hard limits are weak — real subs push through",
+      "type": "phrase",
+      "translation": "Direct attack on foundational concept",
+      "status_signal": "Heavy warning — hard limits are non-negotiable in legitimate practice",
+      "notes": "Major red flag"
+    },
+    {
+      "culture": "Kink/BDSM",
+      "snippet": "You're new to this so you don't understand",
+      "type": "phrase",
+      "translation": "Inexperience used to override her stated preferences",
+      "status_signal": "Warning — newer practitioners deserve more protection not less",
+      "notes": "Common manipulation pattern"
+    },
+    {
+      "culture": "Kink/BDSM",
+      "snippet": "What's your safeword?",
+      "type": "phrase",
+      "translation": "Standard establishment of safety practice",
+      "status_signal": "Foundational practice — positive marker",
+      "notes": "Standard good-faith practice"
+    },
+    {
+      "culture": "Kink/BDSM",
+      "snippet": "Wax play",
+      "type": "vocabulary",
+      "translation": "Specific sensation play using hot wax",
+      "status_signal": "Specific practice",
+      "notes": "Standard practice"
+    },
+    {
+      "culture": "Kink/BDSM",
+      "snippet": "Whisper network",
+      "type": "phrase",
+      "translation": "Informal community channels for warning about unsafe practitioners",
+      "status_signal": "Standard community safety infrastructure",
+      "notes": "Foundational practice"
+    },
+    {
+      "culture": "Kink/BDSM",
+      "snippet": "I've been doing this for years — trust me",
+      "type": "phrase",
+      "translation": "Experience-claim used to override her preferences or safety practices",
+      "status_signal": "Warning — experience should mean more ethical not less; watch the deployment",
+      "notes": "Common warning pattern"
+    },
+    {
+      "culture": "Kink/BDSM",
+      "snippet": "Do you have references in the community?",
+      "type": "question",
+      "translation": "Asking for vouches from other community members — legitimate safety practice",
+      "status_signal": "Standard ethical-community practice",
+      "notes": "Common safety practice"
+    },
+    {
+      "culture": "Kink/BDSM",
+      "snippet": "Breath play",
+      "type": "vocabulary",
+      "translation": "Specific edge-play involving breath restriction — high-risk category",
+      "status_signal": "Major edge-play category — particularly high-risk",
+      "notes": "Major edge-play category"
+    },
+    {
+      "culture": "Kink/BDSM",
+      "snippet": "Bratty sub / brat",
+      "type": "vocabulary",
+      "translation": "Submissive who playfully resists Dom — specific dynamic",
+      "status_signal": "Specific submissive flavor",
+      "notes": "Standard in-group category"
+    },
+    {
+      "culture": "Kink/BDSM",
+      "snippet": "Impact play",
+      "type": "vocabulary",
+      "translation": "Practices involving hitting — spanking flogging caning",
+      "status_signal": "Standard practice category",
+      "notes": "Major category"
+    },
+    {
+      "culture": "Kink/BDSM",
+      "snippet": "She always wanted aftercare",
+      "type": "phrase about ex",
+      "translation": "Ex's request for standard practice framed as needy",
+      "status_signal": "Warning — aftercare is foundational community practice",
+      "notes": "Common warning pattern"
+    },
+    {
+      "culture": "Kink/BDSM",
+      "snippet": "My last sub wasn't really ready for what I bring",
+      "type": "phrase about ex",
+      "translation": "Ex framed as inadequate for his dynamic — sets up exception-from-bad-category for her",
+      "status_signal": "Standard ex-as-failure framing",
+      "notes": "Common pattern"
+    },
+    {
+      "culture": "Kink/BDSM",
+      "snippet": "Collar",
+      "type": "vocabulary",
+      "translation": "Physical marker of D/s commitment — analogous to wedding ring",
+      "status_signal": "Major in-group symbol",
+      "notes": "Foundational relationship marker"
+    },
+    {
+      "culture": "Kink/BDSM",
+      "snippet": "CNC / consensual non-consent",
+      "type": "vocabulary",
+      "translation": "Roleplay simulating non-consent within pre-negotiated framework",
+      "status_signal": "Specific advanced-practice category",
+      "notes": "Major edge-play category"
+    },
+    {
+      "culture": "Kink/BDSM",
+      "snippet": "Traffic light system",
+      "type": "vocabulary",
+      "translation": "The red/yellow/green safeword framework",
+      "status_signal": "Standard safeword framework",
+      "notes": "Major practice"
+    },
+    {
+      "culture": "Kink/BDSM",
+      "snippet": "Negotiation is a vanilla concept",
+      "type": "phrase",
+      "translation": "Direct claim that ethical foundation is for outsiders",
+      "status_signal": "Heavy warning — actually negotiation is community-required practice",
+      "notes": "Major red flag"
+    },
+    {
+      "culture": "Kink/BDSM",
+      "snippet": "Orgasm control / orgasm denial / edging",
+      "type": "vocabulary",
+      "translation": "Specific practice categories",
+      "status_signal": "Standard practices",
+      "notes": "Specific categories"
+    },
+    {
+      "culture": "Kink/BDSM",
+      "snippet": "Day collar",
+      "type": "vocabulary",
+      "translation": "Subtle collar wearable in vanilla contexts",
+      "status_signal": "Specific in-group object",
+      "notes": "Standard category"
+    },
+    {
+      "culture": "Kink/BDSM",
+      "snippet": "Tease and denial",
+      "type": "vocabulary",
+      "translation": "Specific practice category",
+      "status_signal": "Standard practice",
+      "notes": "Specific category"
+    },
+    {
+      "culture": "Kink/BDSM",
+      "snippet": "DD/lg / Daddy Dom Little Girl",
+      "type": "vocabulary",
+      "translation": "Specific power-exchange dynamic involving caregiver/regressive roles",
+      "status_signal": "Specific community subset",
+      "notes": "Major sub-camp category"
+    },
+    {
+      "culture": "Kink/BDSM",
+      "snippet": "A real sub doesn't say no to her Dom",
+      "type": "phrase",
+      "translation": "Rules-framing used to override her actual preferences",
+      "status_signal": "Heavy warning — contradicts foundational community ethics",
+      "notes": "Major red flag"
+    },
+    {
+      "culture": "Kink/BDSM",
+      "snippet": "Safeword",
+      "type": "vocabulary",
+      "translation": "Pre-agreed word that immediately stops play",
+      "status_signal": "Foundational safety mechanism",
+      "notes": "Major required practice"
+    },
+    {
+      "culture": "Kink/BDSM",
+      "snippet": "Your soft limits are just things you haven't tried yet",
+      "type": "phrase",
+      "translation": "Soft limits framed as obstacles to overcome rather than her stated preferences",
+      "status_signal": "Heavy warning — community ethics treat soft limits as her domain not his project",
+      "notes": "Major red flag"
+    },
+    {
+      "culture": "Kink/BDSM",
+      "snippet": "Real subs trust their Doms completely",
+      "type": "phrase",
+      "translation": "Trust framed as unconditional rather than earned",
+      "status_signal": "Heavy warning — community ethics build trust through ethical practice not demand it as precondition",
+      "notes": "Major red flag"
+    },
+    {
+      "culture": "Kink/BDSM",
+      "snippet": "Humiliation play",
+      "type": "vocabulary",
+      "translation": "Practices involving verbal degradation within consent",
+      "status_signal": "Standard practice category",
+      "notes": "Specific category"
+    },
+    {
+      "culture": "Kink/BDSM",
+      "snippet": "Cuffs",
+      "type": "vocabulary",
+      "translation": "Wrist restraints sometimes worn as relationship marker",
+      "status_signal": "Specific in-group object",
+      "notes": "Standard category"
+    },
+    {
+      "culture": "Kink/BDSM",
+      "snippet": "Little / babygirl",
+      "type": "vocabulary",
+      "translation": "Submissive partner in DD/lg dynamic — age-regression-adjacent",
+      "status_signal": "Specific community-flavor",
+      "notes": "Common dynamic"
+    },
+    {
+      "culture": "Kink/BDSM",
+      "snippet": "Aftercare",
+      "type": "vocabulary",
+      "translation": "Post-scene attention to physical and emotional needs",
+      "status_signal": "Foundational community practice",
+      "notes": "Major required practice"
+    },
+    {
+      "culture": "Kink/BDSM",
+      "snippet": "What did you like and not like?",
+      "type": "phrase",
+      "translation": "Post-scene feedback practice",
+      "status_signal": "Standard good-faith practice",
+      "notes": "Common practice"
+    },
+    {
+      "culture": "Kink/BDSM",
+      "snippet": "Let's negotiate the scene first",
+      "type": "phrase",
+      "translation": "Standard pre-scene practice",
+      "status_signal": "Foundational practice — positive marker",
+      "notes": "Standard good-faith practice"
+    },
+    {
+      "culture": "Kink/BDSM",
+      "snippet": "Domme / female Dom",
+      "type": "vocabulary",
+      "translation": "Female dominant — specific spelling marks female role",
+      "status_signal": "Specific gendered vocabulary",
+      "notes": "Standard in-group term"
+    },
+    {
+      "culture": "Kink/BDSM",
+      "snippet": "Banned from [dungeon/event]",
+      "type": "phrase",
+      "translation": "Community has formally excluded him for safety violations",
+      "status_signal": "Major community-safety signal",
+      "notes": "Standard exclusion framing"
+    },
+    {
+      "culture": "Kink/BDSM",
+      "snippet": "Have you been to [event/dungeon/munch]?",
+      "type": "question",
+      "translation": "Specific community-engagement probe",
+      "status_signal": "Standard community-engagement probe",
+      "notes": "Common question"
+    },
+    {
+      "culture": "Kink/BDSM",
+      "snippet": "Subs don't have friends outside the dynamic",
+      "type": "phrase",
+      "translation": "Direct isolation framing",
+      "status_signal": "Heavy warning — isolation is abuse-pattern not legitimate D/s",
+      "notes": "Major red flag"
+    },
+    {
+      "culture": "Kink/BDSM",
+      "snippet": "Dom / Dominant",
+      "type": "vocabulary",
+      "translation": "The partner who holds power in a power-exchange relationship",
+      "status_signal": "Foundational role vocabulary",
+      "notes": "Major in-group category"
+    },
+    {
+      "culture": "Kink/BDSM",
+      "snippet": "You're being a pillow princess / vanilla bottom",
+      "type": "phrase",
+      "translation": "Shaming her for wanting safety or wanting less intensity",
+      "status_signal": "Standard shame-based pressure pattern",
+      "notes": "Common warning pattern"
+    },
+    {
+      "culture": "Kink/BDSM",
+      "snippet": "Informed consent",
+      "type": "phrase",
+      "translation": "Specific concept requiring knowledge of risks before agreement",
+      "status_signal": "Foundational community ethics",
+      "notes": "Major foundation"
+    },
+    {
+      "culture": "Kink/BDSM",
+      "snippet": "RACK / Risk-Aware Consensual Kink",
+      "type": "vocabulary",
+      "translation": "Foundational community ethics framework — current preferred standard",
+      "status_signal": "Foundational community ethics — RACK acknowledges some kink isn't 'safe' but should be informed",
+      "notes": "Major framework"
+    },
+    {
+      "culture": "Kink/BDSM",
+      "snippet": "Have you done much in the lifestyle?",
+      "type": "question",
+      "translation": "Standard experience-level probe",
+      "status_signal": "Standard probe",
+      "notes": "Common question"
+    },
+    {
+      "culture": "Kink/BDSM",
+      "snippet": "Red / yellow",
+      "type": "vocabulary",
+      "translation": "Standard safewords — red stops everything yellow signals to slow or check in",
+      "status_signal": "Specific standard safeword system",
+      "notes": "Major foundation"
+    },
+    {
+      "culture": "Kink/BDSM",
+      "snippet": "I'm an alpha male / I'm just an alpha",
+      "type": "phrase",
+      "translation": "Self-positioning that mixes red-pill vocabulary with kink — usually indicates lack of community engagement",
+      "status_signal": "Heavy red-pill crossover; signals kink vocabulary without community ethics",
+      "notes": "Major warning pattern"
+    },
+    {
+      "culture": "Kink/BDSM",
+      "snippet": "She's on the whisper network for him",
+      "type": "phrase",
+      "translation": "Community has warnings about specific person",
+      "status_signal": "Standard community safety",
+      "notes": "Common framing"
+    },
+    {
+      "culture": "Kink/BDSM",
+      "snippet": "Vanilla",
+      "type": "vocabulary",
+      "translation": "Person or practice outside kink — sometimes neutral sometimes mildly pejorative",
+      "status_signal": "Standard out-group category",
+      "notes": "Specific in-group/out-group vocabulary"
+    },
+    {
+      "culture": "Kink/BDSM",
+      "snippet": "She wasn't really a true sub",
+      "type": "phrase about ex",
+      "translation": "Ex framed as inauthentic in role",
+      "status_signal": "Standard ex-dismissal framing",
+      "notes": "Common pattern"
+    },
+    {
+      "culture": "Kink/BDSM",
+      "snippet": "Service sub / service-oriented submissive",
+      "type": "vocabulary",
+      "translation": "Submissive whose dynamic is built around serving partner's daily needs",
+      "status_signal": "Specific submissive flavor",
+      "notes": "Standard in-group category"
+    },
+    {
+      "culture": "Kink/BDSM",
+      "snippet": "Daddy / Daddy Dom",
+      "type": "vocabulary",
+      "translation": "Specific dominant role with caregiver dynamic",
+      "status_signal": "Specific Dom-flavor — distinct from incest framing",
+      "notes": "Common dynamic"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+<story>
+I met Caleb after the Wednesday night study because he was the only person who stayed to stack chairs without making a show of it. We’ve only been out four times, so it still feels funny that he knows I take the back road home when I’m tired. Friday he said, “Let me handle tonight. You make decisions all week.” He picked the little steak place in Grapevine and ordered the appetizer before I’d decided, and I let him.
+
+He talks about wanting “old-fashioned things.” A wife, kids, land outside town someday, a simple life that doesn't revolve around everyone being online. He said he wants to lead and protect, but he also likes that I’m not helpless. That made me laugh because I’m usually the one with the spreadsheet for the women’s brunch and the nursery schedule.
+
+After dinner he walked me to the truck and said, “I can breathe around you. You’re not grabbing at me.” I knew he meant it sweetly. He’s told me he’s fiercely independent, not in a bitter way, just that he built a good life alone and doesn’t want to fake closeness. I respect that. Desperation has never felt very masculine to me.
+
+Saturday I baked the sourdough rolls I’d promised him, and he came by after helping his brother move. He was quiet, but not cold. He noticed I’d changed the cabinet pulls and said, “See, that’s the kind of home a man wants to come back to.” It landed nice, mostly. When I asked if he wanted to come to my parents’ lunch next Sunday, he smiled and said he loved being with me, he just needs space too. Then he added, “If I pull back after a good night, it usually means it mattered.”
+
+I didn’t press. My family moves fast, and I can be a little efficient about people. Before he left he said he needs freedom to want someone properly. I’m trying to let that sound patient, not vague. Mostly I keep thinking about the blue dress.
+</story>
+
+<coded>
+Let me handle tonight. You make decisions all week. :: he noticed that she was tired from making decisions and used that to take over the evening’s choices.
+I can breathe around you. You’re not grabbing at me. :: he praised her for not asking too much and made closeness depend on not feeling pressured by her.
+built a good life alone and doesn’t want to fake closeness :: he described keeping distance as honesty, so she might see his holding back as sincere.
+that’s the kind of home a man wants to come back to :: he praised her home-making as something meant for a man to return to.
+he loved being with me, he just needs space too :: he said he loved being with her, then made his need for space decide the plan.
+If I pull back after a good night, it usually means it mattered :: he told her in advance that pulling back after a good night would mean it mattered.
+he needs freedom to want someone properly :: he presented his desire as depending on freedom, so a request for reliability could be taken as the thing that stops him wanting her.
+</coded>
+
+<facts>
+demographics: woman, 25-34, White, Upper-middle class
+cultural context: Tradwife-Recruiting
+setting: Grapevine, Texas, suburban evangelical church community
+</facts>
+
+<reader>
+type: Leader
+how she talks: She uses words about deciding, getting things done, and who's responsible. When she explains a problem, she usually gets to the decision that needs making. She rarely asks someone to take over for her. When she wants reassurance, she's more likely to ask how a decision came across than to say she needs someone in her corner. When she's angry, she gets specific about what was decided, who did what, and where she thinks it went wrong. The strength of the feeling comes through in how hard she presses the point.
+how she explains someone behaving badly: He took something off her plate. He is being direct, which she respects. He has earned the benefit of the doubt. Her first read of him was right.
+</reader>

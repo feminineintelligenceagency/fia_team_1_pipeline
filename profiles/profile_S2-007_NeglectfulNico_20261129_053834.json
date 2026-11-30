@@ -1,0 +1,957 @@
+{
+  "scenario_metadata": {
+    "scenario_id": "S2-007",
+    "setting": "romantic",
+    "target_register": "Wellness-Spiritual",
+    "player_type": "Neglectful Nico",
+    "victim_type": "Traditionalist",
+    "pairing": "plausible",
+    "vocabulary_source": "client"
+  },
+  "primary_metaphors": [
+    "Feeling-as-Weakness",
+    "Their-Needs-as-Imposition",
+    "Self-as-Rational-Standard",
+    "Contempt-as-Honesty",
+    "Their-Reaction-as-Overreaction",
+    "Emotion-as-Irrationality"
+  ],
+  "manipulation_vocabulary": [
+    {
+      "mechanism": "ease-as-compliment",
+      "his_language": "You're chill, I can actually relax around you.",
+      "her_experience": "I feel chosen for being low-drama, and I start wanting to protect that version of myself.",
+      "expert_notices": "'I can actually relax' implies he could not with others, and 'chill' names the reason. Her calm is praised for what it spares him, so any upset of hers now costs him his relaxation.",
+      "signal_strength": "cover",
+      "phase": "honeymoon-wooing"
+    },
+    {
+      "mechanism": "self-contained",
+      "his_language": "I've always done my own thing, I don't really need someone to make me happy.",
+      "her_experience": "His self-containment reads as strong, and I feel like I have to prove I'm not needy, that I'm just as fine on my own.",
+      "expert_notices": "'I don't really need someone to make me happy' reads as independence. It also tells her that his wellbeing does not rest on her presence, which sets how much weight her needs can expect to carry.",
+      "signal_strength": "cover",
+      "phase": "honeymoon-wooing"
+    },
+    {
+      "mechanism": "not controlling, not jealous (freedom)",
+      "his_language": "Go wherever you want with whoever you want. I don't get jealous, never have.",
+      "her_experience": "He's not controlling or jealous at all, gives me total freedom, thinks possessiveness is pathetic. After a relationship where I had to account for every move, the trust and space he gives me feels like the healthiest thing in the world.",
+      "expert_notices": "DRAW: absence of control/jealousy (NOT a coercive controller, the key spec) reads as trust/health, a relief after a possessive ex (e.g. a Marley/Corey). Genuinely good early. SEAM: the same 'I'm not going to police you' is also low investment/engagement (he's not jealous partly because he's not that attached). She reads healthy freedom. Distinct from Marley/Devin/Corey entirely.",
+      "signal_strength": "cover",
+      "phase": ""
+    },
+    {
+      "mechanism": "self-contained",
+      "his_language": "I've built a life that works for me, I'd need a good reason to change it.",
+      "her_experience": "His boundaries feel strong, but I also feel like I'd have to be extraordinary to earn a spot, and ordinary need won't cut it.",
+      "expert_notices": "'A good reason to change it' sets her up as an applicant who must justify any adjustment to his life. The default is that nothing moves for her, stated as plain good sense.",
+      "signal_strength": "cover",
+      "phase": "honeymoon-wooing"
+    },
+    {
+      "mechanism": "contempt-as-honesty",
+      "his_language": "I won't blow smoke, but I'll always be real with you.",
+      "her_experience": "He sounds trustworthy, and I tell myself directness matters more than warmth.",
+      "expert_notices": "'Blow smoke' is his term for reassurance or praise, and 'real' is the alternative. The line trades warmth for candour as if she could have only one, and makes the choice for her.",
+      "signal_strength": "cover",
+      "phase": "honeymoon-wooing"
+    },
+    {
+      "mechanism": "relief-after-chaos",
+      "his_language": "I'm not the type to turn every little thing into a fight.",
+      "her_experience": "It feels peaceful after past conflict, and I feel lucky to be with someone so even.",
+      "expert_notices": "'Every little thing' sizes future issues as small before any has come up, and 'turn into a fight' makes raising one the same as fighting. It reads as even temper; it also sets what counts as worth mentioning.",
+      "signal_strength": "cover",
+      "phase": "honeymoon-wooing"
+    },
+    {
+      "mechanism": "self-contained",
+      "his_language": "I respect that you have your own life, I have mine, that's healthy.",
+      "her_experience": "It sounds so evolved, and I agree, not yet feeling that healthy distance can also feel like a polite loneliness.",
+      "expert_notices": "'That's healthy' gives a clinical stamp to two lives that do not much touch. 'Respect' makes separateness sound like regard for her, and leaves no polite way to say she wants more overlap.",
+      "signal_strength": "cover",
+      "phase": "honeymoon-wooing"
+    },
+    {
+      "mechanism": "calm-as-superiority",
+      "his_language": "I'm pretty even, most things aren't worth losing sleep over.",
+      "her_experience": "His steadiness is attractive, but my worries feel smaller beside him.",
+      "expert_notices": "'Aren't worth' is a judgment of value: he has weighed 'most things' and found them too light for concern. His evenness comes with a built-in ruling on what deserves a reaction.",
+      "signal_strength": "faint leak",
+      "phase": "honeymoon-wooing"
+    },
+    {
+      "mechanism": "cool-non-response",
+      "his_language": "That's fair, I just wouldn't make it bigger than it is.",
+      "her_experience": "He seems reasonable, and I feel quietly corrected even though he barely pushed back.",
+      "expert_notices": "'That's fair' concedes, then 'bigger than it is' asserts that he knows its true size and that hers is inflated. 'I just wouldn't' phrases a correction as a personal preference, which is why it is hard to object to.",
+      "signal_strength": "faint leak",
+      "phase": "honeymoon-wooing"
+    },
+    {
+      "mechanism": "self-contained",
+      "his_language": "I've never needed a relationship to feel complete. Keeps things simple.",
+      "her_experience": "He sounds healthy and mature, and I feel awkward wanting emotional closeness from him.",
+      "expert_notices": "'Never needed a relationship' sounds like health. 'Keeps things simple' shows the use of it: not needing means not being entangled. Wanting emotional closeness from him is wanting something he has said he can do without.",
+      "signal_strength": "faint leak",
+      "phase": "honeymoon-wooing"
+    },
+    {
+      "mechanism": "calm-as-superiority",
+      "his_language": "Some people just let their feelings control them, I've never understood that.",
+      "her_experience": "He positions himself above all that, and I start to feel like my emotional responses are beneath his calm standard.",
+      "expert_notices": "'I've never understood that' is said as a boast, not as a gap. People with strong feelings are described as controlled by them, and his not understanding places him above the problem.",
+      "signal_strength": "faint leak",
+      "phase": "honeymoon-wooing"
+    },
+    {
+      "mechanism": "second-place-announced",
+      "his_language": "I want a partner who can handle being second to my passions.",
+      "her_experience": "He is incredibly dedicated to his craft, and I respect a man with drive.",
+      "expert_notices": "He is explicitly telling her that he will prioritize his hobbies or career over her entire existence.",
+      "signal_strength": "clear leak",
+      "phase": "target-search"
+    }
+  ],
+  "victim_voice": [
+    {
+      "her_language": "My boss said we'd figure out holiday coverage later. I asked which days she was counting on me now. The rest of us have families making plans.",
+      "statement_kind": "strength",
+      "metaphor": "baseline (no metaphor)",
+      "expert_notices": "Strength: She settles who's doing what early enough for everyone to plan around it. Her coworkers' families can't make firm plans until they know who is expected at work."
+    },
+    {
+      "her_language": "My husband handles the rent. The landlord's been calling, but I sent my half on the first, so I must've missed something else on my end.",
+      "statement_kind": "blind spot",
+      "metaphor": "Family-as-Structure",
+      "expert_notices": "Blind spot: She assumes someone is doing their share because it's always been understood to be theirs. The landlord's calls are a reason to check whether he actually paid the rent."
+    },
+    {
+      "her_language": "I've kept the books for my husband's family business every Sunday night since 2015, unpaid. His brother says nobody asked me to. Nobody did, but the suppliers get paid on time and they still deliver.",
+      "statement_kind": "strength",
+      "metaphor": "baseline (no metaphor)",
+      "expert_notices": "Strength: She takes care of the regular work that only gets noticed when nobody does it. Nobody asked her and nobody pays her, and the suppliers are paid on time because she does it. She keeps doing it."
+    },
+    {
+      "her_language": "That's how his family does it: wives hand over their pay. My mother did too. Is this just the proper way?",
+      "statement_kind": "blind spot",
+      "metaphor": "Custom-as-Worn-Path",
+      "expert_notices": "Blind spot: She takes a familiar custom as reason enough to go along without asking why this person is bringing it up now. Family precedent doesn't establish why he wants control of her wages or whether she wants that arrangement."
+    },
+    {
+      "her_language": "I told my boyfriend I'd pay my half Friday and I forgot. I sent it this morning, with enough to cover the fee he got charged.",
+      "statement_kind": "strength",
+      "metaphor": "baseline (no metaphor)",
+      "expert_notices": "Strength: She says plainly when she got her part wrong and takes care of what she can fix. She made the commitment and can pay back the money her delay cost him."
+    },
+    {
+      "her_language": "He said he never talked to her, but I saw her name on his phone statement. He's done a lot for us. Is it disloyal to ask?",
+      "statement_kind": "blind spot",
+      "metaphor": "Loyalty-as-Debt",
+      "expert_notices": "Blind spot: She feels bad for doubting someone she's loyal to and gives less thought to what made her doubt them. Being loyal leaves room to ask about something that doesn't match."
+    }
+  ],
+  "community_vocabulary": [
+    {
+      "culture": "Wellness-Spiritual",
+      "snippet": "My shaman",
+      "type": "lifestyle marker",
+      "translation": "Specific spiritual practitioner he works with",
+      "status_signal": "Direct community signal",
+      "notes": "Specific path commitment"
+    },
+    {
+      "culture": "Wellness-Spiritual",
+      "snippet": "Dairy-free",
+      "type": "lifestyle marker",
+      "translation": "Avoiding dairy — wellness identity marker",
+      "status_signal": "Standard wellness dietary commitment",
+      "notes": "Specific dietary identity"
+    },
+    {
+      "culture": "Wellness-Spiritual",
+      "snippet": "My Reiki practitioner",
+      "type": "lifestyle marker",
+      "translation": "Energy-healing practitioner",
+      "status_signal": "Spiritual-wellness signal",
+      "notes": "Specific energy work"
+    },
+    {
+      "culture": "Wellness-Spiritual",
+      "snippet": "They were holding me back from my growth",
+      "type": "phrase",
+      "translation": "Past people framed as obstacles to his development",
+      "status_signal": "Self-centered framing",
+      "notes": "Diagnostic"
+    },
+    {
+      "culture": "Wellness-Spiritual",
+      "snippet": "The Mankind Project",
+      "type": "lifestyle marker",
+      "translation": "Specific men's-work organization with weekend retreats",
+      "status_signal": "Specific masculine-development signal",
+      "notes": "Specific organization"
+    },
+    {
+      "culture": "Wellness-Spiritual",
+      "snippet": "Spirit Rock",
+      "type": "lifestyle marker",
+      "translation": "Buddhist meditation center in California",
+      "status_signal": "Buddhism signal",
+      "notes": "Specific retreat center"
+    },
+    {
+      "culture": "Wellness-Spiritual",
+      "snippet": "Topanga Canyon",
+      "type": "lifestyle marker",
+      "translation": "Specific LA area associated with spiritual-wellness community",
+      "status_signal": "Specific community-geography signal",
+      "notes": "Specific neighborhood"
+    },
+    {
+      "culture": "Wellness-Spiritual",
+      "snippet": "Crystal jewelry",
+      "type": "status signal",
+      "translation": "Specific spiritual aesthetic",
+      "status_signal": "Standard wellness identity marker",
+      "notes": "Specific aesthetic"
+    },
+    {
+      "culture": "Wellness-Spiritual",
+      "snippet": "She was in her ego",
+      "type": "phrase about ex",
+      "translation": "Ex framed as spiritually unevolved",
+      "status_signal": "Standard wellness-spiritual dismissal",
+      "notes": "Reveals contempt framework"
+    },
+    {
+      "culture": "Wellness-Spiritual",
+      "snippet": "That's your trauma response",
+      "type": "phrase",
+      "translation": "Your reaction is framed as symptom rather than substance",
+      "status_signal": "Standard deflection",
+      "notes": "Therapy-speak as dismissal"
+    },
+    {
+      "culture": "Wellness-Spiritual",
+      "snippet": "Hot yoga / Bikram",
+      "type": "lifestyle marker",
+      "translation": "Yoga in heated room — more fitness-leaning",
+      "status_signal": "Fitness-leaning yoga signal",
+      "notes": "Specific yoga style"
+    },
+    {
+      "culture": "Wellness-Spiritual",
+      "snippet": "Somatic experiencing",
+      "type": "lifestyle marker",
+      "translation": "Body-based trauma therapy approach",
+      "status_signal": "Specific therapy modality",
+      "notes": "Specific modality"
+    },
+    {
+      "culture": "Wellness-Spiritual",
+      "snippet": "Human design",
+      "type": "lifestyle marker",
+      "translation": "Specific typology system combining astrology and chakras",
+      "status_signal": "Specific framework adoption",
+      "notes": "Newer wellness framework"
+    },
+    {
+      "culture": "Wellness-Spiritual",
+      "snippet": "Holotropic breathwork",
+      "type": "lifestyle marker",
+      "translation": "Specific intense breathing practice for altered states",
+      "status_signal": "Specific practice often retreat-based",
+      "notes": "Specific modality"
+    },
+    {
+      "culture": "Wellness-Spiritual",
+      "snippet": "Bali (extended stay)",
+      "type": "lifestyle marker",
+      "translation": "Long-term living in Bali for spiritual development",
+      "status_signal": "Digital-nomad spiritual crossover",
+      "notes": "Specific destination"
+    },
+    {
+      "culture": "Wellness-Spiritual",
+      "snippet": "Yin yoga",
+      "type": "lifestyle marker",
+      "translation": "Slow restorative yoga",
+      "status_signal": "Specific yoga style",
+      "notes": "Specific style"
+    },
+    {
+      "culture": "Wellness-Spiritual",
+      "snippet": "I'm manifesting",
+      "type": "phrase",
+      "translation": "Direct deployment of manifesting concept",
+      "status_signal": "Standard wellness vocabulary",
+      "notes": "Common phrasing"
+    },
+    {
+      "culture": "Wellness-Spiritual",
+      "snippet": "Hakomi",
+      "type": "lifestyle marker",
+      "translation": "Specific body-based mindful therapy method",
+      "status_signal": "Specific therapy modality",
+      "notes": "Specific modality"
+    },
+    {
+      "culture": "Wellness-Spiritual",
+      "snippet": "You have such high vibration",
+      "type": "phrase",
+      "translation": "He's complimenting your spiritual frequency",
+      "status_signal": "Standard wellness-spiritual compliment",
+      "notes": "Hierarchy framing"
+    },
+    {
+      "culture": "Wellness-Spiritual",
+      "snippet": "IFS / Internal Family Systems",
+      "type": "lifestyle marker",
+      "translation": "Specific therapy modality involving identifying parts of self",
+      "status_signal": "Therapy-fluent signal",
+      "notes": "Specific modality"
+    },
+    {
+      "culture": "Wellness-Spiritual",
+      "snippet": "What's your big three?",
+      "type": "question",
+      "translation": "Sun moon and rising sign in astrology",
+      "status_signal": "Astrology-literate probe",
+      "notes": "Specific framework"
+    },
+    {
+      "culture": "Wellness-Spiritual",
+      "snippet": "I'm aligned",
+      "type": "phrase",
+      "translation": "Standard wellness self-positioning",
+      "status_signal": "Standard wellness vocabulary",
+      "notes": "Common phrasing"
+    },
+    {
+      "culture": "Wellness-Spiritual",
+      "snippet": "Hoffman Process",
+      "type": "lifestyle marker",
+      "translation": "Week-long psychological retreat for deep work",
+      "status_signal": "Psychological deep work + money signal",
+      "notes": "Specific retreat program"
+    },
+    {
+      "culture": "Wellness-Spiritual",
+      "snippet": "He's stuck in his story",
+      "type": "phrase",
+      "translation": "Person who references past harm is dismissed as not moving on",
+      "status_signal": "Standard dismissal",
+      "notes": "Pathologizes memory of harm"
+    },
+    {
+      "culture": "Wellness-Spiritual",
+      "snippet": "Sensual Eating / Authentic Tantra",
+      "type": "lifestyle marker",
+      "translation": "Specific sexuality-and-tantra workshops",
+      "status_signal": "Sacred-sexuality signal",
+      "notes": "Specific workshop circuit"
+    },
+    {
+      "culture": "Wellness-Spiritual",
+      "snippet": "My breathwork facilitator",
+      "type": "lifestyle marker",
+      "translation": "Holotropic or other specific breathing-practice teacher",
+      "status_signal": "Standard signal",
+      "notes": "Specific practice"
+    },
+    {
+      "culture": "Wellness-Spiritual",
+      "snippet": "Embodiment / embodied",
+      "type": "vocabulary",
+      "translation": "Awareness located in body",
+      "status_signal": "Common framing",
+      "notes": "Vague but loaded"
+    },
+    {
+      "culture": "Wellness-Spiritual",
+      "snippet": "He wasn't ready for the depth I was bringing",
+      "type": "phrase about ex",
+      "translation": "He's framing an ex as having failed to keep up with him spiritually",
+      "status_signal": "Standard ex-dismissal framing",
+      "notes": "Reveals how he frames past relationships"
+    },
+    {
+      "culture": "Wellness-Spiritual",
+      "snippet": "Esalen",
+      "type": "lifestyle marker",
+      "translation": "Iconic Northern California retreat center",
+      "status_signal": "Elite NorCal spiritual + retreats",
+      "notes": "Major retreat center"
+    },
+    {
+      "culture": "Wellness-Spiritual",
+      "snippet": "Gabor Maté trained",
+      "type": "lifestyle marker",
+      "translation": "His practitioner is trained in Gabor Maté's compassionate inquiry method",
+      "status_signal": "Specific therapy lineage signal",
+      "notes": "Specific credential"
+    },
+    {
+      "culture": "Wellness-Spiritual",
+      "snippet": "Intuitive eating",
+      "type": "lifestyle marker",
+      "translation": "Eating based on body signals — anti-diet wellness framing",
+      "status_signal": "Specific framework",
+      "notes": "Specific eating philosophy"
+    },
+    {
+      "culture": "Wellness-Spiritual",
+      "snippet": "EMDR",
+      "type": "lifestyle marker",
+      "translation": "Eye Movement Desensitization and Reprocessing — trauma therapy",
+      "status_signal": "Specific therapy modality and trauma-work commitment",
+      "notes": "Specific modality"
+    },
+    {
+      "culture": "Wellness-Spiritual",
+      "snippet": "Kundalini yoga",
+      "type": "lifestyle marker",
+      "translation": "Specific spiritually-oriented yoga",
+      "status_signal": "More spiritual yoga signal",
+      "notes": "Specific yoga style"
+    },
+    {
+      "culture": "Wellness-Spiritual",
+      "snippet": "Ayurvedic eating",
+      "type": "lifestyle marker",
+      "translation": "Eating based on Ayurvedic principles and dosha",
+      "status_signal": "Specific Eastern-wellness framework",
+      "notes": "Specific framework"
+    },
+    {
+      "culture": "Wellness-Spiritual",
+      "snippet": "The medicine showed me",
+      "type": "phrase",
+      "translation": "Insights attributed to psychedelic substance",
+      "status_signal": "Standard framing",
+      "notes": "Pre-loads authority"
+    },
+    {
+      "culture": "Wellness-Spiritual",
+      "snippet": "Have you done plant medicine?",
+      "type": "question",
+      "translation": "Probing for psychedelic ceremony experience",
+      "status_signal": "Direct probe",
+      "notes": "Specific community filter"
+    },
+    {
+      "culture": "Wellness-Spiritual",
+      "snippet": "My human design reader",
+      "type": "lifestyle marker",
+      "translation": "Specific typology system",
+      "status_signal": "Standard wellness-spiritual",
+      "notes": "Newer framework"
+    },
+    {
+      "culture": "Wellness-Spiritual",
+      "snippet": "Beige and natural fibers",
+      "type": "status signal",
+      "translation": "Specific muted earth-tone aesthetic",
+      "status_signal": "Standard wellness aesthetic",
+      "notes": "Visual identity"
+    },
+    {
+      "culture": "Wellness-Spiritual",
+      "snippet": "Tracksmith",
+      "type": "status signal",
+      "translation": "Specific athletic brand for runners",
+      "status_signal": "Athletic-wellness specific brand",
+      "notes": "Specific brand"
+    },
+    {
+      "culture": "Wellness-Spiritual",
+      "snippet": "Somatic / somatic healing",
+      "type": "vocabulary",
+      "translation": "Body-based therapy",
+      "status_signal": "Standard therapy signal",
+      "notes": "Specific modality"
+    },
+    {
+      "culture": "Wellness-Spiritual",
+      "snippet": "My frequency",
+      "type": "vocabulary",
+      "translation": "His emotional and spiritual state as electromagnetic property",
+      "status_signal": "Pseudo-physics framing",
+      "notes": "Pre-loads hierarchy"
+    },
+    {
+      "culture": "Wellness-Spiritual",
+      "snippet": "My acupuncturist",
+      "type": "lifestyle marker",
+      "translation": "Alternative medicine practitioner",
+      "status_signal": "Common wellness signal",
+      "notes": "Standard wellness infrastructure"
+    },
+    {
+      "culture": "Wellness-Spiritual",
+      "snippet": "I'm at a high vibration",
+      "type": "phrase",
+      "translation": "Specific frequency-based self-positioning",
+      "status_signal": "Standard wellness vocabulary",
+      "notes": "Common phrasing"
+    },
+    {
+      "culture": "Wellness-Spiritual",
+      "snippet": "Pacha Mama / Soltara",
+      "type": "lifestyle marker",
+      "translation": "Specific ayahuasca retreat centers in Costa Rica",
+      "status_signal": "Specific shamanic-retreat lineage",
+      "notes": "Specific retreat centers"
+    },
+    {
+      "culture": "Wellness-Spiritual",
+      "snippet": "Boulder Colorado",
+      "type": "lifestyle marker",
+      "translation": "Specific wellness-adjacent town",
+      "status_signal": "Specific community-geography signal",
+      "notes": "Specific town"
+    },
+    {
+      "culture": "Wellness-Spiritual",
+      "snippet": "Manifesting",
+      "type": "phrase",
+      "translation": "He's making something happen through belief — specific community concept",
+      "status_signal": "Standard wellness vocabulary — sounds quirky to outsiders",
+      "notes": "Major in-group concept"
+    },
+    {
+      "culture": "Wellness-Spiritual",
+      "snippet": "She wasn't ready for the depth I bring",
+      "type": "phrase about ex",
+      "translation": "Ex framed as having failed to keep up with him",
+      "status_signal": "Heavy positioning",
+      "notes": "Watch the pattern across exes"
+    },
+    {
+      "culture": "Wellness-Spiritual",
+      "snippet": "He's still in his ego",
+      "type": "phrase",
+      "translation": "Person framed as spiritually undeveloped",
+      "status_signal": "Standard dismissal",
+      "notes": "Pre-loaded judgment"
+    },
+    {
+      "culture": "Wellness-Spiritual",
+      "snippet": "I felt your energy immediately",
+      "type": "phrase",
+      "translation": "He's claiming intuitive instant connection",
+      "status_signal": "Common framing",
+      "notes": "Pre-loads mystical inevitability"
+    },
+    {
+      "culture": "Wellness-Spiritual",
+      "snippet": "She wasn't conscious enough",
+      "type": "phrase about ex",
+      "translation": "Ex framed as lacking spiritual awareness",
+      "status_signal": "Direct status hierarchy",
+      "notes": "Standard framing"
+    },
+    {
+      "culture": "Wellness-Spiritual",
+      "snippet": "Sitting in ceremony",
+      "type": "lifestyle marker",
+      "translation": "Shamanic or indigenous-influenced ritual participation",
+      "status_signal": "Tantric/spiritual signal",
+      "notes": "Specific framing"
+    },
+    {
+      "culture": "Wellness-Spiritual",
+      "snippet": "I'm noticing",
+      "type": "phrase",
+      "translation": "Therapy-language framing of immediate experience",
+      "status_signal": "Standard therapy-fluent vocabulary",
+      "notes": "Common signal"
+    },
+    {
+      "culture": "Wellness-Spiritual",
+      "snippet": "Vegan",
+      "type": "lifestyle marker",
+      "translation": "No animal products in diet — often framed ethically and spiritually",
+      "status_signal": "Standard wellness dietary commitment",
+      "notes": "Specific dietary identity"
+    },
+    {
+      "culture": "Wellness-Spiritual",
+      "snippet": "IFS-trained therapist",
+      "type": "lifestyle marker",
+      "translation": "His therapist has specific IFS training",
+      "status_signal": "Specific therapy lineage signal",
+      "notes": "Specific credential"
+    },
+    {
+      "culture": "Wellness-Spiritual",
+      "snippet": "Saturn return",
+      "type": "vocabulary",
+      "translation": "Astrological period around age 28-30",
+      "status_signal": "Astrology-fluent reference",
+      "notes": "Specific astrological event"
+    },
+    {
+      "culture": "Wellness-Spiritual",
+      "snippet": "Vipassana retreat",
+      "type": "lifestyle marker",
+      "translation": "10-day silent Buddhist meditation retreat",
+      "status_signal": "Buddhist-traditional signal",
+      "notes": "Specific practice"
+    },
+    {
+      "culture": "Wellness-Spiritual",
+      "snippet": "Have you done [retreat / program]?",
+      "type": "question",
+      "translation": "Probing for specific high-status experiences",
+      "status_signal": "Standard probe",
+      "notes": "Hoffman Process Vipassana Esalen filter"
+    },
+    {
+      "culture": "Wellness-Spiritual",
+      "snippet": "We met for a reason",
+      "type": "phrase",
+      "translation": "Pre-loaded meaning to the connection",
+      "status_signal": "Common framing",
+      "notes": "Heavy in early stage"
+    },
+    {
+      "culture": "Wellness-Spiritual",
+      "snippet": "I follow my intuition",
+      "type": "phrase",
+      "translation": "Standard wellness epistemology",
+      "status_signal": "Standard wellness framing",
+      "notes": "Common phrasing"
+    },
+    {
+      "culture": "Wellness-Spiritual",
+      "snippet": "My ex wasn't doing her work",
+      "type": "phrase about ex",
+      "translation": "His ex is described as developmentally deficient",
+      "status_signal": "Heavy pattern signal",
+      "notes": "How he describes exes predicts how he'll describe you"
+    },
+    {
+      "culture": "Wellness-Spiritual",
+      "snippet": "Outdoor Voices",
+      "type": "status signal",
+      "translation": "Specific athleisure brand",
+      "status_signal": "Wellness-aesthetic athletic wear",
+      "notes": "Specific brand"
+    },
+    {
+      "culture": "Wellness-Spiritual",
+      "snippet": "He / she was a karmic relationship",
+      "type": "phrase about ex",
+      "translation": "Past relationship framed as cosmic lesson rather than something specific happened",
+      "status_signal": "Standard framing",
+      "notes": "Removes accountability for what occurred"
+    },
+    {
+      "culture": "Wellness-Spiritual",
+      "snippet": "They were low-vibration",
+      "type": "phrase about people",
+      "translation": "People in his past framed as bad energy",
+      "status_signal": "Standard dismissal",
+      "notes": "Reveals worldview"
+    },
+    {
+      "culture": "Wellness-Spiritual",
+      "snippet": "Hakomi-trained therapist",
+      "type": "lifestyle marker",
+      "translation": "His therapist has specific training",
+      "status_signal": "Specific therapy lineage signal",
+      "notes": "Specific credential"
+    },
+    {
+      "culture": "Wellness-Spiritual",
+      "snippet": "That's coming from your wounds",
+      "type": "phrase",
+      "translation": "He's blaming your past relationships for your present feelings",
+      "status_signal": "Standard deflection",
+      "notes": "Pathologizes ordinary response"
+    },
+    {
+      "culture": "Wellness-Spiritual",
+      "snippet": "You're being triggered right now",
+      "type": "phrase",
+      "translation": "Your reaction is framed as your past trauma not his current behavior",
+      "status_signal": "Sometimes legitimate often deployed to dismiss",
+      "notes": "Pattern matters"
+    },
+    {
+      "culture": "Wellness-Spiritual",
+      "snippet": "This is divine timing",
+      "type": "phrase",
+      "translation": "Our meeting is on the cosmic schedule",
+      "status_signal": "Standard framing",
+      "notes": "Common in intense early stage"
+    },
+    {
+      "culture": "Wellness-Spiritual",
+      "snippet": "Big three (astrology)",
+      "type": "vocabulary",
+      "translation": "Sun moon and rising sign",
+      "status_signal": "Standard astrology vocabulary",
+      "notes": "Foundational astrology"
+    },
+    {
+      "culture": "Wellness-Spiritual",
+      "snippet": "Specific tattoos (sacred geometry / Sanskrit)",
+      "type": "status signal",
+      "translation": "Specific spiritual-aesthetic body modification",
+      "status_signal": "Standard wellness identity marker",
+      "notes": "Specific aesthetic"
+    },
+    {
+      "culture": "Wellness-Spiritual",
+      "snippet": "Enneagram",
+      "type": "lifestyle marker",
+      "translation": "Personality typology system",
+      "status_signal": "Therapy-and-wellness adjacent",
+      "notes": "Common typology framework"
+    },
+    {
+      "culture": "Wellness-Spiritual",
+      "snippet": "You're a beautiful soul",
+      "type": "phrase",
+      "translation": "Compliment that frames you in metaphysical rather than ordinary terms",
+      "status_signal": "Common love-bombing phrasing",
+      "notes": "Often in intense early stage"
+    },
+    {
+      "culture": "Wellness-Spiritual",
+      "snippet": "Sober-curious",
+      "type": "lifestyle marker",
+      "translation": "Reducing or eliminating alcohol",
+      "status_signal": "Specific wellness identity",
+      "notes": "Generational trend"
+    },
+    {
+      "culture": "Wellness-Spiritual",
+      "snippet": "You need to do your own work on this",
+      "type": "phrase",
+      "translation": "He's refusing engagement and pointing you to therapy",
+      "status_signal": "Standard deflection",
+      "notes": "Locates problem in you"
+    },
+    {
+      "culture": "Wellness-Spiritual",
+      "snippet": "My chart / natal chart",
+      "type": "vocabulary",
+      "translation": "His astrological birth chart",
+      "status_signal": "Astrology-fluent signal",
+      "notes": "Standard astrology"
+    },
+    {
+      "culture": "Wellness-Spiritual",
+      "snippet": "Tassajara",
+      "type": "lifestyle marker",
+      "translation": "Zen Buddhist monastery and retreat center",
+      "status_signal": "Zen Buddhism signal",
+      "notes": "Specific retreat center"
+    },
+    {
+      "culture": "Wellness-Spiritual",
+      "snippet": "Kripalu",
+      "type": "lifestyle marker",
+      "translation": "New England yoga and wellness retreat center",
+      "status_signal": "Yoga and wellness signal",
+      "notes": "Specific retreat center"
+    },
+    {
+      "culture": "Wellness-Spiritual",
+      "snippet": "What's your Enneagram?",
+      "type": "question",
+      "translation": "Probe for typology-system literacy",
+      "status_signal": "Standard typology probe",
+      "notes": "Common question"
+    },
+    {
+      "culture": "Wellness-Spiritual",
+      "snippet": "My therapist",
+      "type": "lifestyle marker",
+      "translation": "Specifically IFS or somatic or trauma-informed therapist",
+      "status_signal": "Standard wellness-spiritual infrastructure",
+      "notes": "Therapy as ongoing identity"
+    },
+    {
+      "culture": "Wellness-Spiritual",
+      "snippet": "On my healing journey",
+      "type": "phrase",
+      "translation": "Standard wellness self-narrative",
+      "status_signal": "Standard wellness framing",
+      "notes": "Common phrasing"
+    },
+    {
+      "culture": "Wellness-Spiritual",
+      "snippet": "Nervous system regulation",
+      "type": "vocabulary",
+      "translation": "Polyvagal theory framework",
+      "status_signal": "Common signal",
+      "notes": "Therapy-fluent vocabulary"
+    },
+    {
+      "culture": "Wellness-Spiritual",
+      "snippet": "I'm holding space for you",
+      "type": "phrase",
+      "translation": "He's claiming to support you while sometimes doing nothing",
+      "status_signal": "Often deployed one-way",
+      "notes": "Watch for reciprocity"
+    },
+    {
+      "culture": "Wellness-Spiritual",
+      "snippet": "I'm doing the work",
+      "type": "phrase",
+      "translation": "Standard wellness/therapy self-positioning",
+      "status_signal": "Standard wellness vocabulary — note crossover",
+      "notes": "Common phrasing"
+    },
+    {
+      "culture": "Wellness-Spiritual",
+      "snippet": "I had to leave for my own healing",
+      "type": "phrase",
+      "translation": "He's framing a breakup or exit as personal growth rather than what actually happened",
+      "status_signal": "Standard exit-rationalization framing",
+      "notes": "Common self-positioning"
+    },
+    {
+      "culture": "Wellness-Spiritual",
+      "snippet": "My coach",
+      "type": "lifestyle marker",
+      "translation": "Life or relationship coach in addition to therapist",
+      "status_signal": "Self-development infrastructure",
+      "notes": "Significant paid support"
+    },
+    {
+      "culture": "Wellness-Spiritual",
+      "snippet": "I had to release him with love",
+      "type": "phrase",
+      "translation": "Framing his exit from relationship as spiritual practice",
+      "status_signal": "Common framing",
+      "notes": "Self-positions as evolved"
+    },
+    {
+      "culture": "Wellness-Spiritual",
+      "snippet": "I detox regularly",
+      "type": "phrase",
+      "translation": "Detoxing applied broadly",
+      "status_signal": "Wellness-conspiracy crossover",
+      "notes": "Pre-loads contamination"
+    },
+    {
+      "culture": "Wellness-Spiritual",
+      "snippet": "You're a twin flame",
+      "type": "phrase",
+      "translation": "Highest spiritual category for romantic connection",
+      "status_signal": "Heavy spiritual-wellness",
+      "notes": "Often in love-bombing"
+    },
+    {
+      "culture": "Wellness-Spiritual",
+      "snippet": "Ubud",
+      "type": "lifestyle marker",
+      "translation": "Specific Balinese town for wellness tourism",
+      "status_signal": "Standard wellness-tourism destination",
+      "notes": "Specific destination"
+    },
+    {
+      "culture": "Wellness-Spiritual",
+      "snippet": "The universe brought us together",
+      "type": "phrase",
+      "translation": "Meeting framed as cosmically ordained",
+      "status_signal": "Standard framing",
+      "notes": "Removes randomness; increases stakes"
+    },
+    {
+      "culture": "Wellness-Spiritual",
+      "snippet": "Ayahuasca journey",
+      "type": "lifestyle marker",
+      "translation": "Specific psychedelic experience",
+      "status_signal": "Strong signal",
+      "notes": "Common reference"
+    },
+    {
+      "culture": "Wellness-Spiritual",
+      "snippet": "Who's your therapist?",
+      "type": "question",
+      "translation": "Increasingly normalized therapy-fluency probe",
+      "status_signal": "Standard probe",
+      "notes": "Tests therapy infrastructure"
+    },
+    {
+      "culture": "Wellness-Spiritual",
+      "snippet": "I need to honor my needs",
+      "type": "phrase",
+      "translation": "He's prioritizing himself — sometimes legitimate sometimes used to refuse all accountability",
+      "status_signal": "Self-care framing of refusal",
+      "notes": "Watch the pattern"
+    },
+    {
+      "culture": "Wellness-Spiritual",
+      "snippet": "Gluten-free",
+      "type": "lifestyle marker",
+      "translation": "Avoiding gluten — sometimes medical sometimes wellness identity",
+      "status_signal": "Standard wellness dietary commitment",
+      "notes": "Specific dietary identity"
+    },
+    {
+      "culture": "Wellness-Spiritual",
+      "snippet": "Chani Nicholas",
+      "type": "podcast/author reference",
+      "translation": "Progressive astrologer",
+      "status_signal": "Progressive-astrology signal",
+      "notes": "Specific community figure"
+    },
+    {
+      "culture": "Wellness-Spiritual",
+      "snippet": "I'm feeling activated",
+      "type": "phrase",
+      "translation": "He's emotionally triggered and using polyvagal vocabulary to dignify it",
+      "status_signal": "Somatic-awareness signal; sometimes used to exit conversations",
+      "notes": "Common therapy-speak"
+    },
+    {
+      "culture": "Wellness-Spiritual",
+      "snippet": "I've moved past",
+      "type": "phrase",
+      "translation": "Positioning above ordinary concerns",
+      "status_signal": "Standard status claim",
+      "notes": "Watch what he claims to be past"
+    },
+    {
+      "culture": "Wellness-Spiritual",
+      "snippet": "What modalities do you work with?",
+      "type": "question",
+      "translation": "Asking which healing or therapy practices you do",
+      "status_signal": "Standard probe",
+      "notes": "Path-membership filter"
+    },
+    {
+      "culture": "Wellness-Spiritual",
+      "snippet": "My astrologer",
+      "type": "lifestyle marker",
+      "translation": "Specific astrology practitioner he consults",
+      "status_signal": "Standard wellness-spiritual",
+      "notes": "Astrology as guidance"
+    },
+    {
+      "culture": "Wellness-Spiritual",
+      "snippet": "Inner child work",
+      "type": "vocabulary",
+      "translation": "Therapy for early developmental wounds",
+      "status_signal": "Therapy-speak signal",
+      "notes": "Specific framework"
+    },
+    {
+      "culture": "Wellness-Spiritual",
+      "snippet": "Shadow work",
+      "type": "phrase",
+      "translation": "Specific psychological-spiritual practice — Jungian-derived",
+      "status_signal": "Standard wellness vocabulary",
+      "notes": "Major practice"
+    }
+  ]
+}

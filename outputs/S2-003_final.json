@@ -1,0 +1,515 @@
+{
+  "scenario_id": "S2-003",
+  "player_type": "Storytelling Sam",
+  "victim_type": "Peacemaker",
+  "setting": "romantic",
+  "pairing": "plausible",
+  "scenario": {
+    "scenario_id": "S2-003",
+    "architecture_name": "He uses vivid LDS future-language as a substitute for present reliability, recruiting her hopefulness so hesitation feels like small faith.",
+    "culture": "Mormon",
+    "demographics": "F/55-64 Black, working-class, US-born, Evangelical Protestant, heterosexual/straight, cisgender, monogamous; M/early 60s LDS from Provo",
+    "cultural_context": "Mormon",
+    "geographic_setting": "Mormon",
+    "core_behaviors": [
+      "Turns small remembered moments into vivid shared-future scenes",
+      "Uses LDS marriage and family language to make imagined commitment feel concrete",
+      "Frames practical concerns as failure to believe in his potential"
+    ],
+    "satellite_signals": "Returned-missionary status, General Conference social setting, temple-marriage language, personalized attention, and class/mobility asymmetry.",
+    "dismissible_red_flags": "The future-talk reads as romance and seriousness; the LDS family language sounds like community approval; the potential-over-material-things line can be heard as idealism rather than avoidance.",
+    "scenario_text": "Raymond has a way of making Tuesday night feel like the beginning of something. We met at the community center genealogy class, and he told me he grew up in Provo and served his mission in Brazil. He laughed at himself for talking too much, then asked about my day, “the real version, not the church smile version.” I liked that.\n\nOn Thursday he picked me up after my shift at the laundry and had a caffeine-free Coke in the cup holder because I said soda keeps me up. In the car I sang along with an old Gladys Knight song, and he got quiet in this sweet way. Later he said, “That might be our first dance, you know. You didn’t even know I was listening.” It was soon, but not foolish-soon. He talks like a man who can see the road.\n\nSaturday I went with him to watch General Conference at his niece’s house. Everybody knew him as Brother Jensen, the returned missionary who still helps with family history work. He told them I had “a hopeful spirit,” and his niece said I had the patience for a big eternal family. I just smiled. Maybe she says that to everyone.\n\nAfter dinner he showed me a listing on his phone, a small brick house outside Salt Lake with a porch and dirt he said would be roses for me. He said he does not date unless he can see temple marriage ahead, civil first if that is the path, then sealed when it is right. I felt shy and blessed, like somebody had laid a quilt over my life.\n\nThe only funny part was when I mentioned him coming to my sister’s birthday next weekend. He said he needed someone who believed in his potential even when people measured him by “current material things,” then told me about the garden again. I know families can be a lot. Still, I may ask whether caffeine-free Coke counts as courting now."
+  },
+  "cast": {
+    "setting": "romantic",
+    "register": "Mormon",
+    "player": "Storytelling Sam",
+    "victim": "Peacemaker",
+    "relation": "plausible",
+    "age_band": "55-64",
+    "race_ethnicity": "Black",
+    "religion": "Evangelical Protestant",
+    "social_class": "Working class",
+    "nativity": "US-born",
+    "sexual_orientation": "Heterosexual/straight",
+    "gender_identity": "Cisgender",
+    "relationship_structure": "Monogamous",
+    "seed": 11,
+    "n_cover": 7,
+    "n_faint": 4,
+    "n_clear": 1,
+    "player_vocab_source": "client"
+  },
+  "snippets": [
+    {
+      "quote": "making Tuesday night feel like the beginning of something",
+      "kind_of_signal": [
+        "Loaded Language"
+      ],
+      "unes_traits": [
+        "Charm-high",
+        "Intensity-high"
+      ],
+      "unmet_need": [
+        "Reality"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "Future-painting. The language makes an ordinary weeknight feel like a prologue, which is romantic on the surface and already shifts attention away from the present.",
+      "snippet_id": "S2-003-SN0001"
+    },
+    {
+      "quote": "community center genealogy class",
+      "kind_of_signal": [
+        "Cultural/Demographic Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Not Found"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "This places the meeting in a setting that fits LDS family-history culture without making the scene explicitly about religion.",
+      "snippet_id": "S2-003-SN0002"
+    },
+    {
+      "quote": "grew up in Provo and served his mission in Brazil",
+      "kind_of_signal": [
+        "Cultural/Demographic Information",
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Superficiality-high"
+      ],
+      "unmet_need": [
+        "Worth"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "Status shorthand. Provo and a mission history give him instant LDS credibility, especially with people who read returned-missionary identity as maturity and seriousness.",
+      "snippet_id": "S2-003-SN0003"
+    },
+    {
+      "quote": "talking too much, then asked about my day",
+      "kind_of_signal": [
+        "Behavioral Red Flag"
+      ],
+      "unes_traits": [
+        "Charm-high",
+        "Validation-seeking-high"
+      ],
+      "unmet_need": [
+        "Connection"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "The self-aware charm softens his performance. He notices the imbalance and converts it into likability before returning attention to her.",
+      "snippet_id": "S2-003-SN0004"
+    },
+    {
+      "quote": "the real version, not the church smile version",
+      "kind_of_signal": [
+        "Loaded Language"
+      ],
+      "unes_traits": [
+        "Charm-high",
+        "Empathy-low"
+      ],
+      "unmet_need": [
+        "Connection",
+        "Autonomy"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "Intimate shortcut. It sounds like permission to be honest, but it also claims he can name the difference between her public self and her real one very early.",
+      "snippet_id": "S2-003-SN0005"
+    },
+    {
+      "quote": "picked me up after my shift at the laundry",
+      "kind_of_signal": [
+        "Power Information",
+        "Cultural/Demographic Information"
+      ],
+      "unes_traits": [
+        "Charm-high"
+      ],
+      "unmet_need": [
+        "Agency"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "Mobility and class asymmetry. He has the car and timing while she is coming from shift work, making the kindness practically useful and harder to question.",
+      "snippet_id": "S2-003-SN0006"
+    },
+    {
+      "quote": "caffeine-free Coke in the cup holder",
+      "kind_of_signal": [
+        "Cultural/Demographic Information",
+        "Behavioral Red Flag"
+      ],
+      "unes_traits": [
+        "Charm-high"
+      ],
+      "unmet_need": [
+        "Connection"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "Personalized attention with LDS texture. The caffeine-free detail reads as sweet and observant, creating warmth from a very small remembered preference.",
+      "snippet_id": "S2-003-SN0007"
+    },
+    {
+      "quote": "That might be our first dance",
+      "kind_of_signal": [
+        "Behavioral Red Flag",
+        "Loaded Language"
+      ],
+      "unes_traits": [
+        "Intensity-high",
+        "Enmeshment-low",
+        "Deception-high"
+      ],
+      "unmet_need": [
+        "Reality",
+        "Agency"
+      ],
+      "possible_trauma": [
+        "Betrayal / Exploitation"
+      ],
+      "reasoning": "Future-as-proof. A passing car moment is turned into a wedding image, making commitment feel emotionally present before any actual commitment has been earned.",
+      "snippet_id": "S2-003-SN0008"
+    },
+    {
+      "quote": "You didn’t even know I was listening",
+      "kind_of_signal": [
+        "Loaded Language",
+        "Behavioral Red Flag"
+      ],
+      "unes_traits": [
+        "Charm-high",
+        "Control-low"
+      ],
+      "unmet_need": [
+        "Autonomy",
+        "Safety"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "Romantic observation with a faint surveillance edge. He makes his unnoticed watching feel tender, which encourages her to experience being observed as being cherished.",
+      "snippet_id": "S2-003-SN0009"
+    },
+    {
+      "quote": "It was soon, but not foolish-soon",
+      "kind_of_signal": [
+        "Internal Red Flag"
+      ],
+      "unes_traits": [
+        "Trust-high"
+      ],
+      "unmet_need": [
+        "Reality"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "Self-soothing. She notices the pace is fast, then immediately finds a livable version of it so the good feeling can stay intact.",
+      "snippet_id": "S2-003-SN0010"
+    },
+    {
+      "quote": "can see the road",
+      "kind_of_signal": [
+        "Loaded Language"
+      ],
+      "unes_traits": [
+        "Charm-high",
+        "Superficiality-high"
+      ],
+      "unmet_need": [
+        "Reality",
+        "Safety"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "She adopts his future-oriented framing. The phrase treats vision as evidence, even though seeing the road is not the same as walking it.",
+      "snippet_id": "S2-003-SN0011"
+    },
+    {
+      "quote": "watch General Conference at his niece’s house",
+      "kind_of_signal": [
+        "Cultural/Demographic Information",
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Agency"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "Social-entry moment. He brings her into his religious family setting, where he already knows the norms and she is the person being introduced.",
+      "snippet_id": "S2-003-SN0012"
+    },
+    {
+      "quote": "Everybody knew him as Brother Jensen",
+      "kind_of_signal": [
+        "Cultural/Demographic Information",
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Superficiality-high",
+        "Validation-seeking-high"
+      ],
+      "unmet_need": [
+        "Worth"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "Community standing. The title makes him legible as respectable inside the room before she has much direct experience with his reliability.",
+      "snippet_id": "S2-003-SN0013"
+    },
+    {
+      "quote": "returned missionary who still helps with family history work",
+      "kind_of_signal": [
+        "Cultural/Demographic Information",
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Superficiality-high"
+      ],
+      "unmet_need": [
+        "Reality"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "LDS credibility marker. Mission service and family-history work make him appear rooted, dutiful and spiritually serious, which can substitute for current evidence.",
+      "snippet_id": "S2-003-SN0014"
+    },
+    {
+      "quote": "I had “a hopeful spirit,”",
+      "kind_of_signal": [
+        "Loaded Language",
+        "Behavioral Red Flag"
+      ],
+      "unes_traits": [
+        "Exploitation-high",
+        "Validation-seeking-high"
+      ],
+      "unmet_need": [
+        "Autonomy",
+        "Worth"
+      ],
+      "possible_trauma": [
+        "Betrayal / Exploitation"
+      ],
+      "reasoning": "Role-casting. He praises exactly the quality that will make her more likely to wait, smooth things over, and believe the future he describes.",
+      "snippet_id": "S2-003-SN0015"
+    },
+    {
+      "quote": "patience for a big eternal family",
+      "kind_of_signal": [
+        "Loaded Language",
+        "Cultural/Demographic Information",
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Enmeshment-low",
+        "Exploitation-high",
+        "Superficiality-high"
+      ],
+      "unmet_need": [
+        "Autonomy",
+        "Worth"
+      ],
+      "possible_trauma": [
+        "Betrayal / Exploitation"
+      ],
+      "reasoning": "In LDS marriage culture, “eternal family” is a high-value phrase tied to temple sealing, family continuity and spiritual success. Here it also assigns her a future role through patience. The compliment is flattering, but it praises her for the trait that would make unequal waiting feel virtuous.",
+      "snippet_id": "S2-003-SN0016"
+    },
+    {
+      "quote": "I just smiled. Maybe she says that to everyone.",
+      "kind_of_signal": [
+        "Internal Red Flag"
+      ],
+      "unes_traits": [
+        "Conflict-low",
+        "Trust-high"
+      ],
+      "unmet_need": [
+        "Autonomy",
+        "Reality"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "Peacemaking reflex. She notices the comment lands personally, then neutralizes it by imagining it as ordinary politeness.",
+      "snippet_id": "S2-003-SN0017"
+    },
+    {
+      "quote": "showed me a listing on his phone",
+      "kind_of_signal": [
+        "Behavioral Red Flag"
+      ],
+      "unes_traits": [
+        "Intensity-high",
+        "Deception-high",
+        "Superficiality-high"
+      ],
+      "unmet_need": [
+        "Reality",
+        "Safety"
+      ],
+      "possible_trauma": [
+        "Betrayal / Exploitation"
+      ],
+      "reasoning": "The house listing gives the imagined future a concrete prop. It feels practical, but nothing in the present has changed.",
+      "snippet_id": "S2-003-SN0018"
+    },
+    {
+      "quote": "porch and dirt he said would be roses for me",
+      "kind_of_signal": [
+        "Loaded Language",
+        "Behavioral Red Flag"
+      ],
+      "unes_traits": [
+        "Charm-high",
+        "Intensity-high",
+        "Deception-high"
+      ],
+      "unmet_need": [
+        "Connection",
+        "Reality"
+      ],
+      "possible_trauma": [
+        "Betrayal / Exploitation"
+      ],
+      "reasoning": "Specificity makes the fantasy credible. Roses personalized to her make the future feel cared-for, even though it remains only a narrated scene.",
+      "snippet_id": "S2-003-SN0019"
+    },
+    {
+      "quote": "does not date unless he can see temple marriage ahead",
+      "kind_of_signal": [
+        "Loaded Language",
+        "Cultural/Demographic Information",
+        "Behavioral Red Flag"
+      ],
+      "unes_traits": [
+        "Intensity-high",
+        "Superficiality-high",
+        "Deception-high"
+      ],
+      "unmet_need": [
+        "Reality",
+        "Safety",
+        "Agency"
+      ],
+      "possible_trauma": [
+        "Betrayal / Exploitation"
+      ],
+      "reasoning": "Temple marriage is the highest-status LDS marital frame, tied to worthiness, sealing and eternal family. By invoking it early, he borrows the seriousness of the institution. A vision of commitment starts functioning like commitment itself, which is especially powerful because she is being invited into his religious world.",
+      "snippet_id": "S2-003-SN0020"
+    },
+    {
+      "quote": "civil first if that is the path, then sealed",
+      "kind_of_signal": [
+        "Cultural/Demographic Information",
+        "Loaded Language"
+      ],
+      "unes_traits": [
+        "Intensity-high",
+        "Enmeshment-low"
+      ],
+      "unmet_need": [
+        "Agency",
+        "Reality"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "This is culturally specific future-mapping. It accommodates her outsider status while still moving the relationship toward his framework and timeline.",
+      "snippet_id": "S2-003-SN0021"
+    },
+    {
+      "quote": "shy and blessed, like somebody had laid a quilt over my life",
+      "kind_of_signal": [
+        "Internal Red Flag",
+        "Loaded Language"
+      ],
+      "unes_traits": [
+        "Trust-high",
+        "Attachment-high"
+      ],
+      "unmet_need": [
+        "Safety",
+        "Connection"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "Her body reads the story as safety. The warmth is real for her, but it comes from an imagined future rather than a demonstrated pattern.",
+      "snippet_id": "S2-003-SN0022"
+    },
+    {
+      "quote": "believed in his potential even when people measured him by “current material things,”",
+      "kind_of_signal": [
+        "Loaded Language",
+        "Behavioral Red Flag"
+      ],
+      "unes_traits": [
+        "Accountability-low",
+        "Exploitation-high",
+        "Deception-high",
+        "Goal Persistence-low",
+        "Grandiosity-high"
+      ],
+      "unmet_need": [
+        "Reality",
+        "Fairness",
+        "Agency"
+      ],
+      "possible_trauma": [
+        "Betrayal / Exploitation",
+        "Narcissistic Grandiosity"
+      ],
+      "reasoning": "This is the clearest leak. He reframes practical evaluation as a failure to believe, which makes ordinary questions about resources, follow-through or readiness sound spiritually and emotionally small. It also preselects her for supportive waiting while he remains judged by potential rather than behavior.",
+      "snippet_id": "S2-003-SN0023"
+    },
+    {
+      "quote": "I know families can be a lot",
+      "kind_of_signal": [
+        "Internal Red Flag"
+      ],
+      "unes_traits": [
+        "Conflict-low",
+        "Empathy-high",
+        "Accountability-high"
+      ],
+      "unmet_need": [
+        "Fairness",
+        "Reality"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "She converts his avoidance of meeting her family into a general explanation that protects him from scrutiny. It is generous, but it leaves her concern unanswered.",
+      "snippet_id": "S2-003-SN0024"
+    }
+  ],
+  "validation_warnings": [],
+  "repetition_warnings": []
+}

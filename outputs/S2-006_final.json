@@ -1,0 +1,514 @@
+{
+  "scenario_id": "S2-006",
+  "player_type": "Conspiratorial Corey",
+  "victim_type": "Rebel",
+  "setting": "workplace",
+  "pairing": "canon",
+  "scenario": {
+    "scenario_id": "S2-006",
+    "architecture_name": "He turns her independent skepticism into a private alliance that routes work away from normal records and makes loyalty to him feel like loyalty to the truth.",
+    "culture": "Black Professional",
+    "demographics": "F/45-54 Hispanic/Latino, lower class, US-born, heterosexual/straight, cisgender, other religion, monogamous; M/50s Black",
+    "cultural_context": "Black Professional",
+    "geographic_setting": "Black Professional",
+    "core_behaviors": [
+      "Flatters her refusal to fall in line as rare discernment",
+      "Frames ordinary workplace communication as having hidden subtext",
+      "Discourages written records under cover of protective workplace savvy",
+      "Converts a private understanding into an expectation that she route issues through him first"
+    ],
+    "satellite_signals": "HBCU and Divine Nine status markers; Black professional shorthand around being twice as good; tenure and positional authority; private-channel advice framed as protection.",
+    "dismissible_red_flags": "His attention can read as mentorship, his warning about email can read as practical office politics, and his loyalty language can be dismissed as restructure stress.",
+    "scenario_text": "I’ve been at Grant Meridian six months, long enough to know the pretty version of “collaboration” usually means three extra meetings. Marcus is the senior director on our community contracts, Howard, Alpha Phi Alpha, always in a navy suit even on Fridays.\n\nHe laughs when I ask why we still do things the 2014 way. “Good,” he said last week, closing my spreadsheet on his screen so he could look at me. “Say that again. I want the real version.”\n\nThat felt good. Most managers want me polished down. Marcus says I’m the only person in the room who reads past the agenda. After the steering committee, he asked if I was Greek. I said no, I went to Cal State nights and worked days. He nodded like he was filing it somewhere, then said, “Still, you know how it is. Twice as good, half as loud.”\n\nOn Tuesday he came by my cube after Denise emailed me about the delayed vendor file. I had already drafted a reply with dates and screenshots. Marcus leaned on the divider and said, “I’d keep that off email for now. Folks here smile and archive.” He wasn’t wrong about how people can be. I deleted the attachments and called Denise instead.\n\nHe also told me the restructure is making everyone strange, so we should look out for each other. I said sure, because that’s just office survival, not some secret society. Later, when I mentioned the vendor issue in our team huddle, he got quiet. Afterward he said, not mad exactly, “If you’d looped me first, I could’ve kept it from landing sideways.” I said I didn’t think it was a big deal. He smiled and said he’d been straight with me since day one, so he hoped I knew he wasn’t just talking to talk.\n\nI do think he gets why I won’t fall in line. He doesn’t try to soften me, which is rare. I keep thinking about the way he said “archive,” like the word had teeth."
+  },
+  "cast": {
+    "setting": "workplace",
+    "register": "Black Professional",
+    "player": "Conspiratorial Corey",
+    "victim": "Rebel",
+    "relation": "canon",
+    "age_band": "45-54",
+    "race_ethnicity": "Hispanic/Latino",
+    "religion": "Other (Buddhist, Hindu, other)",
+    "social_class": "Lower class",
+    "nativity": "US-born",
+    "sexual_orientation": "Heterosexual/straight",
+    "gender_identity": "Cisgender",
+    "relationship_structure": "Monogamous",
+    "seed": 11,
+    "n_cover": 7,
+    "n_faint": 4,
+    "n_clear": 1,
+    "player_vocab_source": "transposed"
+  },
+  "snippets": [
+    {
+      "quote": "Grant Meridian six months",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Not Found"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "Tenure information. She is still relatively new, which matters in a workplace where informal norms and hidden histories carry power.",
+      "snippet_id": "S2-006-SN0001"
+    },
+    {
+      "quote": "senior director on our community contracts",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Control-high"
+      ],
+      "unmet_need": [
+        "Agency"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "Position gap. Marcus is not just a friendly coworker; he has seniority and access to how contracts and internal records are handled.",
+      "snippet_id": "S2-006-SN0002"
+    },
+    {
+      "quote": "Howard, Alpha Phi Alpha",
+      "kind_of_signal": [
+        "Cultural/Demographic Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Not Found"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "Black professional status marker. Howard and Alpha Phi Alpha place him inside a recognizable HBCU and Divine Nine network.",
+      "snippet_id": "S2-006-SN0003"
+    },
+    {
+      "quote": "always in a navy suit even on Fridays",
+      "kind_of_signal": [
+        "Cultural/Demographic Information"
+      ],
+      "unes_traits": [
+        "Sense of Self-high"
+      ],
+      "unmet_need": [
+        "Not Found"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "Presentation as identity. The polished consistency signals professional respectability and self-command, not a red flag by itself.",
+      "snippet_id": "S2-006-SN0004"
+    },
+    {
+      "quote": "He laughs when I ask why we still do things the 2014 way",
+      "kind_of_signal": [
+        "Behavioral Red Flag"
+      ],
+      "unes_traits": [
+        "Charm-low",
+        "Control-high"
+      ],
+      "unmet_need": [
+        "Autonomy"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "Selective encouragement. He rewards the part of her that challenges systems, making his attention feel like freedom rather than influence.",
+      "snippet_id": "S2-006-SN0005"
+    },
+    {
+      "quote": "closing my spreadsheet on his screen so he could look at me",
+      "kind_of_signal": [
+        "Behavioral Red Flag",
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Intensity-high",
+        "Control-high",
+        "Boundaries-low"
+      ],
+      "unmet_need": [
+        "Autonomy"
+      ],
+      "possible_trauma": [
+        "Coercive Control"
+      ],
+      "reasoning": "Focused attention with control of the work object. He interrupts the task and redirects the moment toward his gaze, which can feel flattering while making his attention the center.",
+      "snippet_id": "S2-006-SN0006"
+    },
+    {
+      "quote": "Say that again. I want the real version.",
+      "kind_of_signal": [
+        "Loaded Language",
+        "Behavioral Red Flag"
+      ],
+      "unes_traits": [
+        "Intensity-high",
+        "Control-high"
+      ],
+      "unmet_need": [
+        "Worth",
+        "Autonomy"
+      ],
+      "possible_trauma": [
+        "Obsessive Attachment / Enmeshment"
+      ],
+      "reasoning": "Total attention. The line sounds validating, but it positions him as the person who can draw out her truest version and judge when she is being real.",
+      "snippet_id": "S2-006-SN0007"
+    },
+    {
+      "quote": "Most managers want me polished down",
+      "kind_of_signal": [
+        "Internal Red Flag"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Autonomy",
+        "Worth"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "Her independence is real. The vulnerability is that anyone who seems to honor it can become exempt from her usual scrutiny.",
+      "snippet_id": "S2-006-SN0008"
+    },
+    {
+      "quote": "the only person in the room who reads past the agenda",
+      "kind_of_signal": [
+        "Loaded Language",
+        "Behavioral Red Flag"
+      ],
+      "unes_traits": [
+        "Grandiosity-high",
+        "Isolation-high",
+        "Cognitive Flexibility-high"
+      ],
+      "unmet_need": [
+        "Worth",
+        "Reality"
+      ],
+      "possible_trauma": [
+        "Narcissistic Grandiosity"
+      ],
+      "reasoning": "Elevation through special insight. He flatters her perception while suggesting others are missing what matters, nudging her toward his reading of the room.",
+      "snippet_id": "S2-006-SN0009"
+    },
+    {
+      "quote": "he asked if I was Greek",
+      "kind_of_signal": [
+        "Cultural/Demographic Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Not Found"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "Community-membership probe. In this register, asking about Greek life checks Divine Nine ties and professional network location.",
+      "snippet_id": "S2-006-SN0010"
+    },
+    {
+      "quote": "Cal State nights and worked days",
+      "kind_of_signal": [
+        "Cultural/Demographic Information",
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Fairness",
+        "Worth"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "Class and education signal. Her route into the workplace is different from Marcus’s elite HBCU-fraternity pathway, creating a subtle status gap.",
+      "snippet_id": "S2-006-SN0011"
+    },
+    {
+      "quote": "He nodded like he was filing it somewhere",
+      "kind_of_signal": [
+        "Internal Red Flag",
+        "Behavioral Red Flag"
+      ],
+      "unes_traits": [
+        "Trust-low",
+        "Control-high"
+      ],
+      "unmet_need": [
+        "Safety"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "She notices being categorized but does not pursue it. The wording suggests assessment without making it overtly hostile.",
+      "snippet_id": "S2-006-SN0012"
+    },
+    {
+      "quote": "You know how it is. Twice as good, half as loud.",
+      "kind_of_signal": [
+        "Loaded Language",
+        "Cultural/Demographic Information",
+        "Behavioral Red Flag"
+      ],
+      "unes_traits": [
+        "Control-high",
+        "Isolation-high",
+        "Cognitive Flexibility-high"
+      ],
+      "unmet_need": [
+        "Reality",
+        "Autonomy",
+        "Worth"
+      ],
+      "possible_trauma": [
+        "Moral Injury",
+        "Coercive Control"
+      ],
+      "reasoning": "Coded solidarity. “Twice as good” is a familiar Black professional frame about racial pressure, and he uses that shared idea to interpret her position for her. Because she is not from the same status path, the phrase also pulls her into his worldview while telling her how loud to be.",
+      "snippet_id": "S2-006-SN0013"
+    },
+    {
+      "quote": "drafted a reply with dates and screenshots",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Accountability-high"
+      ],
+      "unmet_need": [
+        "Reality",
+        "Safety"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "Recordkeeping. She is creating a verifiable paper trail, which matters because the next move discourages putting the matter in writing.",
+      "snippet_id": "S2-006-SN0014"
+    },
+    {
+      "quote": "I’d keep that off email for now. Folks here smile and archive.",
+      "kind_of_signal": [
+        "Behavioral Red Flag",
+        "Loaded Language",
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Trust-low",
+        "Control-high",
+        "Isolation-high"
+      ],
+      "unmet_need": [
+        "Reality",
+        "Agency",
+        "Safety"
+      ],
+      "possible_trauma": [
+        "Coercive Control",
+        "Gaslighting (DARVO)"
+      ],
+      "reasoning": "Protective-sounding advice that removes the record. “Smile and archive” makes ordinary colleagues seem quietly dangerous and makes written accountability feel naïve. He is not ordering her outright, which keeps it deniable, but the practical effect is that her documented evidence disappears from the formal channel.",
+      "snippet_id": "S2-006-SN0015"
+    },
+    {
+      "quote": "He wasn’t wrong about how people can be",
+      "kind_of_signal": [
+        "Internal Red Flag"
+      ],
+      "unes_traits": [
+        "Trust-low"
+      ],
+      "unmet_need": [
+        "Reality",
+        "Safety"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "Rationalization through realism. Her own skepticism supplies the bridge that makes his suspicious reading feel practical.",
+      "snippet_id": "S2-006-SN0016"
+    },
+    {
+      "quote": "I deleted the attachments and called Denise instead",
+      "kind_of_signal": [
+        "Behavioral Red Flag",
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Control-high",
+        "Accountability-low"
+      ],
+      "unmet_need": [
+        "Reality",
+        "Agency"
+      ],
+      "possible_trauma": [
+        "Coercive Control"
+      ],
+      "reasoning": "The cost lands on her process. His advice changes her behavior away from a written record and toward an undocumented conversation.",
+      "snippet_id": "S2-006-SN0017"
+    },
+    {
+      "quote": "we should look out for each other",
+      "kind_of_signal": [
+        "Loaded Language",
+        "Behavioral Red Flag"
+      ],
+      "unes_traits": [
+        "Attachment-high",
+        "Enmeshment-high",
+        "Isolation-high"
+      ],
+      "unmet_need": [
+        "Autonomy",
+        "Agency"
+      ],
+      "possible_trauma": [
+        "Obsessive Attachment / Enmeshment"
+      ],
+      "reasoning": "Loyalty pact. The phrase sounds like ordinary workplace mutual aid, but it creates a private “we” before there is a clear situation requiring it.",
+      "snippet_id": "S2-006-SN0018"
+    },
+    {
+      "quote": "that’s just office survival, not some secret society",
+      "kind_of_signal": [
+        "Internal Red Flag"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Reality"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "She minimizes the private-pact feeling. The joke reassures her that she is still seeing things clearly.",
+      "snippet_id": "S2-006-SN0019"
+    },
+    {
+      "quote": "when I mentioned the vendor issue in our team huddle, he got quiet",
+      "kind_of_signal": [
+        "Behavioral Red Flag",
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Conflict-high",
+        "Control-high",
+        "Dysregulation-high"
+      ],
+      "unmet_need": [
+        "Safety",
+        "Agency"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "Social pressure through withdrawal. He does not scold her in public, but the quiet marks her normal disclosure as a problem.",
+      "snippet_id": "S2-006-SN0020"
+    },
+    {
+      "quote": "If you’d looped me first, I could’ve kept it from landing sideways.",
+      "kind_of_signal": [
+        "Behavioral Red Flag",
+        "Loaded Language",
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Control-high",
+        "Accountability-low",
+        "Isolation-high"
+      ],
+      "unmet_need": [
+        "Agency",
+        "Reality",
+        "Autonomy"
+      ],
+      "possible_trauma": [
+        "Coercive Control",
+        "Gaslighting (DARVO)"
+      ],
+      "reasoning": "Private-channel demand. He reframes her ordinary use of a team huddle as a failure to route the issue through him. The wording makes him sound helpful, but it installs him as the person who should see problems before anyone else does.",
+      "snippet_id": "S2-006-SN0021"
+    },
+    {
+      "quote": "he’d been straight with me since day one",
+      "kind_of_signal": [
+        "Loaded Language",
+        "Behavioral Red Flag"
+      ],
+      "unes_traits": [
+        "Accountability-low",
+        "Control-high",
+        "Goal Persistence-high"
+      ],
+      "unmet_need": [
+        "Fairness",
+        "Agency"
+      ],
+      "possible_trauma": [
+        "Betrayal / Exploitation"
+      ],
+      "reasoning": "Calling in credit. Past candor becomes a reason she should accept his current interpretation and feel obligated to his version of events.",
+      "snippet_id": "S2-006-SN0022"
+    },
+    {
+      "quote": "He doesn’t try to soften me, which is rare",
+      "kind_of_signal": [
+        "Internal Red Flag"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Autonomy",
+        "Worth"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "Her strength is being recruited. Because she values not being managed, indirect influence can pass as respect for her independence.",
+      "snippet_id": "S2-006-SN0023"
+    },
+    {
+      "quote": "the way he said “archive,” like the word had teeth",
+      "kind_of_signal": [
+        "Internal Red Flag",
+        "Loaded Language"
+      ],
+      "unes_traits": [
+        "Trust-low",
+        "Intensity-high"
+      ],
+      "unmet_need": [
+        "Safety",
+        "Reality"
+      ],
+      "possible_trauma": [
+        "Psychopathy / Terror"
+      ],
+      "reasoning": "Small lingering unease. She lands on a single word rather than the larger shift in records, loyalty and reporting lines.",
+      "snippet_id": "S2-006-SN0024"
+    }
+  ],
+  "validation_warnings": [],
+  "repetition_warnings": []
+}

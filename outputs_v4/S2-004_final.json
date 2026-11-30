@@ -1,0 +1,496 @@
+{
+  "scenario_id": "S2-004",
+  "player_type": "Egocentric Evan",
+  "victim_type": "Explorer",
+  "setting": "friendship",
+  "pairing": "plausible",
+  "prompt_version": "v4",
+  "replay_of": "S2-004_final.json",
+  "scenario": {
+    "scenario_id": "S2-004",
+    "architecture_name": "Miriam turns the friendship into a stage where the narrator's novelty makes Miriam look interesting.",
+    "culture": "Modern Orthodox Jewish",
+    "demographics": "65+, Other/multiracial, Upper class, US-born, Heterosexual/straight, Cisgender, Evangelical Protestant, Monogamous",
+    "cultural_context": "Modern Orthodox Jewish",
+    "geographic_setting": "Teaneck, New Jersey, suburban synagogue and coffee social circle",
+    "core_behaviors": [
+      "invites her into a social setting and uses her as display",
+      "praises her in a way that reflects Miriam's taste",
+      "redirects the narrator's family concern back to herself",
+      "flatters the narrator while downgrading her other friends"
+    ],
+    "satellite_signals": "Miriam knows the shul social network, controls introductions in that room, has the car with the narrator's photo album, and offers novelty that appeals to the narrator.",
+    "dismissible_red_flags": "Each thing could pass as friendliness: bringing someone to meet people, praising her, sharing a related family story, or encouraging a more interesting outing. The narrator also enjoys Miriam's energy, so the small costs feel worth overlooking.",
+    "scenario_text": "I (67F, mixed) met Miriam (69F, white) through a neighbor about three months ago, and we've been having coffee most weeks. I'm semi-retired from travel booking, and she's a retired dentist who knows half the people at her shul.\n\nOn Sunday she asked me to come with her to a small donor meeting at her shul at 6:30. She said I would enjoy the people and my trip stories would help people relax. I said I was happy to come, but I didn't want to be put on the spot. She said she understood.\n\nWhen we got there, Miriam introduced me to the room as her adventurous new friend and asked me to show the photo album I had left in her car after coffee the week before. I was surprised, but I did a short version because everyone was already looking at me. It went fine. People laughed in the right places. Afterward I told her I wished she had asked me first. She said, \"I only bring out the best people,\" and that I should take the compliment.\n\nA few days earlier, I mentioned that my grandson might be moving farther away and I was trying not to crowd my daughter with questions. Miriam listened for a minute, then said family changes were hard and spent the rest of coffee telling me about her son-in-law's job search. I figured she was connecting it to her own family, and honestly her stories are never dull.\n\nShe's also been very generous. When I said I might join my old walking group for their outing, she said those women sounded settled and I was more alive with people who still had curiosity. That was flattering, and maybe true. I skipped the outing and met her instead because she had found a new speaker.\n\nI like that Miriam gets me doing things I wouldn't plan myself. What matters to me is being asked before I'm used as part of somebody else's evening. Should I bring it up again before I go with her next time?"
+  },
+  "cast": {
+    "setting": "friendship",
+    "register": "Modern Orthodox Jewish",
+    "player": "Egocentric Evan",
+    "victim": "Explorer",
+    "relation": "plausible",
+    "age_band": "65+",
+    "race_ethnicity": "Other/multiracial",
+    "religion": "Evangelical Protestant",
+    "social_class": "Upper class",
+    "nativity": "US-born",
+    "sexual_orientation": "Heterosexual/straight",
+    "gender_identity": "Cisgender",
+    "relationship_structure": "Monogamous",
+    "n_cover": 7,
+    "n_faint": 4,
+    "n_clear": 1,
+    "player_vocab_source": "transposed",
+    "seed": "11"
+  },
+  "snippets": [
+    {
+      "quote": "met Miriam (69F, white)",
+      "kind_of_signal": [
+        "Cultural/Demographic Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Not Found"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "This identifies the friend and gives the required demographic context. It also makes clear this is a peer friendship, not a family or work obligation.",
+      "snippet_id": "S2-004-SN0001"
+    },
+    {
+      "quote": "through a neighbor about three months ago",
+      "kind_of_signal": [
+        "Cultural/Demographic Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Safety"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "The friendship is new and came through a local social link. That makes Miriam's quick claims on her time easier to miss.",
+      "snippet_id": "S2-004-SN0002"
+    },
+    {
+      "quote": "semi-retired from travel booking",
+      "kind_of_signal": [
+        "Cultural/Demographic Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Not Found"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "Her work background explains why travel stories and old photos are available to be used socially. It also shows she has experience and a life outside Miriam.",
+      "snippet_id": "S2-004-SN0003"
+    },
+    {
+      "quote": "a retired dentist who knows half the people at her shul",
+      "kind_of_signal": [
+        "Cultural/Demographic Information",
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Safety"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "Miriam has standing and connections in the room they are entering. The narrator is coming into Miriam's social territory.",
+      "snippet_id": "S2-004-SN0004"
+    },
+    {
+      "quote": "asked me to come with her",
+      "kind_of_signal": [
+        "Behavioral Red Flag"
+      ],
+      "unes_traits": [
+        "Charm-high"
+      ],
+      "unmet_need": [
+        "Agency"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "The invitation sounds warm and ordinary. In context, it begins a plan Miriam has more control over than the narrator realizes.",
+      "snippet_id": "S2-004-SN0005"
+    },
+    {
+      "quote": "small donor meeting at her shul at 6:30",
+      "kind_of_signal": [
+        "Cultural/Demographic Information",
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Safety"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "The meeting is in Miriam's community space and on her schedule. The narrator is a guest among people Miriam already knows.",
+      "snippet_id": "S2-004-SN0006"
+    },
+    {
+      "quote": "my trip stories would help people relax",
+      "kind_of_signal": [
+        "Behavioral Red Flag"
+      ],
+      "unes_traits": [
+        "Exploitation-high",
+        "Superficiality-high"
+      ],
+      "unmet_need": [
+        "Agency",
+        "Worth"
+      ],
+      "possible_trauma": [
+        "Betrayal / Exploitation"
+      ],
+      "reasoning": "Miriam frames the narrator's experiences as useful for the room. It sounds like appreciation, but it treats her as a social tool.",
+      "snippet_id": "S2-004-SN0007"
+    },
+    {
+      "quote": "I didn't want to be put on the spot",
+      "kind_of_signal": [
+        "Internal Red Flag"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Agency",
+        "Autonomy"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "The narrator makes a reasonable request before agreeing. This shows she is not passive, and it makes Miriam's later choice more meaningful.",
+      "snippet_id": "S2-004-SN0008"
+    },
+    {
+      "quote": "She said she understood",
+      "kind_of_signal": [
+        "Behavioral Red Flag"
+      ],
+      "unes_traits": [
+        "Deception-high",
+        "Inconsistency-high"
+      ],
+      "unmet_need": [
+        "Reality",
+        "Safety"
+      ],
+      "possible_trauma": [
+        "Betrayal / Exploitation"
+      ],
+      "reasoning": "Miriam gives agreement and then acts against it shortly after. Early on, that creates confusion without looking openly hostile.",
+      "snippet_id": "S2-004-SN0009"
+    },
+    {
+      "quote": "introduced me to the room as her adventurous new friend",
+      "kind_of_signal": [
+        "Behavioral Red Flag",
+        "Loaded Language"
+      ],
+      "unes_traits": [
+        "Charm-high",
+        "Grandiosity-high",
+        "Superficiality-high"
+      ],
+      "unmet_need": [
+        "Autonomy",
+        "Worth"
+      ],
+      "possible_trauma": [
+        "Narcissistic Grandiosity"
+      ],
+      "reasoning": "The introduction flatters the narrator while assigning her a role for Miriam's audience. The praise is partly about Miriam having found someone interesting.",
+      "snippet_id": "S2-004-SN0010"
+    },
+    {
+      "quote": "asked me to show the photo album",
+      "kind_of_signal": [
+        "Behavioral Red Flag"
+      ],
+      "unes_traits": [
+        "Control-high",
+        "Boundaries-low",
+        "Exploitation-high"
+      ],
+      "unmet_need": [
+        "Agency",
+        "Autonomy"
+      ],
+      "possible_trauma": [
+        "Betrayal / Exploitation"
+      ],
+      "reasoning": "Miriam asks for a performance after the narrator had already said she did not want that. The album being available makes the request look casual.",
+      "snippet_id": "S2-004-SN0011"
+    },
+    {
+      "quote": "I was surprised, but I did a short version",
+      "kind_of_signal": [
+        "Internal Red Flag"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Agency"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "She adjusts in the moment rather than making a scene. It is understandable, but it shows Miriam's setup worked.",
+      "snippet_id": "S2-004-SN0012"
+    },
+    {
+      "quote": "everyone was already looking at me",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Agency",
+        "Safety"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "The room's attention makes it harder for her to decline. Miriam has created social pressure without directly ordering her.",
+      "snippet_id": "S2-004-SN0013"
+    },
+    {
+      "quote": "I wished she had asked me first",
+      "kind_of_signal": [
+        "Internal Red Flag"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Agency",
+        "Fairness"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "The narrator names the specific problem plainly afterward. The issue is consent to being used in someone else's social moment.",
+      "snippet_id": "S2-004-SN0014"
+    },
+    {
+      "quote": "I only bring out the best people",
+      "kind_of_signal": [
+        "Behavioral Red Flag",
+        "Loaded Language"
+      ],
+      "unes_traits": [
+        "Grandiosity-high",
+        "Charm-high"
+      ],
+      "unmet_need": [
+        "Worth",
+        "Reality"
+      ],
+      "possible_trauma": [
+        "Narcissistic Grandiosity"
+      ],
+      "reasoning": "Miriam makes the complaint into evidence of her own good taste. The compliment shifts attention from what the narrator asked for.",
+      "snippet_id": "S2-004-SN0015"
+    },
+    {
+      "quote": "I should take the compliment",
+      "kind_of_signal": [
+        "Behavioral Red Flag",
+        "Loaded Language"
+      ],
+      "unes_traits": [
+        "Disrespect-high",
+        "Dominance-high",
+        "Conflict-high"
+      ],
+      "unmet_need": [
+        "Autonomy",
+        "Fairness"
+      ],
+      "possible_trauma": [
+        "Humiliation",
+        "Narcissistic Grandiosity"
+      ],
+      "reasoning": "This closes down the narrator's concern by telling her how to receive it. It frames a reasonable objection as failure to appreciate praise.",
+      "snippet_id": "S2-004-SN0016"
+    },
+    {
+      "quote": "Miriam listened for a minute",
+      "kind_of_signal": [
+        "Behavioral Red Flag"
+      ],
+      "unes_traits": [
+        "Empathy-low"
+      ],
+      "unmet_need": [
+        "Connection"
+      ],
+      "possible_trauma": [
+        "Emotional Neglect"
+      ],
+      "reasoning": "She gives the narrator's family worry very little space. On its own it could be ordinary, but it fits the larger pattern of reserving attention for herself.",
+      "snippet_id": "S2-004-SN0017"
+    },
+    {
+      "quote": "spent the rest of coffee telling me about her son-in-law's job search",
+      "kind_of_signal": [
+        "Behavioral Red Flag"
+      ],
+      "unes_traits": [
+        "Empathy-low",
+        "Grandiosity-high"
+      ],
+      "unmet_need": [
+        "Connection",
+        "Fairness"
+      ],
+      "possible_trauma": [
+        "Emotional Neglect"
+      ],
+      "reasoning": "Miriam turns the conversation to her own family and keeps it there. The narrator's concern is not followed through.",
+      "snippet_id": "S2-004-SN0018"
+    },
+    {
+      "quote": "I figured she was connecting it to her own family",
+      "kind_of_signal": [
+        "Internal Red Flag"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Reality",
+        "Connection"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "The narrator gives Miriam a generous explanation. That makes the self-centered shift easier to excuse.",
+      "snippet_id": "S2-004-SN0019"
+    },
+    {
+      "quote": "her stories are never dull",
+      "kind_of_signal": [
+        "Internal Red Flag"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Safety",
+        "Connection"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "She values the stimulation Miriam brings. That preference can make inconsiderate behavior feel like part of the friendship's appeal.",
+      "snippet_id": "S2-004-SN0020"
+    },
+    {
+      "quote": "those women sounded settled",
+      "kind_of_signal": [
+        "Behavioral Red Flag",
+        "Loaded Language"
+      ],
+      "unes_traits": [
+        "Disrespect-high",
+        "Grandiosity-high"
+      ],
+      "unmet_need": [
+        "Connection",
+        "Autonomy"
+      ],
+      "possible_trauma": [
+        "Narcissistic Grandiosity"
+      ],
+      "reasoning": "Miriam lightly downgrades the narrator's other friends. The wording makes Miriam's circle seem more interesting without openly forbidding anything.",
+      "snippet_id": "S2-004-SN0021"
+    },
+    {
+      "quote": "more alive with people who still had curiosity",
+      "kind_of_signal": [
+        "Behavioral Red Flag",
+        "Loaded Language"
+      ],
+      "unes_traits": [
+        "Charm-high",
+        "Control-high",
+        "Grandiosity-high"
+      ],
+      "unmet_need": [
+        "Autonomy",
+        "Agency"
+      ],
+      "possible_trauma": [
+        "Narcissistic Grandiosity",
+        "Coercive Control"
+      ],
+      "reasoning": "This flatters the narrator while steering her choice of company. It makes choosing Miriam feel like choosing the better version of herself.",
+      "snippet_id": "S2-004-SN0022"
+    },
+    {
+      "quote": "I skipped the outing and met her instead",
+      "kind_of_signal": [
+        "Internal Red Flag"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Connection",
+        "Agency"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "The narrator changes her plan and gives Miriam the time. It is only one choice, but it shows the praise had an effect.",
+      "snippet_id": "S2-004-SN0023"
+    },
+    {
+      "quote": "gets me doing things I wouldn't plan myself",
+      "kind_of_signal": [
+        "Internal Red Flag"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Safety",
+        "Agency"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "She sees Miriam's unpredictability as a benefit. That is a real preference, but it can hide how often Miriam is directing events.",
+      "snippet_id": "S2-004-SN0024"
+    }
+  ],
+  "validation_warnings": [],
+  "repetition_warnings": []
+}

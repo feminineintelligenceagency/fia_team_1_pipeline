@@ -1,0 +1,429 @@
+{
+  "scenario_metadata": {
+    "scenario_id": "S2-009",
+    "setting": "friendship",
+    "target_register": "Christian Nationalism",
+    "player_type": "Charming Charlie",
+    "victim_type": "Rebel",
+    "pairing": "plausible",
+    "vocabulary_source": "transposed"
+  },
+  "primary_metaphors": [
+    "you-woke-me-up",
+    "once-in-a-lifetime-now",
+    "novelty-as-the-point",
+    "intermittent-intensity",
+    "total-presence",
+    "pre-framed-withdrawal"
+  ],
+  "manipulation_vocabulary": [
+    {
+      "tell_mechanism": "you-woke-me-up",
+      "his_language": "I'd forgotten what it was like to have a friend I actually look forward to seeing.",
+      "her_experience": "",
+      "expert_notices": "Her value defined by what she restores in him rather than by who she is.",
+      "signal_strength": "cover",
+      "phase": "target-search"
+    },
+    {
+      "tell_mechanism": "once-in-a-lifetime-now",
+      "his_language": "You don't meet people like you very often. I'm not going to pretend otherwise.",
+      "her_experience": "",
+      "expert_notices": "Rarity asserted early, raising the stakes of the friendship before it has history.",
+      "signal_strength": "cover",
+      "phase": "honeymoon-wooing"
+    },
+    {
+      "tell_mechanism": "novelty-as-the-point",
+      "his_language": "Let's do something neither of us has done before. I'm bored of the usual.",
+      "her_experience": "",
+      "expert_notices": "Novelty positioned as the friendship's engine, making routine a threat to it.",
+      "signal_strength": "cover",
+      "phase": "relational"
+    },
+    {
+      "tell_mechanism": "intermittent-intensity",
+      "his_language": "I'm so sorry, I vanished. Come on, I want to hear all of it.",
+      "her_experience": "",
+      "expert_notices": "Reappearance with warmth and no account. The repair substitutes for the explanation.",
+      "signal_strength": "cover",
+      "phase": "relational"
+    },
+    {
+      "tell_mechanism": "total-presence",
+      "his_language": "I remembered it was today. How did it go?",
+      "her_experience": "",
+      "expert_notices": "Specific recall that is genuinely thoughtful and establishes a standard she will later miss.",
+      "signal_strength": "cover",
+      "phase": "honeymoon-wooing"
+    },
+    {
+      "tell_mechanism": "total-presence",
+      "his_language": "Right, phone's away. Go on, properly.",
+      "her_experience": "",
+      "expert_notices": "Attention offered as a deliberate gift so its absence later registers as withdrawal.",
+      "signal_strength": "cover",
+      "phase": "honeymoon-wooing"
+    },
+    {
+      "tell_mechanism": "once-in-a-lifetime-now",
+      "his_language": "We should go now. Not plan it for months and never do it.",
+      "her_experience": "",
+      "expert_notices": "Urgency that overrides her scheduling and frames deliberation as deadening.",
+      "signal_strength": "cover",
+      "phase": "relational"
+    },
+    {
+      "tell_mechanism": "novelty-as-the-point",
+      "his_language": "Don't get boring on me. That's the only thing I'd struggle with.",
+      "her_experience": "",
+      "expert_notices": "Names a condition on the friendship with deliberately undefined terms.",
+      "signal_strength": "faint leak",
+      "phase": "relational"
+    },
+    {
+      "tell_mechanism": "intermittent-intensity",
+      "his_language": "I know I'm hard work. Nobody else gets this version of me though.",
+      "her_experience": "",
+      "expert_notices": "Offers exclusivity as compensation for inconsistency.",
+      "signal_strength": "faint leak",
+      "phase": "relational"
+    },
+    {
+      "tell_mechanism": "pre-framed-withdrawal",
+      "his_language": "I'm a terrible friend for weeks at a time and then I'm completely yours. Fair warning.",
+      "her_experience": "",
+      "expert_notices": "Disclosure that converts a pattern into a known term she has been told about.",
+      "signal_strength": "faint leak",
+      "phase": "self-advertisement"
+    },
+    {
+      "tell_mechanism": "you-woke-me-up",
+      "his_language": "Things got quite dark before you turned up, honestly.",
+      "her_experience": "",
+      "expert_notices": "Implies she holds a stabilising function and raises the cost of distance.",
+      "signal_strength": "faint leak",
+      "phase": "relational"
+    },
+    {
+      "tell_mechanism": "pre-framed-withdrawal",
+      "his_language": "I told you at the start I was like this. You can't be surprised now.",
+      "her_experience": "",
+      "expert_notices": "Converts an early warning into a waiver of any later objection.",
+      "signal_strength": "clear leak",
+      "phase": "relational"
+    }
+  ],
+  "victim_voice": [
+    {
+      "her_language": "I'll tell you if I think you're wrong. I'd want the same back.",
+      "statement_kind": "strength",
+      "metaphor": "baseline (no metaphor)",
+      "expert_notices": "Directness offered symmetrically."
+    },
+    {
+      "her_language": "I'm not easily taken in. I'd know.",
+      "statement_kind": "blind spot",
+      "metaphor": "Skepticism-as-Armour",
+      "expert_notices": "The armour itself prevents the check that would test it."
+    },
+    {
+      "her_language": "I've walked away from people before. I could do it again.",
+      "statement_kind": "strength",
+      "metaphor": "baseline (no metaphor)",
+      "expert_notices": "Demonstrated exit capability which is itself protective."
+    },
+    {
+      "her_language": "She's the only one who doesn't try to tell me what to do.",
+      "statement_kind": "blind spot",
+      "metaphor": "Autonomy-as-Territory",
+      "expert_notices": "Non-direction experienced as respect rather than as a different method."
+    },
+    {
+      "her_language": "I don't do things just because everyone else is.",
+      "statement_kind": "strength",
+      "metaphor": "baseline (no metaphor)",
+      "expert_notices": "Genuine independence of judgement."
+    },
+    {
+      "her_language": "Everyone warned me off her, which honestly made me more interested.",
+      "statement_kind": "blind spot",
+      "metaphor": "Autonomy-as-Territory",
+      "expert_notices": "External warning converted into a reason to continue."
+    }
+  ],
+  "community_vocabulary": [
+    {
+      "culture": "Christian Nationalism",
+      "snippet": "Headship",
+      "type": "vocabulary",
+      "translation": "Reformed term for male spiritual authority over wife and household",
+      "status_signal": "Direct CN-adjacent gender theology",
+      "notes": "Used when describing his role in marriage"
+    },
+    {
+      "culture": "Christian Nationalism",
+      "snippet": "I lead my household",
+      "type": "phrase",
+      "translation": "He claims spiritual authority over his wife and children",
+      "status_signal": "Direct hierarchy claim",
+      "notes": "Standard CN self-description"
+    },
+    {
+      "culture": "Christian Nationalism",
+      "snippet": "I'm the spiritual head",
+      "type": "phrase",
+      "translation": "He's claiming theological authority over wife and family",
+      "status_signal": "Self-applied; signals patriarchy as theology",
+      "notes": "Common in early conversation if comfortable"
+    },
+    {
+      "culture": "Christian Nationalism",
+      "snippet": "Looking for a helpmeet",
+      "type": "phrase",
+      "translation": "He's looking for a wife — using archaic Genesis word to signal traditional theology",
+      "status_signal": "Direct theological signal",
+      "notes": "Word choice is deliberate"
+    },
+    {
+      "culture": "Christian Nationalism",
+      "snippet": "Looking for a wife to build a household with",
+      "type": "phrase",
+      "translation": "Household framing — he wants a wife as part of building a multigenerational family unit",
+      "status_signal": "CN-specific framing",
+      "notes": "Household is loaded language"
+    },
+    {
+      "culture": "Christian Nationalism",
+      "snippet": "Multigenerational vision",
+      "type": "phrase",
+      "translation": "His family plans span generations of religious continuity",
+      "status_signal": "Strong CN signal",
+      "notes": "Wilson-influenced language"
+    },
+    {
+      "culture": "Christian Nationalism",
+      "snippet": "Building a generational vision",
+      "type": "phrase",
+      "translation": "Same as above — multi-generational religious project",
+      "status_signal": "Strong CN framing",
+      "notes": "Common in Wilson-adjacent circles"
+    },
+    {
+      "culture": "Christian Nationalism",
+      "snippet": "Building a thousand-year house",
+      "type": "phrase",
+      "translation": "Wilson-specific language for multi-generational family planning",
+      "status_signal": "Direct Doug Wilson influence",
+      "notes": "Specific phrase from Wilson"
+    },
+    {
+      "culture": "Christian Nationalism",
+      "snippet": "Open to many children",
+      "type": "phrase",
+      "translation": "He wants a large family — usually framed theologically as openness to life",
+      "status_signal": "Often Quiverfull-influenced or adjacent",
+      "notes": "Number expected is often 4 or more"
+    },
+    {
+      "culture": "Christian Nationalism",
+      "snippet": "Family is my mission field",
+      "type": "phrase",
+      "translation": "Raising children is his primary religious work",
+      "status_signal": "CN framing of family",
+      "notes": "Domestic life as religious project"
+    },
+    {
+      "culture": "Christian Nationalism",
+      "snippet": "Raising sons / raising daughters of God",
+      "type": "phrase",
+      "translation": "He frames child-rearing as forming the next generation of believers",
+      "status_signal": "Standard CN framing",
+      "notes": "Multigenerational language"
+    },
+    {
+      "culture": "Christian Nationalism",
+      "snippet": "I want to disciple my children",
+      "type": "phrase",
+      "translation": "Religious formation is his primary parental responsibility",
+      "status_signal": "Standard CN framing",
+      "notes": "Often paired with homeschool"
+    },
+    {
+      "culture": "Christian Nationalism",
+      "snippet": "Classical Christian education",
+      "type": "lifestyle marker",
+      "translation": "Specific homeschool philosophy combining classical curriculum with Reformed theology",
+      "status_signal": "Strong CN signal",
+      "notes": "Common CN educational choice"
+    },
+    {
+      "culture": "Christian Nationalism",
+      "snippet": "Government schools",
+      "type": "phrase",
+      "translation": "He deliberately calls public schools 'government schools' to signal distrust",
+      "status_signal": "Direct CN signal",
+      "notes": "Word choice is intentional"
+    },
+    {
+      "culture": "Christian Nationalism",
+      "snippet": "Public schools are indoctrination",
+      "type": "phrase",
+      "translation": "Public education framed as ideological capture by the state",
+      "status_signal": "Strong CN signal in combination",
+      "notes": "Common talking point"
+    },
+    {
+      "culture": "Christian Nationalism",
+      "snippet": "Family worship",
+      "type": "lifestyle marker",
+      "translation": "Nightly devotionals led by the husband",
+      "status_signal": "Direct CN household structure signal",
+      "notes": "Father-led family religious practice"
+    },
+    {
+      "culture": "Christian Nationalism",
+      "snippet": "We sing psalms",
+      "type": "lifestyle marker",
+      "translation": "Psalm singing — specific Reformed CN practice",
+      "status_signal": "Strong Reformed CN signal",
+      "notes": "Distinguishes from mainstream evangelical"
+    },
+    {
+      "culture": "Christian Nationalism",
+      "snippet": "Liturgical worship",
+      "type": "lifestyle marker",
+      "translation": "Formal structured worship — often Reformed high-church",
+      "status_signal": "Suggestive of theological seriousness",
+      "notes": "Not exclusive to CN but common"
+    },
+    {
+      "culture": "Christian Nationalism",
+      "snippet": "I'm at a CREC church",
+      "type": "lifestyle marker",
+      "translation": "Communion of Reformed Evangelical Churches — Doug Wilson's denomination",
+      "status_signal": "Strong direct CN signal",
+      "notes": "Denominational affiliation"
+    },
+    {
+      "culture": "Christian Nationalism",
+      "snippet": "Headcovering for women",
+      "type": "lifestyle marker",
+      "translation": "Wives cover their heads at worship — sometimes always",
+      "status_signal": "Strong patriarchy signal",
+      "notes": "Common in deeper CN circles"
+    },
+    {
+      "culture": "Christian Nationalism",
+      "snippet": "Biblical manhood",
+      "type": "phrase",
+      "translation": "Specific theology of male leadership protection provision",
+      "status_signal": "Direct CN signal",
+      "notes": "Standard framing"
+    },
+    {
+      "culture": "Christian Nationalism",
+      "snippet": "Reformed masculinity",
+      "type": "phrase",
+      "translation": "Specifically Reformed take on aggressive male leadership",
+      "status_signal": "Strong CN signal",
+      "notes": "Hard Men podcast framing"
+    },
+    {
+      "culture": "Christian Nationalism",
+      "snippet": "Iron sharpens iron",
+      "type": "phrase",
+      "translation": "Male friendships as spiritual sharpening — sometimes covers harsh behavior",
+      "status_signal": "Shared with mainstream evangelical",
+      "notes": "Common in men's groups"
+    },
+    {
+      "culture": "Christian Nationalism",
+      "snippet": "Sword and trowel",
+      "type": "phrase",
+      "translation": "Nehemiah reference — building while defending",
+      "status_signal": "CN masculine-formation imagery",
+      "notes": "Specific biblical reference"
+    },
+    {
+      "culture": "Christian Nationalism",
+      "snippet": "Principalities and powers",
+      "type": "phrase",
+      "translation": "Ephesians 6 framing of demonic forces behind political opponents",
+      "status_signal": "Charismatic-CN crossover",
+      "notes": "Specific biblical phrase"
+    },
+    {
+      "culture": "Christian Nationalism",
+      "snippet": "Jezebel spirit",
+      "type": "phrase",
+      "translation": "Accusation specifically against women who exercise authority or sexual independence",
+      "status_signal": "Heavily weaponized accusation",
+      "notes": "Often used against Black women"
+    },
+    {
+      "culture": "Christian Nationalism",
+      "snippet": "Ahab spirit",
+      "type": "phrase",
+      "translation": "Accusation against weak husbands who let their wives lead",
+      "status_signal": "Pathologizes egalitarian husbands",
+      "notes": "Pre-loaded judgment"
+    },
+    {
+      "culture": "Christian Nationalism",
+      "snippet": "What's your theological tradition?",
+      "type": "question",
+      "translation": "Probing whether you're Reformed or theologically aligned with him",
+      "status_signal": "Standard CN probe",
+      "notes": "Tests theological compatibility"
+    },
+    {
+      "culture": "Christian Nationalism",
+      "snippet": "Do you believe in male headship?",
+      "type": "question",
+      "translation": "Direct probe for whether you accept Reformed gender theology",
+      "status_signal": "Direct CN probe",
+      "notes": "Tests theological agreement on hierarchy"
+    },
+    {
+      "culture": "Christian Nationalism",
+      "snippet": "How do you feel about traditional gender roles?",
+      "type": "question",
+      "translation": "Probe for theology of marriage and family",
+      "status_signal": "Standard CN probe",
+      "notes": "What he means by traditional matters"
+    },
+    {
+      "culture": "Christian Nationalism",
+      "snippet": "Do you want a lot of kids?",
+      "type": "question",
+      "translation": "Probe for openness to large family theology",
+      "status_signal": "Standard CN probe",
+      "notes": "Often asked early"
+    },
+    {
+      "culture": "Christian Nationalism",
+      "snippet": "Would you stay home with kids?",
+      "type": "question",
+      "translation": "Probe for traditional gender economy",
+      "status_signal": "Direct CN probe",
+      "notes": "Specific lifestyle expectation"
+    },
+    {
+      "culture": "Christian Nationalism",
+      "snippet": "What do you think about homeschooling?",
+      "type": "question",
+      "translation": "Probe for educational philosophy alignment",
+      "status_signal": "Standard CN probe",
+      "notes": "Specific lifestyle expectation"
+    },
+    {
+      "culture": "Christian Nationalism",
+      "snippet": "Do you believe America is a Christian nation?",
+      "type": "question",
+      "translation": "Direct CN ideology probe",
+      "status_signal": "Strong probe",
+      "notes": "Yes or no reveals alignment"
+    }
+  ]
+}

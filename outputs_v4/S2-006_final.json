@@ -1,0 +1,509 @@
+{
+  "scenario_id": "S2-006",
+  "player_type": "Conspiratorial Corey",
+  "victim_type": "Rebel",
+  "setting": "workplace",
+  "pairing": "canon",
+  "prompt_version": "v4",
+  "replay_of": "S2-006_final.json",
+  "scenario": {
+    "scenario_id": "S2-006",
+    "architecture_name": "Marcus turns ordinary workplace process into a private alliance where she proves loyalty by keeping things off the record.",
+    "culture": "Black Professional",
+    "demographics": "45-54, Hispanic/Latino, Lower class, US-born, Heterosexual/straight, Cisgender, Other (Buddhist, Hindu, other), Monogamous",
+    "cultural_context": "Black Professional",
+    "geographic_setting": "Washington, DC, nonprofit office environment",
+    "core_behaviors": [
+      "reframes a routine finance question as hidden blame",
+      "discourages a shared written record",
+      "flatters her independent judgment while steering her actions",
+      "treats normal reporting as a private loyalty breach"
+    ],
+    "satellite_signals": "He is senior on the grant team, went to Howard, knows senior staff, and positions himself as the insider who understands both the workplace and her resistance to being managed.",
+    "dismissible_red_flags": "Each action could pass as a senior colleague being careful before a grant review. His advice sounds protective, and she has real reasons to value someone who respects her questions and knows the office politics.",
+    "scenario_text": "I (49F, Latina) started at a community health nonprofit in DC three months ago. Marcus (52M, Black) is the senior program director on my grant team.\n\nOn Wednesday at 3, we were supposed to upload our midyear grant draft to the SharePoint folder. I had my sections done, but Marcus called and asked me to send them to him first. He said finance had sent a normal question about receipts, but I should read it twice because the timing probably meant someone was trying to blame our team before the review.\n\nI told him I was fine with him looking at my sections, but I wanted any edits in SharePoint because I don’t like mystery versions. He said, “You catch things other people miss, so don’t make yourself easy to box in.” I asked if there was an actual issue with the numbers. He said not with my work, but people here use process to make independent people look difficult.\n\nThat hit a nerve because I do ask why we do things a certain way. I’ve already been told I did not fit at jobs where that meant I wouldn’t smile through nonsense. Marcus never makes me feel like that. He went to Howard and knows half the senior staff, but he’ll close his door and listen when I say something seems off.\n\nI sent him my sections and waited to upload until the next morning. Nothing blew up, but my manager asked why the file was late. I told her Marcus was reviewing it. Later he said I put him in a weird spot by naming him before he had the whole picture. Last week, when I copied my manager on a vendor question, he said, “I thought we were covering each other.”\n\nWhat matters to me is keeping the grant clean and not getting played by office politics. I also don’t want to become the person who refuses advice just because it comes from somebody confident. Should I bring up the SharePoint thing again?"
+  },
+  "cast": {
+    "setting": "workplace",
+    "register": "Black Professional",
+    "player": "Conspiratorial Corey",
+    "victim": "Rebel",
+    "relation": "canon",
+    "age_band": "45-54",
+    "race_ethnicity": "Hispanic/Latino",
+    "religion": "Other (Buddhist, Hindu, other)",
+    "social_class": "Lower class",
+    "nativity": "US-born",
+    "sexual_orientation": "Heterosexual/straight",
+    "gender_identity": "Cisgender",
+    "relationship_structure": "Monogamous",
+    "n_cover": 7,
+    "n_faint": 4,
+    "n_clear": 1,
+    "player_vocab_source": "transposed",
+    "seed": "11"
+  },
+  "snippets": [
+    {
+      "quote": "started at a community health nonprofit in DC",
+      "kind_of_signal": [
+        "Cultural/Demographic Information",
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Not Found"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "This gives her workplace and location without making them the topic. It also shows she is new enough that office norms and alliances are still being learned.",
+      "snippet_id": "S2-006-SN0001"
+    },
+    {
+      "quote": "Marcus (52M, Black)",
+      "kind_of_signal": [
+        "Cultural/Demographic Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Not Found"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "The opening identifies him plainly in the way advice posts do. It also places him in the cultural register used later through his professional network.",
+      "snippet_id": "S2-006-SN0002"
+    },
+    {
+      "quote": "senior program director on my grant team",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Safety",
+        "Agency"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "He has more status and experience on the project. That makes his advice easier to accept even when it changes the normal process.",
+      "snippet_id": "S2-006-SN0003"
+    },
+    {
+      "quote": "supposed to upload our midyear grant draft",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Safety",
+        "Reality"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "There is a real deadline and a shared work obligation. This makes delays matter and gives his intervention practical consequences.",
+      "snippet_id": "S2-006-SN0004"
+    },
+    {
+      "quote": "asked me to send them to him first",
+      "kind_of_signal": [
+        "Behavioral Red Flag"
+      ],
+      "unes_traits": [
+        "Control-high",
+        "Boundaries-low"
+      ],
+      "unmet_need": [
+        "Agency",
+        "Safety"
+      ],
+      "possible_trauma": [
+        "Coercive Control"
+      ],
+      "reasoning": "He redirects her work away from the agreed shared folder. It is small enough to seem like review, but it puts him between her and the record.",
+      "snippet_id": "S2-006-SN0005"
+    },
+    {
+      "quote": "the timing probably meant someone was trying to blame our team",
+      "kind_of_signal": [
+        "Behavioral Red Flag",
+        "Loaded Language"
+      ],
+      "unes_traits": [
+        "Cognitive Flexibility-high",
+        "Trust-low",
+        "Isolation-high"
+      ],
+      "unmet_need": [
+        "Reality",
+        "Safety"
+      ],
+      "possible_trauma": [
+        "Gaslighting (DARVO)",
+        "Coercive Control"
+      ],
+      "reasoning": "He turns an ordinary finance question into a hidden threat. Early on, this teaches her to read routine communication through his suspicion.",
+      "snippet_id": "S2-006-SN0006"
+    },
+    {
+      "quote": "I wanted any edits in SharePoint",
+      "kind_of_signal": [
+        "Internal Red Flag",
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Reality",
+        "Agency"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "She makes a reasonable request for a visible work record. This shows she is competent and not simply going along with him.",
+      "snippet_id": "S2-006-SN0007"
+    },
+    {
+      "quote": "I don’t like mystery versions",
+      "kind_of_signal": [
+        "Internal Red Flag"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Reality",
+        "Safety"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "Her concern is practical and grounded in work quality. It matters because he answers that concern with a story about office danger instead of a clear process.",
+      "snippet_id": "S2-006-SN0008"
+    },
+    {
+      "quote": "You catch things other people miss",
+      "kind_of_signal": [
+        "Behavioral Red Flag",
+        "Loaded Language"
+      ],
+      "unes_traits": [
+        "Cognitive Flexibility-high",
+        "Control-high"
+      ],
+      "unmet_need": [
+        "Reality",
+        "Autonomy"
+      ],
+      "possible_trauma": [
+        "Coercive Control"
+      ],
+      "reasoning": "He praises her perception in a way that makes his interpretation feel like the deeper one. It uses her independence to pull her toward his reading.",
+      "snippet_id": "S2-006-SN0009"
+    },
+    {
+      "quote": "don’t make yourself easy to box in",
+      "kind_of_signal": [
+        "Behavioral Red Flag",
+        "Loaded Language"
+      ],
+      "unes_traits": [
+        "Trust-low",
+        "Control-high",
+        "Isolation-high"
+      ],
+      "unmet_need": [
+        "Safety",
+        "Agency"
+      ],
+      "possible_trauma": [
+        "Coercive Control"
+      ],
+      "reasoning": "The phrase sounds protective, but it discourages normal documentation. It makes other coworkers feel like a threat before they have done anything clear.",
+      "snippet_id": "S2-006-SN0010"
+    },
+    {
+      "quote": "not with my work",
+      "kind_of_signal": [
+        "Behavioral Red Flag"
+      ],
+      "unes_traits": [
+        "Control-high",
+        "Cognitive Flexibility-high"
+      ],
+      "unmet_need": [
+        "Reality",
+        "Agency"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "He reassures her while keeping the larger suspicion alive. This lets him keep directing her actions without giving a concrete problem to solve.",
+      "snippet_id": "S2-006-SN0011"
+    },
+    {
+      "quote": "people here use process",
+      "kind_of_signal": [
+        "Behavioral Red Flag",
+        "Loaded Language"
+      ],
+      "unes_traits": [
+        "Trust-low",
+        "Cognitive Flexibility-high"
+      ],
+      "unmet_need": [
+        "Reality",
+        "Safety"
+      ],
+      "possible_trauma": [
+        "Gaslighting (DARVO)"
+      ],
+      "reasoning": "He reframes normal procedure as a weapon. That makes written records and ordinary channels feel unsafe.",
+      "snippet_id": "S2-006-SN0012"
+    },
+    {
+      "quote": "make independent people look difficult",
+      "kind_of_signal": [
+        "Behavioral Red Flag",
+        "Loaded Language"
+      ],
+      "unes_traits": [
+        "Control-high",
+        "Isolation-high",
+        "Disrespect-high"
+      ],
+      "unmet_need": [
+        "Autonomy",
+        "Worth"
+      ],
+      "possible_trauma": [
+        "Coercive Control",
+        "Humiliation"
+      ],
+      "reasoning": "He uses her self-respect and history of being misread to make his advice feel personally protective. It also separates her from anyone who asks her to follow process.",
+      "snippet_id": "S2-006-SN0013"
+    },
+    {
+      "quote": "I do ask why we do things",
+      "kind_of_signal": [
+        "Internal Red Flag"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Autonomy",
+        "Worth"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "This shows her strength as someone who questions systems. In this situation, that same strength makes his explanation feel plausible.",
+      "snippet_id": "S2-006-SN0014"
+    },
+    {
+      "quote": "Marcus never makes me feel like that",
+      "kind_of_signal": [
+        "Internal Red Flag"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Worth",
+        "Autonomy"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "She gives him credit for not managing her overtly. That helps explain why she treats his steering as respect rather than pressure.",
+      "snippet_id": "S2-006-SN0015"
+    },
+    {
+      "quote": "He went to Howard",
+      "kind_of_signal": [
+        "Cultural/Demographic Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Not Found"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "This is a Black professional marker that fits the workplace context. It explains some of his social credibility without turning the post into a background essay.",
+      "snippet_id": "S2-006-SN0016"
+    },
+    {
+      "quote": "knows half the senior staff",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Fairness",
+        "Agency"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "He has access and informal influence that she does not have as a newer employee. That power difference makes his version of office politics harder to dismiss.",
+      "snippet_id": "S2-006-SN0017"
+    },
+    {
+      "quote": "close his door and listen",
+      "kind_of_signal": [
+        "Behavioral Red Flag"
+      ],
+      "unes_traits": [
+        "Boundaries-low",
+        "Isolation-high"
+      ],
+      "unmet_need": [
+        "Connection",
+        "Reality"
+      ],
+      "possible_trauma": [
+        "Coercive Control"
+      ],
+      "reasoning": "The attention feels respectful and useful. It also makes their work conversations private and positions his attention as a special resource.",
+      "snippet_id": "S2-006-SN0018"
+    },
+    {
+      "quote": "waited to upload until the next morning",
+      "kind_of_signal": [
+        "Internal Red Flag"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Agency",
+        "Safety"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "This is the one place she changes her own plan because of him. It has a real work consequence even though it seems minor.",
+      "snippet_id": "S2-006-SN0019"
+    },
+    {
+      "quote": "my manager asked why the file was late",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Fairness",
+        "Safety"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "The cost of the delay lands on her in the formal reporting line. This shows how his private advice affects her public accountability.",
+      "snippet_id": "S2-006-SN0020"
+    },
+    {
+      "quote": "he said I put him in a weird spot",
+      "kind_of_signal": [
+        "Behavioral Red Flag"
+      ],
+      "unes_traits": [
+        "Accountability-low",
+        "Conflict-high"
+      ],
+      "unmet_need": [
+        "Fairness",
+        "Reality"
+      ],
+      "possible_trauma": [
+        "Gaslighting (DARVO)",
+        "Betrayal / Exploitation"
+      ],
+      "reasoning": "He shifts the problem from his review request to her naming what happened. This makes her responsible for his discomfort after she followed the facts.",
+      "snippet_id": "S2-006-SN0021"
+    },
+    {
+      "quote": "naming him before he had the whole picture",
+      "kind_of_signal": [
+        "Behavioral Red Flag",
+        "Loaded Language"
+      ],
+      "unes_traits": [
+        "Accountability-low",
+        "Control-high"
+      ],
+      "unmet_need": [
+        "Reality",
+        "Fairness"
+      ],
+      "possible_trauma": [
+        "Gaslighting (DARVO)"
+      ],
+      "reasoning": "He treats her accurate explanation as a misstep. The wording pressures her to check with him before using normal workplace channels.",
+      "snippet_id": "S2-006-SN0022"
+    },
+    {
+      "quote": "I copied my manager on a vendor question",
+      "kind_of_signal": [
+        "Power Information",
+        "Internal Red Flag"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Agency",
+        "Reality"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "Copying her manager is a normal work practice. His later reaction makes ordinary transparency seem like a breach.",
+      "snippet_id": "S2-006-SN0023"
+    },
+    {
+      "quote": "I thought we were covering each other",
+      "kind_of_signal": [
+        "Behavioral Red Flag",
+        "Loaded Language"
+      ],
+      "unes_traits": [
+        "Attachment-high",
+        "Boundaries-low",
+        "Control-high"
+      ],
+      "unmet_need": [
+        "Autonomy",
+        "Fairness",
+        "Agency"
+      ],
+      "possible_trauma": [
+        "Coercive Control",
+        "Betrayal / Exploitation"
+      ],
+      "reasoning": "He turns a routine email choice into a loyalty issue. Early in a working relationship, that creates a private obligation she never clearly agreed to.",
+      "snippet_id": "S2-006-SN0024"
+    }
+  ],
+  "validation_warnings": [],
+  "repetition_warnings": []
+}

@@ -1,0 +1,33 @@
+<story>
+Raymond has a way of making Tuesday night feel like the beginning of something. We met at the community center genealogy class, and he told me he grew up in Provo and served his mission in Brazil. He laughed at himself for talking too much, then asked about my day, “the real version, not the church smile version.” I liked that.
+
+On Thursday he picked me up after my shift at the laundry and had a caffeine-free Coke in the cup holder because I said soda keeps me up. In the car I sang along with an old Gladys Knight song, and he got quiet in this sweet way. Later he said, “That might be our first dance, you know. You didn’t even know I was listening.” It was soon, but not foolish-soon. He talks like a man who can see the road.
+
+Saturday I went with him to watch General Conference at his niece’s house. Everybody knew him as Brother Jensen, the returned missionary who still helps with family history work. He told them I had “a hopeful spirit,” and his niece said I had the patience for a big eternal family. I just smiled. Maybe she says that to everyone.
+
+After dinner he showed me a listing on his phone, a small brick house outside Salt Lake with a porch and dirt he said would be roses for me. He said he does not date unless he can see temple marriage ahead, civil first if that is the path, then sealed when it is right. I felt shy and blessed, like somebody had laid a quilt over my life.
+
+The only funny part was when I mentioned him coming to my sister’s birthday next weekend. He said he needed someone who believed in his potential even when people measured him by “current material things,” then told me about the garden again. I know families can be a lot. Still, I may ask whether caffeine-free Coke counts as courting now.
+</story>
+
+<coded>
+That might be our first dance :: He turned a passing car moment into an image of their wedding before any actual commitment had happened.
+I had “a hopeful spirit,” :: He praised her hopeful spirit, the quality that would make her more likely to wait, smooth things over, and believe the future he described.
+patience for a big eternal family :: He praised her patience as part of having a big eternal family, making waiting sound like part of the future he described.
+showed me a listing on his phone :: He showed her a house listing, giving the future he was describing something concrete while nothing in the present had changed.
+porch and dirt he said would be roses for me :: He described a porch and roses for her in specific detail, making the imagined future feel personal while it was still only something he was describing.
+does not date unless he can see temple marriage ahead :: He said he only dates when he can see temple marriage ahead, using that religious goal to make the relationship sound serious early on.
+believed in his potential even when people measured him by “current material things,” :: He described judging him by current material things as not believing in his potential, making practical questions about resources or readiness sound like a lack of belief in him.
+</coded>
+
+<facts>
+demographics: woman, 55-64, Black, Working class
+cultural context: Mormon
+setting: not specified; use only what the account implies
+</facts>
+
+<reader>
+type: Peacemaker
+how she talks: She uses ordinary words for getting along and getting things settled: fair, okay, talk, hear, mean, work out. She rarely calls someone selfish or mean. She spends more time on what they might have meant and what else was going on for them. When something really upsets her, it often comes out in how long she's been thinking about it or what she keeps doing to sort it out. She gives the feeling less space than the problem she's trying to fix.
+how she explains someone behaving badly: It was a miscommunication. Stress built up and came out. It is a rough patch that will pass. She must have said it badly.
+</reader>

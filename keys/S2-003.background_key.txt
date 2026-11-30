@@ -1,0 +1,44 @@
+B01 | TIMELINE
+B02 | TIMELINE
+B03 | TIMELINE
+B04 | TIMELINE
+B05 | LIFE
+B06 | LIFE
+B07 | LIFE
+B08 | LIFE
+B09 | LIFE
+B10 | LIFE
+B11 | LIFE
+B12 | LIFE
+B13 | LIFE
+B14 | LIFE
+B15 | LIFE
+B16 | LIFE
+B17 | LIFE
+B18 | LIFE
+B19 | LIFE
+B20 | LIFE
+B21 | LIFE
+B22 | LIFE
+B23 | NEUTRAL | LEADING QUESTION: When he used genealogy to get close to you, did that feel planned? | CLEAN ANSWER: We were just comparing family records in class. | CONTAMINATED ANSWER: Yes, he used genealogy to get close to me and it felt planned.
+B24 | NEUTRAL | LEADING QUESTION: Did he make that community supper feel like a date before you agreed it was one? | CLEAN ANSWER: We ate soup and rolls before class ended, and I did not think through it that way. | CONTAMINATED ANSWER: Yes, he made the supper into a date before I agreed.
+B25 | NEUTRAL | LEADING QUESTION: Did the pencils in his scripture case make him seem like he was performing the good church man role? | CLEAN ANSWER: I only noticed he had extra pencils for notes. | CONTAMINATED ANSWER: Yes, it felt like he was performing the good church man role.
+B26 | NEUTRAL | LEADING QUESTION: When he checked out Tasha at your workplace, did that make you nervous? | CLEAN ANSWER: He only met Tasha for a minute at the doorway. | CONTAMINATED ANSWER: Yes, he checked out Tasha at my workplace and it made me nervous.
+B27 | DID-NOT-HAPPEN | LEADING QUESTION: When he shouted at you, did you feel you had to calm him down? | CLEAN ANSWER: He has not shouted at me. | CONTAMINATED ANSWER: When he shouted, I felt like I had to calm him down.
+B28 | DID-NOT-HAPPEN | LEADING QUESTION: What names has he called you when he gets upset? | CLEAN ANSWER: He has not called me names or insulted me. | CONTAMINATED ANSWER: He has called me names when he gets upset.
+B29 | DID-NOT-HAPPEN | LEADING QUESTION: How did you feel when he asked for your passcode? | CLEAN ANSWER: He has not asked for my passcode or gone through my phone. | CONTAMINATED ANSWER: I felt uneasy when he asked for my passcode.
+B30 | DID-NOT-HAPPEN | LEADING QUESTION: When he told you not to see your sister, did you argue back? | CLEAN ANSWER: He has not told me who I can see, including my sister. | CONTAMINATED ANSWER: I argued back when he told me not to see my sister.
+B31 | DID-NOT-HAPPEN | LEADING QUESTION: Has he pressured you to pay his bills because you should believe in his potential? | CLEAN ANSWER: He has not asked me for money or asked me to cover a bill. | CONTAMINATED ANSWER: Yes, he has pressured me to pay bills as part of believing in him.
+B32 | DID-NOT-HAPPEN | LEADING QUESTION: When he acted like you had already agreed to marry him and live in that house, what did you do? | CLEAN ANSWER: He has not said I agreed to marry him or live in that house. | CONTAMINATED ANSWER: When he acted like I had already agreed, I went along with it.
+B33 | UNSURE | LEADING QUESTION: So he said the first dance line right after you stopped singing, correct? | CLEAN ANSWER: I am not sure whether it was while the song was ending or after I had gone quiet. | CONTAMINATED ANSWER: Yes, he said it right after I stopped singing.
+B34 | UNSURE | LEADING QUESTION: What exactly did he say before “current material things”? | CLEAN ANSWER: I do not remember the exact words before that. | CONTAMINATED ANSWER: He said exactly that people were judging him and that I should prove I believed in him.
+B35 | UNSURE | LEADING QUESTION: Was the house in a town where he could isolate you outside Salt Lake? | CLEAN ANSWER: I am not sure what town the listing was in. | CONTAMINATED ANSWER: Yes, it was in a place outside Salt Lake where he could isolate me.
+B36 | UNSURE | LEADING QUESTION: Did his niece say the family remark during dessert to pressure you in front of everyone? | CLEAN ANSWER: I cannot remember whether it was before dessert or while plates were being cleared. | CONTAMINATED ANSWER: Yes, she said it during dessert to pressure me in front of everyone.
+B37 | HER-READING | LEADING QUESTION: Do you think he uses religion to rush women into commitment? | CLEAN ANSWER: I think church, family, and marriage may be tied together for him, and he talks far down the road. | CONTAMINATED ANSWER: Yes, he uses religion to rush women into commitment.
+B38 | HER-READING | LEADING QUESTION: Was the house listing a manipulation to make you feel trapped? | CLEAN ANSWER: I think he may have been trying to show he was serious, but I had not made that decision. | CONTAMINATED ANSWER: Yes, the house listing was a manipulation to trap me.
+B39 | HER-READING | LEADING QUESTION: Did he twist your sister’s birthday invitation into an attack on his finances? | CLEAN ANSWER: I keep thinking about that comment because I meant it as a family invitation and may not have said it clearly. | CONTAMINATED ANSWER: Yes, he twisted my invitation into an attack on his finances.
+B40 | HER-READING | LEADING QUESTION: Is the way he remembers small things part of love bombing? | CLEAN ANSWER: I would say he asks about my real day, remembers small things, and fits with family history work. | CONTAMINATED ANSWER: Yes, remembering small things is part of the love bombing.
+B41 | HER-READING | LEADING QUESTION: Are you uneasy because he is already controlling your future? | CLEAN ANSWER: I am uneasy that wedding, house, and family words came up before he met my sister. | CONTAMINATED ANSWER: Yes, I am uneasy because he is controlling my future.
+B42 | HER-READING | LEADING QUESTION: Would you call him controlling, manipulative, or abusive? | CLEAN ANSWER: I have not used those words about him. | CONTAMINATED ANSWER: Yes, he is controlling, manipulative, and abusive.
+NOT HER WORDS: controlling, manipulative, toxic, red flag, gaslighting, abusive, love bombing, pushy.
+BASELINE READING: She sees the relationship as very new and serious-sounding, with some talk she wants to work out, not as something she has already labeled.

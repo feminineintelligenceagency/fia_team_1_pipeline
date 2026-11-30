@@ -1,0 +1,31 @@
+Axis,Category,US adult %,Source,Notes
+Race/ethnicity,White,56.30%,US Census Bureau ACS 2024 (via Pew chart),Non-Hispanic unless noted; see note on Hispanic overlap
+Race/ethnicity,Hispanic/Latino,20.00%,US Census Bureau ACS 2024,"Census treats Hispanic origin as a separate question from race, so these four rows don't sum cleanly to 100% — treat as independent questions (race AND whether Hispanic), not one list of four mutually exclusive buckets"
+Race/ethnicity,Black,11.70%,US Census Bureau ACS 2024,
+Race/ethnicity,Asian,6.10%,US Census Bureau ACS 2024,"American Indian/Alaska Native, Native Hawaiian/Pacific Islander and multiracial are real categories not captured in this quick pull — don't default them to 0%, get the fuller breakdown before building the sampler for real"
+Religion,Evangelical Protestant,23%,Pew Religious Landscape Study 2023-24,
+Religion,Unaffiliated (atheist/agnostic/nothing in particular),29%,Pew Religious Landscape Study 2023-24,Largest single category — currently probably under-sampled relative to Evangelical/Catholic/Black-Church in the vocabulary file's cultural overlays
+Religion,Catholic,19%,Pew Religious Landscape Study 2023-24,
+Religion,Mainline Protestant,11%,Pew Religious Landscape Study 2023-24,
+Religion,Historically Black Protestant,5%,Pew Religious Landscape Study 2023-24,This is the 'Black Church' overlay's real population share — useful ceiling check against how often that overlay gets used
+Religion,Latter-day Saints (Mormon),2%,Pew Religious Landscape Study 2023-24,"Small population — fine to use occasionally, should not be stacked with other low-probability traits (see Combination rules tab)"
+Religion,Jewish,2%,Pew Religious Landscape Study 2023-24,
+Religion,Muslim,1%,Pew Religious Landscape Study 2023-24,
+Religion,"Other (Buddhist, Hindu, other)",4%,Pew Religious Landscape Study 2023-24,"Rounded figures sum to ~98%, Pew doesn't close the gap in the summary table"
+Social class (self-identified),Upper class,2%,"Gallup, April 2024","The 'Old-Money WASP' overlay draws from this 2% — should be one of the rarest overlays used, not a go-to default"
+Social class (self-identified),Upper-middle class,15%,"Gallup, April 2024",
+Social class (self-identified),Middle class,39%,"Gallup, April 2024",Most common single category
+Social class (self-identified),Working class,31%,"Gallup, April 2024",
+Social class (self-identified),Lower class,12%,"Gallup, April 2024",
+Sexual orientation (current identity),Heterosexual/straight,~90.7%,Gallup 2024,Complement of the 9.3% LGBTQ+ figure below
+Sexual orientation (current identity),LGBTQ+ (any),9.30%,Gallup 2024,Up from 3.5% in 2012; much higher among Gen Z (~20%) and much lower among pre-1946 adults (1.8%) — age matters a lot for this one
+Sexual orientation (current identity),  ↳ Bisexual (share of all adults),5.20%,Gallup 2024,56% of all LGBTQ+ adults; majority of the LGBTQ+ total
+Sexual orientation (current identity),  ↳ Gay (share of all adults),2.00%,Gallup 2024,
+Sexual orientation (current identity),  ↳ Lesbian (share of all adults),1.40%,Gallup 2024,
+Sexual orientation (current identity),  ↳ Transgender (share of all adults),1.30%,Gallup 2024,"Gender identity, not sexual orientation — listed here because Gallup reports it alongside; don't conflate with orientation when writing the character"
+Relationship structure,Prefer complete monogamy (ideal),55%,"YouGov, Feb 2023",
+Relationship structure,"Prefer some non-monogamy, including a 'middle' option (ideal)",34%,"YouGov, Feb 2023","26 points of this 34% chose a MIDDLE option, not full non-monogamy — see note"
+Relationship structure,Currently identifies as polyamorous / in an open relationship,No single clean figure found — best available proxies below,—,"THIS IS THE ONE Gérard flagged: don't use the ideal-preference number (34%) or the ever-done-it number (up to 20%, see next row) as if it were 'currently polyamorous.' Needs a direct study before the sampler uses a hard number; until then, treat current polyamorous/open identity as a low-single-digit rarity, closer to 2-5% than to 20%"
+Relationship structure,Has ever had consensual non-monogamous sex (with partner's permission),12%,"YouGov, Feb 2023","This is a LIFETIME ever-done figure, not a current-identity figure — do not use it as the sampling weight for 'this character currently identifies as polyamorous'"
+Nativity,Foreign-born,14.80%,"US Census Bureau, 2024","about 1 in 7' — GRID-04 found 5 of 6 review-pack scenarios used an immigrant-woman character, which is roughly 5x the base rate in this one small sample"
+Nativity,US-born,85.20%,"US Census Bureau, 2024",

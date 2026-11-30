@@ -1,0 +1,516 @@
+{
+  "scenario_id": "S2-005",
+  "player_type": "Blunt Bailey",
+  "victim_type": "Intellectual",
+  "setting": "romantic",
+  "pairing": "benign-control",
+  "prompt_version": "v4",
+  "replay_of": "S2-005_final.json",
+  "scenario": {
+    "scenario_id": "S2-005",
+    "architecture_name": "Mark is correcting mistakes plainly and taking the cost when his literal style causes friction.",
+    "culture": "Kink/BDSM",
+    "demographics": "25-34, White, Working class, Foreign-born, Heterosexual/straight, Cisgender, Unaffiliated (atheist/agnostic/nothing in particular), Monogamous",
+    "cultural_context": "Kink/BDSM",
+    "geographic_setting": "Denver, Colorado, urban working-class social scene",
+    "core_behaviors": [
+      "backs out of a loud bar after checking it late but pays his share",
+      "owns the mistake without asking her to change her plans",
+      "gives blunt practical feedback instead of soft reassurance",
+      "takes vague wording literally and updates when given a clear rule"
+    ],
+    "satellite_signals": "They are in a new relationship, met through a kink social setting, and the main tension is around his sensory limits and literal communication rather than status or control.",
+    "dismissible_red_flags": "The late cancellation, blunt comment, and literal response could look cold on the surface. They are dismissible here because he names what he got wrong, pays the cost himself, and does not pressure her to adapt her plans around him.",
+    "scenario_text": "I (29F, white) have been seeing Mark (31M, white) for seven weeks. We met at a munch, but most of our dates have been regular coffee or walks. I pack orders at a medical supply warehouse and he is an electrician.\n\nFriday was the first time I asked him to meet my friends. My coworker had a birthday thing at a bar in RiNo at 7. Mark agreed earlier in the week. An hour before, he messaged that he had checked the place online, realized it had an open kitchen and loud music, and didn’t think he could be good company there. He said he should have looked before saying yes, told me to go without him, and sent me the money for his ticket even though I hadn’t asked.\n\nI still told him later that the timing put me in an awkward spot because I’d already said he was coming. He said, “That was my mistake. I should have checked sooner.” He also said he didn’t want me to leave my friends or explain him. That part mattered to me, because I don’t want to start dating someone who makes my plans smaller.\n\nThe thing is, this isn’t the first time he has been hard to read. Last week I asked if my shirt looked okay before meeting his sister, and he said, “The green one fits better.” I changed, partly because he was right when I looked at the photos later, but it still felt pretty bare.\n\nAnother day I said dinner was fine when I was annoyed about him answering only the last part of a text. He took fine literally and thought the subject was closed. When I explained, he wrote down that multiple questions need multiple answers. I know that sounds odd, but he did it and hasn’t missed that since.\n\nI went back through the messages because I wanted to separate the cancellation from my embarrassment. The facts are that he owned it, paid for it, and didn’t ask me to change my night. I’m still bothered that he agreed before checking something that mattered to him. Should I bring this up again or let Friday go?"
+  },
+  "cast": {
+    "setting": "romantic",
+    "register": "Kink/BDSM",
+    "player": "Blunt Bailey",
+    "victim": "Intellectual",
+    "relation": "benign-control",
+    "age_band": "25-34",
+    "race_ethnicity": "White",
+    "religion": "Unaffiliated (atheist/agnostic/nothing in particular)",
+    "social_class": "Working class",
+    "nativity": "Foreign-born",
+    "sexual_orientation": "Heterosexual/straight",
+    "gender_identity": "Cisgender",
+    "relationship_structure": "Monogamous",
+    "n_cover": 0,
+    "n_faint": 0,
+    "n_clear": 0,
+    "player_vocab_source": "client",
+    "seed": "11"
+  },
+  "snippets": [
+    {
+      "quote": "29F, white",
+      "kind_of_signal": [
+        "Cultural/Demographic Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Not Found"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "This gives her age, gender, and race in the ordinary forum style. It helps set the demographic frame without making it the subject.",
+      "snippet_id": "S2-005-SN0001"
+    },
+    {
+      "quote": "31M, white",
+      "kind_of_signal": [
+        "Cultural/Demographic Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Not Found"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "This identifies Mark in the same plain way. It also shows they are close in age and in an early dating context.",
+      "snippet_id": "S2-005-SN0002"
+    },
+    {
+      "quote": "for seven weeks",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Not Found"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "The relationship is still new, so small misunderstandings carry more weight. She does not have much history yet to judge whether this is a stable pattern.",
+      "snippet_id": "S2-005-SN0003"
+    },
+    {
+      "quote": "met at a munch",
+      "kind_of_signal": [
+        "Cultural/Demographic Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Not Found"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "This places them in a kink-aware social setting without making the story about sex or scenes. It gives cultural context for how they met.",
+      "snippet_id": "S2-005-SN0004"
+    },
+    {
+      "quote": "regular coffee or walks",
+      "kind_of_signal": [
+        "Cultural/Demographic Information"
+      ],
+      "unes_traits": [
+        "Sensation-seeking-low"
+      ],
+      "unmet_need": [
+        "Not Found"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "Their dates are low-key and predictable. For Mark, this fits someone who prefers calmer, lower-stimulation situations.",
+      "snippet_id": "S2-005-SN0005"
+    },
+    {
+      "quote": "I pack orders at a medical supply warehouse",
+      "kind_of_signal": [
+        "Cultural/Demographic Information",
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Not Found"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "Her job gives ordinary class and work-life context. It also shows she is a working adult with her own schedule and obligations.",
+      "snippet_id": "S2-005-SN0006"
+    },
+    {
+      "quote": "he is an electrician",
+      "kind_of_signal": [
+        "Cultural/Demographic Information",
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Not Found"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "His job is ordinary and practical. It supports the picture of someone detail-focused without giving him special status over her.",
+      "snippet_id": "S2-005-SN0007"
+    },
+    {
+      "quote": "asked him to meet my friends",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Connection"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "Meeting friends is a normal early step toward integrating a partner into her life. His response matters because it affects her social world.",
+      "snippet_id": "S2-005-SN0008"
+    },
+    {
+      "quote": "at a bar in RiNo at 7",
+      "kind_of_signal": [
+        "Cultural/Demographic Information",
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Not Found"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "This gives the plan clearly enough to follow the problem. The time and public setting make his late change more visible.",
+      "snippet_id": "S2-005-SN0009"
+    },
+    {
+      "quote": "Mark agreed earlier in the week",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Accountability-high"
+      ],
+      "unmet_need": [
+        "Safety"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "He had already committed to the plan, so changing it affects her expectations. In this benign version, the later issue is about him correcting a mistake rather than shifting responsibility to her.",
+      "snippet_id": "S2-005-SN0010"
+    },
+    {
+      "quote": "An hour before, he messaged",
+      "kind_of_signal": [
+        "Behavioral Red Flag"
+      ],
+      "unes_traits": [
+        "Cognitive Flexibility-low",
+        "Sensation-seeking-low"
+      ],
+      "unmet_need": [
+        "Safety"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "The timing looks bad because it is short notice before she sees her friends. The post frames it as a real annoyance, not a test or punishment.",
+      "snippet_id": "S2-005-SN0011"
+    },
+    {
+      "quote": "open kitchen and loud music",
+      "kind_of_signal": [
+        "Behavioral Red Flag"
+      ],
+      "unes_traits": [
+        "Sensation-seeking-low",
+        "Cognitive Flexibility-low"
+      ],
+      "unmet_need": [
+        "Connection"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "His reason could look fussy or controlling if he used it to redirect her. Here it explains why he would not be present in that environment.",
+      "snippet_id": "S2-005-SN0012"
+    },
+    {
+      "quote": "didn’t think he could be good company there",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Empathy-high",
+        "Accountability-high"
+      ],
+      "unmet_need": [
+        "Connection"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "He identifies the effect his limits would have on the evening. That matters because he is not blaming her or asking her to manage him.",
+      "snippet_id": "S2-005-SN0013"
+    },
+    {
+      "quote": "should have looked before saying yes",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Accountability-high"
+      ],
+      "unmet_need": [
+        "Fairness"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "He names the specific thing he got wrong. The responsibility stays with him instead of becoming her problem to solve.",
+      "snippet_id": "S2-005-SN0014"
+    },
+    {
+      "quote": "sent me the money for his ticket",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Accountability-high",
+        "Exploitation-low"
+      ],
+      "unmet_need": [
+        "Fairness"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "He takes the financial cost without being asked. This is a key benign discriminator because nothing is transferred to her.",
+      "snippet_id": "S2-005-SN0015"
+    },
+    {
+      "quote": "timing put me in an awkward spot",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Worth",
+        "Fairness"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "She states the practical and social effect of his late notice. This shows she is not pretending it was fine.",
+      "snippet_id": "S2-005-SN0016"
+    },
+    {
+      "quote": "That was my mistake",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Accountability-high",
+        "Deception-low"
+      ],
+      "unmet_need": [
+        "Reality",
+        "Fairness"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "His wording is direct ownership. It does not argue with her memory or reassign blame.",
+      "snippet_id": "S2-005-SN0017"
+    },
+    {
+      "quote": "didn’t want me to leave my friends",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Boundaries-high",
+        "Empathy-high",
+        "Exploitation-low"
+      ],
+      "unmet_need": [
+        "Agency"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "He does not ask her to shrink the plan around his limitation. That preserves her separate social life.",
+      "snippet_id": "S2-005-SN0018"
+    },
+    {
+      "quote": "makes my plans smaller",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Agency"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "This is what she is watching for in herself and the relationship. It clarifies why the cancellation bothered her without diagnosing him.",
+      "snippet_id": "S2-005-SN0019"
+    },
+    {
+      "quote": "hard to read",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Charm-low",
+        "Emotional Overexposure-low"
+      ],
+      "unmet_need": [
+        "Connection"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "Mark does not provide much social smoothing or emotional display. That can feel uncertain this early, even when it is not hostile.",
+      "snippet_id": "S2-005-SN0020"
+    },
+    {
+      "quote": "The green one fits better",
+      "kind_of_signal": [
+        "Behavioral Red Flag"
+      ],
+      "unes_traits": [
+        "Charm-low",
+        "Deception-low"
+      ],
+      "unmet_need": [
+        "Worth"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "The answer is blunt and lacks reassurance, so it could sting. In this context it is presented as practical truth rather than a put-down.",
+      "snippet_id": "S2-005-SN0021"
+    },
+    {
+      "quote": "He took fine literally",
+      "kind_of_signal": [
+        "Behavioral Red Flag"
+      ],
+      "unes_traits": [
+        "Cognitive Flexibility-low",
+        "Deception-low"
+      ],
+      "unmet_need": [
+        "Connection",
+        "Reality"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "He treats her exact word as the information available to him. The issue is literal processing, not a refusal to care.",
+      "snippet_id": "S2-005-SN0022"
+    },
+    {
+      "quote": "wrote down that multiple questions need multiple answers",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Accountability-high",
+        "Goal Persistence-high"
+      ],
+      "unmet_need": [
+        "Connection",
+        "Reality"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "He makes a concrete correction after she explains the problem. The repair is practical and repeatable.",
+      "snippet_id": "S2-005-SN0023"
+    },
+    {
+      "quote": "hasn’t missed that since",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Goal Persistence-high",
+        "Accountability-high"
+      ],
+      "unmet_need": [
+        "Safety"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "Once the rule is clear, he follows it. That separates an awkward mistake from a pattern of ignoring her.",
+      "snippet_id": "S2-005-SN0024"
+    },
+    {
+      "quote": "owned it, paid for it",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Accountability-high",
+        "Exploitation-low"
+      ],
+      "unmet_need": [
+        "Fairness",
+        "Reality"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "Her final check focuses on observable facts. The important point is that he accepted the cost of his own mistake.",
+      "snippet_id": "S2-005-SN0025"
+    },
+    {
+      "quote": "didn’t ask me to change my night",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Boundaries-high",
+        "Exploitation-low"
+      ],
+      "unmet_need": [
+        "Agency"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "reasoning": "He leaves her decision and evening intact. In a benign contrast, this shows there is no hidden demand behind the cancellation.",
+      "snippet_id": "S2-005-SN0026"
+    }
+  ],
+  "validation_warnings": [],
+  "repetition_warnings": [
+    "Form: 26 snippets (prompt says 17-24)"
+  ]
+}

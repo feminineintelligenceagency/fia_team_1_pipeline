@@ -1,0 +1,506 @@
+"""
+Casting + ledger: decide WHO is in each scenario and record it.
+
+This is the piece that replaces source_stories.csv. Instead of being handed a
+story, the pipeline is handed a cast:
+
+    player type  x  victim type  x  setting  x  a person  x  which lines
+
+and every one of those decisions is written to the ledger so the next run can
+see what has already been made.
+
+Why a ledger rather than a pre-enumerated matrix:
+  * 153 pairs x demographics is far too large to enumerate usefully
+  * a static matrix goes stale the moment the client ships a new vocabulary
+  * coverage questions ("which pairs have no story yet?", "are we over-
+    indexing on immigrant characters again?") become one pass over a csv
+  * the seed is recorded, so any single scenario can be regenerated exactly
+
+Selection is coverage-driven: a cell's score falls as that cell, that player
+and that victim get used, so the batch spreads itself out instead of piling
+onto Caregiver (who has six canonical predators against Rebel's one).
+
+Usage:
+  python -X utf8 tools/cast_scenario.py --n 6 --seed 7
+  python -X utf8 tools/cast_scenario.py --n 6 --seed 7 --commit
+  python -X utf8 tools/cast_scenario.py --coverage
+"""
+import argparse
+import csv
+import datetime as dt
+import hashlib
+import random
+import sys
+from collections import Counter, defaultdict
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).parent))
+from demographic_sampler import Sampler  # noqa: E402
+
+csv.field_size_limit(10_000_000)
+
+HERE = Path(__file__).parent
+REPO = HERE.parent
+VOCAB = REPO / "1_FIA_Vocabulary_PLAYER_AND_VICTIM_27Nov2026.csv"
+GRID = HERE / "casting_grid.csv"
+LEDGER = HERE / "ledger.csv"
+TRANSPOSED_GLOB = "transposed_vocabulary*.csv"   # player lines, one file per tranche
+TRANSPOSED_VICTIMS = HERE / "transposed_victim_vocabulary.csv"
+SNIPPETS = REPO / "snippets.csv"
+
+SETTINGS = ["romantic", "workplace", "friendship"]
+
+# The client's vocabulary is romance-authored throughout: the romance sits in
+# the situation rather than in keywords ("your photos", "my person", "stay in
+# with me"), so it cannot be filtered out lexically. Workplace and friendship
+# lines are therefore transposed from the same tell_mechanism and carry the
+# same signal_strength, rather than salvaged from the romantic lines.
+NON_ROMANTIC = {"workplace", "friendship"}
+
+# How many vocabulary lines to hand the generator per scenario.
+N_PLAYER_LINES = 12
+N_VICTIM_LINES = 6
+
+# Target signal mix. The client's letter says to ignore signal_strength; we are
+# using it deliberately, because it is the only field that encodes "reads as
+# ordinary, only an expert sees it". Mostly cover, some faint leak, rarely a
+# clear leak. Falls back gracefully when a player's cover pool is thin
+# (Avoidant Alex has 17 cover lines against 102 faint).
+SIGNAL_MIX = {"cover": 0.60, "faint leak": 0.35, "clear leak": 0.05}
+
+# Don't reuse a line that appeared in the last N scenarios. This is the direct
+# fix for the measured repetition: dedup_check found 847 shared phrases, with
+# verbatim vocabulary lines recurring across 8+ outputs because player
+# vocabulary was never sampled at all.
+RECENT_WINDOW = 25
+
+LEDGER_FIELDS = [
+    "scenario_id", "created_utc", "seed", "setting", "register",
+    "player", "victim", "relation",
+    "age_band", "race_ethnicity", "religion", "social_class",
+    "nativity", "sexual_orientation", "gender_identity",
+    "relationship_structure",
+    "n_cover", "n_faint", "n_clear", "player_vocab_source",
+    "player_line_ids", "victim_line_ids",
+    "output_file", "status",
+]
+
+
+def line_id(row):
+    """Stable id for a vocabulary row.
+
+    quote_id exists on the 312 victim rows only, so player rows are keyed on a
+    content hash. A hash survives re-ordering between client deliveries, which
+    source_row_number would not.
+    """
+    qid = (row.get("quote_id") or "").strip()
+    if qid:
+        return qid
+    seed = "|".join([
+        (row.get("nickname") or "").strip(),
+        (row.get("his_language") or "").strip(),
+        (row.get("her_language") or "").strip(),
+        (row.get("victim_statement") or "").strip(),
+    ])
+    return "H-" + hashlib.md5(seed.encode("utf-8")).hexdigest()[:12]
+
+
+def usable(row):
+    """Letter: skip NO FIT canon_metaphor and CHECK review_status."""
+    if (row.get("canon_metaphor") or "").strip().startswith("NO FIT"):
+        return False
+    if (row.get("review_status") or "").strip().startswith("CHECK"):
+        return False
+    return True
+
+
+def load_vocab():
+    with open(VOCAB, encoding="utf-8-sig", newline="") as fh:
+        rows = [r for r in csv.DictReader(fh) if usable(r)]
+    players, victims = defaultdict(list), defaultdict(list)
+    for r in rows:
+        r["_id"] = line_id(r)
+        if r.get("row_type") == "player":
+            nick = (r.get("nickname") or "").strip()
+            if nick and (r.get("his_language") or "").strip():
+                players[nick].append(r)
+        elif r.get("row_type") == "victim":
+            vc = (r.get("victim_cluster") or "").strip()
+            if vc:
+                victims[vc].append(r)
+    return players, victims
+
+
+def load_transposed():
+    """(nickname, setting) -> [rows], our workplace/friendship player lines.
+
+    Globbed so new tranches can be dropped in as separate files without
+    rewriting the ones already reviewed.
+    """
+    out = defaultdict(list)
+    for path in sorted(HERE.glob(TRANSPOSED_GLOB)):
+        with open(path, encoding="utf-8-sig", newline="") as fh:
+            for r in csv.DictReader(fh):
+                if not (r.get("his_language") or "").strip():
+                    continue
+                r["_id"] = (r.get("transposition_id") or "").strip()
+                out[((r.get("nickname") or "").strip(),
+                     (r.get("setting") or "").strip())].append(r)
+    return out
+
+
+def load_transposed_victims():
+    """(victim_cluster, setting) -> [rows], her voice outside the romantic frame."""
+    out = defaultdict(list)
+    if not TRANSPOSED_VICTIMS.exists():
+        return out
+    with open(TRANSPOSED_VICTIMS, encoding="utf-8-sig", newline="") as fh:
+        for r in csv.DictReader(fh):
+            if not (r.get("her_language") or "").strip():
+                continue
+            r["_id"] = (r.get("transposition_id") or "").strip()
+            out[((r.get("victim_cluster") or "").strip(),
+                 (r.get("setting") or "").strip())].append(r)
+    return out
+
+
+def pick_weighted(rng, pairs):
+    """Weighted choice over [(label, weight), ...]."""
+    total = sum(w for _, w in pairs)
+    if total <= 0:
+        return pairs[0][0]
+    x = rng.random() * total
+    for label, w in pairs:
+        x -= w
+        if x <= 0:
+            return label
+    return pairs[-1][0]
+
+
+def load_registers():
+    """The ~21 cultural overlays in snippets.csv, with their row counts.
+
+    The client's 'How to use this' tab flags this as open tracker row GRID-01:
+    the overlay list had not been mapped onto the demographic base rates, and
+    drawing 21 overlays evenly gives 'Old-Money WASP' about 4.8% against a real
+    2% population share.
+
+    Corpus depth is NOT a usable proxy for population share: it measures how
+    much material we hold for a register, not how common it is, and weighting
+    by it makes the problem worse rather than better (Old-Money WASP has the
+    deepest corpus at 221 rows and the smallest real share at 2%). Until the
+    GRID-01 mapping arrives we draw evenly with a coverage penalty, which
+    reproduces the ~4.8% the client's own note describes instead of amplifying
+    it, and the register is recorded in the ledger so the skew stays
+    measurable at batch level.
+    """
+    if not SNIPPETS.exists():
+        return []
+    counts = Counter()
+    with open(SNIPPETS, encoding="utf-8-sig", newline="") as fh:
+        for r in csv.DictReader(fh):
+            c = (r.get("culture") or "").strip()
+            if c:
+                counts[c] += 1
+    return sorted(counts.items())
+
+
+def load_grid():
+    if not GRID.exists():
+        sys.exit("casting_grid.csv missing - run tools/build_casting_grid.py first")
+    with open(GRID, encoding="utf-8", newline="") as fh:
+        return list(csv.DictReader(fh))
+
+
+def load_ledger():
+    if not LEDGER.exists():
+        return []
+    with open(LEDGER, encoding="utf-8", newline="") as fh:
+        return list(csv.DictReader(fh))
+
+
+def append_ledger(rows):
+    new = not LEDGER.exists()
+    with open(LEDGER, "a", encoding="utf-8", newline="") as fh:
+        w = csv.DictWriter(fh, fieldnames=LEDGER_FIELDS)
+        if new:
+            w.writeheader()
+        w.writerows(rows)
+
+
+class Caster:
+    def __init__(self, seed=None, force_setting=None, exclude_benign=False):
+        # force_setting overrides the balancer. Use it when a batch has to be
+        # a particular setting (for example to feed the background prompt,
+        # which is written for romantic scenarios only). exclude_benign drops
+        # the contrast types, which the background prompt cannot anchor to.
+        self.force_setting = force_setting
+        self.exclude_benign = exclude_benign
+        self.seed = seed
+        self.rng = random.Random(seed)
+        self.players, self.victims = load_vocab()
+        self.transposed = load_transposed()
+        self.transposed_victims = load_transposed_victims()
+        self.grid = load_grid()
+        self.registers = load_registers()
+        self.history = load_ledger()
+        self.sampler = Sampler(seed=seed)
+
+        self.cell_uses = Counter()
+        self.player_uses = Counter()
+        self.victim_uses = Counter()
+        self.setting_uses = Counter()
+        self.register_uses = Counter()
+        self.recent_ids = []
+        for h in self.history:
+            self.cell_uses[(h["player"], h["victim"])] += 1
+            self.player_uses[h["player"]] += 1
+            self.victim_uses[h["victim"]] += 1
+            self.setting_uses[h.get("setting", "")] += 1
+            self.register_uses[h.get("register", "")] += 1
+        for h in self.history[-RECENT_WINDOW:]:
+            self.recent_ids += (h.get("player_line_ids") or "").split()
+            self.recent_ids += (h.get("victim_line_ids") or "").split()
+
+        n = len(self.history)
+        self.next_num = n + 1
+
+    # -- selection ---------------------------------------------------------
+
+    def available(self, player, setting):
+        """Can this player be cast in this setting yet?
+
+        Romantic uses the client's vocabulary directly. Workplace and
+        friendship need our transposed lines, which exist for only some
+        players so far - casting a player without them would hand the
+        generator romance-locked dialogue for an office scene.
+        """
+        if setting in NON_ROMANTIC:
+            return len(self.transposed.get((player, setting), [])) >= N_PLAYER_LINES
+        return bool(self.players.get(player))
+
+    def victim_available(self, victim, setting):
+        if setting in NON_ROMANTIC:
+            return bool(self.transposed_victims.get((victim, setting)))
+        return bool(self.victims.get(victim))
+
+    def score(self, cell, setting):
+        """Down-weight what we've already used, across all three axes."""
+        p, v = cell["player"], cell["victim"]
+        w = float(cell["sample_weight"])
+        if not self.victim_available(v, setting) or not self.available(p, setting):
+            return 0.0
+        if self.exclude_benign and cell["relation"] == "benign-control":
+            return 0.0
+        # Full harmonic decay on every axis. The earlier /2 damping was too
+        # soft for small batches: with one prior use a player's weight only
+        # fell to 2/3, so a six-scenario batch could land the same player
+        # three times. Benign players feel this most, because Toby and Bailey
+        # between them hold all 18 benign cells.
+        return w / ((1 + self.cell_uses[(p, v)])
+                    * (1 + self.victim_uses[v])
+                    * (1 + self.player_uses[p]))
+
+    def pick_cell(self, setting):
+        scored = [(c, self.score(c, setting)) for c in self.grid]
+        scored = [(c, s) for c, s in scored if s > 0]
+        if not scored:
+            return None
+        total = sum(s for _, s in scored)
+        x = self.rng.random() * total
+        for c, s in scored:
+            x -= s
+            if x <= 0:
+                return c
+        return scored[-1][0]
+
+    def pick_register(self):
+        if not self.registers:
+            return ""
+        weighted = [(name, 1.0 / (1 + self.register_uses[name]))
+                    for name, _depth in self.registers]
+        return pick_weighted(self.rng, weighted)
+
+    def pick_setting(self):
+        if self.force_setting:
+            return self.force_setting
+        least = min(self.setting_uses.get(s, 0) for s in SETTINGS)
+        return self.rng.choice([s for s in SETTINGS
+                                if self.setting_uses.get(s, 0) == least])
+
+    def pick_player_lines(self, player, setting, n=N_PLAYER_LINES):
+        source = (self.transposed[(player, setting)]
+                  if setting in NON_ROMANTIC else self.players[player])
+        pool = [r for r in source if r["_id"] not in self.recent_ids]
+        if len(pool) < n:
+            pool = list(source)
+        by_sig = defaultdict(list)
+        for r in pool:
+            by_sig[(r.get("signal_strength") or "").strip()].append(r)
+        for v in by_sig.values():
+            self.rng.shuffle(v)
+
+        chosen = []
+        for sig, share in SIGNAL_MIX.items():
+            want = round(n * share)
+            chosen += by_sig.get(sig, [])[:want]
+        # benign contrast players have no cover/faint/clear grading at all
+        if len(chosen) < n:
+            rest = [r for r in pool if r not in chosen]
+            self.rng.shuffle(rest)
+            chosen += rest[:n - len(chosen)]
+        return chosen[:n]
+
+    def pick_victim_lines(self, victim, setting, benign_only=False,
+                          n=N_VICTIM_LINES):
+        source = (self.transposed_victims[(victim, setting)]
+                  if setting in NON_ROMANTIC else self.victims[victim])
+
+        # A benign player and a victim describing a manipulator do not belong
+        # in the same scenario: her blind-spot lines presuppose one. Benign
+        # contrast scenarios draw from her strengths only.
+        if benign_only:
+            strengths = [r for r in source
+                         if (r.get("statement_kind") or "").strip() != "blind spot"]
+            if strengths:
+                # Take fewer lines rather than fall back to blind spots: there
+                # are only ~3 strengths per type per setting, and a blind spot
+                # in a benign scenario invents a manipulator who isn't there.
+                source = strengths
+                n = min(n, len(strengths))
+
+        pool = [r for r in source if r["_id"] not in self.recent_ids]
+        if len(pool) < n:
+            pool = list(source)
+        by_kind = defaultdict(list)
+        for r in pool:
+            by_kind[(r.get("statement_kind") or "").strip()].append(r)
+        for v in by_kind.values():
+            self.rng.shuffle(v)
+        chosen, kinds = [], list(by_kind)
+        i = 0
+        while len(chosen) < n and any(by_kind.values()):
+            k = kinds[i % len(kinds)]
+            if by_kind[k]:
+                chosen.append(by_kind[k].pop())
+            i += 1
+        return chosen[:n]
+
+    def cast_one(self):
+        # Setting first: it constrains which players can be cast at all.
+        setting = self.pick_setting()
+        cell = self.pick_cell(setting)
+        if cell is None:
+            raise RuntimeError(
+                f"no player has transposed vocabulary for '{setting}' yet")
+        player, victim = cell["player"], cell["victim"]
+        register = self.pick_register()
+        person = self.sampler.person()
+
+        plines = self.pick_player_lines(player, setting)
+        vlines = self.pick_victim_lines(
+            victim, setting, benign_only=(cell["relation"] == "benign-control"))
+        sig = Counter((r.get("signal_strength") or "").strip() for r in plines)
+
+        sid = f"S2-{self.next_num:03d}"
+        self.next_num += 1
+        self.cell_uses[(player, victim)] += 1
+        self.player_uses[player] += 1
+        self.victim_uses[victim] += 1
+        self.setting_uses[setting] += 1
+        self.register_uses[register] += 1
+        ids = [r["_id"] for r in plines] + [r["_id"] for r in vlines]
+        self.recent_ids += ids
+
+        row = {
+            "scenario_id": sid,
+            "created_utc": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
+            "seed": self.seed if self.seed is not None else "",
+            "setting": setting, "register": register,
+            "player": player, "victim": victim, "relation": cell["relation"],
+            "n_cover": sig.get("cover", 0),
+            "n_faint": sig.get("faint leak", 0),
+            "n_clear": sig.get("clear leak", 0),
+            "player_vocab_source": ("transposed" if setting in NON_ROMANTIC
+                                    else "client"),
+            "player_line_ids": " ".join(r["_id"] for r in plines),
+            "victim_line_ids": " ".join(r["_id"] for r in vlines),
+            "output_file": "", "status": "cast",
+        }
+        row.update(person)
+        return row, plines, vlines
+
+
+def show_coverage():
+    hist = load_ledger()
+    grid = load_grid()
+    if not hist:
+        print("ledger is empty - nothing generated yet")
+        return
+    cells = Counter((h["player"], h["victim"]) for h in hist)
+    print(f"=== coverage over {len(hist)} scenarios ===\n")
+    for axis in ("setting", "player", "victim", "relation"):
+        c = Counter(h.get(axis, "") for h in hist)
+        print(f"  by {axis}:")
+        for k, n in c.most_common():
+            print(f"     {k[:30]:<32}{n:>4}")
+        print()
+    canon = [(c["player"], c["victim"]) for c in grid if c["relation"] == "canon"]
+    missing = [c for c in canon if c not in cells]
+    print(f"  canonical pairs with no story yet: {len(missing)}/{len(canon)}")
+    for p, v in missing[:12]:
+        print(f"     {p} -> {v}")
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--n", type=int, default=6)
+    ap.add_argument("--seed", type=int, default=None)
+    ap.add_argument("--commit", action="store_true",
+                    help="write the cast rows to the ledger (default is a preview)")
+    ap.add_argument("--coverage", action="store_true")
+    ap.add_argument("--setting", choices=SETTINGS, default=None,
+                    help="force every cast to this setting")
+    ap.add_argument("--exclude-benign", action="store_true",
+                    help="never cast the benign contrast types")
+    args = ap.parse_args()
+
+    if args.coverage:
+        show_coverage()
+        return
+
+    c = Caster(seed=args.seed, force_setting=args.setting,
+               exclude_benign=args.exclude_benign)
+    rows, previews = [], []
+    for _ in range(args.n):
+        row, plines, vlines = c.cast_one()
+        rows.append(row)
+        previews.append((row, plines, vlines))
+
+    for row, plines, vlines in previews:
+        print(f"\n{'='*78}\n{row['scenario_id']}  [{row['setting']}]  "
+              f"{row['player']} -> {row['victim']}  ({row['relation']})")
+        print(f"  person : {row['age_band']}, {row['race_ethnicity']}, "
+              f"{row['social_class']}, {row['nativity']}, "
+              f"{row['sexual_orientation']}, {row['religion']}")
+        print(f"  signal : cover {row['n_cover']}  faint {row['n_faint']}  "
+              f"clear {row['n_clear']}")
+        print("  player lines:")
+        for r in plines[:4]:
+            print(f"     [{(r.get('signal_strength') or '')[:11]:<11}] "
+                  f"{(r.get('his_language') or '')[:66]}")
+        print("  victim lines:")
+        for r in vlines[:3]:
+            txt = (r.get("her_language") or r.get("victim_statement") or "")
+            print(f"     [{(r.get('statement_kind') or '')[:11]:<11}] {txt[:66]}")
+
+    if args.commit:
+        append_ledger(rows)
+        print(f"\n\ncommitted {len(rows)} rows to {LEDGER}")
+    else:
+        print(f"\n\npreview only - {len(rows)} scenarios cast, ledger untouched "
+              f"(use --commit to write)")
+
+
+if __name__ == "__main__":
+    main()
