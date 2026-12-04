@@ -302,19 +302,29 @@ def place_gaps(c, rows, rng, share=GAP_SHARE):
             o.append("race")
         return o
 
+    # Lauren, 4 Dec: a good number of couples with three or more gaps at once,
+    # since stacked gaps are an early sign of abuse dynamics. In each zone a
+    # third of the gap couples get 3 or 4 gaps, a third 2, a third 1, so that
+    # counting gaps still does not tell a reader the zone.
     fam_used, kind_used = Counter(), Counter()
     for z in zones:
         idx = [i for i, r in enumerate(rows) if r["zone"] == z and options(r)]
         rng.shuffle(idx)
-        for _ in range(per_zone[z]):
+        n_z = per_zone[z]
+        targets = sorted([4 if j % 2 == 0 else 3 for j in range(n_z // 3)]
+                         + [2] * (n_z // 3) + [1] * (n_z - 2 * (n_z // 3)), reverse=True)
+        for want_k in targets:
             if not idx:
                 break
-            idx.sort(key=lambda i: fam_used[rows[i]["family"]])
-            i = idx.pop(0)
+            ok = [i for i in idx if len(options(rows[i])) >= want_k] or \
+                 [i for i in idx if len(options(rows[i])) >= min(want_k, 3)] or idx
+            ok.sort(key=lambda i: (fam_used[rows[i]["family"]], -len(options(rows[i]))))
+            i = ok[0]
+            idx.remove(i)
             r = rows[i]
             fam_used[r["family"]] += 1
             opts = sorted(options(r), key=lambda k: (kind_used[k], rng.random()))
-            kinds = opts[: rng.choice([1, 2])]
+            kinds = opts[:want_k]
             notes = []
             for k in kinds:
                 kind_used[k] += 1
