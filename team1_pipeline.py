@@ -123,6 +123,19 @@ _TR_ALL = load_json(TYPE_RULES_PATH) if TYPE_RULES_PATH.exists() else {}
 TYPE_RULES = _TR_ALL.get("types", {})
 ZONES = _TR_ALL.get("zones", {})
 SNARE_MOVES = (load_json(FIA_TAGS_PATH) or {}).get("snare_moves", [])
+LOW_PREDATION_ZONES = ("High consequence, low predation", "Mismatch")
+
+
+def low_predation(cast):
+    """Lauren, 4 Dec: what matters is whether he is working her, and that is
+    the zone, not the man's type. A post in a low-predation zone can carry a
+    serious cost (like life with a partner who is depressed or has bipolar
+    disorder) but no predation or grooming. Old plans without a zone fall
+    back on the casting-grid label."""
+    zone = ((cast or {}).get("zone") or "").strip()
+    if zone:
+        return zone in LOW_PREDATION_ZONES
+    return (cast or {}).get("relation") in ("non-predatory", "benign-control")
 PRESENTATIONS = _TR_ALL.get("presentations", {})
 FIA_TAGS = load_json(FIA_TAGS_PATH) if FIA_TAGS_PATH.exists() else {}
 LEGAL_RED_FLAGS = set(FIA_TAGS.get("red_flags", []))
@@ -280,7 +293,7 @@ def build_linguistic_profile(cast, player_lines, victim_lines, community_df):
             "target_register": register,
             "player_type": cast["player"],
             "victim_type": cast["victim"],
-            "pairing": cast["relation"],
+            "pairing": cast.get("relation", ""),
             "vocabulary_source": cast["player_vocab_source"],
         },
         "primary_metaphors": metaphors,
@@ -382,11 +395,11 @@ SETTING_FRAME = {
 
 def build_user_message(cast, linguistic_profile_json, allowed_traits, profile_has_her_vocab=True):
     traits_str = "\n".join(f"- {p}" for p in allowed_traits) if allowed_traits else "- None extracted"
-    benign = cast["relation"] in ("non-predatory", "benign-control")
+    benign = low_predation(cast)
     rule = type_rule(cast["player"]) or {}
     trauma = rule.get("trauma", [])
     trauma_str = ("\n".join(f"- {t}" for t in trauma) if trauma
-                  else "- none: this player is non-predatory, possible_trauma is [\"Not Found\"] throughout")
+                  else "- none: this post is low-predation, possible_trauma is [\"Not Found\"] throughout")
 
     person = ", ".join(filter(None, [
         cast.get("age_band"), cast.get("race_ethnicity"),
@@ -409,23 +422,25 @@ def build_user_message(cast, linguistic_profile_json, allowed_traits, profile_ha
     how = cast.get("how_it_shows") or ""
 
     if benign:
-        # v5: Lauren, 30 Nov and 4 Dec. Toby and Bailey are not harmless: they
-        # can cost her a great deal and be hard to deal with. What separates
-        # them is that they are not working her, not that they do no damage.
-        nature = f"""This pairing is marked '{cast['relation']}' in the casting grid.
+        # v5: Lauren, 4 Dec. There is no "benign control". A low-predation post
+        # can have serious consequences and be very hard to live with, as with
+        # a partner who is depressed or has bipolar disorder; what is absent
+        # is predation or grooming.
+        nature = f"""The other person is a {cast['player']}. Her own type is
+{cast['victim']}.
 
-This player is NON-PREDATORY: not working her, not setting her up, gaining
-nothing at her expense. That does not make him harmless. Write something he
-did that cost her or really looked bad, and let the cost be real: a forgotten
-commitment she had to cover, money lost to an impulse, a blunt remark that
-turned her family against her, a pattern that wears her down. The difference
-from a predator is not the size of the cost. It is that he does not turn it
-back on her, does not use it to gain ground, and does not make her the
-problem. He may put it right, or plainly be unable to. She is upset or worn
-out, and she has a real question at the end."""
+In this post he is NOT working her: no predation, no grooming, nothing he
+gains at her expense. That does not make it light. What he does can cost her
+a great deal and be very hard to live with, the way life with a partner who
+is depressed or has bipolar disorder can be: a forgotten commitment she had
+to cover, money lost to an impulse, a blunt remark that turned her family
+against her, a pattern that wears her down. Let the cost be real. What is
+missing is the move: he does not turn it back on her, does not use it to gain
+ground, and does not make her the problem. He may put it right, or plainly be
+unable to. She is upset or worn out, and she has a real question at the end."""
     else:
         nature = f"""The other person is a {cast['player']}. Her own type is
-{cast['victim']}. This pairing is marked '{cast['relation']}' in the casting grid.
+{cast['victim']}.
 
 Her type is not a label to state. It shows only in what she notices, what she
 excuses, and which of her strengths is being used against her."""
@@ -720,7 +735,7 @@ def validate(result: dict, cast: dict = None) -> list:
     rule = type_rule(player) or {}
     allowed_traits = set(rule.get("allowed_traits", []))
     allowed_trauma = set(rule.get("trauma", []))
-    benign = (cast or {}).get("relation") in ("non-predatory", "benign-control") or rule.get("benign", False)
+    benign = low_predation(cast) if cast else rule.get("benign", False)
     HIS = {"Behavioral Red Flag", "Loaded Language"}
 
     n_cp = 0
@@ -750,7 +765,7 @@ def validate(result: dict, cast: dict = None) -> list:
                 issues.append(f"{sid}: invalid possible_trauma '{t}'")
             elif t != "Not Found":
                 if benign:
-                    issues.append(f"{sid}: possible_trauma '{t}' on a non-predatory player")
+                    issues.append(f"{sid}: possible_trauma '{t}' in a low-predation post")
                 elif allowed_trauma and t not in allowed_trauma:
                     issues.append(f"{sid}: possible_trauma '{t}' is not {player}'s pattern "
                                   f"(allowed: {', '.join(sorted(allowed_trauma))})")
@@ -778,12 +793,12 @@ def validate(result: dict, cast: dict = None) -> list:
             if field != "power_imbalances" and vals and not about_player:
                 issues.append(f"{sid}: {field} on a snippet that is not about the player")
             if benign and field == "abuse_moves" and vals:
-                issues.append(f"{sid}: abuse_moves on a non-predatory player")
+                issues.append(f"{sid}: abuse_moves in a low-predation post")
 
     if n_cp < 3:
         issues.append(f"only {n_cp} Cultural/Demographic or Power snippets (min 3)")
-    if benign and n_brf > 3:
-        issues.append(f"non-predatory player has {n_brf} Behavioral Red Flags (max 3)")
+    if benign and not (cast or {}).get("zone") and n_brf > 3:
+        issues.append(f"low-predation post has {n_brf} Behavioral Red Flags (max 3)")
 
     # v5: zone rules (Lauren's F-Score)
     zone = ((cast or {}).get("zone") or "").strip()
@@ -1083,7 +1098,7 @@ def main():
                     "player_type": cast["player"],
                     "victim_type": cast["victim"],
                     "setting": cast["setting"],
-                    "pairing": cast["relation"],
+                    "pairing": cast.get("relation", ""),
                     "scenario": {
                         "scenario_id": scenario_id,
                         "architecture_name": result.get("architecture_name", ""),

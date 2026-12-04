@@ -27,6 +27,7 @@ Usage:
 """
 import argparse
 import csv
+import re
 import datetime as dt
 import hashlib
 import random
@@ -122,12 +123,29 @@ def usable(row):
     return True
 
 
+def _no_benign(r):
+    """Lauren, 4 Dec: there is no 'benign contrast'. Toby and Bailey can cause
+    serious harm; what is absent is predation. The vocabulary sheets still use
+    the word in Toby's and Bailey's rows, and the model must not read it, so it
+    is replaced on load (the sheets themselves are left as they are)."""
+    nick = (r.get("nickname") or "").strip()
+    for k, v in r.items():
+        if not isinstance(v, str) or not re.search(r"benign", v, re.I):
+            continue
+        v = re.sub(r"benign contrast", "no predation", v, flags=re.I)
+        if nick in ("Tornado Toby", "Blunt Bailey"):
+            v = re.sub(r"benign", "non-predatory", v, flags=re.I)
+        r[k] = v
+    return r
+
+
 def load_vocab():
     with open(VOCAB, encoding="utf-8-sig", newline="") as fh:
         rows = [r for r in csv.DictReader(fh) if usable(r)]
     players, victims = defaultdict(list), defaultdict(list)
     for r in rows:
         r["_id"] = line_id(r)
+        _no_benign(r)
         if r.get("row_type") == "player":
             nick = (r.get("nickname") or "").strip()
             if nick and (r.get("his_language") or "").strip():
@@ -152,6 +170,7 @@ def load_transposed():
                 if not (r.get("his_language") or "").strip():
                     continue
                 r["_id"] = (r.get("transposition_id") or "").strip()
+                _no_benign(r)
                 out[((r.get("nickname") or "").strip(),
                      (r.get("setting") or "").strip())].append(r)
     return out
@@ -295,6 +314,7 @@ def load_family_surfaces():
 # from a different community anyway (Lauren, 4 Nov: 17-20 % of couples are
 # interracial; cross-community is a little wider than that).
 CROSS_CULTURE_SHARE = 0.25
+LOW_ZONES = ("High consequence, low predation", "Mismatch")
 
 CLASS_LADDER = ["Lower class", "Working class", "Middle class",
                 "Upper-middle class", "Upper class"]
@@ -653,7 +673,9 @@ class Caster:
         plines = self.pick_player_lines(player, setting,
                                         phases=zone_phases(self.rules, row.get("zone") or ""))
         vlines = self.pick_victim_lines(victim, setting,
-                                        benign_only=(row.get("relation") in ("non-predatory", "benign-control")))
+                                        benign_only=((row.get("zone") or "") in LOW_ZONES
+                                                     if row.get("zone") else
+                                                     row.get("relation") in ("non-predatory", "benign-control")))
         sig = Counter((r.get("signal_strength") or "").strip() for r in plines)
         row.update({
             "created_utc": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
@@ -712,7 +734,7 @@ class Caster:
 
         plines = self.pick_player_lines(player, setting, phases=zone_phases(self.rules, zone))
         vlines = self.pick_victim_lines(
-            victim, setting, benign_only=(cell["relation"] in ("non-predatory", "benign-control")))
+            victim, setting, benign_only=(zone in LOW_ZONES if zone else cell["relation"] in ("non-predatory", "benign-control")))
         sig = Counter((r.get("signal_strength") or "").strip() for r in plines)
 
         sid = f"S2-{self.next_num:03d}"
@@ -757,7 +779,7 @@ class Caster:
         return row, plines, vlines
 
 
-PLAN_FIELDS = ["scenario_id", "family", "setting", "player", "victim", "relation", "register",
+PLAN_FIELDS = ["scenario_id", "family", "setting", "player", "victim", "register",
                "age_band", "race_ethnicity", "religion", "social_class", "nativity",
                "sexual_orientation", "gender_identity", "relationship_structure", "region_hint",
                "him_age_band", "him_race_ethnicity", "him_social_class", "him_nativity", "his_register",

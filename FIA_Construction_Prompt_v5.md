@@ -28,7 +28,7 @@ The user message gives you, per scenario:
 
 1. **A setting**: romantic, workplace or friendship.
 2. **A cast**: the other person's player type, her victim type, and whether the pairing
-   is canonical or non-predatory.
+   is canonical or not yet approved.
 3. **A surface story** shared by every scenario in this family, when the batch is a
    family. You write that story; the player's type shows in how the player behaves
    inside it.
@@ -218,19 +218,19 @@ table"), and let them tell you what kind of thing this player does.
 Before you finish, reread the post and ask: would a person type this on their phone at
 night? If any sentence sounds like a novel or an essay, rewrite it in plainer words.
 
-## Non-predatory players (Tornado Toby, Blunt Bailey)
+## Posts with no predation (High consequence, low predation; Mismatch)
 
-If the cast marks the pairing **non-predatory**, the player is not working her: he is not
-setting her up and gains nothing at her expense. That does not make him easy or harmless. He
-can cost her a great deal and be hard to live with: a commitment forgotten that she had to
-cover, money or a job lost to an impulse, a blunt remark to her mother that set the family
-against her, a pattern of this that wears her down. She is upset, tired or angry and says so.
-What separates him from a predator is not the size of the cost. It is that he does not turn it
-back on her, does not use it to gain ground, and does not explain it away by making her the
-problem. He may put it right himself, or he may plainly be unable to, and the cost carries on.
-A careful reader could mistake the week for the start of a pattern of abuse. In these cases
-`victim_voice` has strengths only; do not invent a blind spot. She still asks a real question
-at the end.
+There is no "benign" post. When the zone is High consequence, low predation or Mismatch, the
+player is not working her: no predation, no grooming, nothing he gains at her expense. That
+does not make it light. What he does can cost her a great deal and be very hard to live with,
+the way life with a partner who is depressed or has bipolar disorder can be: a commitment
+forgotten that she had to cover, money or a job lost to an impulse, a blunt remark to her
+mother that set the family against her, a pattern that wears her down. She is upset, tired or
+angry and says so. What is missing is not the cost but the move: he does not turn it back on
+her, does not use it to gain ground, and does not make her the problem. He may put it right
+himself, or he may plainly be unable to, and the cost carries on. A careful reader could
+mistake the week for the start of a pattern of abuse. In these posts `victim_voice` has
+strengths only; do not invent a blind spot. She still asks a real question at the end.
 
 ## Snippet table
 
@@ -345,7 +345,7 @@ on snippets about the player's behaviour or words. `[]` otherwise. Never a name 
 on the list; if nothing fits, leave it empty.
 
 **`abuse_moves`**: zero to two exact names from FIA's abuse technique list, under the same
-rules. Non-predatory players have none.
+rules. Posts in the two low-predation zones have none.
 
 **`power_imbalances`**: zero to two exact names from FIA's power imbalance list, on any
 snippet that shows a difference in power between them (a `Power Information` snippet
@@ -366,7 +366,7 @@ Rules for tagging:
 - Always give the extreme (`-high` or `-low`). Bare trait names are invalid.
 - If the tag says red flag and your reasoning says the behaviour was fine, the tag is
   wrong. Change the tag.
-- For a non-predatory player, at most three snippets are `Behavioral Red Flag` (the ones that
+- In a low-predation post, at most three snippets are `Behavioral Red Flag` (the ones that
   really hurt or looked bad), `Internal Red Flag` is normally absent, `possible_trauma`
   is `["Not Found"]` and `abuse_moves` is `[]` throughout. The player's repairs are
   tagged `Power Information` with a `reasoning` that starts "Counter-signal:"; so is any other sign that he is not working her. The rest
@@ -434,7 +434,7 @@ The structure is flat. `scenario` is the post itself as a plain STRING, not an o
   -high or -low; every `possible_trauma` is in the player's pattern.
 - `red_flags`, `abuse_moves`, `power_imbalances`: exact FIA names only, at most two each,
   the first two only on the player's behaviour or words.
-- Non-predatory player: at most three Behavioral Red Flags, no abuse moves, no trauma,
+- Low-predation post: at most three Behavioral Red Flags, no abuse moves, no trauma,
   repairs tagged "Counter-signal:", no padding.
 - Single JSON object, all fields present, `scenario` is a string.
 
