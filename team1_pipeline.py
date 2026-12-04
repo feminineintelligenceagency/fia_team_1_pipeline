@@ -54,7 +54,12 @@ from cast_scenario import Caster, append_ledger  # noqa: E402
 
 # File Paths
 CSV_PATH = HERE / "snippets.csv"
-PROMPT_PATH = HERE / "FIA_Construction_Prompt_v4.md"
+PROMPT_VERSION = "v5"
+PROMPT_PATH = HERE / f"FIA_Construction_Prompt_{PROMPT_VERSION}.md"
+METAPHORS_PATH = HERE / "2_FIA_Primary_Metaphors_LAKOFF_27Nov2026_v3.csv"
+TYPE_RULES_PATH = HERE / "tools" / "type_rules.json"   # allowed traits + trauma per type
+FIA_TAGS_PATH = HERE / "tools" / "fia_tags.json"       # Notion red flags, abuse moves, power imbalances
+N_COMMUNITY_ROWS = 30   # was 100; v5 asks for 3-5 markers, so a smaller, cleaner sample
 
 # Output Directories
 OUTPUTS_DIR = HERE / "outputs"
@@ -86,8 +91,9 @@ def require_client():
 
 # Generation Constraints
 WORD_COUNT_MIN = 280
-WORD_COUNT_MAX = 340
+WORD_COUNT_MAX = 380      # v5: widened from 340 (Lauren's 30 Nov reference posts run to 376); pending her confirmation
 WORD_COUNT_RETRIES = 2
+VALIDATION_RETRIES = 2    # v5: a scenario that fails the hard checks is regenerated with the failure list, then dropped
 GENERATION_TEMPERATURE = 0.7   # dropped automatically if the model refuses it
 
 # ============================================================
@@ -107,6 +113,45 @@ LEGAL_TRAUMAS = {
     "Narcissistic Grandiosity", "Obsessive Attachment / Enmeshment",
     "Psychopathy / Terror", "Not Found"
 }
+
+def load_json(path):
+    with open(path, encoding="utf-8") as fh:
+        return json.load(fh)
+
+TYPE_RULES = load_json(TYPE_RULES_PATH)["types"] if TYPE_RULES_PATH.exists() else {}
+FIA_TAGS = load_json(FIA_TAGS_PATH) if FIA_TAGS_PATH.exists() else {}
+LEGAL_RED_FLAGS = set(FIA_TAGS.get("red_flags", []))
+LEGAL_ABUSE_MOVES = set(FIA_TAGS.get("abuse_moves", []))
+LEGAL_POWER = set(FIA_TAGS.get("power_imbalances", []))
+
+
+def type_rule(player_type):
+    """type_rules.json entry for a player, matched case-insensitively
+    (the casting grid says 'Pity-Party Parker', the sheet 'Pity-party Parker')."""
+    want = player_type.lower().strip()
+    for k, v in TYPE_RULES.items():
+        if k.lower().strip() == want:
+            return v
+    return None
+
+
+def load_metaphors(player_type):
+    """v5: the type's canon metaphors from the Primary Metaphors file. The file
+    was listed as an input since v3 but never read (Lauren found the same gap
+    on 4 Nov). Names and one-line descriptions only; the model is told they
+    describe how the player thinks, not lines to use."""
+    if not METAPHORS_PATH.exists():
+        return []
+    want = player_type.lower().strip()
+    out = []
+    for r in read_csv(METAPHORS_PATH):
+        if (r.get("row_type") == "player"
+                and (r.get("nickname_or_victim_type") or "").lower().strip() == want):
+            out.append({"metaphor": r.get("canon_metaphor", ""),
+                        "lakoff": r.get("Proposed Name (Lakoff form)", ""),
+                        "description": (r.get("Pattern Description") or "")[:300]})
+    return out
+
 
 def log(stage, msg):
     print(f"[{stage.upper()}] {msg}")
@@ -146,9 +191,13 @@ GENERATOR_SCHEMA = {
                     "unes_traits": {"type": "array", "items": {"type": "string"}},
                     "unmet_need": {"type": "array", "items": {"type": "string"}},
                     "possible_trauma": {"type": "array", "items": {"type": "string"}},
+                    "red_flags": {"type": "array", "items": {"type": "string"}, "description": "0-2 exact names from FIA's red flag list, only on the player's behaviour or words"},
+                    "abuse_moves": {"type": "array", "items": {"type": "string"}, "description": "0-2 exact names from FIA's abuse technique list, only on the player's behaviour or words"},
+                    "power_imbalances": {"type": "array", "items": {"type": "string"}, "description": "0-2 exact names from FIA's power imbalance list"},
+                    "cultural_source": {"type": "string", "description": "for a cultural snippet: the community vocabulary entry it comes from, or 'none'"},
                     "reasoning": {"type": "string"}
                 },
-                "required": ["quote", "kind_of_signal", "unes_traits", "unmet_need", "possible_trauma", "reasoning"]
+                "required": ["quote", "kind_of_signal", "unes_traits", "unmet_need", "possible_trauma", "red_flags", "abuse_moves", "power_imbalances", "cultural_source", "reasoning"]
             }
         }
     },
@@ -174,9 +223,14 @@ def build_linguistic_profile(cast, player_lines, victim_lines, community_df):
 
     community_snippets = [r for r in community_df
                           if (r.get("culture") or "").strip() == register]
-    if len(community_snippets) > 100:
+    if len(community_snippets) > N_COMMUNITY_ROWS:
         import random
-        community_snippets = random.sample(community_snippets, 100)
+        community_snippets = random.sample(community_snippets, N_COMMUNITY_ROWS)
+    # v5: send what the writer needs (the phrase, its type, what it means),
+    # not the status and notes columns
+    community_snippets = [{"snippet": r.get("snippet", ""), "type": r.get("type", ""),
+                           "translation": r.get("translation", "")}
+                          for r in community_snippets]
 
     def field(row, *names):
         for n in names:
@@ -203,6 +257,7 @@ def build_linguistic_profile(cast, player_lines, victim_lines, community_df):
             "vocabulary_source": cast["player_vocab_source"],
         },
         "primary_metaphors": metaphors,
+        "player_canon_metaphors": load_metaphors(cast["player"]),
         "manipulation_vocabulary": [
             {
                 # Named to match the construction prompt, which refers to this
@@ -248,6 +303,18 @@ CANONICAL_TRAIT = {
 }
 
 
+def get_allowed_traits(player_type, rows):
+    """v5: the six tags the player may carry: the sheet's three High Traits
+    and three Low Traits (tools/type_rules.json). Falls back to the old
+    7-or-more / 3-or-less poles if the type is missing from the rules file,
+    and says so, because that rule allows 14 to 28 traits per type."""
+    rule = type_rule(player_type)
+    if rule and rule.get("allowed_traits"):
+        return list(rule["allowed_traits"])
+    log("traits", f"{player_type}: not in type_rules.json, falling back to score poles")
+    return get_pathological_poles(player_type, rows)
+
+
 def get_pathological_poles(player_type, rows):
     want = player_type.lower().strip()
     row = next((r for r in rows
@@ -284,9 +351,13 @@ SETTING_FRAME = {
 }
 
 
-def build_user_message(cast, linguistic_profile_json, poles):
-    poles_str = "\n".join(f"- {p}" for p in poles) if poles else "- None extracted"
+def build_user_message(cast, linguistic_profile_json, allowed_traits):
+    traits_str = "\n".join(f"- {p}" for p in allowed_traits) if allowed_traits else "- None extracted"
     benign = cast["relation"] == "benign-control"
+    rule = type_rule(cast["player"]) or {}
+    trauma = rule.get("trauma", [])
+    trauma_str = ("\n".join(f"- {t}" for t in trauma) if trauma
+                  else "- none: this is a benign control, possible_trauma is [\"Not Found\"] throughout")
 
     person = ", ".join(filter(None, [
         cast.get("age_band"), cast.get("race_ethnicity"),
@@ -294,25 +365,57 @@ def build_user_message(cast, linguistic_profile_json, poles):
         cast.get("sexual_orientation"), cast.get("gender_identity"),
         cast.get("religion"), cast.get("relationship_structure"),
     ]))
+    region = cast.get("region_hint") or ""
+    surface = cast.get("family_surface") or ""
 
     if benign:
-        # The system prompt's benign section keys off the pairing being marked
-        # benign-control, so state the marking in those words as well as
-        # describing it.
+        # v5: Lauren, 30 Nov. Benign controls must do things that really hurt
+        # or look bad. They are closer to assholes than to saints. They gain
+        # nothing from it and repair without being made to.
         nature = f"""This pairing is marked '{cast['relation']}' in the casting grid.
 
-This is a BENIGN CONTRAST scenario. The other person is NOT a
-manipulator. Their behaviour may pattern-match to manipulation on the surface -
-forgetfulness, bluntness, lateness, intense focus - but every cost falls on
-them, nothing is transferred to her, and there is no second move behind what
-they say. Do not write a manipulation story. Write an ordinary difficult
-interaction that a careful reader could mistake for one."""
+This is a BENIGN CONTROL. The other person is NOT a manipulator, but is not a
+saint either. Write something they did that really hurt her or really looked
+bad: a forgotten commitment she had to cover, a blunt remark in front of her
+family, a plan derailed by their impulse. The difference from a manipulator
+is not that it did not hurt. It is that they gained nothing from it, they do
+not turn it back on her, and they put it right themselves without being made
+to. She is still upset, and she has a real question at the end."""
     else:
         nature = f"""The other person is a {cast['player']}. Her own type is
 {cast['victim']}. This pairing is marked '{cast['relation']}' in the casting grid.
 
 Her type is not a label to state. It shows only in what she notices, what she
 excuses, and which of her strengths is being used against her."""
+
+    surface_block = ""
+    if surface:
+        surface_block = f"""
+============================================================
+THE SURFACE STORY (shared by every scenario in this family)
+============================================================
+{surface}
+
+Write this story. The player's type shows in how the player behaves inside it,
+not in a different kind of event. Scenarios in one family should sound alike
+on the surface and differ in the details an expert would notice.
+"""
+
+    tag_lists = ""
+    if LEGAL_RED_FLAGS and LEGAL_ABUSE_MOVES and LEGAL_POWER:
+        tag_lists = f"""
+============================================================
+FIA TAG LISTS (exact names; anything else is rejected)
+============================================================
+red_flags ({len(LEGAL_RED_FLAGS)}):
+{"; ".join(sorted(LEGAL_RED_FLAGS))}
+
+abuse_moves ({len(LEGAL_ABUSE_MOVES)}):
+{"; ".join(sorted(LEGAL_ABUSE_MOVES))}
+
+power_imbalances ({len(LEGAL_POWER)}):
+{"; ".join(sorted(LEGAL_POWER))}
+"""
 
     return f"""
 SCENARIO ID: {cast['scenario_id']}
@@ -323,46 +426,51 @@ THE SITUATION
 Setting: {SETTING_FRAME.get(cast['setting'], cast['setting'])}
 
 {nature}
-
+{surface_block}
 ============================================================
 WHO SHE IS
 ============================================================
 {person}
-Cultural register: {cast['register']}
+Cultural register: {cast['register']}{(" (typical places: " + region + ")") if region else ""}
 
-These are sampled from US population base rates. Let them shape texture -
-how she speaks, what she worries about, who is around her - rather than
-becoming the subject of the story. Do not write a story ABOUT her demographics.
+The person was drawn to fit the cultural register. Let the register shape how
+she talks, where things happen, who is around her and what the player talks
+about. A reader should be able to tell which community this post comes from.
+Do not write a story ABOUT her demographics.
 
 ============================================================
-DIAGNOSTIC TRAIT EXTREMES (PATHOLOGICAL POLES)
+THE PLAYER'S ALLOWED TRAITS (the only unes_traits tags permitted on the player)
 ============================================================
-{poles_str}
+{traits_str}
+
+============================================================
+THE PLAYER'S TRAUMA PATTERN (the only possible_trauma values permitted)
+============================================================
+{trauma_str}
 
 ============================================================
 LINGUISTIC PROFILE
 ============================================================
 {linguistic_profile_json}
 
-Use `manipulation_vocabulary` for how the player operates and `victim_voice`
-for how she thinks and what she reaches for. Dress both in
-`community_vocabulary`.
+Use `manipulation_vocabulary` and `player_canon_metaphors` to understand how
+the player operates and thinks, `victim_voice` for how she thinks and what
+she reaches for, and `community_vocabulary` for the words and references of
+her community.
 
 SIGNAL DISCIPLINE. Each vocabulary line carries a signal_strength:
   - cover       : reads as completely ordinary. Most of the dialogue.
   - faint leak  : an expert notices. A couple of lines at most.
   - clear leak  : unmistakable. Rarely, and never more than one.
 
-For background, this scenario was cast with {cast['n_cover']} cover,
-{cast['n_faint']} faint leak and {cast['n_clear']} clear leak lines available.
 The story must read as an unremarkable account of an ordinary week. A reader
 with no training should finish it without concluding anything is wrong. A
-clinician should be able to name the pattern. If a general reader would spot
-the manipulation, the signal is too strong.
+clinician should be able to name the pattern.
 
-Use the vocabulary as source material, not as a script. Do not reproduce every
+Use the vocabulary as source material, not as a script. Do not reproduce any
 line, and do not reuse phrasing from the examples in the system prompt.
-"""
+{tag_lists}"""
+
 
 # Models from gpt-5.5 onward reject an explicit temperature and accept only
 # their default. Rather than hard-coding either behaviour, try with the
@@ -507,39 +615,110 @@ def normalize_result(result: dict) -> dict:
     return result
 
 
-def validate(result: dict) -> list:
-    """Validates the output tags against the controlled legal vocabularies."""
+def validate(result: dict, cast: dict = None) -> list:
+    """Hard checks. Anything returned here FAILS the scenario (v5).
+
+    Lauren's standing rule (4 Nov, 29 Nov): a wrong tag fails at the gate and
+    is regenerated, not shipped with a flag.
+    """
     issues = []
-    
-    # Check for missing snippets
     snippets = result.get('snippets', [])
     if not snippets:
-        issues.append("CRITICAL: No snippets generated in output")
-        return issues
-    
+        return ["CRITICAL: No snippets generated in output"]
+
+    player = (cast or {}).get("player", result.get("player_type", ""))
+    rule = type_rule(player) or {}
+    allowed_traits = set(rule.get("allowed_traits", []))
+    allowed_trauma = set(rule.get("trauma", []))
+    benign = (cast or {}).get("relation") == "benign-control" or rule.get("benign", False)
+    HIS = {"Behavioral Red Flag", "Loaded Language"}
+
+    n_cp = 0
+    n_brf = 0
     for i, snip in enumerate(snippets):
         sid = f"snippet[{i}]"
-        
-        # Validate kind_of_signal (expected: array after normalization)
         signals = snip.get('kind_of_signal', [])
         if isinstance(signals, str):
             signals = [signals]
+        if not signals or signals == ["Not Found"]:
+            issues.append(f"{sid}: kind_of_signal is empty")
         for sig in signals:
             if sig not in LEGAL_KINDS:
                 issues.append(f"{sid}: invalid kind_of_signal '{sig}'")
-            
+        about_player = any(k in HIS for k in signals)
+        if any(k in ("Cultural/Demographic Information", "Power Information") for k in signals):
+            n_cp += 1
+        if "Behavioral Red Flag" in signals:
+            n_brf += 1
+
         for n in snip.get('unmet_need', []):
             if n not in LEGAL_NEEDS:
                 issues.append(f"{sid}: invalid unmet_need '{n}'")
-                
+
         for t in snip.get('possible_trauma', []):
             if t not in LEGAL_TRAUMAS:
                 issues.append(f"{sid}: invalid possible_trauma '{t}'")
-                
-        for trait in snip.get('unes_traits', []):
-            if trait != "Not Found" and not (trait.endswith("-high") or trait.endswith("-low")):
+            elif t != "Not Found":
+                if benign:
+                    issues.append(f"{sid}: possible_trauma '{t}' on a benign control")
+                elif allowed_trauma and t not in allowed_trauma:
+                    issues.append(f"{sid}: possible_trauma '{t}' is not {player}'s pattern "
+                                  f"(allowed: {', '.join(sorted(allowed_trauma))})")
+
+        traits = [t for t in snip.get('unes_traits', []) if t != "Not Found"]
+        for trait in traits:
+            if not (trait.endswith("-high") or trait.endswith("-low")):
                 issues.append(f"{sid}: unes_trait '{trait}' missing -high/-low suffix")
-                
+            elif allowed_traits and trait not in allowed_traits:
+                issues.append(f"{sid}: unes_trait '{trait}' is not one of {player}'s six "
+                              f"(allowed: {', '.join(allowed_traits)})")
+        if traits and not about_player:
+            issues.append(f"{sid}: traits tagged on a snippet that is not about the player "
+                          f"({', '.join(signals)})")
+
+        # v5: Notion names, at most 2 each, only on the player's behaviour or words
+        for field, legal in (("red_flags", LEGAL_RED_FLAGS), ("abuse_moves", LEGAL_ABUSE_MOVES),
+                             ("power_imbalances", LEGAL_POWER)):
+            vals = [v for v in (snip.get(field) or []) if v and v != "Not Found"]
+            if len(vals) > 2:
+                issues.append(f"{sid}: more than 2 {field}")
+            for v in vals:
+                if legal and v not in legal:
+                    issues.append(f"{sid}: {field} '{v}' is not an exact FIA name")
+            if field != "power_imbalances" and vals and not about_player:
+                issues.append(f"{sid}: {field} on a snippet that is not about the player")
+            if benign and field == "abuse_moves" and vals:
+                issues.append(f"{sid}: abuse_moves on a benign control")
+
+    if n_cp < 3:
+        issues.append(f"only {n_cp} Cultural/Demographic or Power snippets (min 3)")
+    if benign and n_brf > 3:
+        issues.append(f"benign control has {n_brf} Behavioral Red Flags (max 3)")
+
+    # form rules that are now hard (v5)
+    scenario = scenario_text_of(result)
+    n = word_count(scenario)
+    if not WORD_COUNT_MIN <= n <= WORD_COUNT_MAX:
+        issues.append(f"post is {n} words (must be {WORD_COUNT_MIN}-{WORD_COUNT_MAX})")
+    if not 17 <= len(snippets) <= 24:
+        issues.append(f"{len(snippets)} snippets (must be 17-24)")
+    quotes = scenario.count("\u201c") + scenario.count('"') // 2
+    if quotes > 2:
+        issues.append(f"{quotes} direct quotes (max 2)")
+    if "\u2014" in scenario or ";" in scenario:
+        issues.append("em dash or semicolon in post")
+    if not scenario.strip().endswith("?"):
+        issues.append("post does not end with her question")
+    if re.search(r"\b(gaslight\w*|narcissis\w*|manipulat\w*|toxic|red flags?|love.?bomb\w*|abusive|codependen\w*|trauma.?bond\w*|DARVO|boundar(y|ies))\b", scenario, re.I):
+        issues.append("clinical or internet-advice label in post")
+    if not re.match(r"^\s*(I|My)\b.{0,60}\(\d{2}F", scenario):
+        issues.append("opening line does not give her age and sex, e.g. 'I (34F, Black)'")
+    # every snippet must be an exact phrase of the post
+    low = scenario.lower()
+    for i, snip in enumerate(snippets):
+        q = (snip.get("quote") or "").strip().lower()
+        if q and q not in low:
+            issues.append(f"snippet[{i}] quote is not an exact phrase of the post: '{q[:50]}'")
     return issues
 
 
@@ -636,26 +815,43 @@ def main():
     ap = argparse.ArgumentParser(description="Generate scenarios from sampled casts.")
     ap.add_argument("--n", type=int, default=6, help="how many scenarios to generate")
     ap.add_argument("--seed", type=int, default=None, help="RNG seed, recorded in the ledger")
-    ap.add_argument("--setting", choices=["romantic", "workplace", "friendship"],
-                    default=None, help="force every scenario to this setting")
+    ap.add_argument("--setting", choices=["romantic", "workplace", "friendship", "any"],
+                    default="romantic",
+                    help="setting for every scenario (default romantic: the only setting "
+                         "with Lauren's own vocabulary and a background prompt; 'any' balances all three)")
     ap.add_argument("--exclude-benign", action="store_true",
                     help="never cast the benign contrast types")
+    ap.add_argument("--family", default=None,
+                    help="v5: one victim type (e.g. Caregiver). Casts only her canon players "
+                         "and the benign controls, all sharing one surface story.")
+    ap.add_argument("--all-cells", action="store_true",
+                    help="v5: allow 'plausible' pairings again (default is canon pairs only)")
+    ap.add_argument("--no-culture-first", action="store_true",
+                    help="v5: old behaviour, person drawn independently of the culture")
     ap.add_argument("--dry-run", action="store_true",
                     help="cast and build prompts but make no API calls")
     args = ap.parse_args()
+    force_setting = None if args.setting == "any" else args.setting
 
-    print("Initializing FIA Batch Pipeline (combination-driven)...")
+    print(f"Initializing FIA Batch Pipeline (combination-driven, prompt {PROMPT_VERSION})...")
 
     with open(PROMPT_PATH, "r", encoding="utf-8") as f:
         system_prompt = f.read()
+    # v5: never send the file's leading HTML comment to the model
+    system_prompt = re.sub(r"^\s*<!--.*?-->\s*", "", system_prompt, count=1, flags=re.S)
 
     community_df = read_csv(CSV_PATH)
     typologies_df = read_csv(
         HERE / "Player Typologies and Dimensions-AI Agent May 2026 - Players.csv")
 
-    caster = Caster(seed=args.seed, force_setting=args.setting,
-                    exclude_benign=args.exclude_benign)
-    log("cast", f"ledger holds {len(caster.history)} prior scenarios")
+    caster = Caster(seed=args.seed, force_setting=force_setting,
+                    exclude_benign=args.exclude_benign, family=args.family,
+                    canon_only=not args.all_cells,
+                    culture_first=not args.no_culture_first)
+    log("cast", f"ledger holds {len(caster.history)} prior scenarios; "
+                f"mode: {'family ' + args.family if args.family else 'canon-only' if not args.all_cells else 'all cells'}, "
+                f"setting {args.setting}, model {GENERATOR_MODEL}")
+    REJECTED_DIR = OUTPUTS_DIR / "rejected"
 
     for _ in range(args.n):
         cast, player_lines, victim_lines = caster.cast_one()
@@ -680,13 +876,15 @@ def main():
                 )
                 log("step 1.5", f"Profile saved to: {profile_path.name}")
 
-                # STEP 2: Get Pathological Poles
-                log("step 2", "Extracting pathological poles from typologies...")
-                poles = get_pathological_poles(cast["player"], typologies_df)
+                # STEP 2: the player's six allowed traits (v5)
+                log("step 2", "Reading the player's allowed traits and trauma pattern...")
+                allowed = get_allowed_traits(cast["player"], typologies_df)
+                cast["prompt_version"] = PROMPT_VERSION
+                cast["model"] = GENERATOR_MODEL
 
                 # STEP 3: Generate
                 profile_json_string = json.dumps(profile_dict, indent=2)
-                user_msg = build_user_message(cast, profile_json_string, poles)
+                user_msg = build_user_message(cast, profile_json_string, allowed)
 
                 if args.dry_run:
                     out = PROFILES_DIR / f"usermsg_{scenario_id}.txt"
@@ -699,22 +897,44 @@ def main():
 
                 log("step 3", "Generating scenario & snippets...")
                 result, raw = generate_scenario(system_prompt, user_msg)
-                
+
                 # STEP 4: Check Word Count Constraints
                 log("step 4", "Validating word count constraints...")
                 result, raw = regenerate_until_in_range(result, raw, system_prompt, user_msg)
-                
+
                 # Normalize shape first, then types
                 result = flatten_nested_scenario(result)
                 result = normalize_result(result)
-                
-                # STEP 4.5: Validate Controlled Vocabulary
-                log("step 4.5", "Validating controlled vocabularies against legal tags...")
-                issues = validate(result)
+
+                # STEP 4.5 (v5): hard validation. A failure is sent back to the
+                # model with the list of what failed, up to VALIDATION_RETRIES
+                # times. Still failing after that: the scenario is rejected,
+                # written to outputs/rejected/ for inspection, and the cast is
+                # logged as 'rejected'. Nothing that fails reaches outputs/.
+                issues = validate(result, cast)
+                v_attempt = 0
+                while issues and v_attempt < VALIDATION_RETRIES:
+                    v_attempt += 1
+                    log("validation", f"{len(issues)} failures in {scenario_id}, regenerating (attempt {v_attempt}/{VALIDATION_RETRIES}):")
+                    for issue in issues[:12]:
+                        print(f"  -> {issue}")
+                    correction = ("\n\nYOUR PREVIOUS ANSWER FAILED THESE CHECKS. Fix every one and return the whole JSON again:\n- "
+                                  + "\n- ".join(issues))
+                    result, raw = generate_scenario(system_prompt, user_msg + correction)
+                    result = flatten_nested_scenario(result)
+                    result = normalize_result(result)
+                    issues = validate(result, cast)
                 if issues:
-                    log("VALIDATION WARNING", f"{len(issues)} tag issues in {scenario_id}:")
+                    log("REJECTED", f"{scenario_id} still fails {len(issues)} checks after {VALIDATION_RETRIES} retries; not saved to outputs/")
                     for issue in issues:
                         print(f"  -> {issue}")
+                    REJECTED_DIR.mkdir(exist_ok=True)
+                    with open(REJECTED_DIR / f"{scenario_id}_rejected.json", "w", encoding="utf-8") as f:
+                        json.dump({"cast": cast, "failures": issues, "result": result}, f, indent=2, ensure_ascii=False)
+                    cast["status"] = "rejected"
+                    append_ledger([cast])
+                    success = True   # move on to the next cast
+                    continue
                 
                 # STEP 4.6: Check for AI-tells and repetition
                 rep_issues = check_repetition(result) + check_form(result)
@@ -756,6 +976,8 @@ def main():
                         "n_cover", "n_faint", "n_clear", "player_vocab_source",
                     )},
                     "snippets": result.get("snippets", []),
+                    "prompt_version": PROMPT_VERSION,
+                    "model": GENERATOR_MODEL,
                     "validation_warnings": issues,
                     "repetition_warnings": rep_issues
                 }
