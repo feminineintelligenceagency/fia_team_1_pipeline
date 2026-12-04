@@ -122,6 +122,7 @@ def load_json(path):
 _TR_ALL = load_json(TYPE_RULES_PATH) if TYPE_RULES_PATH.exists() else {}
 TYPE_RULES = _TR_ALL.get("types", {})
 ZONES = _TR_ALL.get("zones", {})
+SNARE_MOVES = (load_json(FIA_TAGS_PATH) or {}).get("snare_moves", [])
 PRESENTATIONS = _TR_ALL.get("presentations", {})
 FIA_TAGS = load_json(FIA_TAGS_PATH) if FIA_TAGS_PATH.exists() else {}
 LEGAL_RED_FLAGS = set(FIA_TAGS.get("red_flags", []))
@@ -444,6 +445,10 @@ on the surface and differ in the details an expert would notice.
     zone_block = ""
     z = ZONES.get(zone) if zone else None
     if z:
+        snare_line = ""
+        if SNARE_MOVES and (z.get("snare_only") or z.get("needs_non_snare_move")):
+            which = "The only abuse_moves allowed here are" if z.get("snare_only") else "These are snare moves and do not count as the abuse this zone needs"
+            snare_line = f"{which}: {', '.join(SNARE_MOVES)}.\n"
         zone_block = f"""
 ============================================================
 THE ZONE: {zone}
@@ -453,7 +458,7 @@ The post must: {z['post_must']}
 The post must not: {z['post_must_not']}
 If a reader were asked what this relationship looks like in a year, the right answer is: {z['prediction']}.
 Write the week so that answer is the true one, without ever saying it.
-"""
+{snare_line}"""
     pres = (cast.get("presentation") or "none").strip()
     pres_block = ""
     if pres and pres != "none" and PRESENTATIONS.get(pres):
@@ -792,11 +797,18 @@ def validate(result: dict, cast: dict = None) -> list:
             issues.append(f"{zone}: possible_trauma tagged {n_trauma} times; none allowed in this zone")
         if n_brf > z.get("max_brf", 99):
             issues.append(f"{zone}: {n_brf} Behavioral Red Flags (max {z['max_brf']} in this zone)")
-        if zone == "Risk Zone":
+        snare = set(SNARE_MOVES)
+        moves = [v for sn in snippets for v in (sn.get("abuse_moves") or []) if v and v != "Not Found"]
+        if z.get("snare_only"):
+            for v in moves:
+                if v not in snare:
+                    issues.append(f"{zone}: '{v}' is already abuse, not a snare move; this post belongs in the Danger Zone or the move must go")
             for i, sn in enumerate(snippets):
                 for t in sn.get("possible_trauma") or []:
                     if t in ("Coercive Control", "Psychopathy / Terror"):
-                        issues.append(f"snippet[{i}]: '{t}' is a Danger Zone pattern; this is Risk Zone")
+                        issues.append(f"snippet[{i}]: '{t}' is a Danger Zone pattern; this is {zone}")
+        if z.get("needs_non_snare_move") and moves and not [v for v in moves if v not in snare]:
+            issues.append(f"{zone}: only snare moves tagged ({', '.join(sorted(set(moves)))}); the Danger Zone needs at least one move that is already used against her")
 
     # form rules that are now hard (v5)
     scenario = scenario_text_of(result)

@@ -21,7 +21,7 @@
    "tell_apart": "like Charming Charlie they are seductive and intense, but Charlie leaves once the chase ends; Morgan stays as long as there is something to take. Marley rules through fear and dominance; Morgan rules through deceit and never needs to raise a voice. Morgan never takes accountability.",
    "allowed_zones": [
     "Danger Zone",
-    "Risk Zone"
+    "Snare"
    ]
   },
   "Menacing Marley": {
@@ -44,7 +44,7 @@
    "tell_apart": "Domineering Devin also controls daily life, but Devin's rules are fixed and can be learned; Marley's cannot. Arrogant Avery wants to be right; Marley wants obedience. Morgan controls through deceit and charm; Marley through force. Low empathy, no accountability.",
    "allowed_zones": [
     "Danger Zone",
-    "Risk Zone"
+    "Snare"
    ]
   },
   "Egocentric Evan": {
@@ -67,7 +67,7 @@
    "tell_apart": "Arrogant Avery wants to be right and does not need admiration; Evan cannot do without it. Pity-party Parker also wants attention, but by being the victim; Evan wants it by being a winner. Morgan uses people for what they can take; Evan uses people for how they make Evan look.",
    "allowed_zones": [
     "Danger Zone",
-    "Risk Zone",
+    "Snare",
     "Mismatch"
    ]
   },
@@ -89,7 +89,7 @@
    "tell_apart": "Marley rules by unpredictable fear; Devin's rules are fixed, known and enforced the same way every time. Evan needs admiration; Devin needs compliance. Morgan is unorthodox and thrives on breaking rules; Devin is the opposite. Devin does not need the partner, which is part of what makes them immovable.",
    "allowed_zones": [
     "Danger Zone",
-    "Risk Zone"
+    "Snare"
    ]
   },
   "Conspiratorial Corey": {
@@ -112,7 +112,7 @@
    "tell_apart": "Devin controls to keep order; Corey controls because they expect betrayal. Noel checks on the partner out of fear of losing them; Corey out of suspicion. The isolation is the defining feature.",
    "allowed_zones": [
     "Danger Zone",
-    "Risk Zone"
+    "Snare"
    ]
   },
   "Arrogant Avery": {
@@ -135,7 +135,7 @@
    "tell_apart": "Evan needs the applause; Avery just needs the last word. Nico dismisses the partner's feelings in particular; Avery dismisses the partner's views on everything.",
    "allowed_zones": [
     "Danger Zone",
-    "Risk Zone",
+    "Snare",
     "High consequence, low predation"
    ]
   },
@@ -158,7 +158,7 @@
    "tell_apart": "Avoidant Alex withdraws from closeness; Blake withdraws from responsibility. Devin controls openly through rules; Blake controls quietly through what they fail to do.",
    "allowed_zones": [
     "Danger Zone",
-    "Risk Zone",
+    "Snare",
     "High consequence, low predation"
    ]
   },
@@ -181,7 +181,7 @@
    "tell_apart": "Dependent Drew wants to be looked after; Noel wants not to be abandoned. Corey monitors out of suspicion; Noel out of fear of loss. Low sense of self: without the partner, Noel does not know who they are.",
    "allowed_zones": [
     "Danger Zone",
-    "Risk Zone",
+    "Snare",
     "High consequence, low predation"
    ]
   },
@@ -205,7 +205,7 @@
    "tell_apart": "Tornado Toby is also impulsive and inconsistent, but there is no addiction driving it. Storytelling Sam promises and does not deliver, but Sam never meant to; Ainsley meant to and could not.",
    "allowed_zones": [
     "Danger Zone",
-    "Risk Zone",
+    "Snare",
     "High consequence, low predation",
     "Mismatch"
    ]
@@ -228,7 +228,7 @@
    "plain_description": "They want a parent, not a partner. They are charming and boyish or girlish at first, with flattery, gifts and attention, but expect to be looked after, forgiven and reassured, and avoid responsibility. They use helplessness to hand burdens over, and can become jealous and possessive. The partner ends up doing the adult work for both of them and resenting it.",
    "tell_apart": "Noel is driven by fear of abandonment; Drew by a sense that they are owed care. Parker also uses pity, but to escape blame; Drew uses it to escape work.",
    "allowed_zones": [
-    "Risk Zone",
+    "Snare",
     "High consequence, low predation"
    ]
   },
@@ -251,7 +251,7 @@
    "tell_apart": "Morgan future-fakes as one tactic in a larger plan; for Sam the promising is the whole pattern. Charlie disappears; Sam stays and keeps promising.",
    "allowed_zones": [
     "Danger Zone",
-    "Risk Zone",
+    "Snare",
     "Mismatch"
    ]
   },
@@ -312,7 +312,7 @@
    "tell_apart": "Bailey misses feelings; Nico dismisses them on purpose. Avery dismisses the partner's opinions; Nico dismisses the partner's emotions. Neither ever makes the partner feel validated.",
    "allowed_zones": [
     "Danger Zone",
-    "Risk Zone",
+    "Snare",
     "Mismatch"
    ]
   },
@@ -334,7 +334,7 @@
    "plain_description": "Warm when it suits them, gone when it does not. Closeness stays just out of reach behind busyness, excuses and emotional walls. The hot and cold pattern keeps the partner hoping and uncertain, living on small doses of attention. They keep the upper hand by never committing to anything.",
    "tell_apart": "Charlie is intense and then gone; Alex is never fully there in the first place. Blake withdraws from tasks; Alex withdraws from closeness.",
    "allowed_zones": [
-    "Risk Zone",
+    "Snare",
     "Mismatch"
    ]
   },
@@ -356,7 +356,7 @@
    "plain_description": "Seductive, intense and dramatic. They flood the partner with attention and passion, then disappear once the chase is over. They want novelty and conquest, not a relationship. The partner is left hooked on the highs and missing the person. The difference from Manipulative Morgan: Charlie's goal is the pursuit itself, Morgan's is long-term use of the partner.",
    "tell_apart": "Morgan also charms, but to use the partner over the long term; Charlie's goal is the chase itself. Alex gives small doses; Charlie gives everything and then nothing.",
    "allowed_zones": [
-    "Risk Zone",
+    "Snare",
     "Mismatch"
    ]
   },
@@ -380,16 +380,15 @@
    "tell_apart": "Drew uses helplessness to avoid work; Parker uses victimhood to avoid blame. Evan wants to be admired; Parker wants to be pitied. Neither takes accountability.",
    "allowed_zones": [
     "Danger Zone",
-    "Risk Zone",
+    "Snare",
     "High consequence, low predation"
    ]
   }
  },
  "zones": {
-  "_source": "Lauren's F-Score zones, as she described them on 4 Dec 2026. Zone is set per scenario in the plan; the type limits which zones are possible (allowed_zones). Devin, Marley, Morgan and Corey are always Danger or Risk. 'presentation' (none, autistic, ADHD) is separate from type and zone: a predator can be autistic too.",
   "Danger Zone": {
-   "meaning": "Actual abuse is happening. He gains from it, she pays, and at least one power gap is working against her.",
-   "post_must": "At least one move with a real cost to her this week (money, a friend, her plans, her safety, her standing), inside a pattern she has seen before; at least one power gap that cuts against her; the fear or the cost is visible in what she does, not named.",
+   "meaning": "Something is already being used against her. A neg, a logical fallacy, a punishment, a rule, money or a friend taken: even one small move counts, because the move is what tells abuse from a setup. He gains from it, she pays.",
+   "post_must": "At least one move from the abuse side of the list (not a snare move), inside a pattern she has seen before; at least one power gap that cuts against her; the cost or the fear is visible in what she does, not named.",
    "post_must_not": "Make him cartoonish; she still has a reason to stay that a reader can see.",
    "vocab_phase": [
     "relational",
@@ -399,12 +398,13 @@
    "max_abuse_moves": 99,
    "allow_trauma": true,
    "max_brf": 99,
-   "prediction": "gets worse without a change she makes"
+   "prediction": "gets worse without a change she makes",
+   "needs_non_snare_move": true
   },
-  "Risk Zone": {
-   "meaning": "Early warning signs, no abuse yet: love bombing, the first small test, the first odd rule, the first story that does not add up. A predator's opening.",
-   "post_must": "The signals are faint: an expert names the type, a friend says you're overthinking it. Nothing has cost her anything she cannot still walk away from. The move is there but it has not landed.",
-   "post_must_not": "Any move with a real cost; isolation that has already happened; fear.",
+  "Snare": {
+   "meaning": "The setup for later abuse, nothing used against her yet: love bombing, big gifts, texting all day, taking over tasks she can do, promising a future, giving her a phone or a car, making her need him. It feels like being chosen. A predator's opening.",
+   "post_must": "Every move is a snare move (the snare list in fia_tags.json): it builds dependence, debt or speed. Nothing has yet been turned against her. A friend finds it romantic; an expert sees the pattern. The thing she asks about is small.",
+   "post_must_not": "Any move that already uses something against her: a neg, a backhanded compliment, a logical fallacy, moving the goalposts, a put-down as honesty, a rule, a punishment, isolation that has happened, fear. One of those makes it Danger Zone.",
    "vocab_phase": [
     "target-search",
     "self-advertisement",
@@ -412,10 +412,11 @@
     ""
    ],
    "min_abuse_moves": 0,
-   "max_abuse_moves": 1,
+   "max_abuse_moves": 99,
    "allow_trauma": true,
    "max_brf": 99,
-   "prediction": "depends on what she does next; the next weeks will tell"
+   "prediction": "depends on what she does next; the trap is set but has not closed",
+   "snare_only": true
   },
   "High consequence, low predation": {
    "meaning": "It really hurt or cost her, and he gains nothing from it and is not working her. Toby, Bailey, Ainsley in the grip of the addiction, Drew.",
@@ -452,5 +453,11 @@
   "none": "",
   "autistic": "He is autistic. Literal, direct, strong routines, misses cues unless spelled out. This changes how he talks and what he notices. It does not change his type or the zone: an autistic Devin is still Devin, and a reader who excuses the control because he is autistic has it wrong.",
   "ADHD": "He has ADHD. Forgets, loses track, hyperfocuses, late. This changes how he talks and what he notices. It does not change his type or the zone."
- }
+ },
+ "zones_order": [
+  "Danger Zone",
+  "Snare",
+  "High consequence, low predation",
+  "Mismatch"
+ ]
 }
