@@ -4,7 +4,7 @@ Generates scenario JSON for the FIA project. The pipeline is **combination-drive
 
 Three settings are supported: **romantic, workplace and friendship.**
 
-Current construction prompt: **v4** (`FIA_Construction_Prompt_v4.md`, client drop-in dated 29 Nov 2026).
+Current construction prompt: **v5** (`FIA_Construction_Prompt_v5.md`, 4 Dec 2026). What changed from v4, and why, is in `CHANGES_v5.md`. Read that first.
 
 ---
 
@@ -44,16 +44,21 @@ Confirms the key works and that the model name actually exists on your account, 
 ## Run
 
 ```bash
-.venv/Scripts/python team1_pipeline.py --n 6 --seed 7
+.venv/Scripts/python team1_pipeline.py --n 3 --seed 7 --family Caregiver
 ```
 
 | Flag | Meaning |
 |---|---|
 | `--n` | How many scenarios to generate (default 6) |
 | `--seed` | RNG seed, recorded in the ledger so any run is reproducible |
-| `--setting` | Force every scenario to `romantic`, `workplace` or `friendship` |
+| `--family` | v5: one victim type; casts only her canon players and the benign controls, all sharing one surface story |
+| `--setting` | `romantic` (default), `workplace`, `friendship` or `any` |
+| `--all-cells` | v5: allow "plausible" pairings again (default is canon pairs only) |
+| `--no-culture-first` | v5: draw the person independently of the culture (old behaviour) |
 | `--exclude-benign` | Never cast the benign contrast pairings |
 | `--dry-run` | Cast and assemble prompts, make **no** API calls. Works with no dependencies installed. |
+
+A scenario that fails the hard checks is regenerated up to twice with the failure list, then written to `outputs/rejected/` and never to `outputs/`.
 
 Each scenario costs roughly 30,000 input tokens, plus up to 16,384 output tokens per attempt. The word-count loop can make up to three attempts, so budget for that.
 
@@ -84,7 +89,11 @@ Read from the project root. **Client files are never edited** — anything we wr
 | `snippets.csv` | Community phrases for 21 cultural registers |
 | `Player Typologies and Dimensions-AI Agent May 2026 - Players.csv` | 0–10 trait scores per player type |
 | `ChatBoy — Demographic Sampling Frame … - Base rates (US adults).csv` | Draw weights for the demographic sampler |
-| `FIA_Construction_Prompt_v4.md` | The system prompt |
+| `FIA_Construction_Prompt_v5.md` | The system prompt (v4 kept for comparison) |
+| `tools/type_rules.json` | v5: per player type, the six allowed traits and the trauma pattern |
+| `tools/fia_tags.json` | v5: FIA's exact red flag, abuse move and power imbalance names |
+| `tools/culture_profiles.csv` | v5: the modal person per culture (proposed values, for Lauren to check) |
+| `tools/family_surfaces.json` | v5: one surface story per victim type |
 | `tools/transposed_*.csv` | **Ours.** Workplace and friendship vocabulary, 408 player + 108 victim lines |
 
 ## Output

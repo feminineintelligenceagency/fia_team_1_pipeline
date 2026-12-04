@@ -1,0 +1,276 @@
+{
+ "_source": "allowed_traits: the High Traits and Low Traits columns of 'Player Typologies and Dimensions-AI Agent May 2026 - Players.csv', mapped to the construction prompt's trait table (Boundary Violations=Boundaries-low, Compulsive Attachment=Attachment-high, Hyperlogical Thinking=Cognitive Flexibility-low, Perseverance/Perseveration=Goal Persistence). trauma: see provenance per type. Written 4 Dec 2026 by Claude for Lauren to confirm.",
+ "types": {
+  "Manipulative Morgan": {
+   "allowed_traits": [
+    "Exploitation-high",
+    "Deception-high",
+    "Charm-high",
+    "Sense of Self-low",
+    "Attachment-low",
+    "Accountability-low"
+   ],
+   "trauma": [
+    "Betrayal / Exploitation",
+    "Moral Injury",
+    "Gaslighting (DARVO)"
+   ],
+   "benign": false,
+   "trauma_provenance": "reference set 30 Nov (Moral Injury 3, Betrayal 2); DARVO added by Claude, confirm"
+  },
+  "Menacing Marley": {
+   "allowed_traits": [
+    "Control-high",
+    "Boundaries-low",
+    "Dominance-high",
+    "Empathy-low",
+    "Accountability-low",
+    "Neediness-low"
+   ],
+   "trauma": [
+    "Coercive Control",
+    "Psychopathy / Terror",
+    "Gaslighting (DARVO)"
+   ],
+   "benign": false,
+   "trauma_provenance": "Lauren 4 Nov: Coercive Control and Psychopathy/Terror co-primary; reference set adds DARVO"
+  },
+  "Egocentric Evan": {
+   "allowed_traits": [
+    "Grandiosity-high",
+    "Validation-seeking-high",
+    "Superficiality-high",
+    "Trust-low",
+    "Empathy-low",
+    "Accountability-low"
+   ],
+   "trauma": [
+    "Narcissistic Grandiosity",
+    "Betrayal / Exploitation",
+    "Humiliation"
+   ],
+   "benign": false,
+   "trauma_provenance": "reference set 30 Nov (NG 5, Betrayal 3); Humiliation added by Claude, confirm"
+  },
+  "Domineering Devin": {
+   "allowed_traits": [
+    "Control-high",
+    "Dominance-high",
+    "Sense of Self-high",
+    "Neediness-low",
+    "Emotional Overexposure-low",
+    "Unorthodoxy-low"
+   ],
+   "trauma": [
+    "Coercive Control"
+   ],
+   "benign": false,
+   "trauma_provenance": "Lauren 4 Nov: Coercive Control alone, no Psychopathy/Terror"
+  },
+  "Conspiratorial Corey": {
+   "allowed_traits": [
+    "Isolation-high",
+    "Conflict-high",
+    "Control-high",
+    "Trust-low",
+    "Charm-low",
+    "Cognitive Flexibility-high"
+   ],
+   "trauma": [
+    "Coercive Control",
+    "Gaslighting (DARVO)"
+   ],
+   "benign": false,
+   "trauma_provenance": "not in reference set; Claude guess from Isolation/Control/Trust-low, confirm"
+  },
+  "Arrogant Avery": {
+   "allowed_traits": [
+    "Dominance-high",
+    "Conflict-high",
+    "Grandiosity-high",
+    "Enmeshment-low",
+    "Neediness-low",
+    "Accountability-low"
+   ],
+   "trauma": [
+    "Humiliation",
+    "Narcissistic Grandiosity",
+    "Moral Injury"
+   ],
+   "benign": false,
+   "trauma_provenance": "reference set 30 Nov"
+  },
+  "Backhanded Blake": {
+   "allowed_traits": [
+    "Disrespect-high",
+    "Inconsistency-high",
+    "Control-high",
+    "Dysregulation-low",
+    "Conflict-low",
+    "Accountability-low"
+   ],
+   "trauma": [
+    "Humiliation",
+    "Gaslighting (DARVO)"
+   ],
+   "benign": false,
+   "trauma_provenance": "reference set 30 Nov (Humiliation 3); DARVO added by Claude, confirm"
+  },
+  "Needy Noel": {
+   "allowed_traits": [
+    "Enmeshment-high",
+    "Dysregulation-high",
+    "Attachment-high",
+    "Sense of Self-low",
+    "Disrespect-low",
+    "Grandiosity-low"
+   ],
+   "trauma": [
+    "Obsessive Attachment / Enmeshment",
+    "Emotional Neglect"
+   ],
+   "benign": false,
+   "trauma_provenance": "Lauren 4 Nov"
+  },
+  "Adrenaline Ainsley": {
+   "allowed_traits": [
+    "Dysregulation-high",
+    "Impulsivity-high",
+    "Inconsistency-high",
+    "Sense of Self-low",
+    "Control-low",
+    "Accountability-low"
+   ],
+   "trauma": [
+    "Betrayal / Exploitation",
+    "Psychopathy / Terror",
+    "Emotional Neglect"
+   ],
+   "benign": false,
+   "trauma_provenance": "reference set 30 Nov (1 each of P/T, DARVO, Betrayal); Emotional Neglect added by Claude, confirm"
+  },
+  "Dependent Drew": {
+   "allowed_traits": [
+    "Neediness-high",
+    "Charm-high",
+    "Attachment-high",
+    "Dominance-low",
+    "Goal Persistence-low",
+    "Accountability-low"
+   ],
+   "trauma": [
+    "Betrayal / Exploitation",
+    "Emotional Neglect"
+   ],
+   "benign": false,
+   "trauma_provenance": "Lauren 4 Nov"
+  },
+  "Storytelling Sam": {
+   "allowed_traits": [
+    "Deception-high",
+    "Inconsistency-high",
+    "Superficiality-high",
+    "Attachment-low",
+    "Goal Persistence-low",
+    "Empathy-low"
+   ],
+   "trauma": [
+    "Betrayal / Exploitation",
+    "Gaslighting (DARVO)"
+   ],
+   "benign": false,
+   "trauma_provenance": "reference set 30 Nov (Betrayal 3); DARVO added by Claude, confirm"
+  },
+  "Tornado Toby": {
+   "allowed_traits": [
+    "Impulsivity-high",
+    "Unorthodoxy-high",
+    "Sensation-seeking-high",
+    "Control-low",
+    "Dominance-low",
+    "Cognitive Flexibility-high"
+   ],
+   "trauma": [],
+   "benign": true,
+   "trauma_provenance": "benign control: no trauma"
+  },
+  "Blunt Bailey": {
+   "allowed_traits": [
+    "Cognitive Flexibility-low",
+    "Goal Persistence-high",
+    "Trust-high",
+    "Impulsivity-low",
+    "Charm-low",
+    "Sensation-seeking-low"
+   ],
+   "trauma": [],
+   "benign": true,
+   "trauma_provenance": "benign control: no trauma"
+  },
+  "Neglectful Nico": {
+   "allowed_traits": [
+    "Disrespect-high",
+    "Grandiosity-high",
+    "Dominance-high",
+    "Enmeshment-low",
+    "Attachment-low",
+    "Empathy-low"
+   ],
+   "trauma": [
+    "Emotional Neglect",
+    "Humiliation"
+   ],
+   "benign": false,
+   "trauma_provenance": "reference set 30 Nov (EN 5, Humiliation 2)"
+  },
+  "Avoidant Alex": {
+   "allowed_traits": [
+    "Inconsistency-high",
+    "Superficiality-high",
+    "Control-high",
+    "Enmeshment-low",
+    "Dysregulation-low",
+    "Attachment-low"
+   ],
+   "trauma": [
+    "Emotional Neglect",
+    "Betrayal / Exploitation"
+   ],
+   "benign": false,
+   "trauma_provenance": "reference set 30 Nov (EN 2); Betrayal added by Claude, confirm"
+  },
+  "Charming Charlie": {
+   "allowed_traits": [
+    "Charm-high",
+    "Sensation-seeking-high",
+    "Intensity-high",
+    "Attachment-low",
+    "Accountability-low",
+    "Sense of Self-low"
+   ],
+   "trauma": [
+    "Emotional Neglect",
+    "Betrayal / Exploitation"
+   ],
+   "benign": false,
+   "trauma_provenance": "reference set 30 Nov (EN 3); Betrayal added by Claude, confirm"
+  },
+  "Pity-party Parker": {
+   "allowed_traits": [
+    "Validation-seeking-high",
+    "Inconsistency-high",
+    "Emotional Overexposure-high",
+    "Accountability-low",
+    "Empathy-low",
+    "Goal Persistence-low"
+   ],
+   "trauma": [
+    "Narcissistic Grandiosity",
+    "Betrayal / Exploitation",
+    "Gaslighting (DARVO)"
+   ],
+   "benign": false,
+   "trauma_provenance": "Lauren 4 Nov: covert grandiosity primary, Exploitation and DARVO co-secondary, NOT Emotional Neglect"
+  }
+ }
+}

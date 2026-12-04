@@ -47,6 +47,8 @@ LEDGER = HERE / "ledger.csv"
 TRANSPOSED_GLOB = "transposed_vocabulary*.csv"   # player lines, one file per tranche
 TRANSPOSED_VICTIMS = HERE / "transposed_victim_vocabulary.csv"
 SNIPPETS = REPO / "snippets.csv"
+CULTURE_PROFILES = HERE / "culture_profiles.csv"   # v5: the modal person per culture
+FAMILY_SURFACES = HERE / "family_surfaces.json"    # v5: one surface story per victim type
 
 SETTINGS = ["romantic", "workplace", "friendship"]
 
@@ -83,6 +85,9 @@ LEDGER_FIELDS = [
     "n_cover", "n_faint", "n_clear", "player_vocab_source",
     "player_line_ids", "victim_line_ids",
     "output_file", "status",
+    # v5 additions. An older ledger without these columns is migrated on first
+    # append (see append_ledger).
+    "family", "casting_mode", "prompt_version", "model",
 ]
 
 
@@ -219,23 +224,118 @@ def load_ledger():
         return list(csv.DictReader(fh))
 
 
+def _migrate_ledger():
+    """Rewrite an older ledger with the current columns (new ones left blank)."""
+    if not LEDGER.exists():
+        return
+    with open(LEDGER, encoding="utf-8", newline="") as fh:
+        reader = csv.DictReader(fh)
+        if reader.fieldnames == LEDGER_FIELDS:
+            return
+        old = list(reader)
+    with open(LEDGER, "w", encoding="utf-8", newline="") as fh:
+        w = csv.DictWriter(fh, fieldnames=LEDGER_FIELDS, extrasaction="ignore")
+        w.writeheader()
+        for r in old:
+            w.writerow({k: r.get(k, "") for k in LEDGER_FIELDS})
+
+
 def append_ledger(rows):
+    _migrate_ledger()
     new = not LEDGER.exists()
     with open(LEDGER, "a", encoding="utf-8", newline="") as fh:
-        w = csv.DictWriter(fh, fieldnames=LEDGER_FIELDS)
+        w = csv.DictWriter(fh, fieldnames=LEDGER_FIELDS, extrasaction="ignore")
         if new:
             w.writeheader()
-        w.writerows(rows)
+        w.writerows([{k: r.get(k, "") for k in LEDGER_FIELDS} for r in rows])
+
+
+# ---------------------------------------------------------------------------
+# v5: culture first, person conditioned on culture
+# ---------------------------------------------------------------------------
+
+def _weights(spec):
+    """'White:60|Asian:30' -> [('White', 60.0), ('Asian', 30.0)]"""
+    out = []
+    for part in (spec or "").split("|"):
+        if ":" in part:
+            k, v = part.rsplit(":", 1)
+            out.append((k.strip(), float(v)))
+    return out
+
+
+def load_culture_profiles():
+    """culture -> row of culture_profiles.csv.
+
+    Lauren's rule (4 Nov 2026): culture is the parent variable. Each culture
+    has a modal person (structural fields: race, religion, nativity) and the
+    variable fields (age, class) are sampled around a centre, never pinned.
+    If the file is missing the caster falls back to the old independent draw
+    and says so.
+    """
+    if not CULTURE_PROFILES.exists():
+        return {}
+    with open(CULTURE_PROFILES, encoding="utf-8-sig", newline="") as fh:
+        return {r["culture"].strip(): r for r in csv.DictReader(fh)}
+
+
+def load_family_surfaces():
+    if not FAMILY_SURFACES.exists():
+        return {}
+    import json
+    with open(FAMILY_SURFACES, encoding="utf-8") as fh:
+        d = json.load(fh)
+    return {k: v for k, v in d.items() if not k.startswith("_")}
+
+
+CLASS_LADDER = ["Lower class", "Working class", "Middle class",
+                "Upper-middle class", "Upper class"]
+
+
+def person_for_culture(rng, profile, base_person):
+    """Overwrite the independently sampled person with the culture's modal
+    person. Orientation, gender identity and relationship structure stay as
+    the base sampler drew them (they are not culture-structural), except that
+    a culture whose register is about dating men keeps her heterosexual.
+    """
+    p = dict(base_person)
+    p["race_ethnicity"] = pick_weighted(rng, _weights(profile["race_weights"]))
+    p["religion"] = profile["religion"].strip()
+    p["nativity"] = pick_weighted(rng, _weights(profile["nativity_weights"]))
+    p["age_band"] = pick_weighted(rng, _weights(profile["age_weights"]))
+    centre = profile["class_center"].strip()
+    if centre in CLASS_LADDER:
+        i = CLASS_LADDER.index(centre)
+        # median with equal variance either way: 60 % centre, 20 % each side
+        step = pick_weighted(rng, [(-1, 20), (0, 60), (1, 20)])
+        p["social_class"] = CLASS_LADDER[min(max(i + step, 0), len(CLASS_LADDER) - 1)]
+    p["region_hint"] = profile.get("region_hint", "").strip()
+    if (profile.get("relationship_structure") or "").strip():
+        p["relationship_structure"] = profile["relationship_structure"].strip()
+    return p
 
 
 class Caster:
-    def __init__(self, seed=None, force_setting=None, exclude_benign=False):
+    def __init__(self, seed=None, force_setting=None, exclude_benign=False,
+                 family=None, canon_only=True, culture_first=True):
         # force_setting overrides the balancer. Use it when a batch has to be
         # a particular setting (for example to feed the background prompt,
         # which is written for romantic scenarios only). exclude_benign drops
         # the contrast types, which the background prompt cannot anchor to.
+        #
+        # v5 (4 Dec 2026):
+        #   family       one victim type; only her canon players and the two
+        #                benign controls are cast, and every scenario in the
+        #                batch shares that family's surface story
+        #   canon_only   never cast a 'plausible' cell (Lauren, 30 Nov: build
+        #                high lock-match families, do not scatter)
+        #   culture_first choose the culture first and sample the person
+        #                from that culture's profile (Lauren, 4 Nov)
         self.force_setting = force_setting
         self.exclude_benign = exclude_benign
+        self.family = family
+        self.canon_only = canon_only
+        self.culture_first = culture_first
         self.seed = seed
         self.rng = random.Random(seed)
         self.players, self.victims = load_vocab()
@@ -245,6 +345,13 @@ class Caster:
         self.registers = load_registers()
         self.history = load_ledger()
         self.sampler = Sampler(seed=seed)
+        self.culture_profiles = load_culture_profiles() if culture_first else {}
+        self.surfaces = load_family_surfaces()
+        if family and family not in {c["victim"] for c in self.grid}:
+            sys.exit(f"unknown victim type for --family: {family!r}")
+        if culture_first and not self.culture_profiles:
+            print("[cast] WARNING tools/culture_profiles.csv missing: person "
+                  "will be drawn independently of culture (old behaviour)")
 
         self.cell_uses = Counter()
         self.player_uses = Counter()
@@ -292,6 +399,10 @@ class Caster:
             return 0.0
         if self.exclude_benign and cell["relation"] == "benign-control":
             return 0.0
+        if self.canon_only and cell["relation"] == "plausible":
+            return 0.0
+        if self.family and v != self.family:
+            return 0.0
         # Full harmonic decay on every axis. The earlier /2 damping was too
         # soft for small batches: with one prior use a player's weight only
         # fell to 2/3, so a six-scenario batch could land the same player
@@ -317,8 +428,11 @@ class Caster:
     def pick_register(self):
         if not self.registers:
             return ""
-        weighted = [(name, 1.0 / (1 + self.register_uses[name]))
-                    for name, _depth in self.registers]
+        names = [name for name, _depth in self.registers]
+        if self.culture_profiles:
+            # only cultures we can build a person for
+            names = [n for n in names if n in self.culture_profiles]
+        weighted = [(name, 1.0 / (1 + self.register_uses[name])) for name in names]
         return pick_weighted(self.rng, weighted)
 
     def pick_setting(self):
@@ -392,10 +506,14 @@ class Caster:
         cell = self.pick_cell(setting)
         if cell is None:
             raise RuntimeError(
-                f"no player has transposed vocabulary for '{setting}' yet")
+                f"no castable cell for setting '{setting}' "
+                f"(family={self.family!r}, canon_only={self.canon_only})")
         player, victim = cell["player"], cell["victim"]
+        # v5: culture first, then the person from that culture's profile.
         register = self.pick_register()
         person = self.sampler.person()
+        if register in self.culture_profiles:
+            person = person_for_culture(self.rng, self.culture_profiles[register], person)
 
         plines = self.pick_player_lines(player, setting)
         vlines = self.pick_victim_lines(
@@ -426,6 +544,13 @@ class Caster:
             "player_line_ids": " ".join(r["_id"] for r in plines),
             "victim_line_ids": " ".join(r["_id"] for r in vlines),
             "output_file": "", "status": "cast",
+            "family": self.family or "",
+            "casting_mode": ("family" if self.family else
+                             "canon-only" if self.canon_only else "all-cells")
+                            + ("+culture-first" if self.culture_profiles else ""),
+            "prompt_version": "", "model": "",
+            # not a ledger column; carried to the user message
+            "family_surface": self.surfaces.get(self.family or victim, ""),
         }
         row.update(person)
         return row, plines, vlines
@@ -463,6 +588,13 @@ def main():
                     help="force every cast to this setting")
     ap.add_argument("--exclude-benign", action="store_true",
                     help="never cast the benign contrast types")
+    ap.add_argument("--family", default=None,
+                    help="one victim type: cast only her canon players and the "
+                         "benign controls, all sharing one surface story")
+    ap.add_argument("--all-cells", action="store_true",
+                    help="allow 'plausible' pairings again (default: canon only)")
+    ap.add_argument("--no-culture-first", action="store_true",
+                    help="old behaviour: person drawn independently of culture")
     args = ap.parse_args()
 
     if args.coverage:
@@ -470,7 +602,9 @@ def main():
         return
 
     c = Caster(seed=args.seed, force_setting=args.setting,
-               exclude_benign=args.exclude_benign)
+               exclude_benign=args.exclude_benign, family=args.family,
+               canon_only=not args.all_cells,
+               culture_first=not args.no_culture_first)
     rows, previews = [], []
     for _ in range(args.n):
         row, plines, vlines = c.cast_one()
@@ -480,6 +614,7 @@ def main():
     for row, plines, vlines in previews:
         print(f"\n{'='*78}\n{row['scenario_id']}  [{row['setting']}]  "
               f"{row['player']} -> {row['victim']}  ({row['relation']})")
+        print(f"  culture: {row['register']}  ({row.get('region_hint','')})")
         print(f"  person : {row['age_band']}, {row['race_ethnicity']}, "
               f"{row['social_class']}, {row['nativity']}, "
               f"{row['sexual_orientation']}, {row['religion']}")

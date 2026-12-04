@@ -1,0 +1,82 @@
+# What changed in v5 (4 Dec 2026)
+
+Drop-in changes to the `team1-pipeline-v4` branch. Nothing about how the pipeline is run has changed except the defaults listed under "Run". Read this once, then run the two test commands at the bottom.
+
+## Why
+
+Lauren read the 29 Nov batch and the reference set she wrote on 30 Nov, and set these rules. v5 puts them into the prompt, the casting and the checks, so the pipeline enforces them instead of relying on the model to remember them.
+
+## 1. Casting (`tools/cast_scenario.py`)
+
+| Before | Now |
+|---|---|
+| The culture register and the person (race, religion, age, nativity, class) were drawn independently, so a "Mormon" register could land on a Black Evangelical woman. | **Culture first.** The culture is drawn, then the person is drawn from that culture's modal profile in `tools/culture_profiles.csv` (race, religion, nativity fixed to the culture; age and class sampled around a centre). Lauren's rule of 4 Nov. |
+| 153 cells; 8 of 9 outputs were "plausible" pairings. | **Canon pairs only** by default (`--all-cells` brings plausible back). |
+| No way to build a family. | **`--family Caregiver`**: only the Caregiver's canon players and the two benign controls are cast, and every scenario in the batch gets the same surface story from `tools/family_surfaces.json`. Lauren's rule of 30 Nov: scenarios in a family sound alike on the surface and differ in details an expert can spot. |
+| Settings balanced across romantic, workplace, friendship. | **Romantic by default.** Workplace and friendship use vocabulary Lauren has not reviewed and have no background prompt. `--setting any` restores the old behaviour. |
+
+The ledger gains four columns: `family`, `casting_mode`, `prompt_version`, `model`. An old ledger is migrated on the first append.
+
+## 2. Prompt (`FIA_Construction_Prompt_v5.md`, replaces v4 as the system prompt)
+
+Only these rules changed:
+
+- Length 280 to 380 words (was 280 to 340). Pending Lauren's confirmation.
+- Cultural vocabulary: three to five markers spread through the post, so a reader can tell the community (v4 said one detail). Each becomes a snippet with a `cultural_source`.
+- Decide the age, money, status and power gaps before writing; at least one is visible through facts; gaps vary across a family.
+- One earlier incident of the same kind, no worse, not introduced with "This isn't the first time".
+- She says what she said when she speaks up, not "I told him plainly".
+- Closing question: concrete, names the thing she has to decide, under 25 words, no pattern shared across a batch. The v4 examples were being copied ("Should I bring it up again?" in 5 of 7 posts), so they are now listed as what not to write.
+- Benign controls really hurt or look bad, gain nothing, and repair without being made to. Repairs are tagged `Power Information` with reasoning starting "Counter-signal:". No padding with Power Information to reach 17.
+- Traits: only the player's **six allowed traits** (the High Traits and Low Traits columns of the Players sheet), not the 14 to 28 "pathological poles" the score threshold produced.
+- Trauma: only the player's own pattern (`tools/type_rules.json`).
+- **Full tagging**: `red_flags`, `abuse_moves`, `power_imbalances` from FIA's exact name lists (`tools/fia_tags.json`, pulled from Notion on 2 Dec), at most two each, the first two only on the player's behaviour or words. v4's "FIA adds those afterwards" is gone. Lauren's decision of 4 Dec.
+- Player names: not Mark again.
+
+## 3. Pipeline (`team1_pipeline.py`)
+
+- Reads v5. Strips the HTML comment at the top of the prompt file before sending.
+- Sends the player's six allowed traits and trauma pattern instead of the poles list.
+- Sends the three FIA name lists in the user message.
+- Sends 30 culture rows (phrase, type, translation) instead of 100 rows with all columns. The user message is about 4,600 words, down from roughly three times that.
+- Loads the type's canon metaphors from `2_FIA_Primary_Metaphors_LAKOFF_27Nov2026_v3.csv` into the profile (`player_canon_metaphors`). The file was listed as an input since v3 but never read.
+- JSON schema gains `red_flags`, `abuse_moves`, `power_imbalances`, `cultural_source` per snippet, and `prompt_version` and `model` at the top.
+- **Validation now fails instead of warning.** A scenario that fails any hard check is sent back to the model with the list of failures, up to two times. If it still fails it is written to `outputs/rejected/` and logged as `rejected` in the ledger, and nothing reaches `outputs/`. Hard checks: trait not in the player's six; trauma not in the player's pattern; Notion name not on the list; more than two of any; traits or abuse moves on a snippet that is not about the player; fewer than three cultural or power snippets; word count; 17 to 24 snippets; more than two quotes; em dash or semicolon; clinical labels; no closing question; opening line without "(34F"; a snippet quote that is not an exact phrase of the post; benign rules.
+- `check_form()` and `check_repetition()` stay as warnings.
+
+## 4. Files added
+
+| File | What it is | Who should edit it |
+|---|---|---|
+| `FIA_Construction_Prompt_v5.md` | the system prompt | Lauren |
+| `CHANGES_v5.md` | this note | |
+| `tools/type_rules.json` | per type: six allowed traits, trauma pattern, provenance | Lauren (the mapping of sheet names to prompt traits, and the trauma lists marked "confirm") |
+| `tools/fia_tags.json` | 167 red flags, 215 abuse moves, 24 power imbalances, exact names | regenerate from Notion when the databases change |
+| `tools/culture_profiles.csv` | modal person per culture | Lauren. The values are proposals by Claude, not from a source. |
+| `tools/family_surfaces.json` | one surface story per victim type | Lauren |
+
+`tools/poles.json` from the 2 Dec package is not needed; `type_rules.json` replaces it.
+
+## 5. Not changed
+
+- `tools/background.py` and `4_background_prompt_v3.md`. Background prompt v4 (twelve sections) waits for Lauren's decision on what a background may contain. Until then do not generate backgrounds for new scenarios.
+- Workplace and friendship transposed vocabulary. Still there, not reviewed, not used by default.
+
+## 6. Run
+
+```bash
+# 1. no API cost: cast a Caregiver family and look at the assembled prompts
+python -X utf8 team1_pipeline.py --n 3 --seed 7 --family Caregiver --dry-run
+#    -> profiles/usermsg_S2-0xx.txt. Read one. The allowed traits, trauma pattern,
+#       surface story and culture should all fit together.
+
+# 2. first real test: three scenarios, then read them as a person before anything else
+python -X utf8 team1_pipeline.py --n 3 --seed 7 --family Caregiver
+
+# families to produce, one batch each:
+#   --family Caregiver   --family Peacemaker   --family Dreamer   --family Explorer   --family Traditionalist
+```
+
+Expect more rejections than before on the first batch; that is the validator doing its job. Look in `outputs/rejected/*.json` at the `failures` list before changing anything. If the same failure repeats across casts, it is a prompt problem, not a model problem: tell Lauren which line.
+
+Set `OPENAI_GENERATOR_MODEL` in `.env`; the model name is now recorded in the ledger and in each output file.
