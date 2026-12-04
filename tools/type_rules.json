@@ -266,7 +266,7 @@
    ],
    "trauma": [],
    "benign": true,
-   "trauma_provenance": "benign control: no trauma",
+   "trauma_provenance": "non-predatory: no trauma tag",
    "plain_description": "Impulsive, easily distracted and drawn to whatever is new. They bring energy and spontaneity, then lose track of plans, commitments and the partner's needs. Promises get forgotten, attention moves on, and the partner is left feeling dropped. They are not working a plan against the partner the way the predator types are; the damage comes from what they fail to notice and follow through on, and it is still damage. They can also use the diagnosis as the reason nothing is ever their fault.",
    "tell_apart": "Ainsley's inconsistency has an addiction behind it; Toby's does not. Alex withdraws on purpose; Toby forgets.",
    "allowed_zones": [
@@ -285,7 +285,7 @@
    ],
    "trauma": [],
    "benign": true,
-   "trauma_provenance": "benign control: no trauma",
+   "trauma_provenance": "non-predatory: no trauma tag",
    "plain_description": "Literal, direct and less tuned to social hints, with strong internal logic and focused interests. They miss emotional cues unless they are spelled out, answer feelings with logic, try to fix the problem instead of listening, and withdraw when a conversation gets heavy. They assume the relationship is fine unless told otherwise. They are not out to use or control the partner the way the predator types are, but they can be cold, dismissive and hard to reach, and the partner ends up doing all the emotional work. Think Mark Darcy at the turkey curry buffet: rude and hurtful, and still a different kind of problem from Daniel Cleaver.",
    "tell_apart": "Nico dismisses the partner's feelings to put them down; Bailey misses them. Avery talks over the partner to win; Bailey is direct because that is how they talk.",
    "allowed_zones": [
