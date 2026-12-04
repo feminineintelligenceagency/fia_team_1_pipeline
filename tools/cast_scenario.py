@@ -580,7 +580,7 @@ class Caster:
     def pick_player_lines(self, player, setting, n=N_PLAYER_LINES, phases=None):
         source = (self.transposed[(player, setting)]
                   if setting in NON_ROMANTIC else self.players[player])
-        # v5: the zone decides the phase of the lines (Risk Zone draws the
+        # v5: the zone decides the phase of the lines (Snare draws the
         # opening-phase lines, Danger Zone the relational ones)
         if phases:
             phased = [r for r in source if (r.get("phase") or "").strip() in phases]

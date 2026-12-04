@@ -65,9 +65,20 @@ Three "her" communities were added with no vocabulary rows (the model writes the
 
 ## 4c. Zones (Lauren's F-Score) and presentation (4 Dec, later)
 
-Every cast now has a `zone`: Danger Zone (abuse is happening), Risk Zone (early warning signs, nothing has landed yet), High consequence, low predation (it hurt, he gains nothing), Mismatch (he is just not that interested). The type limits the zones (`allowed_zones` in `tools/type_rules.json`): Devin, Marley, Morgan and Corey are always Danger or Risk; Ainsley can be any of the four; Toby and Bailey as controls are High consequence or Mismatch. The caster gives a player who appears twice in a family two different zones, so the set contains same-man-different-zone pairs. The zone picks the phase of the vocabulary lines (Risk Zone draws the opening-phase lines), adds a block to the prompt saying what the post must and must not contain and what the honest one-year prediction is, and adds rules to the validator (Risk Zone: at most one abuse move and no Coercive Control or Psychopathy / Terror; High consequence and Mismatch: no abuse moves, no trauma). The zone is written into the output file for the key.
+Every cast now has a `zone`: Danger Zone, Snare, High consequence, low predation, Mismatch. Lauren's definitions (4 Dec):
 
-`presentation` (none, autistic, ADHD) is separate from type and zone and can be attached to any cast: an autistic Devin is still Devin.
+- **Snare** (she first called it the Risk Zone): the setup for later abuse, nothing used against her yet. Love bombing, big gifts, texting all day, taking over tasks she can do, promising a future, giving her a phone, making her need him. The 16 abuse techniques that count as snare moves are listed under `snare_moves` in `tools/fia_tags.json`; they are all exact Notion names.
+- **Danger Zone**: something is already being used against her. Any abuse technique that is not a snare move puts the post here, however small: a neg, a backhanded compliment, a logical fallacy, moving the goalposts, a rule, a punishment. The move is what tells abuse from a setup.
+- **High consequence, low predation**: it hurt or cost her, he gains nothing and does not turn it on her (Toby, Bailey, Ainsley in the grip of it, Drew).
+- **Mismatch**: he is just not that interested.
+
+The type limits the zones (`allowed_zones` in `tools/type_rules.json`): Devin, Marley, Morgan and Corey are always Danger or Snare; Ainsley can be any of the four; Toby and Bailey as controls are High consequence or Mismatch. The zone picks the phase of the vocabulary lines (Snare draws the opening-phase lines), adds a block to the prompt saying what the post must and must not contain, which moves are snare moves, and what the honest one-year prediction is. The validator rejects a Snare post that carries any non-snare move, a Danger Zone post whose only tagged moves are snare moves, and any abuse move or trauma tag in the two low-predation zones. The zone is written into the output file for the key.
+
+`presentation` (none, autistic, ADHD) is separate from type and zone and can be attached to any cast: an autistic Corey is still Corey.
+
+## 4d. Matched pairs (4 Dec, later)
+
+Lauren's test needs danger and non-danger that do not sound different on the surface. `plans/plan_pairs_4Dec2026.csv` holds 12 pairs (24 rows): within a pair, the woman, her community, the surface story and the man as he appears are identical; only the player type and the zone change (Backhanded Blake in the Danger Zone against Blunt Bailey in High consequence at the same dinner; the same Menacing Marley in Snare and in Danger; Storytelling Sam before and after her money is in the plan). 9 Danger, 6 Snare, 5 High consequence, 4 Mismatch. `lauren_note` says in one line what each twin is. Run it with `--casts plans/plan_pairs_4Dec2026.csv`.
 
 ## 4b. Input documents checked against Drive and Notion (4 Dec, afternoon)
 
