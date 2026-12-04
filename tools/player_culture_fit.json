@@ -523,7 +523,8 @@
     "Wellness-Spiritual": 3,
     "Bay Area Rationalist / EA": 3,
     "Polyamorous": 3,
-    "Conservative Sunni Muslim": 2
+    "Conservative Sunni Muslim": 2,
+    "Mainstream liberal professional": 3
    },
    "mainstream": 2
   },
@@ -537,7 +538,8 @@
     "Red Pill": 3,
     "Black Professional": 3,
     "Evangelical": 2,
-    "Hustle Culture": 3
+    "Hustle Culture": 3,
+    "Mainstream liberal professional": 3
    },
    "mainstream": 2
   },
@@ -553,7 +555,10 @@
     "Kink/BDSM": 0.1,
     "Wellness-Spiritual": 0.1,
     "Mormon": 3,
-    "Tradwife-Recruiting": 3
+    "Tradwife-Recruiting": 3,
+    "Mainstream liberal professional": 0.1,
+    "Mainstream suburban": 2,
+    "Latino Catholic / Mexican American": 3
    },
    "mainstream": 2
   },

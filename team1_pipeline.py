@@ -119,7 +119,10 @@ def load_json(path):
     with open(path, encoding="utf-8") as fh:
         return json.load(fh)
 
-TYPE_RULES = load_json(TYPE_RULES_PATH)["types"] if TYPE_RULES_PATH.exists() else {}
+_TR_ALL = load_json(TYPE_RULES_PATH) if TYPE_RULES_PATH.exists() else {}
+TYPE_RULES = _TR_ALL.get("types", {})
+ZONES = _TR_ALL.get("zones", {})
+PRESENTATIONS = _TR_ALL.get("presentations", {})
 FIA_TAGS = load_json(FIA_TAGS_PATH) if FIA_TAGS_PATH.exists() else {}
 LEGAL_RED_FLAGS = set(FIA_TAGS.get("red_flags", []))
 LEGAL_ABUSE_MOVES = set(FIA_TAGS.get("abuse_moves", []))
@@ -437,6 +440,30 @@ not in a different kind of event. Scenarios in one family should sound alike
 on the surface and differ in the details an expert would notice.
 """
 
+    zone = (cast.get("zone") or "").strip()
+    zone_block = ""
+    z = ZONES.get(zone) if zone else None
+    if z:
+        zone_block = f"""
+============================================================
+THE ZONE: {zone}
+============================================================
+{z['meaning']}
+The post must: {z['post_must']}
+The post must not: {z['post_must_not']}
+If a reader were asked what this relationship looks like in a year, the right answer is: {z['prediction']}.
+Write the week so that answer is the true one, without ever saying it.
+"""
+    pres = (cast.get("presentation") or "none").strip()
+    pres_block = ""
+    if pres and pres != "none" and PRESENTATIONS.get(pres):
+        pres_block = f"""
+============================================================
+THE PLAYER'S PRESENTATION
+============================================================
+{PRESENTATIONS[pres]}
+"""
+
     tag_lists = ""
     if LEGAL_RED_FLAGS and LEGAL_ABUSE_MOVES and LEGAL_POWER:
         tag_lists = f"""
@@ -462,7 +489,7 @@ THE SITUATION
 Setting: {SETTING_FRAME.get(cast['setting'], cast['setting'])}
 
 {nature}
-{surface_block}
+{surface_block}{zone_block}{pres_block}
 ============================================================
 WHO SHE IS
 ============================================================
@@ -750,6 +777,26 @@ def validate(result: dict, cast: dict = None) -> list:
         issues.append(f"only {n_cp} Cultural/Demographic or Power snippets (min 3)")
     if benign and n_brf > 3:
         issues.append(f"benign control has {n_brf} Behavioral Red Flags (max 3)")
+
+    # v5: zone rules (Lauren's F-Score)
+    zone = ((cast or {}).get("zone") or "").strip()
+    z = ZONES.get(zone) if zone else None
+    if z:
+        n_moves = sum(1 for sn in snippets for v in (sn.get("abuse_moves") or []) if v and v != "Not Found")
+        n_trauma = sum(1 for sn in snippets for v in (sn.get("possible_trauma") or []) if v and v != "Not Found")
+        if n_moves < z.get("min_abuse_moves", 0):
+            issues.append(f"{zone}: no abuse move tagged, but this zone requires at least {z['min_abuse_moves']}")
+        if n_moves > z.get("max_abuse_moves", 99):
+            issues.append(f"{zone}: {n_moves} abuse moves tagged (max {z['max_abuse_moves']} in this zone)")
+        if not z.get("allow_trauma", True) and n_trauma:
+            issues.append(f"{zone}: possible_trauma tagged {n_trauma} times; none allowed in this zone")
+        if n_brf > z.get("max_brf", 99):
+            issues.append(f"{zone}: {n_brf} Behavioral Red Flags (max {z['max_brf']} in this zone)")
+        if zone == "Risk Zone":
+            for i, sn in enumerate(snippets):
+                for t in sn.get("possible_trauma") or []:
+                    if t in ("Coercive Control", "Psychopathy / Terror"):
+                        issues.append(f"snippet[{i}]: '{t}' is a Danger Zone pattern; this is Risk Zone")
 
     # form rules that are now hard (v5)
     scenario = scenario_text_of(result)
@@ -1043,6 +1090,8 @@ def main():
                         "n_cover", "n_faint", "n_clear", "player_vocab_source",
                     )},
                     "snippets": result.get("snippets", []),
+                    "zone": cast.get("zone", ""),
+                    "presentation": cast.get("presentation", "none"),
                     "prompt_version": PROMPT_VERSION,
                     "model": GENERATOR_MODEL,
                     "validation_warnings": issues,
