@@ -35,6 +35,10 @@ The model override is optional but recommended. Note that reasoning models (gpt-
 
 ## The test set: three steps (4 Dec 2026)
 
+![The four zones](docs/zones.png)
+
+Across: how much it costs the woman writing the post. Up: how much predation there is. The picture is drawn from `tools/type_rules.json` by `tools/draw_zones.py`; rerun it if the zone table changes.
+
 This is how the 72-post test set is made. Running the same commands gives the same list.
 
 **1. Make the list** (no API key needed, costs nothing)
