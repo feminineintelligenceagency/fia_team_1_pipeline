@@ -12,7 +12,7 @@ players. Her community equals his, except where his is one of the 'his'
 scenes Lauren named (Red Pill, MAGA, ...): then she comes from the
 communities listed for it.
 
-  python -X utf8 tools/make_list.py --seed 21 --out plans/list_4Dec2026.csv
+  python -X utf8 tools/make_list.py --seed 21 --out plans/list_4Dec2026.csv --md plans/list_4Dec2026.md
 """
 import argparse
 import random
@@ -123,11 +123,78 @@ def place_couple(c, rng, player, fam, left):
     raise RuntimeError(f"no community fits {player} / {fam}")
 
 
+def write_md(rows, path, c):
+    """The same list as plain sentences, with the population table, the zone
+    definitions and the questions for reviewers (Lauren, 4 Dec 2026)."""
+    import json
+    from collections import Counter
+    here = Path(__file__).resolve().parent
+    rules = json.load(open(here / "type_rules.json", encoding="utf-8"))
+    tags = json.load(open(here / "fia_tags.json", encoding="utf-8"))
+    surf = c.surfaces
+    LADDER = cs.CLASS_LADDER
+    n = len(rows)
+    def age(a): return a.replace("-", " to ").replace("65+", "over 65")
+    def born(x): return "born in the US" if (x or "US").startswith("US") else "born abroad"
+    race = Counter(r["race_ethnicity"] for r in rows)
+    mixed = [r for r in rows if r["race_ethnicity"] != r.get("him_race_ethnicity")]
+    pairs = Counter(tuple(sorted((r["race_ethnicity"], r["him_race_ethnicity"]))) for r in mixed)
+    cls = Counter(r["social_class"] for r in rows)
+    same_cls = sum(r["social_class"] == r.get("him_social_class") for r in rows)
+    he_up = sum(LADDER.index(r.get("him_social_class")) > LADDER.index(r["social_class"]) for r in rows)
+    same_nat = sum(r["nativity"] == r.get("him_nativity") for r in rows)
+    L = [f"# {n} posts to write (draft for review)\n",
+         "Each line is one Reddit-style post a woman writes about the man she is dating, "
+         "with the same number of posts in each zone for each victim type. Nothing is paired yet: "
+         "pairs for the test are chosen later, by reading the finished posts.\n",
+         "## How the couples match the US population\n",
+         "| | Target | This list | Source |", "|---|---|---|---|",
+         "| Her race | White 57.8%, Hispanic 18.7%, Black 12.1%, Asian 5.9%, multiracial 4.1% | "
+         + ", ".join(f"{v} {k}" for k, v in race.most_common()) + " | 2020 Census |",
+         "| Couples of different race or ethnicity | 19% of married, 29% of unmarried opposite-sex couples | "
+         f"{len(mixed)} of {n} ({round(100*len(mixed)/n)}%) | Census, 2022 ACS |",
+         "| Who partners out | white women 10%, Black women 12%, Hispanic women 28%, Asian women 36% | drawn at those rates | Pew 2017 (newlyweds 2015) |",
+         "| Most common mixed couples | Hispanic and white, then Asian and white, then Black and white | "
+         + ", ".join(f"{v} {a} and {b}" for (a, b), v in pairs.most_common()) + " | Pew 2017 |",
+         "| Her class | upper 2%, upper-middle 15%, middle 39%, working 31%, lower 12% | "
+         + ", ".join(f"{cls.get(k,0)} {k.lower()}" for k in reversed(LADDER)) + " | Gallup 2024, self-identified |",
+         "| Same class as him | about 54% of married couples share an education level; when they differ the wife has more, more often | "
+         f"{same_cls} the same; she is higher in {n-same_cls-he_up}, he in {he_up} | NCFMR 2022 (education as nearest measure) |",
+         f"| Both born in the US, or both abroad | about 89% of newlyweds | {same_nat} of {n} | NCFMR 2022 |",
+         "\nThe mixed-couple rates are for married couples; dating couples are more often mixed, so this list is on the cautious side.\n",
+         "## The four zones\n"]
+    for z in rules["zones_order"]:
+        L.append(f"- **{z}**: {rules['zones'][z]['meaning']}")
+    L.append("\nSnare moves (setup, not yet used against her): " + "; ".join(tags["snare_moves"])
+             + ". Any other abuse technique, a neg or a logical fallacy included, makes the post Danger Zone.\n")
+    L.append("## Questions for each reviewer\n\n1. Is each woman and man plausible for the community given, "
+             "and a true cultural picture rather than a stereotype?\n2. Does each man's type fit the zone he is in?\n"
+             "3. Is the spread right across zones, types, communities, class, age and birthplace? What is missing or overdone?\n"
+             "4. Which lines would you change, and to what?\n\n## The list\n")
+    fam, k = None, 0
+    for r in rows:
+        if r["family"] != fam:
+            fam = r["family"]
+            L.append(f"\n### {fam}\nWhat happens this week: {surf.get(fam, '')}"
+                     + ("\n\n*No agreed men for this victim type yet; these men are the likeliest from the plausible list.*"
+                        if r.get("lauren_note") else "") + "\n")
+        k += 1
+        her = (f"{r['race_ethnicity']}, {age(r['age_band'])}, {r['social_class'].lower()}, "
+               f"{born(r['nativity'])}, {r['religion']}")
+        scene = r.get("his_register") if r.get("his_register") and r["his_register"] != r["register"] else ""
+        him = (f"{r['player']} ({r.get('him_race_ethnicity','')}, {age(r.get('him_age_band',''))}, "
+               f"{(r.get('him_social_class') or '').lower()}, {born(r.get('him_nativity'))}"
+               + (f", from the {scene} scene" if scene else ", same community") + ")")
+        L.append(f"{k}. **{r['zone']}**. She: {her}; community: {r['register']}. He: {him}.")
+    Path(path).write_text("\n".join(L), encoding="utf-8")
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--seed", type=int, default=21)
     ap.add_argument("--per-zone", type=int, default=2)
     ap.add_argument("--out", required=True)
+    ap.add_argument("--md", default=None, help="also write the list as plain sentences for review")
     args = ap.parse_args()
 
     c = cs.Caster(seed=args.seed, force_setting="romantic", family=",".join(FAMILIES),
@@ -183,6 +250,9 @@ def main():
                 row.update(him)
                 rows.append(row)
     cs.write_plan(rows, args.out)
+    if args.md:
+        write_md(rows, args.md, c)
+        print(f"readable list -> {args.md}")
     print(f"{len(rows)} posts -> {args.out}")
     print("zones:", dict(Counter(r["zone"] for r in rows)))
     print("men:", dict(Counter(r["player"] for r in rows)))

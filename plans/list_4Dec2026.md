@@ -1,20 +1,20 @@
-# 72 posts to write (draft for review, 4 Dec 2026)
+# 72 posts to write (draft for review)
 
-Each line is one Reddit-style post a woman writes about the man she is dating. Eight posts per victim type, two in each zone. Nothing is paired yet: pairs for the test get chosen later, by reading the finished posts.
+Each line is one Reddit-style post a woman writes about the man she is dating, with the same number of posts in each zone for each victim type. Nothing is paired yet: pairs for the test are chosen later, by reading the finished posts.
 
 ## How the couples match the US population
 
 | | Target | This list | Source |
 |---|---|---|---|
-| Her race | White 57.8%, Hispanic 18.7%, Black 12.1%, Asian 5.9%, multiracial 4.1% | 42 White, 14 Hispanic, 9 Black, 4 Asian, 3 multiracial | 2020 Census |
+| Her race | White 57.8%, Hispanic 18.7%, Black 12.1%, Asian 5.9%, multiracial 4.1% | 42 White, 14 Hispanic/Latino, 9 Black, 4 Asian, 3 Other/multiracial | 2020 Census |
 | Couples of different race or ethnicity | 19% of married, 29% of unmarried opposite-sex couples | 13 of 72 (18%) | Census, 2022 ACS |
-| Who marries out | white women 10%, Black women 12%, Hispanic women 28%, Asian women 36%; Black men twice as often as Black women | drawn at those rates | Pew 2017 (newlyweds 2015) |
-| Most common mixed couples | Hispanic and white, then Asian and white, then Black and white | 8 Hispanic and white, 3 Black and white, 1 Asian and white, 1 multiracial and white | Pew 2017 |
-| Her class | upper 2%, upper-middle 15%, middle 39%, working 31%, lower 12% | 1, 11, 28, 23, 9 | Gallup 2024, self-identified |
-| Same class as him | about 54% of married couples have the same education; when they differ, the wife has more more often | 41 of 72 the same; she is higher in 17, he in 14 | NCFMR 2022 (education used as the nearest measure) |
+| Who partners out | white women 10%, Black women 12%, Hispanic women 28%, Asian women 36% | drawn at those rates | Pew 2017 (newlyweds 2015) |
+| Most common mixed couples | Hispanic and white, then Asian and white, then Black and white | 8 Hispanic/Latino and White, 3 Black and White, 1 Other/multiracial and White, 1 Asian and White | Pew 2017 |
+| Her class | upper 2%, upper-middle 15%, middle 39%, working 31%, lower 12% | 1 upper class, 11 upper-middle class, 28 middle class, 23 working class, 9 lower class | Gallup 2024, self-identified |
+| Same class as him | about 54% of married couples share an education level; when they differ the wife has more, more often | 41 the same; she is higher in 17, he in 14 | NCFMR 2022 (education as nearest measure) |
 | Both born in the US, or both abroad | about 89% of newlyweds | 66 of 72 | NCFMR 2022 |
 
-The mixed-couple shares come from married couples; dating couples are more often mixed (29% of unmarried couples), so this list is on the cautious side. Class here is a label the model writes from, not an income figure.
+The mixed-couple rates are for married couples; dating couples are more often mixed, so this list is on the cautious side.
 
 ## The four zones
 

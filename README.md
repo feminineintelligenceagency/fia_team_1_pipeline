@@ -33,6 +33,31 @@ OPENAI_GENERATOR_MODEL=gpt-5.5
 
 The model override is optional but recommended. Note that reasoning models (gpt-5.5 and later) **reject an explicit `temperature`** and spend completion budget on reasoning before emitting any text. Both are handled: `create_completion()` retries once without temperature and remembers the answer for the rest of the run, and `max_completion_tokens` is set to 16384 so the budget is not exhausted before the JSON arrives.
 
+## The test set: three steps (4 Dec 2026)
+
+This is how the 72-post test set is made. Running the same commands gives the same list.
+
+**1. Make the list** (no API key needed, costs nothing)
+
+```bash
+.venv/Scripts/python -X utf8 tools/make_list.py --seed 21 --out plans/list_4Dec2026.csv --md plans/list_4Dec2026.md
+```
+
+Eight posts per victim type, two in each zone (Danger Zone, Snare, High consequence low predation, Mismatch). Her race and class follow US population figures, the couple's race follows Pew's intermarriage rates by sex, and birthplace follows the NCFMR newlywed figures; the sources are in the comments at the top of `tools/make_list.py` and in the table at the top of the `.md` file. With `--seed 21` the output is identical to the committed `plans/list_4Dec2026.csv`; check with `git diff plans/` after running.
+
+**2. Review the list** (Lauren). `plans/list_4Dec2026.md` is the same list as plain sentences, with the questions for reviewers. Corrections go into the CSV: change a cell, or delete a row. To limit the run to rows that passed review, put `yes` in the `approved` column of those rows; if no row says `yes`, every row is used.
+
+**3. Write the posts**
+
+```bash
+.venv/Scripts/python team1_pipeline.py --casts plans/list_4Dec2026.csv --dry-run   # check the prompts first
+.venv/Scripts/python team1_pipeline.py --casts plans/list_4Dec2026.csv
+```
+
+The list (who she is, who he is, the zone) is fixed by step 1. The posts themselves come out different on every run, because the model writes them fresh; that is expected. Posts that fail the checks are regenerated up to twice and then saved to `outputs/rejected/`.
+
+Test pairs (two posts that look alike on the surface but sit in different zones) are chosen after step 3, by reading the posts. They are not built into the list.
+
 ## Check before you spend tokens
 
 ```bash
