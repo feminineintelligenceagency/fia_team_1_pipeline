@@ -427,7 +427,7 @@ class Caster:
         #
         # v5 (4 Dec 2026):
         #   family       one victim type; only her canon players and the two
-        #                benign controls are cast, and every scenario in the
+        #                non-predatory types are cast, and every scenario in the
         #                batch shares that family's surface story
         #   canon_only   never cast a 'plausible' cell (Lauren, 30 Nov: build
         #                high lock-match families, do not scatter)
@@ -506,7 +506,7 @@ class Caster:
         w = float(cell["sample_weight"])
         if not self.victim_available(v, setting) or not self.available(p, setting):
             return 0.0
-        if self.exclude_benign and cell["relation"] == "benign-control":
+        if self.exclude_benign and cell["relation"] in ("non-predatory", "benign-control"):
             return 0.0
         if self.canon_only and cell["relation"] == "plausible":
             return 0.0
@@ -599,7 +599,7 @@ class Caster:
         for sig, share in SIGNAL_MIX.items():
             want = round(n * share)
             chosen += by_sig.get(sig, [])[:want]
-        # benign contrast players have no cover/faint/clear grading at all
+        # non-predatory players have no cover/faint/clear grading at all
         if len(chosen) < n:
             rest = [r for r in pool if r not in chosen]
             self.rng.shuffle(rest)
@@ -653,7 +653,7 @@ class Caster:
         plines = self.pick_player_lines(player, setting,
                                         phases=zone_phases(self.rules, row.get("zone") or ""))
         vlines = self.pick_victim_lines(victim, setting,
-                                        benign_only=(row.get("relation") == "benign-control"))
+                                        benign_only=(row.get("relation") in ("non-predatory", "benign-control")))
         sig = Counter((r.get("signal_strength") or "").strip() for r in plines)
         row.update({
             "created_utc": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
@@ -703,7 +703,7 @@ class Caster:
         # v5: zone (Lauren's F-Score). The least-used allowed zone for this
         # player, so the same man appears in different zones across a family.
         zones = allowed_zones(self.rules, player)
-        if cell["relation"] == "benign-control":
+        if cell["relation"] in ("non-predatory", "benign-control"):
             zones = [z for z in zones if z in ("High consequence, low predation", "Mismatch")] or zones
         zone = ""
         if zones:
@@ -712,7 +712,7 @@ class Caster:
 
         plines = self.pick_player_lines(player, setting, phases=zone_phases(self.rules, zone))
         vlines = self.pick_victim_lines(
-            victim, setting, benign_only=(cell["relation"] == "benign-control"))
+            victim, setting, benign_only=(cell["relation"] in ("non-predatory", "benign-control")))
         sig = Counter((r.get("signal_strength") or "").strip() for r in plines)
 
         sid = f"S2-{self.next_num:03d}"
@@ -815,10 +815,10 @@ def main():
     ap.add_argument("--setting", choices=SETTINGS, default=None,
                     help="force every cast to this setting")
     ap.add_argument("--exclude-benign", action="store_true",
-                    help="never cast the benign contrast types")
+                    help="never cast the non-predatory types (Toby, Bailey)")
     ap.add_argument("--family", default=None,
                     help="one victim type, or a comma list (Caregiver,Peacemaker,...): cast only "
-                         "her canon players and the benign controls, all sharing one surface story; "
+                         "her canon players and the non-predatory types, all sharing one surface story; "
                          "with a list, --n is per family")
     ap.add_argument("--all-cells", action="store_true",
                     help="allow 'plausible' pairings again (default: canon only)")

@@ -9,7 +9,7 @@ it stays correct when the client ships a new vocabulary.
 Cell relations
   canon          - the data says this player targets this victim
   plausible      - no evidence either way; allowed but down-weighted
-  benign-control - player is a benign contrast type (no target-search rows)
+  non-predatory - player is not predatory: Toby, Bailey (no target-search rows)
 
 Per the client's 'Combination rules' tab we DOWN-WEIGHT rather than
 hard-exclude: GRID-08 already found an assumed exclusion that was wrong.
@@ -31,7 +31,7 @@ OUT = HERE / "casting_grid.csv"
 # Per-cell sampling weights. These are per CELL, not per category, so the
 # arithmetic matters: there are 20 canon cells, 115 plausible and 18 benign
 # (Toby and Bailey each pair with all 9 victim types). Weighting benign at 1.0
-# put benign contrast in half of a six-scenario batch.
+# put a non-predatory player in half of a six-scenario batch.
 #
 #   canon      20 x 1.00  = 20.0   -> ~48% of draws
 #   plausible 115 x 0.15  = 17.25  -> ~41%
@@ -97,7 +97,7 @@ def main():
     for p in players:
         for v in victims:
             if p in benign:
-                rel, w, sup = "benign-control", W_BENIGN, 0
+                rel, w, sup = "non-predatory", W_BENIGN, 0
             elif target[p][v]:
                 rel, w, sup = "canon", W_CANON, target[p][v]
             else:
@@ -118,7 +118,7 @@ def main():
         w_.writerows(out)
 
     # ---- console matrix ----
-    sym = {"canon": "##", "plausible": " .", "benign-control": "bb"}
+    sym = {"canon": "##", "plausible": " .", "non-predatory": "bb"}
     print(f"{len(players)} players x {len(victims)} victims = {len(out)} cells\n")
     hdr = "".join(f"{v[:4]:>5}" for v in victims)
     print(f"{'':<22}{hdr}")
@@ -128,7 +128,7 @@ def main():
             for v in victims)
         print(f"{p[:21]:<22}{line}")
     tally = Counter(c["relation"] for c in out)
-    print("\n  ## canon   . plausible   bb benign-control")
+    print("\n  ## canon   . plausible   bb non-predatory")
     for k, n in tally.most_common():
         print(f"   {k:<16} {n:>4}  ({n/len(out)*100:.0f}%)")
 

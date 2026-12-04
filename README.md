@@ -78,11 +78,11 @@ Confirms the key works and that the model name actually exists on your account, 
 |---|---|
 | `--n` | How many scenarios to generate (default 6) |
 | `--seed` | RNG seed, recorded in the ledger so any run is reproducible |
-| `--family` | v5: one victim type; casts only her canon players and the benign controls, all sharing one surface story |
+| `--family` | v5: one victim type; casts only her canon players and the non-predatory types (Toby, Bailey), all sharing one surface story |
 | `--setting` | `romantic` (default), `workplace`, `friendship` or `any` |
 | `--all-cells` | v5: allow "plausible" pairings again (default is canon pairs only) |
 | `--no-culture-first` | v5: draw the person independently of the culture (old behaviour) |
-| `--exclude-benign` | Never cast the benign contrast pairings |
+| `--exclude-benign` | Never cast the non-predatory types (Toby, Bailey) |
 | `--dry-run` | Cast and assemble prompts, make **no** API calls. Works with no dependencies installed. |
 
 A scenario that fails the hard checks is regenerated up to twice with the failure list, then written to `outputs/rejected/` and never to `outputs/`.
@@ -211,7 +211,7 @@ v4 fixes the register problem and regresses on length — see Known issues.
 Six places where the assembled user message disagreed with the new prompt, all in `build_user_message`:
 
 - Signal-strength counts no longer say "honour that balance"; v4 wants them treated as background.
-- The benign branch now states the `benign-control` marking that v4's benign section keys on.
+- The non-predatory branch (formerly `benign-control`) is stated in the user message.
 - `mechanism` → `tell_mechanism`, the name v4 and the vocabulary CSV both use.
 - "what he says" → "how the player operates"; v4 allows a female player in any setting.
 - Poles emit `Charm-high` rather than `Charm: High`, removing a translation step.
@@ -228,7 +228,7 @@ Plus `check_form()`, which measures three v4 rules nothing measured before. Base
 - **Word count overshoots.** v4 averages 347 words against a 280–340 target, and only 2 of 7 land in range. The retry loop fires nearly every time and sometimes makes it worse (one scenario went 343 → 343 → 372). v4's own notes warn that these rewrites are what stiffen the prose, so the fix belongs in the prompt's length instruction, not in more rewriting.
 - **Snippet ceiling slips.** Several scenarios return 25–26 snippets against a 17–24 target. Warned, not enforced.
 - **Backgrounds are romantic-only.** The "what has not happened" section is the measurement instrument for interviewer contamination, and its negatives are romantic-specific (phone-checking, turning up uninvited). Workplace and friendship need their own DID-NOT-HAPPEN lists before backgrounds can be built for those settings.
-- **Benign-control backgrounds are undefined.** Open question for Lauren: what should a background contain when nothing has been coded?
+- **Backgrounds for non-predatory players are undefined.** Open question for Lauren: what should a background contain when nothing has been coded?
 - **Two traits are unreachable.** `Openness` and `Perseverance` appear in the prompt's trait table but have no column in the Players CSV, so they can never be drawn as a pole. One for Lauren.
 - **Snippet checking** is named as a precondition in the background spec and has not been done.
 

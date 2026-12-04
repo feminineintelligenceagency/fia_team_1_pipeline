@@ -12,7 +12,7 @@ Lauren read the 29 Nov batch and the reference set she wrote on 30 Nov, and set 
 |---|---|
 | The culture register and the person (race, religion, age, nativity, class) were drawn independently, so a "Mormon" register could land on a Black Evangelical woman. | **Culture first.** The culture is drawn, then the person is drawn from that culture's modal profile in `tools/culture_profiles.csv` (race, religion, nativity fixed to the culture; age and class sampled around a centre). Lauren's rule of 4 Nov. |
 | 153 cells; 8 of 9 outputs were "plausible" pairings. | **Canon pairs only** by default (`--all-cells` brings plausible back). |
-| No way to build a family. | **`--family Caregiver`**: only the Caregiver's canon players and the two benign controls are cast, and every scenario in the batch gets the same surface story from `tools/family_surfaces.json`. Lauren's rule of 30 Nov: scenarios in a family sound alike on the surface and differ in details an expert can spot. |
+| No way to build a family. | **`--family Caregiver`**: only the Caregiver's canon players and the two non-predatory types are cast, and every scenario in the batch gets the same surface story from `tools/family_surfaces.json`. Lauren's rule of 30 Nov: scenarios in a family sound alike on the surface and differ in details an expert can spot. |
 | Settings balanced across romantic, workplace, friendship. | **Romantic by default.** Workplace and friendship use vocabulary Lauren has not reviewed and have no background prompt. `--setting any` restores the old behaviour. |
 
 The ledger gains four columns: `family`, `casting_mode`, `prompt_version`, `model`. An old ledger is migrated on the first append.
@@ -27,7 +27,7 @@ Only these rules changed:
 - One earlier incident of the same kind, no worse, not introduced with "This isn't the first time".
 - She says what she said when she speaks up, not "I told him plainly".
 - Closing question: concrete, names the thing she has to decide, under 25 words, no pattern shared across a batch. The v4 examples were being copied ("Should I bring it up again?" in 5 of 7 posts), so they are now listed as what not to write.
-- Benign controls really hurt or look bad, gain nothing, and repair without being made to. Repairs are tagged `Power Information` with reasoning starting "Counter-signal:". No padding with Power Information to reach 17.
+- Non-predatory players (Toby, Bailey; formerly 'benign controls') really cost her or look bad, gain nothing at her expense, and do not turn it on her; they may repair or be unable to. Repairs are tagged `Power Information` with reasoning starting "Counter-signal:". No padding with Power Information to reach 17.
 - Traits: only the player's **six allowed traits** (the High Traits and Low Traits columns of the Players sheet), not the 14 to 28 "pathological poles" the score threshold produced.
 - Trauma: only the player's own pattern (`tools/type_rules.json`).
 - **Full tagging**: `red_flags`, `abuse_moves`, `power_imbalances` from FIA's exact name lists (`tools/fia_tags.json`, pulled from Notion on 2 Dec), at most two each, the first two only on the player's behaviour or words. v4's "FIA adds those afterwards" is gone. Lauren's decision of 4 Dec.
@@ -80,7 +80,7 @@ The type limits the zones (`allowed_zones` in `tools/type_rules.json`): Devin, M
 
 Lauren's test needs danger and non-danger that do not sound different on the surface. `plans/plan_pairs_4Dec2026.csv` holds 12 pairs (24 rows): within a pair, the woman, her community, the surface story and the man as he appears are identical; only the player type and the zone change (Backhanded Blake in the Danger Zone against Blunt Bailey in High consequence at the same dinner; the same Menacing Marley in Snare and in Danger; Storytelling Sam before and after her money is in the plan). 9 Danger, 6 Snare, 5 High consequence, 4 Mismatch. `lauren_note` says in one line what each twin is. Run it with `--casts plans/plan_pairs_4Dec2026.csv`.
 
-`tools/cast_pairs.py` casts a whole set this way: `python -X utf8 tools/cast_pairs.py --pairs 4 --seed 11 --out plans/plan_full_4Dec2026.csv` gives 72 scenes (36 pairs, 4 per victim type, all nine types). Each family of four pairs has one of each kind: a benign control in the same scene, the same man in two zones, another man on the other side, another man on the danger side. Cross-community pairs are limited to the ones Lauren defined (a man from a 'his' scene with a woman from one of its listed communities). `plans/plan_full_4Dec2026.md` is the same list written out for review.
+`tools/cast_pairs.py` casts a whole set this way: `python -X utf8 tools/cast_pairs.py --pairs 4 --seed 11 --out plans/plan_full_4Dec2026.csv` gives 72 scenes (36 pairs, 4 per victim type, all nine types). Each family of four pairs has one of each kind: a non-predatory player in the same scene, the same man in two zones, another man on the other side, another man on the danger side. Cross-community pairs are limited to the ones Lauren defined (a man from a 'his' scene with a woman from one of its listed communities). `plans/plan_full_4Dec2026.md` is the same list written out for review.
 
 ## 4b. Input documents checked against Drive and Notion (4 Dec, afternoon)
 
@@ -123,3 +123,8 @@ Set `OPENAI_GENERATOR_MODEL` in `.env`; the model name is now recorded in the le
 ## 4e. The test set: list first, pairs later (4 Dec, late morning)
 
 Lauren decided the posts are written first and the test pairs chosen afterwards by reading them. `tools/make_list.py` replaces the pair caster (now in `plans/archive/`). It gives eight posts per victim type, two per zone, and matches the couples to US figures: her race (2020 Census), the couple's race by Pew's intermarriage rates by sex, her class (Gallup 2024), the couple's class gap (NCFMR 2022, education as the nearest measure), and birthplace (NCFMR 2022). The steps are in the README under "The test set: three steps". `--seed 21` reproduces `plans/list_4Dec2026.csv` exactly.
+
+
+## 4f. "Benign" renamed "non-predatory" (4 Dec)
+
+Lauren: Toby and Bailey are not harmless; they can have serious consequences and be hard to deal with. The label `benign-control` said otherwise, and it was in the prompt the model reads. It is now `non-predatory` in the casting grid, the plan, the code and the prompt, and the prompt lets their cost be large and lets them fail to repair it. The old value is still accepted when reading older plans.

@@ -5,7 +5,7 @@ and only then pick test pairs by reading the posts.
 
 For each victim type: 8 posts, 2 in each zone (Danger Zone, Snare,
 High consequence low predation, Mismatch). The man is one of her canon
-players whose type allows that zone; the benign controls (Toby, Bailey)
+players whose type allows that zone; the non-predatory types (Toby, Bailey)
 only fill the two low-predation zones, and only when no canon man fits.
 Victim types with no canon pairing yet use their most likely plausible
 players. Her community equals his, except where his is one of the 'his'
@@ -228,7 +228,7 @@ def main():
     for fam in FAMILIES:
         cells = [x for x in c.grid if x["victim"] == fam]
         canon = [x for x in cells if x["relation"] == "canon"]
-        benign = [x for x in cells if x["relation"] == "benign-control"]
+        benign = [x for x in cells if x["relation"] in ("non-predatory", "benign-control")]
         note = ""
         if not canon:
             canon = sorted((x for x in cells if x["relation"] == "plausible"),
