@@ -47,7 +47,7 @@ Eight posts per victim type, two in each zone (Danger Zone, Snare, High conseque
 
 To make a **new** list under the same rules, change the seed and the file names, for example `--seed 22 --out plans/list_seed22.csv --md plans/list_seed22.md`. Every seed gives a different set of couples with the same zone balance and the same population targets. `--per-zone 3` gives 12 posts per victim type (108 in all) instead of 8.
 
-**2. Review the list** (Lauren). `plans/list_4Dec2026.md` is the same list as plain sentences, with the questions for reviewers. Corrections go into the CSV: change a cell, or delete a row. To limit the run to rows that passed review, put `yes` in the `approved` column of those rows; if no row says `yes`, every row is used.
+**2. Review the list** (Lauren, and outside LLMs with the prompt in `plans/review_prompt.md`). `plans/list_4Dec2026.md` is the same list as plain sentences, with the questions for reviewers. Corrections go into the CSV: change a cell, or delete a row. To limit the run to rows that passed review, put `yes` in the `approved` column of those rows; if no row says `yes`, every row is used.
 
 **3. Write the posts**
 
