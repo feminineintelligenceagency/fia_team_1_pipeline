@@ -67,7 +67,7 @@ Three "her" communities were added with no vocabulary rows (the model writes the
 
 Every cast now has a `zone`: Danger Zone, Snare, High consequence, low predation, Mismatch. Lauren's definitions (4 Dec):
 
-- **Snare** (she first called it the Risk Zone): the setup for later abuse, nothing used against her yet. Love bombing, big gifts, texting all day, taking over tasks she can do, promising a future, giving her a phone, making her need him. The 16 abuse techniques that count as snare moves are listed under `snare_moves` in `tools/fia_tags.json`; they are all exact Notion names.
+- **Snare** (she first called it the Risk Zone): the setup for later abuse, nothing used against her yet. Love bombing, big gifts, texting all day, taking over tasks she can do, promising a future, giving her a phone, making her need him. The 17 abuse techniques that count as snare moves (Feeding the Weeds included: flattering her into a bad move feels like support and costs her later) are listed under `snare_moves` in `tools/fia_tags.json`; they are all exact Notion names.
 - **Danger Zone**: something is already being used against her. Any abuse technique that is not a snare move puts the post here, however small: a neg, a backhanded compliment, a logical fallacy, moving the goalposts, a rule, a punishment. The move is what tells abuse from a setup.
 - **High consequence, low predation**: it hurt or cost her, he gains nothing and does not turn it on her (Toby, Bailey, Ainsley in the grip of it, Drew).
 - **Mismatch**: he is just not that interested.
