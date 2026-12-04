@@ -238,16 +238,22 @@ def build_linguistic_profile(cast, player_lines, victim_lines, community_df):
     scenario_id = cast["scenario_id"]
     register = cast["register"]
 
-    community_snippets = [r for r in community_df
-                          if (r.get("culture") or "").strip() == register]
-    if len(community_snippets) > N_COMMUNITY_ROWS:
-        import random
-        community_snippets = random.sample(community_snippets, N_COMMUNITY_ROWS)
-    # v5: send what the writer needs (the phrase, its type, what it means),
-    # not the status and notes columns
-    community_snippets = [{"snippet": r.get("snippet", ""), "type": r.get("type", ""),
-                           "translation": r.get("translation", "")}
-                          for r in community_snippets]
+    import random
+
+    def community_for(culture, n):
+        rows = [r for r in community_df if (r.get("culture") or "").strip() == culture]
+        if len(rows) > n:
+            rows = random.sample(rows, n)
+        # v5: send what the writer needs (the phrase, its type, what it means),
+        # not the status and notes columns
+        return [{"snippet": r.get("snippet", ""), "type": r.get("type", ""),
+                 "translation": r.get("translation", "")} for r in rows]
+
+    his_register = cast.get("his_register") or register
+    community_snippets = community_for(register, N_COMMUNITY_ROWS)
+    # v5: his scene is not hers. Manosphere lines are his; she is the woman
+    # he is talking to, from her own community.
+    his_community = community_for(his_register, N_COMMUNITY_ROWS) if his_register != register else []
 
     def field(row, *names):
         for n in names:
@@ -299,6 +305,7 @@ def build_linguistic_profile(cast, player_lines, victim_lines, community_df):
             for r in victim_lines if field(r, "her_language", "victim_statement")
         ],
         "community_vocabulary": community_snippets,
+        "his_community_vocabulary": his_community,
     }
 
     ts = datetime.datetime.now().strftime("%Y%m%d_%H%M%S")
@@ -369,7 +376,7 @@ SETTING_FRAME = {
 }
 
 
-def build_user_message(cast, linguistic_profile_json, allowed_traits):
+def build_user_message(cast, linguistic_profile_json, allowed_traits, profile_has_her_vocab=True):
     traits_str = "\n".join(f"- {p}" for p in allowed_traits) if allowed_traits else "- None extracted"
     benign = cast["relation"] == "benign-control"
     rule = type_rule(cast["player"]) or {}
@@ -387,6 +394,14 @@ def build_user_message(cast, linguistic_profile_json, allowed_traits):
     surface = cast.get("family_surface") or ""
     him = ", ".join(filter(None, [cast.get("him_age_band"), cast.get("him_race_ethnicity"),
                                   cast.get("him_social_class"), cast.get("him_nativity")]))
+    his_register = cast.get("his_register") or cast.get("register") or ""
+    his_line = ""
+    if his_register and his_register != cast.get("register"):
+        his_line = (f"The player's own community is different from hers: {his_register}"
+                    + (f" (typical places: {cast.get('his_region_hint')})" if cast.get("his_region_hint") else "")
+                    + ". The player's words and references come from `his_community_vocabulary`; hers come from "
+                      "`community_vocabulary`. She does not talk the way his scene talks. How the two communities "
+                      "meet is part of the story.")
     how = cast.get("how_it_shows") or ""
 
     if benign:
@@ -454,7 +469,7 @@ WHO SHE IS
 {person}
 Cultural register: {cast['register']}{(" (typical places: " + region + ")") if region else ""}
 
-The person was drawn to fit the cultural register. Let the register shape how
+{"There are no vocabulary rows for her community; write it from what you know of such women. " if not profile_has_her_vocab else ""}The person was drawn to fit the cultural register. Let the register shape how
 she talks, where things happen, who is around her and what the player talks
 about. A reader should be able to tell which community this post comes from.
 Do not write a story ABOUT her demographics.
@@ -463,7 +478,8 @@ Do not write a story ABOUT her demographics.
 WHO THE PLAYER IS
 ============================================================
 {him if him else "choose to fit the cast and the register"}
-{("How this type usually shows in this community: " + how) if how else ""}
+{his_line}
+{("How this type usually shows in the player's community: " + how) if how else ""}
 
 The player's type is recognisable from what the player does, never from where
 the player's family is from. Use the line above for the lever and the register
@@ -934,7 +950,8 @@ def main():
 
                 # STEP 3: Generate
                 profile_json_string = json.dumps(profile_dict, indent=2)
-                user_msg = build_user_message(cast, profile_json_string, allowed)
+                user_msg = build_user_message(cast, profile_json_string, allowed,
+                                              profile_has_her_vocab=bool(profile_dict.get("community_vocabulary")))
 
                 if args.dry_run:
                     out = PROFILES_DIR / f"usermsg_{scenario_id}.txt"

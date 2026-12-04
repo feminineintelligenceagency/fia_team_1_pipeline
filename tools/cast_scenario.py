@@ -90,6 +90,7 @@ LEDGER_FIELDS = [
     # append (see append_ledger).
     "family", "casting_mode", "prompt_version", "model",
     "him_race_ethnicity", "him_nativity", "him_social_class", "him_age_band",
+    "his_register",
 ]
 
 
@@ -290,6 +291,11 @@ def load_family_surfaces():
     return {k: v for k, v in d.items() if not k.startswith("_")}
 
 
+# v5: how often, when his register is one a woman can belong to, she is drawn
+# from a different community anyway (Lauren, 4 Nov: 17-20 % of couples are
+# interracial; cross-community is a little wider than that).
+CROSS_CULTURE_SHARE = 0.25
+
 CLASS_LADDER = ["Lower class", "Working class", "Middle class",
                 "Upper-middle class", "Upper class"]
 AGE_LADDER = ["18-24", "25-34", "35-44", "45-54", "55-64", "65+"]
@@ -323,7 +329,7 @@ def fit_weight(fit, player, culture, victim=None):
     Player fit times victim fit, so a culture has to suit both of them."""
     g = culture_group(fit, culture)
     w = 1.0
-    t = fit_lookup(fit, player)
+    t = fit_lookup(fit, player) if player else None
     if t:
         if culture in t.get("culture_overrides", {}):
             w *= float(t["culture_overrides"][culture])
@@ -512,11 +518,32 @@ class Caster:
             return ""
         names = [name for name, _depth in self.registers]
         if self.culture_profiles:
-            # only cultures we can build a person for
-            names = [n for n in names if n in self.culture_profiles]
+            # only cultures we can build a person for, and never a 'hers'-only
+            # community as the player's register
+            names = [n for n in names if n in self.culture_profiles
+                     and (self.culture_profiles[n].get("register_of") or "both").strip() != "hers"]
         weighted = [(name, (fit_weight(self.fit, player, name, victim) if player else 1.0)
                            / (1 + self.register_uses[name])) for name in names]
         return pick_weighted(self.rng, weighted)
+
+    def pick_her_register(self, his_register, victim):
+        """v5: her community. If his register is one of the 'his' scenes
+        (Red Pill, Black Manosphere, MAGA, ...), she comes from one of the
+        communities listed for it in culture_profiles.csv, weighted by her
+        type. Otherwise she shares his community, except one time in four,
+        when she is drawn from any community by her type's fit."""
+        prof = self.culture_profiles.get(his_register, {})
+        if (prof.get("register_of") or "both").strip() == "his" and prof.get("her_cultures_if_his"):
+            pairs = [(c, w * fit_weight(self.fit, None, c, victim))
+                     for c, w in _weights(prof["her_cultures_if_his"]) if c in self.culture_profiles]
+            return pick_weighted(self.rng, pairs) if pairs else his_register
+        if self.rng.random() < CROSS_CULTURE_SHARE:
+            names = [n for n in self.culture_profiles
+                     if (self.culture_profiles[n].get("register_of") or "both").strip() != "his"
+                     and n != his_register]
+            pairs = [(n, fit_weight(self.fit, None, n, victim) / (1 + self.register_uses[n])) for n in names]
+            return pick_weighted(self.rng, pairs) if pairs else his_register
+        return his_register
 
     def pick_setting(self):
         if self.force_setting:
@@ -627,14 +654,18 @@ class Caster:
                 f"(family={self.family!r}, canon_only={self.canon_only})")
         player, victim = cell["player"], cell["victim"]
         # v5: culture first, then the person from that culture's profile.
-        register = self.pick_register(player, victim)
+        his_register = self.pick_register(player, victim)
+        register = self.pick_her_register(his_register, victim) if self.culture_profiles else his_register
         person = self.sampler.person()
         him, how = {}, ""
         if register in self.culture_profiles:
             person = person_for_culture(self.rng, self.culture_profiles[register], person)
+        if his_register in self.culture_profiles:
             t = fit_lookup(self.fit, player) or {}
-            him = him_for_culture(self.rng, self.culture_profiles[register], person, t.get("his_tilt"))
-            g = culture_group(self.fit, register)
+            him = him_for_culture(self.rng, self.culture_profiles[his_register], person, t.get("his_tilt"))
+            him["his_register"] = his_register
+            him["his_region_hint"] = self.culture_profiles[his_register].get("region_hint", "")
+            g = culture_group(self.fit, his_register)
             how = (t.get("how_it_shows", {}) or {}).get(g, "")
 
         plines = self.pick_player_lines(player, setting)
@@ -649,6 +680,8 @@ class Caster:
         self.victim_uses[victim] += 1
         self.setting_uses[setting] += 1
         self.register_uses[register] += 1
+        if his_register != register:
+            self.register_uses[his_register] += 1
         ids = [r["_id"] for r in plines] + [r["_id"] for r in vlines]
         self.recent_ids += ids
 
@@ -683,7 +716,7 @@ class Caster:
 PLAN_FIELDS = ["scenario_id", "family", "setting", "player", "victim", "relation", "register",
                "age_band", "race_ethnicity", "religion", "social_class", "nativity",
                "sexual_orientation", "gender_identity", "relationship_structure", "region_hint",
-               "him_age_band", "him_race_ethnicity", "him_social_class", "him_nativity",
+               "him_age_band", "him_race_ethnicity", "him_social_class", "him_nativity", "his_register",
                "family_surface", "how_it_shows", "approved", "lauren_note"]
 
 
@@ -770,7 +803,8 @@ def main():
               f"{row['player']} -> {row['victim']}  ({row['relation']})")
         print(f"  culture: {row['register']}  ({row.get('region_hint','')})")
         print(f"  him    : {row.get('him_age_band','')}, {row.get('him_race_ethnicity','')}, "
-              f"{row.get('him_social_class','')}, {row.get('him_nativity','')}")
+              f"{row.get('him_social_class','')}, {row.get('him_nativity','')}"
+              + (f"  | his scene: {row.get('his_register')}" if row.get('his_register') and row.get('his_register') != row['register'] else ""))
         print(f"  person : {row['age_band']}, {row['race_ethnicity']}, "
               f"{row['social_class']}, {row['nativity']}, "
               f"{row['sexual_orientation']}, {row['religion']}")
