@@ -424,6 +424,14 @@ def build_user_message(cast, linguistic_profile_json, allowed_traits, profile_ha
     # into low-predation zones. Not used; his community vocabulary does this.
     how = ""
     who_block = ""
+    if (cast.get("power_gap") or "").strip():
+        who_block += ("\nThere is a LARGE POWER GAP between them: " + cast["power_gap"].strip() + ". "
+                      "It must matter in the post: in what she can and cannot do, what she risks, who "
+                      "others side with. In the Danger Zone he uses it against her. In a Snare the setup works "
+                      "through the gap: gifts she cannot return, help with money, papers or work, a world she "
+                      "can only enter through him; on the surface it reads as generosity. In "
+                      "High consequence or Mismatch it still costs her, but he does not use it against her. "
+                      "Tag it in power_imbalances with an exact FIA name.\n")
     if (cast.get("partner_gender") or "").strip().lower() == "woman":
         who_block += ("\nThe player in this post is a WOMAN: she and the poster are a lesbian couple. "
                       "Wherever these instructions say he, him or his about the player, write a woman "
