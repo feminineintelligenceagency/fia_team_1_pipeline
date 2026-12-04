@@ -49,6 +49,13 @@ To make a **new** list under the same rules, change the seed and the file names,
 
 **2. Review the list** (Lauren, and outside LLMs with the prompt in `plans/review_prompt.md`). `plans/list_4Dec2026.md` is the same list as plain sentences, with the questions for reviewers. Corrections go into the CSV: change a cell, or delete a row. To limit the run to rows that passed review, put `yes` in the `approved` column of those rows; if no row says `yes`, every row is used.
 
+**Test run first.** Before the full list, run the six posts in `plans/test6_4Dec2026.csv` (one or more in each zone, including a stacked power gap, the lesbian couple and the trans woman) and send the six output files and anything in `outputs/rejected/` to Lauren:
+
+```bash
+.venv/Scripts/python team1_pipeline.py --casts plans/test6_4Dec2026.csv --dry-run
+.venv/Scripts/python team1_pipeline.py --casts plans/test6_4Dec2026.csv
+```
+
 **3. Write the posts**
 
 ```bash
