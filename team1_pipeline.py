@@ -419,7 +419,10 @@ def build_user_message(cast, linguistic_profile_json, allowed_traits, profile_ha
                     + ". The player's words and references come from `his_community_vocabulary`; hers come from "
                       "`community_vocabulary`. She does not talk the way his scene talks. How the two communities "
                       "meet is part of the story.")
-    how = cast.get("how_it_shows") or ""
+    # 4 Dec: the per-group "how it shows" lines carried one community's details
+    # (kugel, the commodore's dinner) into others and the type's worst move
+    # into low-predation zones. Not used; his community vocabulary does this.
+    how = ""
     who_block = ""
     if (cast.get("partner_gender") or "").strip().lower() == "woman":
         who_block += ("\nThe player in this post is a WOMAN: she and the poster are a lesbian couple. "
