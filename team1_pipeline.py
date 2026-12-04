@@ -367,6 +367,9 @@ def build_user_message(cast, linguistic_profile_json, allowed_traits):
     ]))
     region = cast.get("region_hint") or ""
     surface = cast.get("family_surface") or ""
+    him = ", ".join(filter(None, [cast.get("him_age_band"), cast.get("him_race_ethnicity"),
+                                  cast.get("him_social_class"), cast.get("him_nativity")]))
+    how = cast.get("how_it_shows") or ""
 
     if benign:
         # v5: Lauren, 30 Nov. Benign controls must do things that really hurt
@@ -437,6 +440,17 @@ The person was drawn to fit the cultural register. Let the register shape how
 she talks, where things happen, who is around her and what the player talks
 about. A reader should be able to tell which community this post comes from.
 Do not write a story ABOUT her demographics.
+
+============================================================
+WHO THE PLAYER IS
+============================================================
+{him if him else "choose to fit the cast and the register"}
+{("How this type usually shows in this community: " + how) if how else ""}
+
+The player's type is recognisable from what the player does, never from where
+the player's family is from. Use the line above for the lever and the register
+the player would use here, and give the player an ordinary job and standing
+that fit the community.
 
 ============================================================
 THE PLAYER'S ALLOWED TRAITS (the only unes_traits tags permitted on the player)

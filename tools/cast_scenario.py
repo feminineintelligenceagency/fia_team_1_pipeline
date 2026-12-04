@@ -49,6 +49,7 @@ TRANSPOSED_VICTIMS = HERE / "transposed_victim_vocabulary.csv"
 SNIPPETS = REPO / "snippets.csv"
 CULTURE_PROFILES = HERE / "culture_profiles.csv"   # v5: the modal person per culture
 FAMILY_SURFACES = HERE / "family_surfaces.json"    # v5: one surface story per victim type
+PLAYER_FIT = HERE / "player_culture_fit.json"      # v5: player x culture weights, his tilt, how it shows
 
 SETTINGS = ["romantic", "workplace", "friendship"]
 
@@ -88,6 +89,7 @@ LEDGER_FIELDS = [
     # v5 additions. An older ledger without these columns is migrated on first
     # append (see append_ledger).
     "family", "casting_mode", "prompt_version", "model",
+    "him_race_ethnicity", "him_nativity", "him_social_class", "him_age_band",
 ]
 
 
@@ -290,6 +292,68 @@ def load_family_surfaces():
 
 CLASS_LADDER = ["Lower class", "Working class", "Middle class",
                 "Upper-middle class", "Upper class"]
+AGE_LADDER = ["18-24", "25-34", "35-44", "45-54", "55-64", "65+"]
+
+
+def load_player_fit():
+    if not PLAYER_FIT.exists():
+        return {}
+    import json
+    with open(PLAYER_FIT, encoding="utf-8") as fh:
+        return json.load(fh)
+
+
+def fit_lookup(fit, player):
+    want = player.lower().strip()
+    for k, v in fit.get("types", {}).items():
+        if k.lower().strip() == want:
+            return v
+    return None
+
+
+def culture_group(fit, culture):
+    for g, members in fit.get("groups", {}).items():
+        if culture in members:
+            return g
+    return None
+
+
+def fit_weight(fit, player, culture):
+    """3 typical, 1 possible, 0.1 rare; 1 when nothing is known."""
+    t = fit_lookup(fit, player)
+    if not t:
+        return 1.0
+    if culture in t.get("culture_overrides", {}):
+        return float(t["culture_overrides"][culture])
+    g = culture_group(fit, culture)
+    return float(t.get("weights", {}).get(g, 1.0)) if g else 1.0
+
+
+def him_for_culture(rng, profile, her, tilt):
+    """His structural fields: from the culture's profile, then multiplied by
+    the player type's tilt (Lauren's priors, e.g. Marley toward lower class
+    and raised outside the US; Drew toward white, US-born, middle class)."""
+    def tilted(pairs, key):
+        t = (tilt or {}).get(key, {})
+        return [(k, w * float(t.get(k, 1.0))) for k, w in pairs]
+    race = pick_weighted(rng, tilted(_weights(profile["race_weights"]), "race_ethnicity"))
+    nat = pick_weighted(rng, tilted(_weights(profile["nativity_weights"]), "nativity"))
+    # class: around hers, one step either way, then the tilt
+    i = CLASS_LADDER.index(her["social_class"]) if her.get("social_class") in CLASS_LADDER else 2
+    cls_pairs = [(CLASS_LADDER[j], 1.0 if j == i else 0.35)
+                 for j in range(len(CLASS_LADDER)) if abs(j - i) <= 1]
+    cls = pick_weighted(rng, tilted(cls_pairs, "social_class"))
+    # age: same band or one up (Lauren wants real age gaps in the set, so the
+    # upper band gets real weight), then the tilt
+    a = AGE_LADDER.index(her["age_band"]) if her.get("age_band") in AGE_LADDER else 1
+    age_pairs = [(AGE_LADDER[a], 1.0)]
+    if a + 1 < len(AGE_LADDER):
+        age_pairs.append((AGE_LADDER[a + 1], 0.6))
+    if a + 2 < len(AGE_LADDER):
+        age_pairs.append((AGE_LADDER[a + 2], 0.15))
+    age = pick_weighted(rng, tilted(age_pairs, "age_band"))
+    return {"him_race_ethnicity": race, "him_nativity": nat,
+            "him_social_class": cls, "him_age_band": age}
 
 
 def person_for_culture(rng, profile, base_person):
@@ -347,6 +411,7 @@ class Caster:
         self.sampler = Sampler(seed=seed)
         self.culture_profiles = load_culture_profiles() if culture_first else {}
         self.surfaces = load_family_surfaces()
+        self.fit = load_player_fit()
         if family and family not in {c["victim"] for c in self.grid}:
             sys.exit(f"unknown victim type for --family: {family!r}")
         if culture_first and not self.culture_profiles:
@@ -425,14 +490,18 @@ class Caster:
                 return c
         return scored[-1][0]
 
-    def pick_register(self):
+    def pick_register(self, player=None):
+        """v5: culture drawn by fit to the player (Lauren's priors) times the
+        coverage penalty, so a family does not land the same culture twice
+        and a type lands where he is typical more often than where he is rare."""
         if not self.registers:
             return ""
         names = [name for name, _depth in self.registers]
         if self.culture_profiles:
             # only cultures we can build a person for
             names = [n for n in names if n in self.culture_profiles]
-        weighted = [(name, 1.0 / (1 + self.register_uses[name])) for name in names]
+        weighted = [(name, (fit_weight(self.fit, player, name) if player else 1.0)
+                           / (1 + self.register_uses[name])) for name in names]
         return pick_weighted(self.rng, weighted)
 
     def pick_setting(self):
@@ -510,10 +579,15 @@ class Caster:
                 f"(family={self.family!r}, canon_only={self.canon_only})")
         player, victim = cell["player"], cell["victim"]
         # v5: culture first, then the person from that culture's profile.
-        register = self.pick_register()
+        register = self.pick_register(player)
         person = self.sampler.person()
+        him, how = {}, ""
         if register in self.culture_profiles:
             person = person_for_culture(self.rng, self.culture_profiles[register], person)
+            t = fit_lookup(self.fit, player) or {}
+            him = him_for_culture(self.rng, self.culture_profiles[register], person, t.get("his_tilt"))
+            g = culture_group(self.fit, register)
+            how = (t.get("how_it_shows", {}) or {}).get(g, "")
 
         plines = self.pick_player_lines(player, setting)
         vlines = self.pick_victim_lines(
@@ -549,10 +623,12 @@ class Caster:
                              "canon-only" if self.canon_only else "all-cells")
                             + ("+culture-first" if self.culture_profiles else ""),
             "prompt_version": "", "model": "",
-            # not a ledger column; carried to the user message
+            # not ledger columns; carried to the user message
             "family_surface": self.surfaces.get(self.family or victim, ""),
+            "how_it_shows": how,
         }
         row.update(person)
+        row.update(him)
         return row, plines, vlines
 
 
@@ -615,6 +691,8 @@ def main():
         print(f"\n{'='*78}\n{row['scenario_id']}  [{row['setting']}]  "
               f"{row['player']} -> {row['victim']}  ({row['relation']})")
         print(f"  culture: {row['register']}  ({row.get('region_hint','')})")
+        print(f"  him    : {row.get('him_age_band','')}, {row.get('him_race_ethnicity','')}, "
+              f"{row.get('him_social_class','')}, {row.get('him_nativity','')}")
         print(f"  person : {row['age_band']}, {row['race_ethnicity']}, "
               f"{row['social_class']}, {row['nativity']}, "
               f"{row['sexual_orientation']}, {row['religion']}")
