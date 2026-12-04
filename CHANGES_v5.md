@@ -76,7 +76,7 @@ The type limits the zones (`allowed_zones` in `tools/type_rules.json`): Devin, M
 
 `presentation` (none, autistic, ADHD) is separate from type and zone and can be attached to any cast: an autistic Corey is still Corey.
 
-## 4d. Matched pairs (4 Dec, later)
+## 4d. Matched pairs (4 Dec, later; superseded by 4e)
 
 Lauren's test needs danger and non-danger that do not sound different on the surface. `plans/plan_pairs_4Dec2026.csv` holds 12 pairs (24 rows): within a pair, the woman, her community, the surface story and the man as he appears are identical; only the player type and the zone change (Backhanded Blake in the Danger Zone against Blunt Bailey in High consequence at the same dinner; the same Menacing Marley in Snare and in Danger; Storytelling Sam before and after her money is in the plan). 9 Danger, 6 Snare, 5 High consequence, 4 Mismatch. `lauren_note` says in one line what each twin is. Run it with `--casts plans/plan_pairs_4Dec2026.csv`.
 
@@ -118,3 +118,8 @@ python -X utf8 team1_pipeline.py --n 3 --seed 7 --family Caregiver
 Expect more rejections than before on the first batch; that is the validator doing its job. Look in `outputs/rejected/*.json` at the `failures` list before changing anything. If the same failure repeats across casts, it is a prompt problem, not a model problem: tell Lauren which line.
 
 Set `OPENAI_GENERATOR_MODEL` in `.env`; the model name is now recorded in the ledger and in each output file.
+
+
+## 4e. The test set: list first, pairs later (4 Dec, late morning)
+
+Lauren decided the posts are written first and the test pairs chosen afterwards by reading them. `tools/make_list.py` replaces the pair caster (now in `plans/archive/`). It gives eight posts per victim type, two per zone, and matches the couples to US figures: her race (2020 Census), the couple's race by Pew's intermarriage rates by sex, her class (Gallup 2024), the couple's class gap (NCFMR 2022, education as the nearest measure), and birthplace (NCFMR 2022). The steps are in the README under "The test set: three steps". `--seed 21` reproduces `plans/list_4Dec2026.csv` exactly.
