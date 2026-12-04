@@ -162,7 +162,29 @@ def write_md(rows, path, c):
          f"{same_cls} the same; she is higher in {n-same_cls-he_up}, he in {he_up} | NCFMR 2022 (education as nearest measure) |",
          f"| Both born in the US, or both abroad | about 89% of newlyweds | {same_nat} of {n} | NCFMR 2022 |",
          "\nThe mixed-couple rates are for married couples; dating couples are more often mixed, so this list is on the cautious side.\n",
-         "## The four zones\n"]
+         ]
+    # glossary: who the types are, from Lauren's own sheets
+    import csv as _csv
+    used_p = sorted({r["player"] for r in rows})
+    types = rules.get("types", {})
+    L.append("## The men's types (from FIA_17_Player_Types_Summary)\n")
+    for p in used_p:
+        t = next((v for k, v in types.items() if k.lower() == p.lower()), {})
+        line = f"- **{p}**: {t.get('plain_description', '').strip()}"
+        if t.get("tell_apart"):
+            line += f" How to tell apart: {t['tell_apart'].strip()}"
+        L.append(line)
+    vref = here.parent / "3_FIA_Victim_Types_REFERENCE_27Nov2026.csv"
+    vt = {}
+    if vref.exists():
+        for x in _csv.DictReader(open(vref, encoding="utf-8-sig")):
+            vt.setdefault(x["victim_type"], {})[x["kind"]] = x["text"].strip()
+    L.append("\n## The women's types (from 3_FIA_Victim_Types_REFERENCE)\n")
+    for f in dict.fromkeys(r["family"] for r in rows):
+        d = vt.get(f, {})
+        L.append(f"- **{f}**: {d.get('register', '')} When he behaves badly, she tells herself: "
+                 f"{d.get('how she explains someone behaving badly', '')}")
+    L.append("\n## The four zones\n")
     for z in rules["zones_order"]:
         L.append(f"- **{z}**: {rules['zones'][z]['meaning']}")
     L.append("\nSnare moves (setup, not yet used against her): " + "; ".join(tags["snare_moves"])
