@@ -139,3 +139,8 @@ Lauren: a share of the posts should be lesbian or trans. `tools/make_list.py` no
 ## 4h. After the first two outside reviews (4 Dec)
 
 Two LLM reviews of the list found real faults, now fixed: (1) her class was handed out in list order, so all eight Rebel women were lower class and seven Leader women working class; class is now assigned in random order, and his class follows the NCFMR figures (same 54%; when different, she is higher two times in three). (2) The "how_it_shows" lines were written per group of communities with one community's details (a kugel line in Mormon and Muslim households, the commodore's dinner outside Old Money) and described the type's worst move whatever the zone. They are no longer in the plan or the prompt; his community vocabulary carries his world. The fix keeps every other draw, so the reviewers' line numbers still match.
+
+
+## 4i. Power gaps (4 Dec)
+
+Lauren: the test needs a good number of couples with a large power gap (age, class, race, birthplace). `place_gaps()` in `tools/make_list.py` gives about a third of the couples (24 of 72) one or two large gaps: he is about 20 or 30 years older, two or more classes above her, she is an immigrant and he US-born, or she is a woman of colour and he is white. This is a deliberate oversample. The gaps are spread evenly over the four zones (6 each) and over the victim types, so a gap never tells the reader the zone. New plan column `power_gap`; the prompt says the gap must matter in every zone, that in the Danger Zone he uses it, that in a Snare the love bombing works through it (gifts she cannot return, help with money or papers, a world she enters only through him), and that in the low-predation zones it costs her without being used.

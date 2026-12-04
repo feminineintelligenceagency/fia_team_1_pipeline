@@ -176,6 +176,11 @@ def write_md(rows, path, c):
          "| Same class as him | about 54% of married couples share an education level; when they differ the wife has more, more often | "
          f"{same_cls} the same; she is higher in {n-same_cls-he_up}, he in {he_up} | NCFMR 2022 (education as nearest measure) |",
          f"| Both born in the US, or both abroad | about 89% of newlyweds | {same_nat} of {n} | NCFMR 2022 |",
+         f"| Large power gap (deliberate, not a population rate) | about a third of the couples, spread evenly over the four zones | "
+         + f"{sum(bool(r.get('power_gap')) for r in rows)} couples: "
+         + ", ".join(f"{sum(r.get('zone') == z and bool(r.get('power_gap')) for r in rows)} {z}"
+                     for z in dict.fromkeys(r['zone'] for r in rows))
+         + " | Lauren, 4 Dec: the test needs couples with a large age, class, race or birthplace gap. The couple figures in this table include these gap couples. |",
          "| Lesbian, bisexual, trans | lesbian 1.4%, bisexual 5.2%, transgender 1.3% of adults; about 9 in 10 partnered bisexuals have an opposite-sex partner | "
          + f"{sum(r.get('sexual_orientation')=='Lesbian' for r in rows)} lesbian (partner a woman), "
          + f"{sum(r.get('sexual_orientation')=='Bisexual' for r in rows)} bisexual (partner a man), "
@@ -232,8 +237,9 @@ def write_md(rows, path, c):
         him = (f"{r['player']} ({who}{r.get('him_race_ethnicity','')}, {age(r.get('him_age_band',''))}, "
                f"{(r.get('him_social_class') or '').lower()}, {born(r.get('him_nativity'))}"
                + (f", from the {scene} scene" if scene else ", same community") + ")")
+        gap = f" **Power gap**: {r['power_gap']}." if r.get("power_gap") else ""
         L.append(f"{k}. **{r['zone']}**. She: {her}; community: {r['register']}. "
-                 f"{'Partner' if r.get('partner_gender') == 'woman' else 'He'}: {him}.")
+                 f"{'Partner' if r.get('partner_gender') == 'woman' else 'He'}: {him}.{gap}")
     Path(path).write_text("\n".join(L), encoding="utf-8")
 
 
@@ -264,6 +270,72 @@ def place_class(c, rows, rng):
             opts.append((cs.CLASS_LADDER[i + 1], 0.46 * 0.34))
         opts = [(k, w * float(t.get(k, 1.0))) for k, w in opts]
         r["him_social_class"] = cs.pick_weighted(rng, opts)
+
+
+GAP_SHARE = 1 / 3   # Lauren, 4 Dec: a good number of couples with large power gaps
+
+
+def place_gaps(c, rows, rng, share=GAP_SHARE):
+    """Lauren, 4 Dec: a good number of couples with a large power gap (age,
+    class, race or birthplace). This is a deliberate oversample, not the
+    population rate. The gaps are spread evenly over the four zones, so that
+    a gap never tells a reader which zone a post is in: a big gap can sit
+    with a predator or with a partner who is not working her at all."""
+    A, L = cs.AGE_LADDER, cs.CLASS_LADDER
+    want = round(len(rows) * share)
+    zones = list(dict.fromkeys(r["zone"] for r in rows))
+    per_zone = {z: want // len(zones) + (1 if i < want % len(zones) else 0) for i, z in enumerate(zones)}
+
+    def options(r):
+        o = []
+        if r["age_band"] in A and A.index(r["age_band"]) + 2 < len(A):
+            o.append("age")
+        if r["social_class"] in L and L.index(r["social_class"]) + 2 < len(L):
+            o.append("class")
+        her_p = c.culture_profiles.get(r["register"], {})
+        his_p = c.culture_profiles.get(r.get("his_register") or r["register"], {})
+        if (r["nativity"].startswith("US")
+                and dict(cs._weights(her_p.get("nativity_weights", ""))).get("Foreign-born", 0) > 0):
+            o.append("birthplace")
+        if r["race_ethnicity"] != "White" and (r.get("him_race_ethnicity") == "White"
+                                               or race_w(his_p, "White") > 0):
+            o.append("race")
+        return o
+
+    fam_used, kind_used = Counter(), Counter()
+    for z in zones:
+        idx = [i for i, r in enumerate(rows) if r["zone"] == z and options(r)]
+        rng.shuffle(idx)
+        for _ in range(per_zone[z]):
+            if not idx:
+                break
+            idx.sort(key=lambda i: fam_used[rows[i]["family"]])
+            i = idx.pop(0)
+            r = rows[i]
+            fam_used[r["family"]] += 1
+            opts = sorted(options(r), key=lambda k: (kind_used[k], rng.random()))
+            kinds = opts[: rng.choice([1, 2])]
+            notes = []
+            for k in kinds:
+                kind_used[k] += 1
+            if "age" in kinds:
+                a = A.index(r["age_band"])
+                step = 3 if a + 3 < len(A) and rng.random() < 0.3 else 2
+                r["him_age_band"] = A[a + step]
+                notes.append(f"age: he is about {10 * step} years older")
+            if "class" in kinds:
+                k = L.index(r["social_class"])
+                step = 3 if k + 3 < len(L) and rng.random() < 0.3 else 2
+                r["him_social_class"] = L[k + step]
+                notes.append(f"class: he is {r['him_social_class'].lower()}, she is {r['social_class'].lower()}")
+            if "birthplace" in kinds:
+                r["nativity"] = "Foreign-born"
+                r["him_nativity"] = "US-born"
+                notes.append("birthplace: she is an immigrant, he was born in the US")
+            if "race" in kinds:
+                r["him_race_ethnicity"] = "White"
+                notes.append(f"race: he is white, she is {r['race_ethnicity']}")
+            r["power_gap"] = "; ".join(notes)
 
 
 def place_lgbt(rows, rng):
@@ -363,6 +435,9 @@ def main():
                 rows.append(row)
     place_lgbt(rows, rng)
     place_class(c, rows, random.Random(args.seed + 1000))
+    for r in rows:
+        r.setdefault("power_gap", "")
+    place_gaps(c, rows, random.Random(args.seed + 2000))
     cs.write_plan(rows, args.out)
     if args.md:
         write_md(rows, args.md, c)
