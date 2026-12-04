@@ -80,6 +80,8 @@ The type limits the zones (`allowed_zones` in `tools/type_rules.json`): Devin, M
 
 Lauren's test needs danger and non-danger that do not sound different on the surface. `plans/plan_pairs_4Dec2026.csv` holds 12 pairs (24 rows): within a pair, the woman, her community, the surface story and the man as he appears are identical; only the player type and the zone change (Backhanded Blake in the Danger Zone against Blunt Bailey in High consequence at the same dinner; the same Menacing Marley in Snare and in Danger; Storytelling Sam before and after her money is in the plan). 9 Danger, 6 Snare, 5 High consequence, 4 Mismatch. `lauren_note` says in one line what each twin is. Run it with `--casts plans/plan_pairs_4Dec2026.csv`.
 
+`tools/cast_pairs.py` casts a whole set this way: `python -X utf8 tools/cast_pairs.py --pairs 4 --seed 11 --out plans/plan_full_4Dec2026.csv` gives 72 scenes (36 pairs, 4 per victim type, all nine types). Each family of four pairs has one of each kind: a benign control in the same scene, the same man in two zones, another man on the other side, another man on the danger side. Cross-community pairs are limited to the ones Lauren defined (a man from a 'his' scene with a woman from one of its listed communities). `plans/plan_full_4Dec2026.md` is the same list written out for review.
+
 ## 4b. Input documents checked against Drive and Notion (4 Dec, afternoon)
 
 | Input | Repo had | Latest found | Action |
