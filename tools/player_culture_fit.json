@@ -31,6 +31,11 @@
    "Kink/BDSM",
    "Recovery / 12-Step",
    "Black Church"
+  ],
+  "mainstream": [
+   "Mainstream liberal professional",
+   "Mainstream suburban",
+   "Latino Catholic / Mexican American"
   ]
  },
  "_group_note": "Black Church is listed under secular_progressive only for want of a sixth group; its weights are overridden per type below where it matters. Conservative Sunni Muslim and South Asian overlap patriarchal_religious and immigrant_family; the overrides handle it.",
@@ -41,7 +46,8 @@
     "money_status": 3,
     "command_masculinity": 1,
     "immigrant_family": 1,
-    "secular_progressive": 3
+    "secular_progressive": 3,
+    "mainstream": 1
    },
    "culture_overrides": {
     "Black Church": 1
@@ -52,7 +58,8 @@
     "money_status": "The deal, the introduction, the lifestyle she glimpses; the money is always about to arrive. 'You're the one person I don't have to perform for.'",
     "command_masculinity": "The brotherhood, the business opportunity, the loyalty test. 'I need to know you're ride or die.'",
     "immigrant_family": "The marriage that fixes papers or family standing; the business both families invest in. 'My mother already loves you.'",
-    "secular_progressive": "A connection beyond ordinary rules; she is the exception to his usual way. 'We don't need labels, what we have is beyond that.'"
+    "secular_progressive": "A connection beyond ordinary rules; she is the exception to his usual way. 'We don't need labels, what we have is beyond that.'",
+    "mainstream": "A connection beyond ordinary rules; she is the exception to his usual way. 'We don't need labels, what we have is beyond that.'"
    }
   },
   "Menacing Marley": {
@@ -61,7 +68,8 @@
     "money_status": 1,
     "command_masculinity": 3,
     "immigrant_family": 3,
-    "secular_progressive": 0.1
+    "secular_progressive": 0.1,
+    "mainstream": 1
    },
    "culture_overrides": {
     "Black Church": 1,
@@ -85,7 +93,8 @@
     "money_status": "The temper nobody at the table can predict: the dinner that goes cold over nothing, the drive home in silence or at ninety, the glass that breaks, the staff who flinch, then flowers the next day. The fear is which man comes home.",
     "command_masculinity": "Physical presence, the truck, who he knows. 'Watch your mouth.' The fear is what he does in public.",
     "immigrant_family": "The family's standing, what will be said, control of papers or money. 'You're shaming my mother.' The fear is exposure and being sent back to her parents in disgrace.",
-    "secular_progressive": "Consent and processing language turned on her. 'You agreed to this.' 'You're being unsafe right now.' The fear is being made the dangerous one."
+    "secular_progressive": "Consent and processing language turned on her. 'You agreed to this.' 'You're being unsafe right now.' The fear is being made the dangerous one.",
+    "mainstream": "Consent and processing language turned on her. 'You agreed to this.' 'You're being unsafe right now.' The fear is being made the dangerous one."
    }
   },
   "Egocentric Evan": {
@@ -94,7 +103,8 @@
     "money_status": 3,
     "command_masculinity": 1,
     "immigrant_family": 1,
-    "secular_progressive": 1
+    "secular_progressive": 1,
+    "mainstream": 1
    },
    "culture_overrides": {
     "Hustle Culture": 3,
@@ -106,7 +116,8 @@
     "money_status": "The round he is raising, the title, the table at the restaurant, comparisons with her friends' husbands. 'Do you know what I turned down for this?'",
     "command_masculinity": "The body, the car, the gym numbers, other men's respect; she is a trophy and is told so. 'You clean up well.'",
     "immigrant_family": "The family name, the degree, the son who made it; she is shown to the aunties and corrected in front of them. 'My mother expected more.'",
-    "secular_progressive": "The following, the podcast, the retreat he leads; she is less evolved. 'I'm doing the work and you're not.'"
+    "secular_progressive": "The following, the podcast, the retreat he leads; she is less evolved. 'I'm doing the work and you're not.'",
+    "mainstream": "The following, the podcast, the retreat he leads; she is less evolved. 'I'm doing the work and you're not.'"
    }
   },
   "Domineering Devin": {
@@ -115,7 +126,8 @@
     "money_status": 1,
     "command_masculinity": 1,
     "immigrant_family": 3,
-    "secular_progressive": 0.1
+    "secular_progressive": 0.1,
+    "mainstream": 1
    },
    "culture_overrides": {
     "Mormon": 3,
@@ -128,7 +140,8 @@
     "money_status": "The rule comes from how things are done in his family and his club. 'That's not how we do things.' The budget and the calendar are his.",
     "command_masculinity": "The rule comes from being a man. 'A woman doesn't…' Schedules, the phone on the table, the route home.",
     "immigrant_family": "The rule comes from his mother and the elders. 'In our family the wife…' Who cooks, who visits, what she wears to the wedding.",
-    "secular_progressive": "The rule comes from his principles dressed as values. 'We agreed we don't do…' The diet, the screen rules, the friends who are 'not aligned'."
+    "secular_progressive": "The rule comes from his principles dressed as values. 'We agreed we don't do…' The diet, the screen rules, the friends who are 'not aligned'.",
+    "mainstream": "The rule comes from his principles dressed as values. 'We agreed we don't do…' The diet, the screen rules, the friends who are 'not aligned'."
    }
   },
   "Conspiratorial Corey": {
@@ -137,7 +150,8 @@
     "money_status": 0.1,
     "command_masculinity": 3,
     "immigrant_family": 0.1,
-    "secular_progressive": 1
+    "secular_progressive": 1,
+    "mainstream": 1
    },
    "culture_overrides": {
     "Conspiracy": 3,
@@ -151,7 +165,8 @@
     "money_status": "The markets are rigged, the firm is watching, only he reads the real sources; her colleagues are naive.",
     "command_masculinity": "The feds, the media, the ex who is working with them; he keeps the receipts; her friends are informants. 'Do your own research.'",
     "immigrant_family": "The government, the bank, the neighbours; nobody outside the family can be trusted and soon nobody inside it either.",
-    "secular_progressive": "Big pharma, the food system, 5G, the healer who knows; her sister the nurse is part of it. 'There are no coincidences.'"
+    "secular_progressive": "Big pharma, the food system, 5G, the healer who knows; her sister the nurse is part of it. 'There are no coincidences.'",
+    "mainstream": "Big pharma, the food system, 5G, the healer who knows; her sister the nurse is part of it. 'There are no coincidences.'"
    }
   },
   "Arrogant Avery": {
@@ -160,7 +175,8 @@
     "money_status": 3,
     "command_masculinity": 1,
     "immigrant_family": 1,
-    "secular_progressive": 3
+    "secular_progressive": 3,
+    "mainstream": 1
    },
    "culture_overrides": {
     "Bay Area Rationalist / EA": 3,
@@ -173,7 +189,8 @@
     "money_status": "Credentials, the right people, the wrong school; her work is 'cute'. 'You should update on this.'",
     "command_masculinity": "Logic versus feelings; he debates her like a stranger online. 'That's not an argument.'",
     "immigrant_family": "His degree against hers, his parents' sacrifice against her family's; she is told what she does not understand about her own culture.",
-    "secular_progressive": "He is further along, more informed, more rational; her reactions are 'unexamined'."
+    "secular_progressive": "He is further along, more informed, more rational; her reactions are 'unexamined'.",
+    "mainstream": "He is further along, more informed, more rational; her reactions are 'unexamined'."
    }
   },
   "Backhanded Blake": {
@@ -182,7 +199,8 @@
     "money_status": 3,
     "command_masculinity": 0.1,
     "immigrant_family": 1,
-    "secular_progressive": 1
+    "secular_progressive": 1,
+    "mainstream": 1
    },
    "culture_overrides": {
     "Chinese American": 3,
@@ -195,7 +213,8 @@
     "money_status": "Praise that places her: the state school, the accent, the 'scrappy' one. 'Don't make me lose face with them.'",
     "command_masculinity": "Jokes at her expense in front of the guys, then 'you know I'm kidding'.",
     "immigrant_family": "Comparisons to the cousin, the other daughter-in-law; 'your English is so good'; praise that reminds her where she came from.",
-    "secular_progressive": "Feedback framed as care; 'I say this because I love you'; her growth edges listed to friends."
+    "secular_progressive": "Feedback framed as care; 'I say this because I love you'; her growth edges listed to friends.",
+    "mainstream": "Feedback framed as care; 'I say this because I love you'; her growth edges listed to friends."
    }
   },
   "Needy Noel": {
@@ -204,7 +223,8 @@
     "money_status": 0.1,
     "command_masculinity": 0.1,
     "immigrant_family": 3,
-    "secular_progressive": 3
+    "secular_progressive": 3,
+    "mainstream": 1
    },
    "culture_overrides": {
     "Black Church": 3,
@@ -219,7 +239,8 @@
     "money_status": "Rare here; when it happens he is the one whose career stalled while hers moved and who needs her to come home early.",
     "command_masculinity": "Rare; the needy man is not admitted in this register.",
     "immigrant_family": "He cannot manage his mother, his health or his paperwork without her; the family calls her when he is upset. 'You're the only one who understands me.'",
-    "secular_progressive": "Attachment language, his inner child, his nervous system; her weekend away is abandonment. 'I don't feel safe when you're gone.'"
+    "secular_progressive": "Attachment language, his inner child, his nervous system; her weekend away is abandonment. 'I don't feel safe when you're gone.'",
+    "mainstream": "Attachment language, his inner child, his nervous system; her weekend away is abandonment. 'I don't feel safe when you're gone.'"
    }
   },
   "Adrenaline Ainsley": {
@@ -228,7 +249,8 @@
     "money_status": 1,
     "command_masculinity": 3,
     "immigrant_family": 0.1,
-    "secular_progressive": 3
+    "secular_progressive": 3,
+    "mainstream": 1
    },
    "culture_overrides": {
     "Red Pill": 3,
@@ -242,7 +264,8 @@
     "money_status": "Crypto, the startup, the deal that cannot wait; the trip booked at midnight; her caution is fear.",
     "command_masculinity": "The chute outside the boundary, the bike, the bar fight, the bet; her no is a dare. 'You used to be fun.'",
     "immigrant_family": "Rare; the intensity goes into business risk the family did not approve.",
-    "secular_progressive": "The ceremony, the festival, the plant medicine, the next retreat; stillness is death. Everything has to be intense; the object changes."
+    "secular_progressive": "The ceremony, the festival, the plant medicine, the next retreat; stillness is death. Everything has to be intense; the object changes.",
+    "mainstream": "The ceremony, the festival, the plant medicine, the next retreat; stillness is death. Everything has to be intense; the object changes."
    }
   },
   "Dependent Drew": {
@@ -251,7 +274,8 @@
     "money_status": 1,
     "command_masculinity": 0.1,
     "immigrant_family": 0.1,
-    "secular_progressive": 3
+    "secular_progressive": 3,
+    "mainstream": 1
    },
    "culture_overrides": {
     "Evangelical": 2,
@@ -285,7 +309,8 @@
     "money_status": "His career is on hold while hers pays; the applications she fills in for him; credit for trying.",
     "command_masculinity": "Rare; helplessness is not admitted in this register.",
     "immigrant_family": "His mother did everything and now she does; the paperwork, the doctor's appointments, the groceries handed back with a question.",
-    "secular_progressive": "His healing journey needs her support; he is 'not in a place to' do the thing; she does it and he is grateful."
+    "secular_progressive": "His healing journey needs her support; he is 'not in a place to' do the thing; she does it and he is grateful.",
+    "mainstream": "His healing journey needs her support; he is 'not in a place to' do the thing; she does it and he is grateful."
    }
   },
   "Storytelling Sam": {
@@ -294,7 +319,8 @@
     "money_status": 3,
     "command_masculinity": 1,
     "immigrant_family": 1,
-    "secular_progressive": 3
+    "secular_progressive": 3,
+    "mainstream": 1
    },
    "culture_overrides": {
     "Hustle Culture": 3,
@@ -307,7 +333,8 @@
     "money_status": "The exit, the second property, the plan for her to quit; the showing that never had an owner; she gave notice.",
     "command_masculinity": "The business with his boys, the land, the truck she will not need to work for; she moved for it.",
     "immigrant_family": "The family business he will take over, the house near her parents; the families have been told; the date keeps moving.",
-    "secular_progressive": "The retreat centre, the platform over the jungle, the room that will be hers; she gave notice at the studio."
+    "secular_progressive": "The retreat centre, the platform over the jungle, the room that will be hers; she gave notice at the studio.",
+    "mainstream": "The retreat centre, the platform over the jungle, the room that will be hers; she gave notice at the studio."
    }
   },
   "Tornado Toby": {
@@ -316,7 +343,8 @@
     "money_status": 1,
     "command_masculinity": 1,
     "immigrant_family": 1,
-    "secular_progressive": 3
+    "secular_progressive": 3,
+    "mainstream": 1
    },
    "culture_overrides": {},
    "his_tilt": {},
@@ -325,7 +353,8 @@
     "money_status": "The project half built, the side business, the forgotten dinner with her partners; he apologises plainly and pays for the next one.",
     "command_masculinity": "The Bronco, the garage until 3am, the plan changed at the door; her family waited; he says so and shows up early next time.",
     "immigrant_family": "Forty minutes late to the meeting with her father; he says exactly what he got wrong and asks for another time.",
-    "secular_progressive": "Hyperfocus on the new thing, the trip rebooked twice, the text storm at 2am; he owns it without being told."
+    "secular_progressive": "Hyperfocus on the new thing, the trip rebooked twice, the text storm at 2am; he owns it without being told.",
+    "mainstream": "Hyperfocus on the new thing, the trip rebooked twice, the text storm at 2am; he owns it without being told."
    }
   },
   "Blunt Bailey": {
@@ -334,7 +363,8 @@
     "money_status": 3,
     "command_masculinity": 0.1,
     "immigrant_family": 1,
-    "secular_progressive": 1
+    "secular_progressive": 1,
+    "mainstream": 1
    },
    "culture_overrides": {
     "Bay Area Rationalist / EA": 3,
@@ -347,7 +377,8 @@
     "money_status": "The spreadsheet is wrong, the plan has a flaw, in front of her boss; he fixes what he broke without being asked.",
     "command_masculinity": "Rare; bluntness here reads as dominance and belongs to another type.",
     "immigrant_family": "He tells her mother the recipe can be improved and her father the business decision was poor; he does not see the face lost, then repairs it when told.",
-    "secular_progressive": "He corrects the facilitator; he says the ceremony is pseudoscience; he still drives her there and back."
+    "secular_progressive": "He corrects the facilitator; he says the ceremony is pseudoscience; he still drives her there and back.",
+    "mainstream": "He corrects the facilitator; he says the ceremony is pseudoscience; he still drives her there and back."
    }
   },
   "Neglectful Nico": {
@@ -356,7 +387,8 @@
     "money_status": 3,
     "command_masculinity": 1,
     "immigrant_family": 1,
-    "secular_progressive": 0.1
+    "secular_progressive": 0.1,
+    "mainstream": 1
    },
    "culture_overrides": {
     "Old-Money WASP": 3,
@@ -376,7 +408,8 @@
     "money_status": "The commodore's dinner, the board lunch, the sister's remark about her people; the caterer question. 'To sit in a waiting room.'",
     "command_masculinity": "The game, the boys, the deer lease; her request is nagging.",
     "immigrant_family": "His mother and his brothers get his time and his money; she gets what is left and is told that is how a family works.",
-    "secular_progressive": "Rare; neglect here is dressed as autonomy and belongs to Alex."
+    "secular_progressive": "Rare; neglect here is dressed as autonomy and belongs to Alex.",
+    "mainstream": "Rare; neglect here is dressed as autonomy and belongs to Alex."
    }
   },
   "Avoidant Alex": {
@@ -385,7 +418,8 @@
     "money_status": 3,
     "command_masculinity": 1,
     "immigrant_family": 1,
-    "secular_progressive": 3
+    "secular_progressive": 3,
+    "mainstream": 1
    },
    "culture_overrides": {
     "Polyamorous": 3,
@@ -398,7 +432,8 @@
     "money_status": "Work, travel, the deal; closeness is scheduled and cancelled. 'If I pull back after a good night it means it mattered.'",
     "command_masculinity": "Freedom, not being tied down, the boys; she is 'not like the others' until she asks for something.",
     "immigrant_family": "He keeps her from his family and his family from her; 'it's complicated'; nothing is ever announced.",
-    "secular_progressive": "Open relationships as philosophy, 'I'm only seeing you right now', space as a value; her wanting more is attachment she should examine."
+    "secular_progressive": "Open relationships as philosophy, 'I'm only seeing you right now', space as a value; her wanting more is attachment she should examine.",
+    "mainstream": "Open relationships as philosophy, 'I'm only seeing you right now', space as a value; her wanting more is attachment she should examine."
    }
   },
   "Charming Charlie": {
@@ -407,7 +442,8 @@
     "money_status": 3,
     "command_masculinity": 1,
     "immigrant_family": 0.1,
-    "secular_progressive": 1
+    "secular_progressive": 1,
+    "mainstream": 1
    },
    "culture_overrides": {
     "Black Professional": 3,
@@ -420,7 +456,8 @@
     "money_status": "The Vineyard weekend, introduced to everyone as his, Ghana planned on the porch at 4am; then the calendar fills.",
     "command_masculinity": "The pursuit, the grand gesture, the boys told about her; then the next one.",
     "immigrant_family": "Rare; the families slow him down.",
-    "secular_progressive": "The instant depth, the 'I've never felt this easy', the trip; then the fade and the vague reasons."
+    "secular_progressive": "The instant depth, the 'I've never felt this easy', the trip; then the fade and the vague reasons.",
+    "mainstream": "The instant depth, the 'I've never felt this easy', the trip; then the fade and the vague reasons."
    }
   },
   "Pity-Party Parker": {
@@ -429,7 +466,8 @@
     "money_status": 0.1,
     "command_masculinity": 3,
     "immigrant_family": 1,
-    "secular_progressive": 1
+    "secular_progressive": 1,
+    "mainstream": 1
    },
    "culture_overrides": {
     "MAGA": 3,
@@ -443,7 +481,8 @@
     "money_status": "The partner who stole the company, the father who never respected him, the market; her job is to believe him.",
     "command_masculinity": "The system, the ex, the judge, the job he was cheated out of. 'They did a number on me.' Her disagreement is betrayal.",
     "immigrant_family": "The family that chose the brother, the country that does not recognise his degree. 'Nobody here gives a man a chance.'",
-    "secular_progressive": "His trauma, his triggers, his healing; her needs retraumatise him. 'I can't hold space for that right now.'"
+    "secular_progressive": "His trauma, his triggers, his healing; her needs retraumatise him. 'I can't hold space for that right now.'",
+    "mainstream": "His trauma, his triggers, his healing; her needs retraumatise him. 'I can't hold space for that right now.'"
    }
   }
  },
@@ -458,7 +497,8 @@
    "overrides": {
     "Black Church": 3,
     "Recovery / 12-Step": 3
-   }
+   },
+   "mainstream": 2
   },
   "Peacemaker": {
    "patriarchal_religious": 3,
@@ -470,7 +510,8 @@
     "Chinese American": 3,
     "Old-Money WASP": 3,
     "Black Manosphere": 2
-   }
+   },
+   "mainstream": 2
   },
   "Dreamer": {
    "patriarchal_religious": 1,
@@ -483,7 +524,8 @@
     "Bay Area Rationalist / EA": 3,
     "Polyamorous": 3,
     "Conservative Sunni Muslim": 2
-   }
+   },
+   "mainstream": 2
   },
   "Explorer": {
    "patriarchal_religious": 1,
@@ -496,7 +538,8 @@
     "Black Professional": 3,
     "Evangelical": 2,
     "Hustle Culture": 3
-   }
+   },
+   "mainstream": 2
   },
   "Traditionalist": {
    "patriarchal_religious": 3,
@@ -511,7 +554,8 @@
     "Wellness-Spiritual": 0.1,
     "Mormon": 3,
     "Tradwife-Recruiting": 3
-   }
+   },
+   "mainstream": 2
   },
   "Achiever": {
    "patriarchal_religious": 1,
@@ -519,7 +563,8 @@
    "command_masculinity": 1,
    "immigrant_family": 3,
    "secular_progressive": 1,
-   "overrides": {}
+   "overrides": {},
+   "mainstream": 2
   },
   "Intellectual": {
    "patriarchal_religious": 1,
@@ -529,7 +574,8 @@
    "secular_progressive": 3,
    "overrides": {
     "Bay Area Rationalist / EA": 3
-   }
+   },
+   "mainstream": 2
   },
   "Leader": {
    "patriarchal_religious": 1,
@@ -539,7 +585,8 @@
    "secular_progressive": 1,
    "overrides": {
     "Black Professional": 3
-   }
+   },
+   "mainstream": 2
   },
   "Rebel": {
    "patriarchal_religious": 1,
@@ -550,7 +597,8 @@
    "overrides": {
     "Kink/BDSM": 3,
     "Polyamorous": 3
-   }
+   },
+   "mainstream": 2
   }
  }
 }

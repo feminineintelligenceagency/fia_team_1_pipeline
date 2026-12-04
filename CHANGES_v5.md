@@ -57,6 +57,12 @@ Only these rules changed:
 
 `tools/poles.json` from the 2 Dec package is not needed; `type_rules.json` replaces it.
 
+## 4a. Her community and his (4 Dec, later)
+
+His register and her community are now drawn separately. His comes from his type (the fit table). If his register is one of the "his" scenes (Red Pill, Black Manosphere, MAGA, Conspiracy, Hustle Culture, Tradwife-Recruiting, Christian Nationalism), she is drawn from the communities listed for it in `tools/culture_profiles.csv` (`her_cultures_if_his`): a manosphere man dating a mainstream liberal woman, a Christian-nationalist man dating a suburban Catholic. Otherwise she shares his community, except one time in four when she is drawn from any community by her type. The model gets `community_vocabulary` for her and `his_community_vocabulary` for him, and is told she does not talk the way his scene talks.
+
+Three "her" communities were added with no vocabulary rows (the model writes them from its own knowledge): Mainstream liberal professional, Mainstream suburban, Latino Catholic / Mexican American. The plan and the ledger carry `his_register`.
+
 ## 4b. Input documents checked against Drive and Notion (4 Dec, afternoon)
 
 | Input | Repo had | Latest found | Action |
