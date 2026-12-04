@@ -1,5 +1,5 @@
 {
- "_source": "allowed_traits: the High Traits and Low Traits columns of 'Player Typologies and Dimensions-AI Agent May 2026 - Players.csv', mapped to the construction prompt's trait table (Boundary Violations=Boundaries-low, Compulsive Attachment=Attachment-high, Hyperlogical Thinking=Cognitive Flexibility-low, Perseverance/Perseveration=Goal Persistence). trauma: see provenance per type. Written 4 Dec 2026 by Claude for Lauren to confirm.",
+ "_source": "allowed_traits: the High Traits and Low Traits columns of FIA_Player_Typologies_and_Dimensions_19Nov2026 (Google Sheet 1KKMIuDFIJN26Uu7ITA-3sx17HAXZskyGRSV7O6H80r0, modified 19 Nov 2026), names as in the prompt's trait table. Note: FIA_17_Player_Types_Summary (modified 4 Nov) still carries the older names and traits (Boundary Violations, Compulsive Attachment, Hyperlogical Thinking); the 19 Nov sheet was taken as the later edit. Lauren to confirm. trauma: see provenance per type. 4 Dec 2026. plain_description and tell_apart: FIA_17_Player_Types_Summary (sheet 1wvnkpR1WMqh6vB5PBxig342mwjsVIIXDzVchpkRjidU, Lauren's text, modified 4 Nov 2026).",
  "types": {
   "Manipulative Morgan": {
    "allowed_traits": [
@@ -16,16 +16,18 @@
     "Gaslighting (DARVO)"
    ],
    "benign": false,
-   "trauma_provenance": "reference set 30 Nov (Moral Injury 3, Betrayal 2); DARVO added by Claude, confirm"
+   "trauma_provenance": "reference set 30 Nov (Moral Injury 3, Betrayal 2); DARVO added by Claude, confirm",
+   "plain_description": "They are in the relationship for what they can get out of it, not for the person. They read people well and become exactly what someone needs, so early on the partner feels they have met a soul mate. That feeling is the product. The two main indicators are exploitation and deceit: they take, and they lie about it. They are often unconventional, not bound by the rules other people follow, which adds to the thrill. They can perform vulnerability or distress when it helps. Underneath there is little attachment and no guilt. Later the partner feels confused, drained and unsafe. The difference from Charming Charlie: Charlie leaves once the chase is over, Morgan stays and keeps taking.",
+   "tell_apart": "like Charming Charlie they are seductive and intense, but Charlie leaves once the chase ends; Morgan stays as long as there is something to take. Marley rules through fear and dominance; Morgan rules through deceit and never needs to raise a voice. Morgan never takes accountability."
   },
   "Menacing Marley": {
    "allowed_traits": [
     "Control-high",
-    "Boundaries-low",
     "Dominance-high",
+    "Conflict-high",
+    "Boundaries-low",
     "Empathy-low",
-    "Accountability-low",
-    "Neediness-low"
+    "Accountability-low"
    ],
    "trauma": [
     "Coercive Control",
@@ -33,7 +35,9 @@
     "Gaslighting (DARVO)"
    ],
    "benign": false,
-   "trauma_provenance": "Lauren 4 Nov: Coercive Control and Psychopathy/Terror co-primary; reference set adds DARVO"
+   "trauma_provenance": "Lauren 4 Nov: Coercive Control and Psychopathy/Terror co-primary; reference set adds DARVO",
+   "plain_description": "They control through dominance and fear, and the fear is unpredictable. Threats, rage and punishment come without warning, and the partner can never work out what will set them off, so the state they live in is anxiety as much as fear. The two main indicators are dominance and control. They show little empathy and do not take responsibility. The partner learns to watch their mood constantly and stops doing anything independently. This is the most frightening form of control: the partner is afraid of what Marley will do, not just of their disapproval.",
+   "tell_apart": "Domineering Devin also controls daily life, but Devin's rules are fixed and can be learned; Marley's cannot. Arrogant Avery wants to be right; Marley wants obedience. Morgan controls through deceit and charm; Marley through force. Low empathy, no accountability."
   },
   "Egocentric Evan": {
    "allowed_traits": [
@@ -50,7 +54,9 @@
     "Humiliation"
    ],
    "benign": false,
-   "trauma_provenance": "reference set 30 Nov (NG 5, Betrayal 3); Humiliation added by Claude, confirm"
+   "trauma_provenance": "reference set 30 Nov (NG 5, Betrayal 3); Humiliation added by Claude, confirm",
+   "plain_description": "Everything is about ego and appearance. They need constant admiration and react with rage or withdrawal when criticised. They see the world as winners and losers and use comparisons constantly: to put others down and put themselves up. Relationships are transactional: what does this person do for my image? They use gaslighting, triangulation (bringing other people in to take their side) and small put-downs. The partner's job becomes keeping them supplied with praise. The difference from Arrogant Avery: Evan needs the admiration, Avery only needs to be right.",
+   "tell_apart": "Arrogant Avery wants to be right and does not need admiration; Evan cannot do without it. Pity-party Parker also wants attention, but by being the victim; Evan wants it by being a winner. Morgan uses people for what they can take; Evan uses people for how they make Evan look."
   },
   "Domineering Devin": {
    "allowed_traits": [
@@ -65,23 +71,28 @@
     "Coercive Control"
    ],
    "benign": false,
-   "trauma_provenance": "Lauren 4 Nov: Coercive Control alone, no Psychopathy/Terror"
+   "trauma_provenance": "Lauren 4 Nov: Coercive Control alone, no Psychopathy/Terror",
+   "plain_description": "They run the home like a boss. There are strict rules about routines, money, chores and even how feelings may be shown. Breaking a rule is met with shaming, presented as discipline. They are very conventional and dislike anything different or any deviation from routine. They are sure of themselves and do not show need or vulnerability. The partner feels treated like a child, with no room to decide anything.",
+   "tell_apart": "Marley rules by unpredictable fear; Devin's rules are fixed, known and enforced the same way every time. Evan needs admiration; Devin needs compliance. Morgan is unorthodox and thrives on breaking rules; Devin is the opposite. Devin does not need the partner, which is part of what makes them immovable."
   },
   "Conspiratorial Corey": {
    "allowed_traits": [
     "Isolation-high",
     "Conflict-high",
     "Control-high",
+    "Cognitive Flexibility-high",
     "Trust-low",
     "Charm-low",
-    "Cognitive Flexibility-high"
+    "Emotional Overexposure-low"
    ],
    "trauma": [
     "Coercive Control",
     "Gaslighting (DARVO)"
    ],
    "benign": false,
-   "trauma_provenance": "not in reference set; Claude guess from Isolation/Control/Trust-low, confirm"
+   "trauma_provenance": "not in reference set; Claude guess from Isolation/Control/Trust-low, confirm",
+   "plain_description": "They expect betrayal. Neutral things, such as a late reply or a friend's name, get read as threats. They ask for proof of loyalty, check, monitor and set tests. The relationship stays tense, and their suspicion cuts both people off from friends and family. They are not charming, and they do not reason things through calmly.",
+   "tell_apart": "Devin controls to keep order; Corey controls because they expect betrayal. Noel checks on the partner out of fear of losing them; Corey out of suspicion. The isolation is the defining feature."
   },
   "Arrogant Avery": {
    "allowed_traits": [
@@ -98,7 +109,9 @@
     "Moral Injury"
    ],
    "benign": false,
-   "trauma_provenance": "reference set 30 Nov"
+   "trauma_provenance": "reference set 30 Nov",
+   "plain_description": "They are the authority on every subject. They dismiss and talk over others until they stop arguing, and treat disagreement as disrespect. Being right matters more to them than being fair or close. They do not need admiration and do not play the victim; they are consistent and sure of themselves. Over time the partner stops trusting their own judgement.",
+   "tell_apart": "Evan needs the applause; Avery just needs the last word. Nico dismisses the partner's feelings in particular; Avery dismisses the partner's views on everything."
   },
   "Backhanded Blake": {
    "allowed_traits": [
@@ -114,7 +127,9 @@
     "Gaslighting (DARVO)"
    ],
    "benign": false,
-   "trauma_provenance": "reference set 30 Nov (Humiliation 3); DARVO added by Claude, confirm"
+   "trauma_provenance": "reference set 30 Nov (Humiliation 3); DARVO added by Claude, confirm",
+   "plain_description": "They never say no, they just do not do it. Procrastination, forgetting, sulking and quiet sabotage. On the surface they agree; underneath they resist. They avoid open conflict and rarely lose their temper, so there is never a clear incident to point to. The partner ends up carrying the responsibility and cannot say exactly what Blake did wrong.",
+   "tell_apart": "Avoidant Alex withdraws from closeness; Blake withdraws from responsibility. Devin controls openly through rules; Blake controls quietly through what they fail to do."
   },
   "Needy Noel": {
    "allowed_traits": [
@@ -130,7 +145,9 @@
     "Emotional Neglect"
    ],
    "benign": false,
-   "trauma_provenance": "Lauren 4 Nov"
+   "trauma_provenance": "Lauren 4 Nov",
+   "plain_description": "They are terrified of being left. They want constant closeness and reassurance, read any boundary as rejection, and escalate when they sense distance. Their emotions run high and change fast. At first the devotion feels flattering; it becomes suffocating. The partner turns into their emotional caretaker rather than an equal. The difference from Dependent Drew: Noel is driven by fear of abandonment, Drew by wanting to be looked after.",
+   "tell_apart": "Dependent Drew wants to be looked after; Noel wants not to be abandoned. Corey monitors out of suspicion; Noel out of fear of loss. Low sense of self: without the partner, Noel does not know who they are."
   },
   "Adrenaline Ainsley": {
    "allowed_traits": [
@@ -147,7 +164,9 @@
     "Emotional Neglect"
    ],
    "benign": false,
-   "trauma_provenance": "reference set 30 Nov (1 each of P/T, DARVO, Betrayal); Emotional Neglect added by Claude, confirm"
+   "trauma_provenance": "reference set 30 Nov (1 each of P/T, DARVO, Betrayal); Emotional Neglect added by Claude, confirm",
+   "plain_description": "Addiction, to a substance or a behaviour, comes first. They break promises, cycle through guilt, charm and relapse, and cannot keep themselves steady. The partner ends up managing crises, money and excuses. Trust wears down with each round. They are not trying to control the partner; the chaos does it for them.",
+   "tell_apart": "Tornado Toby is also impulsive and inconsistent, but there is no addiction driving it. Storytelling Sam promises and does not deliver, but Sam never meant to; Ainsley meant to and could not."
   },
   "Dependent Drew": {
    "allowed_traits": [
@@ -163,7 +182,9 @@
     "Emotional Neglect"
    ],
    "benign": false,
-   "trauma_provenance": "Lauren 4 Nov"
+   "trauma_provenance": "Lauren 4 Nov",
+   "plain_description": "They want a parent, not a partner. They are charming and boyish or girlish at first, with flattery, gifts and attention, but expect to be looked after, forgiven and reassured, and avoid responsibility. They use helplessness to hand burdens over, and can become jealous and possessive. The partner ends up doing the adult work for both of them and resenting it.",
+   "tell_apart": "Noel is driven by fear of abandonment; Drew by a sense that they are owed care. Parker also uses pity, but to escape blame; Drew uses it to escape work."
   },
   "Storytelling Sam": {
    "allowed_traits": [
@@ -179,33 +200,39 @@
     "Gaslighting (DARVO)"
    ],
    "benign": false,
-   "trauma_provenance": "reference set 30 Nov (Betrayal 3); DARVO added by Claude, confirm"
+   "trauma_provenance": "reference set 30 Nov (Betrayal 3); DARVO added by Claude, confirm",
+   "plain_description": "They sell the future: marriage, travel, big plans, a shared life. The promises keep the partner invested but never arrive. When challenged, they deflect or invent obstacles. They are not attached and do not persevere with anything. The partner lives between hope and disappointment, always waiting for the next chapter.",
+   "tell_apart": "Morgan future-fakes as one tactic in a larger plan; for Sam the promising is the whole pattern. Charlie disappears; Sam stays and keeps promising."
   },
   "Tornado Toby": {
    "allowed_traits": [
     "Impulsivity-high",
     "Unorthodoxy-high",
     "Sensation-seeking-high",
+    "Cognitive Flexibility-high",
     "Control-low",
-    "Dominance-low",
-    "Cognitive Flexibility-high"
+    "Dominance-low"
    ],
    "trauma": [],
    "benign": true,
-   "trauma_provenance": "benign control: no trauma"
+   "trauma_provenance": "benign control: no trauma",
+   "plain_description": "Impulsive, easily distracted and drawn to whatever is new. They bring energy and spontaneity, then lose track of plans, commitments and the partner's needs. Promises get forgotten, attention moves on, and the partner is left feeling dropped. They are not working a plan against the partner the way the predator types are; the damage comes from what they fail to notice and follow through on, and it is still damage. They can also use the diagnosis as the reason nothing is ever their fault.",
+   "tell_apart": "Ainsley's inconsistency has an addiction behind it; Toby's does not. Alex withdraws on purpose; Toby forgets."
   },
   "Blunt Bailey": {
    "allowed_traits": [
-    "Cognitive Flexibility-low",
     "Goal Persistence-high",
     "Trust-high",
-    "Impulsivity-low",
+    "Sense of Self-high",
+    "Cognitive Flexibility-low",
     "Charm-low",
     "Sensation-seeking-low"
    ],
    "trauma": [],
    "benign": true,
-   "trauma_provenance": "benign control: no trauma"
+   "trauma_provenance": "benign control: no trauma",
+   "plain_description": "Literal, direct and less tuned to social hints, with strong internal logic and focused interests. They miss emotional cues unless they are spelled out, answer feelings with logic, try to fix the problem instead of listening, and withdraw when a conversation gets heavy. They assume the relationship is fine unless told otherwise. They are not out to use or control the partner the way the predator types are, but they can be cold, dismissive and hard to reach, and the partner ends up doing all the emotional work. Think Mark Darcy at the turkey curry buffet: rude and hurtful, and still a different kind of problem from Daniel Cleaver.",
+   "tell_apart": "Nico dismisses the partner's feelings to put them down; Bailey misses them. Avery talks over the partner to win; Bailey is direct because that is how they talk."
   },
   "Neglectful Nico": {
    "allowed_traits": [
@@ -221,7 +248,9 @@
     "Humiliation"
    ],
    "benign": false,
-   "trauma_provenance": "reference set 30 Nov (EN 5, Humiliation 2)"
+   "trauma_provenance": "reference set 30 Nov (EN 5, Humiliation 2)",
+   "plain_description": "They make the partner's feelings not count. They minimise, mock or ignore them, call the partner oversensitive and themselves the logical one. That framing is itself a way of making the partner doubt their own reality. They do not take accountability and do not adapt. Over time the partner stops expressing emotions at all and feels alone inside the relationship.",
+   "tell_apart": "Bailey misses feelings; Nico dismisses them on purpose. Avery dismisses the partner's opinions; Nico dismisses the partner's emotions. Neither ever makes the partner feel validated."
   },
   "Avoidant Alex": {
    "allowed_traits": [
@@ -237,7 +266,9 @@
     "Betrayal / Exploitation"
    ],
    "benign": false,
-   "trauma_provenance": "reference set 30 Nov (EN 2); Betrayal added by Claude, confirm"
+   "trauma_provenance": "reference set 30 Nov (EN 2); Betrayal added by Claude, confirm",
+   "plain_description": "Warm when it suits them, gone when it does not. Closeness stays just out of reach behind busyness, excuses and emotional walls. The hot and cold pattern keeps the partner hoping and uncertain, living on small doses of attention. They keep the upper hand by never committing to anything.",
+   "tell_apart": "Charlie is intense and then gone; Alex is never fully there in the first place. Blake withdraws from tasks; Alex withdraws from closeness."
   },
   "Charming Charlie": {
    "allowed_traits": [
@@ -253,7 +284,9 @@
     "Betrayal / Exploitation"
    ],
    "benign": false,
-   "trauma_provenance": "reference set 30 Nov (EN 3); Betrayal added by Claude, confirm"
+   "trauma_provenance": "reference set 30 Nov (EN 3); Betrayal added by Claude, confirm",
+   "plain_description": "Seductive, intense and dramatic. They flood the partner with attention and passion, then disappear once the chase is over. They want novelty and conquest, not a relationship. The partner is left hooked on the highs and missing the person. The difference from Manipulative Morgan: Charlie's goal is the pursuit itself, Morgan's is long-term use of the partner.",
+   "tell_apart": "Morgan also charms, but to use the partner over the long term; Charlie's goal is the chase itself. Alex gives small doses; Charlie gives everything and then nothing."
   },
   "Pity-party Parker": {
    "allowed_traits": [
@@ -270,7 +303,9 @@
     "Gaslighting (DARVO)"
    ],
    "benign": false,
-   "trauma_provenance": "Lauren 4 Nov: covert grandiosity primary, Exploitation and DARVO co-secondary, NOT Emotional Neglect"
+   "trauma_provenance": "Lauren 4 Nov: covert grandiosity primary, Exploitation and DARVO co-secondary, NOT Emotional Neglect",
+   "plain_description": "They are always the victim. Past hardships and other people's faults explain everything they do. Sympathy is their tool: it gets them out of consequences and recruits rescuers. They overshare, and their stories shift. They take no accountability and show little empathy for anyone else's struggles. The partner ends up guilty, drained and responsible for Parker's happiness.",
+   "tell_apart": "Drew uses helplessness to avoid work; Parker uses victimhood to avoid blame. Evan wants to be admired; Parker wants to be pitied. Neither takes accountability."
   }
  }
 }

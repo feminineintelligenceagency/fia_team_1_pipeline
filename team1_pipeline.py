@@ -57,6 +57,7 @@ CSV_PATH = HERE / "snippets.csv"
 PROMPT_VERSION = "v5"
 PROMPT_PATH = HERE / f"FIA_Construction_Prompt_{PROMPT_VERSION}.md"
 METAPHORS_PATH = HERE / "2_FIA_Primary_Metaphors_LAKOFF_27Nov2026_v3.csv"
+PRINCIPLES_PATH = HERE / "5_FIA_Victim_Type_Principles_26Nov2026.csv"   # her voice, strengths, blind spots (mostly draft)
 TYPE_RULES_PATH = HERE / "tools" / "type_rules.json"   # allowed traits + trauma per type
 FIA_TAGS_PATH = HERE / "tools" / "fia_tags.json"       # Notion red flags, abuse moves, power imbalances
 N_COMMUNITY_ROWS = 30   # was 100; v5 asks for 3-5 markers, so a smaller, cleaner sample
@@ -150,6 +151,22 @@ def load_metaphors(player_type):
             out.append({"metaphor": r.get("canon_metaphor", ""),
                         "lakoff": r.get("Proposed Name (Lakoff form)", ""),
                         "description": (r.get("Pattern Description") or "")[:300]})
+    return out
+
+
+def load_victim_principles(victim_type):
+    """v5: the Victim Type Principles (26 Nov) for her type: voice principles,
+    strengths and blind spots as short statements. Most rows are still marked
+    draft; the status is passed through so a reviewer can see it. Lauren's 30
+    Nov complaint about the reference set was that the women's voices were not
+    written from these."""
+    if not PRINCIPLES_PATH.exists():
+        return {}
+    want = victim_type.lower().strip()
+    out = {"voice principle": [], "strength": [], "blind spot": []}
+    for r in read_csv(PRINCIPLES_PATH):
+        if (r.get("type") or "").lower().strip() == want and r.get("kind") in out:
+            out[r["kind"]].append(r.get("statement", "").strip())
     return out
 
 
@@ -258,6 +275,7 @@ def build_linguistic_profile(cast, player_lines, victim_lines, community_df):
         },
         "primary_metaphors": metaphors,
         "player_canon_metaphors": load_metaphors(cast["player"]),
+        "victim_voice_principles": load_victim_principles(cast["victim"]),
         "manipulation_vocabulary": [
             {
                 # Named to match the construction prompt, which refers to this
@@ -367,6 +385,9 @@ def build_user_message(cast, linguistic_profile_json, allowed_traits):
     ]))
     region = cast.get("region_hint") or ""
     surface = cast.get("family_surface") or ""
+    him = ", ".join(filter(None, [cast.get("him_age_band"), cast.get("him_race_ethnicity"),
+                                  cast.get("him_social_class"), cast.get("him_nativity")]))
+    how = cast.get("how_it_shows") or ""
 
     if benign:
         # v5: Lauren, 30 Nov. Benign controls must do things that really hurt
@@ -439,6 +460,23 @@ about. A reader should be able to tell which community this post comes from.
 Do not write a story ABOUT her demographics.
 
 ============================================================
+WHO THE PLAYER IS
+============================================================
+{him if him else "choose to fit the cast and the register"}
+{("How this type usually shows in this community: " + how) if how else ""}
+
+The player's type is recognisable from what the player does, never from where
+the player's family is from. Use the line above for the lever and the register
+the player would use here, and give the player an ordinary job and standing
+that fit the community.
+
+============================================================
+WHO THIS TYPE IS (FIA's description, in Lauren's words)
+============================================================
+{rule.get("plain_description", "")}
+How to tell this type from the neighbours: {rule.get("tell_apart", "")}
+
+============================================================
 THE PLAYER'S ALLOWED TRAITS (the only unes_traits tags permitted on the player)
 ============================================================
 {traits_str}
@@ -454,9 +492,11 @@ LINGUISTIC PROFILE
 {linguistic_profile_json}
 
 Use `manipulation_vocabulary` and `player_canon_metaphors` to understand how
-the player operates and thinks, `victim_voice` for how she thinks and what
-she reaches for, and `community_vocabulary` for the words and references of
-her community.
+the player operates and thinks; `victim_voice_principles` (how a woman of her
+type writes, what she is good at, what she misses) and `victim_voice` for how
+she thinks and what she reaches for; and `community_vocabulary` for the words
+and references of her community. Her voice principles decide her sentences:
+two women of different types in the same situation must not sound alike.
 
 SIGNAL DISCIPLINE. Each vocabulary line carries a signal_strength:
   - cover       : reads as completely ordinary. Most of the dialogue.
@@ -683,7 +723,7 @@ def validate(result: dict, cast: dict = None) -> list:
             if len(vals) > 2:
                 issues.append(f"{sid}: more than 2 {field}")
             for v in vals:
-                if legal and v not in legal:
+                if legal and v.strip() not in legal:
                     issues.append(f"{sid}: {field} '{v}' is not an exact FIA name")
             if field != "power_imbalances" and vals and not about_player:
                 issues.append(f"{sid}: {field} on a snippet that is not about the player")
@@ -830,6 +870,9 @@ def main():
                     help="v5: old behaviour, person drawn independently of the culture")
     ap.add_argument("--dry-run", action="store_true",
                     help="cast and build prompts but make no API calls")
+    ap.add_argument("--casts", default=None,
+                    help="v5: write from an approved plan CSV (tools/cast_scenario.py --plan-out) "
+                         "instead of drawing new casts; rows with approved=yes are used")
     args = ap.parse_args()
     force_setting = None if args.setting == "any" else args.setting
 
@@ -842,7 +885,7 @@ def main():
 
     community_df = read_csv(CSV_PATH)
     typologies_df = read_csv(
-        HERE / "Player Typologies and Dimensions-AI Agent May 2026 - Players.csv")
+        HERE / "FIA_Player_Typologies_and_Dimensions_19Nov2026.csv")
 
     caster = Caster(seed=args.seed, force_setting=force_setting,
                     exclude_benign=args.exclude_benign, family=args.family,
@@ -853,8 +896,15 @@ def main():
                 f"setting {args.setting}, model {GENERATOR_MODEL}")
     REJECTED_DIR = OUTPUTS_DIR / "rejected"
 
-    for _ in range(args.n):
-        cast, player_lines, victim_lines = caster.cast_one()
+    if args.casts:
+        from cast_scenario import load_plan
+        plan = load_plan(args.casts)
+        log("cast", f"writing {len(plan)} approved casts from {args.casts}")
+        jobs = (caster.cast_from_plan(r) for r in plan)
+    else:
+        jobs = (caster.cast_one() for _ in range(args.n * max(1, len(caster.families))))
+
+    for cast, player_lines, victim_lines in jobs:
         scenario_id = cast["scenario_id"]
 
         print(f"\n{'='*60}")

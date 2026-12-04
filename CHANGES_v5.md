@@ -57,6 +57,19 @@ Only these rules changed:
 
 `tools/poles.json` from the 2 Dec package is not needed; `type_rules.json` replaces it.
 
+## 4b. Input documents checked against Drive and Notion (4 Dec, afternoon)
+
+| Input | Repo had | Latest found | Action |
+|---|---|---|---|
+| Player trait sheet | `Player Typologies ... May 2026` CSV | Google Sheet `FIA_Player_Typologies_and_Dimensions_19Nov2026` (modified 19 Nov) | replaced by `FIA_Player_Typologies_and_Dimensions_19Nov2026.csv`; May file kept as `archive_Player_Typologies_May2026.csv`; the six allowed traits per type now come from it |
+| Player type descriptions | not in the pipeline at all | Google Sheet `FIA_17_Player_Types_Summary` (Lauren's plain descriptions, modified 4 Nov) | added as `FIA_17_Player_Types_Summary_4Nov2026.csv`; the model now gets the type's plain description and "how to tell them apart" |
+| Vocabulary | `1_FIA_Vocabulary_PLAYER_AND_VICTIM_27Nov2026.csv` | Sheet `..._FIXED_27Nov2026` | repo copy already carries the FIXED edits (same 2,437 rows, "Primary Psychopath" naming); no change |
+| Primary Metaphors | `..._27Nov2026_v3.csv` | Drive has v2 (19 Nov) only; v3 is newer | no change; now actually loaded |
+| Victim Type Principles | absent | Sheet `FIA_Victim_Type_Principles_26Nov2026` (166 rows, 12 approved, rest draft) | added as `5_FIA_Victim_Type_Principles_26Nov2026.csv`; her voice principles, strengths and blind spots go to the model, status kept |
+| Demographic base rates | three CSV tabs | Sheet modified 29 Nov; base-rate rows identical | no change |
+| Cultural vocabulary `snippets.csv` | 2,130 rows, 21 cultures | nothing newer found in Drive | no change |
+| Red flags / abuse moves | `tools/fia_tags.json` (167 / 215) | Notion databases, re-read 4 Dec | names match (spot-checked both ends of each list); validator now ignores stray whitespace |
+
 ## 5. Not changed
 
 - `tools/background.py` and `4_background_prompt_v3.md`. Background prompt v4 (twelve sections) waits for Lauren's decision on what a background may contain. Until then do not generate backgrounds for new scenarios.

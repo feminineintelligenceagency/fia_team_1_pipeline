@@ -154,7 +154,7 @@ def main():
 
     system_prompt = P.PROMPT_PATH.read_text(encoding="utf-8")
     typologies = P.read_csv(
-        REPO / "Player Typologies and Dimensions-AI Agent May 2026 - Players.csv")
+        REPO / "FIA_Player_Typologies_and_Dimensions_19Nov2026.csv")
     out_dir = REPO / a.out
 
     print(f"replaying {len(want)} cast(s) under {P.PROMPT_PATH.name} -> {a.out}/")

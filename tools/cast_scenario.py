@@ -49,6 +49,7 @@ TRANSPOSED_VICTIMS = HERE / "transposed_victim_vocabulary.csv"
 SNIPPETS = REPO / "snippets.csv"
 CULTURE_PROFILES = HERE / "culture_profiles.csv"   # v5: the modal person per culture
 FAMILY_SURFACES = HERE / "family_surfaces.json"    # v5: one surface story per victim type
+PLAYER_FIT = HERE / "player_culture_fit.json"      # v5: player x culture weights, his tilt, how it shows
 
 SETTINGS = ["romantic", "workplace", "friendship"]
 
@@ -88,6 +89,7 @@ LEDGER_FIELDS = [
     # v5 additions. An older ledger without these columns is migrated on first
     # append (see append_ledger).
     "family", "casting_mode", "prompt_version", "model",
+    "him_race_ethnicity", "him_nativity", "him_social_class", "him_age_band",
 ]
 
 
@@ -290,6 +292,77 @@ def load_family_surfaces():
 
 CLASS_LADDER = ["Lower class", "Working class", "Middle class",
                 "Upper-middle class", "Upper class"]
+AGE_LADDER = ["18-24", "25-34", "35-44", "45-54", "55-64", "65+"]
+
+
+def load_player_fit():
+    if not PLAYER_FIT.exists():
+        return {}
+    import json
+    with open(PLAYER_FIT, encoding="utf-8") as fh:
+        return json.load(fh)
+
+
+def fit_lookup(fit, player):
+    want = player.lower().strip()
+    for k, v in fit.get("types", {}).items():
+        if k.lower().strip() == want:
+            return v
+    return None
+
+
+def culture_group(fit, culture):
+    for g, members in fit.get("groups", {}).items():
+        if culture in members:
+            return g
+    return None
+
+
+def fit_weight(fit, player, culture, victim=None):
+    """3 typical, 1 possible, 0.1 rare; 1 when nothing is known.
+    Player fit times victim fit, so a culture has to suit both of them."""
+    g = culture_group(fit, culture)
+    w = 1.0
+    t = fit_lookup(fit, player)
+    if t:
+        if culture in t.get("culture_overrides", {}):
+            w *= float(t["culture_overrides"][culture])
+        elif g:
+            w *= float(t.get("weights", {}).get(g, 1.0))
+    v = (fit.get("victims") or {}).get(victim or "", None)
+    if v:
+        if culture in v.get("overrides", {}):
+            w *= float(v["overrides"][culture])
+        elif g:
+            w *= float(v.get(g, 1.0))
+    return w
+
+
+def him_for_culture(rng, profile, her, tilt):
+    """His structural fields: from the culture's profile, then multiplied by
+    the player type's tilt (Lauren's priors, e.g. Marley toward lower class
+    and raised outside the US; Drew toward white, US-born, middle class)."""
+    def tilted(pairs, key):
+        t = (tilt or {}).get(key, {})
+        return [(k, w * float(t.get(k, 1.0))) for k, w in pairs]
+    race = pick_weighted(rng, tilted(_weights(profile["race_weights"]), "race_ethnicity"))
+    nat = pick_weighted(rng, tilted(_weights(profile["nativity_weights"]), "nativity"))
+    # class: around hers, one step either way, then the tilt
+    i = CLASS_LADDER.index(her["social_class"]) if her.get("social_class") in CLASS_LADDER else 2
+    cls_pairs = [(CLASS_LADDER[j], 1.0 if j == i else 0.35)
+                 for j in range(len(CLASS_LADDER)) if abs(j - i) <= 1]
+    cls = pick_weighted(rng, tilted(cls_pairs, "social_class"))
+    # age: same band or one up (Lauren wants real age gaps in the set, so the
+    # upper band gets real weight), then the tilt
+    a = AGE_LADDER.index(her["age_band"]) if her.get("age_band") in AGE_LADDER else 1
+    age_pairs = [(AGE_LADDER[a], 1.0)]
+    if a + 1 < len(AGE_LADDER):
+        age_pairs.append((AGE_LADDER[a + 1], 0.6))
+    if a + 2 < len(AGE_LADDER):
+        age_pairs.append((AGE_LADDER[a + 2], 0.15))
+    age = pick_weighted(rng, tilted(age_pairs, "age_band"))
+    return {"him_race_ethnicity": race, "him_nativity": nat,
+            "him_social_class": cls, "him_age_band": age}
 
 
 def person_for_culture(rng, profile, base_person):
@@ -347,8 +420,13 @@ class Caster:
         self.sampler = Sampler(seed=seed)
         self.culture_profiles = load_culture_profiles() if culture_first else {}
         self.surfaces = load_family_surfaces()
-        if family and family not in {c["victim"] for c in self.grid}:
-            sys.exit(f"unknown victim type for --family: {family!r}")
+        self.fit = load_player_fit()
+        self.families = [f.strip() for f in (family or "").split(",") if f.strip()]
+        victims = {c["victim"] for c in self.grid}
+        for f in self.families:
+            if f not in victims:
+                sys.exit(f"unknown victim type for --family: {f!r}")
+        self._fam_i = 0
         if culture_first and not self.culture_profiles:
             print("[cast] WARNING tools/culture_profiles.csv missing: person "
                   "will be drawn independently of culture (old behaviour)")
@@ -401,7 +479,8 @@ class Caster:
             return 0.0
         if self.canon_only and cell["relation"] == "plausible":
             return 0.0
-        if self.family and v != self.family:
+        fam = getattr(self, "_current_family", None) or (self.families[0] if self.families else None)
+        if fam and v != fam:
             return 0.0
         # Full harmonic decay on every axis. The earlier /2 damping was too
         # soft for small batches: with one prior use a player's weight only
@@ -425,14 +504,18 @@ class Caster:
                 return c
         return scored[-1][0]
 
-    def pick_register(self):
+    def pick_register(self, player=None, victim=None):
+        """v5: culture drawn by fit to the player (Lauren's priors) times the
+        coverage penalty, so a family does not land the same culture twice
+        and a type lands where he is typical more often than where he is rare."""
         if not self.registers:
             return ""
         names = [name for name, _depth in self.registers]
         if self.culture_profiles:
             # only cultures we can build a person for
             names = [n for n in names if n in self.culture_profiles]
-        weighted = [(name, 1.0 / (1 + self.register_uses[name])) for name in names]
+        weighted = [(name, (fit_weight(self.fit, player, name, victim) if player else 1.0)
+                           / (1 + self.register_uses[name])) for name in names]
         return pick_weighted(self.rng, weighted)
 
     def pick_setting(self):
@@ -500,7 +583,41 @@ class Caster:
             i += 1
         return chosen[:n]
 
-    def cast_one(self):
+    def cast_from_plan(self, plan_row):
+        """v5: take an approved row from a plan CSV and only draw the
+        vocabulary lines for it. Everything a human approved stays as is."""
+        row = {k: "" for k in LEDGER_FIELDS}
+        row.update(plan_row)
+        player, victim, setting = row["player"], row["victim"], row["setting"] or "romantic"
+        if not row.get("scenario_id"):
+            row["scenario_id"] = f"S2-{self.next_num:03d}"
+        self.next_num += 1
+        plines = self.pick_player_lines(player, setting)
+        vlines = self.pick_victim_lines(victim, setting,
+                                        benign_only=(row.get("relation") == "benign-control"))
+        sig = Counter((r.get("signal_strength") or "").strip() for r in plines)
+        row.update({
+            "created_utc": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
+            "seed": self.seed if self.seed is not None else "",
+            "setting": setting,
+            "n_cover": sig.get("cover", 0), "n_faint": sig.get("faint leak", 0),
+            "n_clear": sig.get("clear leak", 0),
+            "player_vocab_source": ("transposed" if setting in NON_ROMANTIC else "client"),
+            "player_line_ids": " ".join(r["_id"] for r in plines),
+            "victim_line_ids": " ".join(r["_id"] for r in vlines),
+            "output_file": "", "status": "cast",
+            "casting_mode": "from-plan",
+        })
+        self.recent_ids += [r["_id"] for r in plines] + [r["_id"] for r in vlines]
+        return row, plines, vlines
+
+    def cast_one(self, family=None):
+        # v5: several families in one run share the coverage state, so a
+        # culture or player used in one family counts against the next.
+        if family is None and self.families:
+            family = self.families[self._fam_i % len(self.families)]
+            self._fam_i += 1
+        self._current_family = family
         # Setting first: it constrains which players can be cast at all.
         setting = self.pick_setting()
         cell = self.pick_cell(setting)
@@ -510,10 +627,15 @@ class Caster:
                 f"(family={self.family!r}, canon_only={self.canon_only})")
         player, victim = cell["player"], cell["victim"]
         # v5: culture first, then the person from that culture's profile.
-        register = self.pick_register()
+        register = self.pick_register(player, victim)
         person = self.sampler.person()
+        him, how = {}, ""
         if register in self.culture_profiles:
             person = person_for_culture(self.rng, self.culture_profiles[register], person)
+            t = fit_lookup(self.fit, player) or {}
+            him = him_for_culture(self.rng, self.culture_profiles[register], person, t.get("his_tilt"))
+            g = culture_group(self.fit, register)
+            how = (t.get("how_it_shows", {}) or {}).get(g, "")
 
         plines = self.pick_player_lines(player, setting)
         vlines = self.pick_victim_lines(
@@ -544,16 +666,44 @@ class Caster:
             "player_line_ids": " ".join(r["_id"] for r in plines),
             "victim_line_ids": " ".join(r["_id"] for r in vlines),
             "output_file": "", "status": "cast",
-            "family": self.family or "",
-            "casting_mode": ("family" if self.family else
+            "family": family or "",
+            "casting_mode": ("family" if family else
                              "canon-only" if self.canon_only else "all-cells")
                             + ("+culture-first" if self.culture_profiles else ""),
             "prompt_version": "", "model": "",
-            # not a ledger column; carried to the user message
-            "family_surface": self.surfaces.get(self.family or victim, ""),
+            # not ledger columns; carried to the user message
+            "family_surface": self.surfaces.get(family or victim, ""),
+            "how_it_shows": how,
         }
         row.update(person)
+        row.update(him)
         return row, plines, vlines
+
+
+PLAN_FIELDS = ["scenario_id", "family", "setting", "player", "victim", "relation", "register",
+               "age_band", "race_ethnicity", "religion", "social_class", "nativity",
+               "sexual_orientation", "gender_identity", "relationship_structure", "region_hint",
+               "him_age_band", "him_race_ethnicity", "him_social_class", "him_nativity",
+               "family_surface", "how_it_shows", "approved", "lauren_note"]
+
+
+def write_plan(rows, path):
+    """v5: the cast list as a CSV Lauren can read and correct before any
+    token is spent. Vocabulary line ids are not in it: they are re-drawn when
+    the plan is run, so the plan stays readable."""
+    with open(path, "w", encoding="utf-8", newline="") as fh:
+        w = csv.DictWriter(fh, fieldnames=PLAN_FIELDS, extrasaction="ignore")
+        w.writeheader()
+        for r in rows:
+            r = dict(r); r.setdefault("approved", ""); r.setdefault("lauren_note", "")
+            w.writerow(r)
+
+
+def load_plan(path):
+    with open(path, encoding="utf-8-sig", newline="") as fh:
+        rows = list(csv.DictReader(fh))
+    ok = [r for r in rows if (r.get("approved") or "").strip().lower() in ("yes", "y", "x", "true", "1")]
+    return ok if ok else rows
 
 
 def show_coverage():
@@ -589,12 +739,15 @@ def main():
     ap.add_argument("--exclude-benign", action="store_true",
                     help="never cast the benign contrast types")
     ap.add_argument("--family", default=None,
-                    help="one victim type: cast only her canon players and the "
-                         "benign controls, all sharing one surface story")
+                    help="one victim type, or a comma list (Caregiver,Peacemaker,...): cast only "
+                         "her canon players and the benign controls, all sharing one surface story; "
+                         "with a list, --n is per family")
     ap.add_argument("--all-cells", action="store_true",
                     help="allow 'plausible' pairings again (default: canon only)")
     ap.add_argument("--no-culture-first", action="store_true",
                     help="old behaviour: person drawn independently of culture")
+    ap.add_argument("--plan-out", default=None,
+                    help="v5: write the cast list to this CSV for review (no ledger write)")
     args = ap.parse_args()
 
     if args.coverage:
@@ -606,7 +759,8 @@ def main():
                canon_only=not args.all_cells,
                culture_first=not args.no_culture_first)
     rows, previews = [], []
-    for _ in range(args.n):
+    n_total = args.n * max(1, len(c.families))
+    for _ in range(n_total):
         row, plines, vlines = c.cast_one()
         rows.append(row)
         previews.append((row, plines, vlines))
@@ -615,6 +769,8 @@ def main():
         print(f"\n{'='*78}\n{row['scenario_id']}  [{row['setting']}]  "
               f"{row['player']} -> {row['victim']}  ({row['relation']})")
         print(f"  culture: {row['register']}  ({row.get('region_hint','')})")
+        print(f"  him    : {row.get('him_age_band','')}, {row.get('him_race_ethnicity','')}, "
+              f"{row.get('him_social_class','')}, {row.get('him_nativity','')}")
         print(f"  person : {row['age_band']}, {row['race_ethnicity']}, "
               f"{row['social_class']}, {row['nativity']}, "
               f"{row['sexual_orientation']}, {row['religion']}")
@@ -629,7 +785,11 @@ def main():
             txt = (r.get("her_language") or r.get("victim_statement") or "")
             print(f"     [{(r.get('statement_kind') or '')[:11]:<11}] {txt[:66]}")
 
-    if args.commit:
+    if args.plan_out:
+        write_plan(rows, args.plan_out)
+        print(f"\n\nplan written to {args.plan_out} ({len(rows)} casts); mark approved=yes and run "
+              f"team1_pipeline.py --casts {args.plan_out}")
+    elif args.commit:
         append_ledger(rows)
         print(f"\n\ncommitted {len(rows)} rows to {LEDGER}")
     else:

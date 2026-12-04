@@ -106,6 +106,12 @@ at work, who has the car, whose family is nearby. Make at least one of these gap
 visible in the post through facts, not labels, and in the direction that fits the player's
 type. Across a family the gaps should differ from scenario to scenario.
 
+**The player's community.** The player's type says what the player does. The community
+the player lives in says what lever the player uses and what words the player uses to do
+it: the same type uses scripture in one community, money in another, the family's
+standing in a third, and the language of healing in a fourth. Take the lever and the words
+from the player's community, never from the generic vocabulary lines.
+
 **The player's allowed traits and trauma pattern.** These are the only `unes_traits` and
 `possible_trauma` values permitted on this player. Use them for tagging (see "Snippet
 table"), and let them tell you what kind of thing this player does.

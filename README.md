@@ -87,7 +87,9 @@ Read from the project root. **Client files are never edited** — anything we wr
 | `3_FIA_Victim_Types_REFERENCE_27Nov2026.csv` | The 9 victim types: register, strengths, blind spots |
 | `4_background_prompt_v3.md` | The background-file prompt |
 | `snippets.csv` | Community phrases for 21 cultural registers |
-| `Player Typologies and Dimensions-AI Agent May 2026 - Players.csv` | 0–10 trait scores per player type |
+| `FIA_Player_Typologies_and_Dimensions_19Nov2026.csv` | 0–10 trait scores, High Traits and Low Traits per player type (replaces the May 2026 file, kept as `archive_...`) |
+| `FIA_17_Player_Types_Summary_4Nov2026.csv` | v5: Lauren's plain description and "how to tell them apart" per type |
+| `5_FIA_Victim_Type_Principles_26Nov2026.csv` | v5: her voice principles, strengths and blind spots per victim type (mostly draft) |
 | `ChatBoy — Demographic Sampling Frame … - Base rates (US adults).csv` | Draw weights for the demographic sampler |
 | `FIA_Construction_Prompt_v5.md` | The system prompt (v4 kept for comparison) |
 | `tools/type_rules.json` | v5: per player type, the six allowed traits and the trauma pattern |
