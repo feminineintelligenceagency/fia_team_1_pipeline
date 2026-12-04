@@ -781,7 +781,7 @@ class Caster:
 
 PLAN_FIELDS = ["scenario_id", "family", "setting", "player", "victim", "register",
                "age_band", "race_ethnicity", "religion", "social_class", "nativity",
-               "sexual_orientation", "gender_identity", "relationship_structure", "region_hint",
+               "sexual_orientation", "gender_identity", "partner_gender", "relationship_structure", "region_hint",
                "him_age_band", "him_race_ethnicity", "him_social_class", "him_nativity", "his_register",
                "zone", "presentation",
                "family_surface", "how_it_shows", "approved", "lauren_note"]
