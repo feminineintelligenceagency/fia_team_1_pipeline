@@ -784,7 +784,7 @@ PLAN_FIELDS = ["scenario_id", "family", "setting", "player", "victim", "register
                "sexual_orientation", "gender_identity", "partner_gender", "relationship_structure", "region_hint",
                "him_age_band", "him_race_ethnicity", "him_social_class", "him_nativity", "his_register",
                "zone", "presentation",
-               "family_surface", "how_it_shows", "approved", "lauren_note"]
+               "family_surface", "approved", "lauren_note"]
 
 
 def write_plan(rows, path):

@@ -237,6 +237,35 @@ def write_md(rows, path, c):
     Path(path).write_text("\n".join(L), encoding="utf-8")
 
 
+def place_class(c, rows, rng):
+    """Her class from the national quota, handed out in random order (not list
+    order, which left the last victim types with only lower-class women), and
+    communities with a narrow class range served first. His class is then
+    drawn around hers, as before."""
+    left = quota(len(rows), POP_CLASS)
+    order = list(range(len(rows)))
+    rng.shuffle(order)
+    order.sort(key=lambda i: len(class_fit(c, c.culture_profiles[rows[i]["register"]], POP_CLASS)))
+    for i in order:
+        r = rows[i]
+        opts = class_fit(c, c.culture_profiles[r["register"]], left) or [(k, n) for k, n in left.items() if n > 0]
+        r["social_class"] = cs.pick_weighted(rng, opts)
+        left[r["social_class"]] -= 1
+        # His class: the same as hers 54% of the time; when different, she is
+        # the higher one 66% of the time (NCFMR 2022 newlyweds: same education
+        # 53.6%; wife higher 30.5% vs husband higher 15.9%). His type's tilt
+        # (Lauren's priors, e.g. Marley toward lower class) multiplies in.
+        t = (cs.fit_lookup(c.fit, r["player"]) or {}).get("his_tilt", {}).get("social_class", {})
+        i = cs.CLASS_LADDER.index(r["social_class"])
+        opts = [(r["social_class"], 0.54)]
+        if i > 0:
+            opts.append((cs.CLASS_LADDER[i - 1], 0.46 * 0.66))
+        if i + 1 < len(cs.CLASS_LADDER):
+            opts.append((cs.CLASS_LADDER[i + 1], 0.46 * 0.34))
+        opts = [(k, w * float(t.get(k, 1.0))) for k, w in opts]
+        r["him_social_class"] = cs.pick_weighted(rng, opts)
+
+
 def place_lgbt(rows, rng):
     """Everyone straight and cisgender first, then the lesbian, bisexual and
     trans women placed as whole posts in communities where that is plausible.
@@ -312,8 +341,6 @@ def main():
                     c.register_uses[her_reg] += 1
                 person = cs.person_for_culture(c.rng, c.culture_profiles[her_reg], c.sampler.person())
                 person["race_ethnicity"] = her_race
-                person["social_class"] = cs.pick_weighted(rng, class_fit(c, c.culture_profiles[her_reg], CLS_LEFT))
-                CLS_LEFT[person["social_class"]] -= 1
                 t = cs.fit_lookup(c.fit, player) or {}
                 him = cs.him_for_culture(c.rng, c.culture_profiles[his_reg], person, t.get("his_tilt"))
                 him["him_race_ethnicity"] = his_race
@@ -321,17 +348,16 @@ def main():
                 other = "Foreign-born" if person["nativity"].startswith("US") else "US-born"
                 him["him_nativity"] = person["nativity"] if same else other
                 him["his_register"] = his_reg
-                g = cs.culture_group(c.fit, his_reg)
-                how = (t.get("how_it_shows", {}) or {}).get(g, "")
                 n += 1
                 row = {"scenario_id": f"S3-{n:03d}", "family": fam, "setting": "romantic",
                        "player": player, "victim": fam, "relation": cell["relation"],
                        "register": her_reg, "zone": zone, "presentation": "none",
-                       "family_surface": c.surfaces.get(fam, ""), "how_it_shows": how,
+                       "family_surface": c.surfaces.get(fam, ""),
                        "approved": "", "lauren_note": note}
                 row.update(person)
                 row.update(him)
                 rows.append(row)
+    place_class(c, rows, rng)
     place_lgbt(rows, rng)
     cs.write_plan(rows, args.out)
     if args.md:

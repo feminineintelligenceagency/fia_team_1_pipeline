@@ -134,3 +134,8 @@ Later the same morning Lauren put it more precisely: there is no "benign control
 ## 4g. Lesbian, bisexual and trans women (4 Dec)
 
 Lauren: a share of the posts should be lesbian or trans. `tools/make_list.py` now sets these as whole posts from her own sampling frame (Gallup 2024: lesbian 1.4%, bisexual 5.2%, transgender 1.3% of adults), so 72 posts give 1 lesbian, 4 bisexual and 1 trans woman. A lesbian's partner is a woman (new plan column `partner_gender`), and the prompt is told to write the player as a woman; bisexual women's partners are men (about nine in ten partnered bisexuals are in opposite-sex relationships, Pew 2019). A trans woman's being trans is part of her life, not the subject of the post. Where these women are placed (`LGBT_OPEN` in make_list.py) is Claude's judgment of where it is plausible, for Lauren to check.
+
+
+## 4h. After the first two outside reviews (4 Dec)
+
+Two LLM reviews of the list found real faults, now fixed: (1) her class was handed out in list order, so all eight Rebel women were lower class and seven Leader women working class; class is now assigned in random order, and his class follows the NCFMR figures (same 54%; when different, she is higher two times in three). (2) The "how_it_shows" lines were written per group of communities with one community's details (a kugel line in Mormon and Muslim households, the commodore's dinner outside Old Money) and described the type's worst move whatever the zone. They are no longer in the plan or the prompt; his community vocabulary carries his world.
