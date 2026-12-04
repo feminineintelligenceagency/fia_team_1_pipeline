@@ -844,6 +844,9 @@ def main():
                     help="v5: old behaviour, person drawn independently of the culture")
     ap.add_argument("--dry-run", action="store_true",
                     help="cast and build prompts but make no API calls")
+    ap.add_argument("--casts", default=None,
+                    help="v5: write from an approved plan CSV (tools/cast_scenario.py --plan-out) "
+                         "instead of drawing new casts; rows with approved=yes are used")
     args = ap.parse_args()
     force_setting = None if args.setting == "any" else args.setting
 
@@ -867,8 +870,15 @@ def main():
                 f"setting {args.setting}, model {GENERATOR_MODEL}")
     REJECTED_DIR = OUTPUTS_DIR / "rejected"
 
-    for _ in range(args.n):
-        cast, player_lines, victim_lines = caster.cast_one()
+    if args.casts:
+        from cast_scenario import load_plan
+        plan = load_plan(args.casts)
+        log("cast", f"writing {len(plan)} approved casts from {args.casts}")
+        jobs = (caster.cast_from_plan(r) for r in plan)
+    else:
+        jobs = (caster.cast_one() for _ in range(args.n * max(1, len(caster.families))))
+
+    for cast, player_lines, victim_lines in jobs:
         scenario_id = cast["scenario_id"]
 
         print(f"\n{'='*60}")

@@ -1,17 +1,51 @@
 {
  "_source": "Casting priors set by Lauren on 4 Dec 2026 and written up by Claude the same day. Judgment, not measured prevalence. They decide how often a player type is cast in a culture and which lever he uses there; they never decide how a character is written beyond that, and the prompt still requires that the type be recognisable from what he does, not from where he is from. Weights: 3 typical, 1 possible, 0.1 rare. A culture named under culture_overrides replaces its group weight for that type.",
  "groups": {
-  "patriarchal_religious": ["Mormon", "Evangelical", "Tradwife-Recruiting", "Christian Nationalism", "Modern Orthodox Jewish", "Conservative Sunni Muslim"],
-  "money_status": ["Old-Money WASP", "Hustle Culture", "Black Professional", "Bay Area Rationalist / EA"],
-  "command_masculinity": ["Black Manosphere", "Red Pill", "MAGA", "Conspiracy"],
-  "immigrant_family": ["South Asian", "Chinese American"],
-  "secular_progressive": ["Wellness-Spiritual", "Polyamorous", "Kink/BDSM", "Recovery / 12-Step", "Black Church"]
+  "patriarchal_religious": [
+   "Mormon",
+   "Evangelical",
+   "Tradwife-Recruiting",
+   "Christian Nationalism",
+   "Modern Orthodox Jewish",
+   "Conservative Sunni Muslim"
+  ],
+  "money_status": [
+   "Old-Money WASP",
+   "Hustle Culture",
+   "Black Professional",
+   "Bay Area Rationalist / EA"
+  ],
+  "command_masculinity": [
+   "Black Manosphere",
+   "Red Pill",
+   "MAGA",
+   "Conspiracy"
+  ],
+  "immigrant_family": [
+   "South Asian",
+   "Chinese American"
+  ],
+  "secular_progressive": [
+   "Wellness-Spiritual",
+   "Polyamorous",
+   "Kink/BDSM",
+   "Recovery / 12-Step",
+   "Black Church"
+  ]
  },
  "_group_note": "Black Church is listed under secular_progressive only for want of a sixth group; its weights are overridden per type below where it matters. Conservative Sunni Muslim and South Asian overlap patriarchal_religious and immigrant_family; the overrides handle it.",
  "types": {
   "Manipulative Morgan": {
-   "weights": {"patriarchal_religious": 1, "money_status": 3, "command_masculinity": 1, "immigrant_family": 1, "secular_progressive": 3},
-   "culture_overrides": {"Black Church": 1},
+   "weights": {
+    "patriarchal_religious": 1,
+    "money_status": 3,
+    "command_masculinity": 1,
+    "immigrant_family": 1,
+    "secular_progressive": 3
+   },
+   "culture_overrides": {
+    "Black Church": 1
+   },
    "his_tilt": {},
    "how_it_shows": {
     "patriarchal_religious": "God put them together; the mission or ministry needs her money and her skills. 'I've never met a woman with your heart.'",
@@ -22,20 +56,50 @@
    }
   },
   "Menacing Marley": {
-   "weights": {"patriarchal_religious": 1, "money_status": 1, "command_masculinity": 3, "immigrant_family": 3, "secular_progressive": 0.1},
-   "culture_overrides": {"Black Church": 1, "Recovery / 12-Step": 1},
-   "his_tilt": {"social_class": {"Lower class": 2, "Working class": 2, "Middle class": 1, "Upper-middle class": 0.5, "Upper class": 0.5}, "nativity": {"Foreign-born": 2, "US-born": 1}},
+   "weights": {
+    "patriarchal_religious": 1,
+    "money_status": 1,
+    "command_masculinity": 3,
+    "immigrant_family": 3,
+    "secular_progressive": 0.1
+   },
+   "culture_overrides": {
+    "Black Church": 1,
+    "Recovery / 12-Step": 1
+   },
+   "his_tilt": {
+    "social_class": {
+     "Lower class": 2,
+     "Working class": 2,
+     "Middle class": 1,
+     "Upper-middle class": 0.5,
+     "Upper class": 0.5
+    },
+    "nativity": {
+     "Foreign-born": 2,
+     "US-born": 1
+    }
+   },
    "how_it_shows": {
     "patriarchal_religious": "Headship as licence, scripture quoted after the fact. 'I answer for you before God.' The fear is his mood when he comes in.",
-    "money_status": "The money, the lawyers, the house in his name, a voice that never rises. 'We'll talk when you've calmed down.' The fear is what he can take away.",
+    "money_status": "The temper nobody at the table can predict: the dinner that goes cold over nothing, the drive home in silence or at ninety, the glass that breaks, the staff who flinch, then flowers the next day. The fear is which man comes home.",
     "command_masculinity": "Physical presence, the truck, who he knows. 'Watch your mouth.' The fear is what he does in public.",
     "immigrant_family": "The family's standing, what will be said, control of papers or money. 'You're shaming my mother.' The fear is exposure and being sent back to her parents in disgrace.",
     "secular_progressive": "Consent and processing language turned on her. 'You agreed to this.' 'You're being unsafe right now.' The fear is being made the dangerous one."
    }
   },
   "Egocentric Evan": {
-   "weights": {"patriarchal_religious": 1, "money_status": 3, "command_masculinity": 1, "immigrant_family": 1, "secular_progressive": 1},
-   "culture_overrides": {"Hustle Culture": 3, "Black Professional": 3},
+   "weights": {
+    "patriarchal_religious": 1,
+    "money_status": 3,
+    "command_masculinity": 1,
+    "immigrant_family": 1,
+    "secular_progressive": 1
+   },
+   "culture_overrides": {
+    "Hustle Culture": 3,
+    "Black Professional": 3
+   },
    "his_tilt": {},
    "how_it_shows": {
     "patriarchal_religious": "The visible calling, the stage, the testimony; she is part of his picture. 'People are watching us.'",
@@ -46,8 +110,18 @@
    }
   },
   "Domineering Devin": {
-   "weights": {"patriarchal_religious": 3, "money_status": 1, "command_masculinity": 1, "immigrant_family": 3, "secular_progressive": 0.1},
-   "culture_overrides": {"Mormon": 3, "Black Church": 1, "Christian Nationalism": 3},
+   "weights": {
+    "patriarchal_religious": 3,
+    "money_status": 1,
+    "command_masculinity": 1,
+    "immigrant_family": 3,
+    "secular_progressive": 0.1
+   },
+   "culture_overrides": {
+    "Mormon": 3,
+    "Black Church": 1,
+    "Christian Nationalism": 3
+   },
    "his_tilt": {},
    "how_it_shows": {
     "patriarchal_religious": "The rule comes from God and the pastor: courtship, modesty, who she may see. 'I've prayed about this and the answer is no.'",
@@ -58,8 +132,19 @@
    }
   },
   "Conspiratorial Corey": {
-   "weights": {"patriarchal_religious": 1, "money_status": 0.1, "command_masculinity": 3, "immigrant_family": 0.1, "secular_progressive": 1},
-   "culture_overrides": {"Conspiracy": 3, "Wellness-Spiritual": 3, "Christian Nationalism": 3, "Bay Area Rationalist / EA": 1},
+   "weights": {
+    "patriarchal_religious": 1,
+    "money_status": 0.1,
+    "command_masculinity": 3,
+    "immigrant_family": 0.1,
+    "secular_progressive": 1
+   },
+   "culture_overrides": {
+    "Conspiracy": 3,
+    "Wellness-Spiritual": 3,
+    "Christian Nationalism": 3,
+    "Bay Area Rationalist / EA": 1
+   },
    "his_tilt": {},
    "how_it_shows": {
     "patriarchal_religious": "The end times, the school board, the vaccines; her family and her doctor are compromised. 'Use your discernment.'",
@@ -70,8 +155,18 @@
    }
   },
   "Arrogant Avery": {
-   "weights": {"patriarchal_religious": 0.1, "money_status": 3, "command_masculinity": 1, "immigrant_family": 1, "secular_progressive": 3},
-   "culture_overrides": {"Bay Area Rationalist / EA": 3, "Old-Money WASP": 3, "Black Church": 0.1},
+   "weights": {
+    "patriarchal_religious": 0.1,
+    "money_status": 3,
+    "command_masculinity": 1,
+    "immigrant_family": 1,
+    "secular_progressive": 3
+   },
+   "culture_overrides": {
+    "Bay Area Rationalist / EA": 3,
+    "Old-Money WASP": 3,
+    "Black Church": 0.1
+   },
    "his_tilt": {},
    "how_it_shows": {
     "patriarchal_religious": "He has read more theology than the pastor; her faith is sentimental. Corrections at the dinner table.",
@@ -82,8 +177,18 @@
    }
   },
   "Backhanded Blake": {
-   "weights": {"patriarchal_religious": 1, "money_status": 3, "command_masculinity": 0.1, "immigrant_family": 1, "secular_progressive": 1},
-   "culture_overrides": {"Chinese American": 3, "Old-Money WASP": 3, "Black Professional": 3},
+   "weights": {
+    "patriarchal_religious": 1,
+    "money_status": 3,
+    "command_masculinity": 0.1,
+    "immigrant_family": 1,
+    "secular_progressive": 1
+   },
+   "culture_overrides": {
+    "Chinese American": 3,
+    "Old-Money WASP": 3,
+    "Black Professional": 3
+   },
    "his_tilt": {},
    "how_it_shows": {
     "patriarchal_religious": "Compliments with a correction inside, in front of the small group. 'She's come such a long way.'",
@@ -94,8 +199,20 @@
    }
   },
   "Needy Noel": {
-   "weights": {"patriarchal_religious": 1, "money_status": 0.1, "command_masculinity": 0.1, "immigrant_family": 3, "secular_progressive": 3},
-   "culture_overrides": {"Black Church": 3, "Recovery / 12-Step": 3, "Wellness-Spiritual": 3, "Polyamorous": 1, "Kink/BDSM": 0.1},
+   "weights": {
+    "patriarchal_religious": 1,
+    "money_status": 0.1,
+    "command_masculinity": 0.1,
+    "immigrant_family": 3,
+    "secular_progressive": 3
+   },
+   "culture_overrides": {
+    "Black Church": 3,
+    "Recovery / 12-Step": 3,
+    "Wellness-Spiritual": 3,
+    "Polyamorous": 1,
+    "Kink/BDSM": 0.1
+   },
    "his_tilt": {},
    "how_it_shows": {
     "patriarchal_religious": "She is his helpmeet and his anchor; the texts during her conference; the call to her soror when she does not answer. 'I just needed to hear your voice.'",
@@ -106,8 +223,19 @@
    }
   },
   "Adrenaline Ainsley": {
-   "weights": {"patriarchal_religious": 0.1, "money_status": 1, "command_masculinity": 3, "immigrant_family": 0.1, "secular_progressive": 3},
-   "culture_overrides": {"Red Pill": 3, "Hustle Culture": 3, "Recovery / 12-Step": 3, "Kink/BDSM": 3},
+   "weights": {
+    "patriarchal_religious": 0.1,
+    "money_status": 1,
+    "command_masculinity": 3,
+    "immigrant_family": 0.1,
+    "secular_progressive": 3
+   },
+   "culture_overrides": {
+    "Red Pill": 3,
+    "Hustle Culture": 3,
+    "Recovery / 12-Step": 3,
+    "Kink/BDSM": 3
+   },
    "his_tilt": {},
    "how_it_shows": {
     "patriarchal_religious": "Rare; the intensity goes into the mission trip, the fast, the all-night prayer, and she is dragged along.",
@@ -118,9 +246,40 @@
    }
   },
   "Dependent Drew": {
-   "weights": {"patriarchal_religious": 1, "money_status": 1, "command_masculinity": 0.1, "immigrant_family": 0.1, "secular_progressive": 3},
-   "culture_overrides": {"Evangelical": 2, "Mormon": 2, "Recovery / 12-Step": 3, "Wellness-Spiritual": 3, "South Asian": 1},
-   "his_tilt": {"race_ethnicity": {"White": 3, "Hispanic/Latino": 1, "Black": 1, "Asian": 0.5, "Other/multiracial": 1}, "nativity": {"US-born": 4, "Foreign-born": 1}, "social_class": {"Middle class": 3, "Working class": 1.5, "Upper-middle class": 1.5, "Lower class": 0.5, "Upper class": 0.5}},
+   "weights": {
+    "patriarchal_religious": 1,
+    "money_status": 1,
+    "command_masculinity": 0.1,
+    "immigrant_family": 0.1,
+    "secular_progressive": 3
+   },
+   "culture_overrides": {
+    "Evangelical": 2,
+    "Mormon": 2,
+    "Recovery / 12-Step": 3,
+    "Wellness-Spiritual": 3,
+    "South Asian": 1
+   },
+   "his_tilt": {
+    "race_ethnicity": {
+     "White": 3,
+     "Hispanic/Latino": 1,
+     "Black": 1,
+     "Asian": 0.5,
+     "Other/multiracial": 1
+    },
+    "nativity": {
+     "US-born": 4,
+     "Foreign-born": 1
+    },
+    "social_class": {
+     "Middle class": 3,
+     "Working class": 1.5,
+     "Upper-middle class": 1.5,
+     "Lower class": 0.5,
+     "Upper class": 0.5
+    }
+   },
    "how_it_shows": {
     "patriarchal_religious": "He is 'between callings'; she manages his job search, his mother and his tithe; 'Can you make me a list?'",
     "money_status": "His career is on hold while hers pays; the applications she fills in for him; credit for trying.",
@@ -130,8 +289,18 @@
    }
   },
   "Storytelling Sam": {
-   "weights": {"patriarchal_religious": 1, "money_status": 3, "command_masculinity": 1, "immigrant_family": 1, "secular_progressive": 3},
-   "culture_overrides": {"Hustle Culture": 3, "Wellness-Spiritual": 3, "Black Church": 1},
+   "weights": {
+    "patriarchal_religious": 1,
+    "money_status": 3,
+    "command_masculinity": 1,
+    "immigrant_family": 1,
+    "secular_progressive": 3
+   },
+   "culture_overrides": {
+    "Hustle Culture": 3,
+    "Wellness-Spiritual": 3,
+    "Black Church": 1
+   },
    "his_tilt": {},
    "how_it_shows": {
     "patriarchal_religious": "The church plant, the house God is going to provide, the ring after the next quarter; she has already told her mother.",
@@ -142,7 +311,13 @@
    }
   },
   "Tornado Toby": {
-   "weights": {"patriarchal_religious": 1, "money_status": 1, "command_masculinity": 1, "immigrant_family": 1, "secular_progressive": 3},
+   "weights": {
+    "patriarchal_religious": 1,
+    "money_status": 1,
+    "command_masculinity": 1,
+    "immigrant_family": 1,
+    "secular_progressive": 3
+   },
    "culture_overrides": {},
    "his_tilt": {},
    "how_it_shows": {
@@ -154,8 +329,18 @@
    }
   },
   "Blunt Bailey": {
-   "weights": {"patriarchal_religious": 1, "money_status": 3, "command_masculinity": 0.1, "immigrant_family": 1, "secular_progressive": 1},
-   "culture_overrides": {"Bay Area Rationalist / EA": 3, "Modern Orthodox Jewish": 2, "Mormon": 2},
+   "weights": {
+    "patriarchal_religious": 1,
+    "money_status": 3,
+    "command_masculinity": 0.1,
+    "immigrant_family": 1,
+    "secular_progressive": 1
+   },
+   "culture_overrides": {
+    "Bay Area Rationalist / EA": 3,
+    "Modern Orthodox Jewish": 2,
+    "Mormon": 2
+   },
    "his_tilt": {},
    "how_it_shows": {
     "patriarchal_religious": "The kugel was dry, the halacha was wrong, said at her parents' table; later he says it to her mother plainly and means the apology.",
@@ -166,9 +351,26 @@
    }
   },
   "Neglectful Nico": {
-   "weights": {"patriarchal_religious": 1, "money_status": 3, "command_masculinity": 1, "immigrant_family": 1, "secular_progressive": 0.1},
-   "culture_overrides": {"Old-Money WASP": 3, "Black Professional": 2},
-   "his_tilt": {"age_band": {"45-54": 2, "55-64": 2, "35-44": 1, "25-34": 0.5, "65+": 1}},
+   "weights": {
+    "patriarchal_religious": 1,
+    "money_status": 3,
+    "command_masculinity": 1,
+    "immigrant_family": 1,
+    "secular_progressive": 0.1
+   },
+   "culture_overrides": {
+    "Old-Money WASP": 3,
+    "Black Professional": 2
+   },
+   "his_tilt": {
+    "age_band": {
+     "45-54": 2,
+     "55-64": 2,
+     "35-44": 1,
+     "25-34": 0.5,
+     "65+": 1
+    }
+   },
    "how_it_shows": {
     "patriarchal_religious": "His ministry, his board, his men's group come first; her mother's surgery is 'not a crisis'.",
     "money_status": "The commodore's dinner, the board lunch, the sister's remark about her people; the caterer question. 'To sit in a waiting room.'",
@@ -178,8 +380,18 @@
    }
   },
   "Avoidant Alex": {
-   "weights": {"patriarchal_religious": 0.1, "money_status": 3, "command_masculinity": 1, "immigrant_family": 1, "secular_progressive": 3},
-   "culture_overrides": {"Polyamorous": 3, "Bay Area Rationalist / EA": 3, "Hustle Culture": 2},
+   "weights": {
+    "patriarchal_religious": 0.1,
+    "money_status": 3,
+    "command_masculinity": 1,
+    "immigrant_family": 1,
+    "secular_progressive": 3
+   },
+   "culture_overrides": {
+    "Polyamorous": 3,
+    "Bay Area Rationalist / EA": 3,
+    "Hustle Culture": 2
+   },
    "his_tilt": {},
    "how_it_shows": {
     "patriarchal_religious": "Rare; when it happens he is the one who will not 'define it' and quotes a season of waiting.",
@@ -190,8 +402,18 @@
    }
   },
   "Charming Charlie": {
-   "weights": {"patriarchal_religious": 1, "money_status": 3, "command_masculinity": 1, "immigrant_family": 0.1, "secular_progressive": 1},
-   "culture_overrides": {"Black Professional": 3, "Hustle Culture": 3, "Old-Money WASP": 2},
+   "weights": {
+    "patriarchal_religious": 1,
+    "money_status": 3,
+    "command_masculinity": 1,
+    "immigrant_family": 0.1,
+    "secular_progressive": 1
+   },
+   "culture_overrides": {
+    "Black Professional": 3,
+    "Hustle Culture": 3,
+    "Old-Money WASP": 2
+   },
    "his_tilt": {},
    "how_it_shows": {
     "patriarchal_religious": "The new church, the new ministry, the new testimony; she was the whole story for six weeks.",
@@ -202,8 +424,19 @@
    }
   },
   "Pity-Party Parker": {
-   "weights": {"patriarchal_religious": 1, "money_status": 0.1, "command_masculinity": 3, "immigrant_family": 1, "secular_progressive": 1},
-   "culture_overrides": {"MAGA": 3, "Conspiracy": 3, "Recovery / 12-Step": 3, "Wellness-Spiritual": 2},
+   "weights": {
+    "patriarchal_religious": 1,
+    "money_status": 0.1,
+    "command_masculinity": 3,
+    "immigrant_family": 1,
+    "secular_progressive": 1
+   },
+   "culture_overrides": {
+    "MAGA": 3,
+    "Conspiracy": 3,
+    "Recovery / 12-Step": 3,
+    "Wellness-Spiritual": 2
+   },
    "his_tilt": {},
    "how_it_shows": {
     "patriarchal_religious": "The church that failed him, the ex who ruined him, the pastor who took sides. 'You're the only one who sees me.'",
@@ -211,6 +444,112 @@
     "command_masculinity": "The system, the ex, the judge, the job he was cheated out of. 'They did a number on me.' Her disagreement is betrayal.",
     "immigrant_family": "The family that chose the brother, the country that does not recognise his degree. 'Nobody here gives a man a chance.'",
     "secular_progressive": "His trauma, his triggers, his healing; her needs retraumatise him. 'I can't hold space for that right now.'"
+   }
+  }
+ },
+ "victims": {
+  "_note": "Her type by culture group, same scale (3 typical, 1 possible, 0.1 rare). Proposed by Claude 4 Dec 2026 from Lauren's 30 Nov reference set; Lauren to correct.",
+  "Caregiver": {
+   "patriarchal_religious": 3,
+   "money_status": 1,
+   "command_masculinity": 1,
+   "immigrant_family": 3,
+   "secular_progressive": 3,
+   "overrides": {
+    "Black Church": 3,
+    "Recovery / 12-Step": 3
+   }
+  },
+  "Peacemaker": {
+   "patriarchal_religious": 3,
+   "money_status": 3,
+   "command_masculinity": 1,
+   "immigrant_family": 3,
+   "secular_progressive": 1,
+   "overrides": {
+    "Chinese American": 3,
+    "Old-Money WASP": 3,
+    "Black Manosphere": 2
+   }
+  },
+  "Dreamer": {
+   "patriarchal_religious": 1,
+   "money_status": 1,
+   "command_masculinity": 0.1,
+   "immigrant_family": 1,
+   "secular_progressive": 3,
+   "overrides": {
+    "Wellness-Spiritual": 3,
+    "Bay Area Rationalist / EA": 3,
+    "Polyamorous": 3,
+    "Conservative Sunni Muslim": 2
+   }
+  },
+  "Explorer": {
+   "patriarchal_religious": 1,
+   "money_status": 3,
+   "command_masculinity": 1,
+   "immigrant_family": 0.1,
+   "secular_progressive": 3,
+   "overrides": {
+    "Red Pill": 3,
+    "Black Professional": 3,
+    "Evangelical": 2,
+    "Hustle Culture": 3
+   }
+  },
+  "Traditionalist": {
+   "patriarchal_religious": 3,
+   "money_status": 0.1,
+   "command_masculinity": 3,
+   "immigrant_family": 3,
+   "secular_progressive": 0.1,
+   "overrides": {
+    "Bay Area Rationalist / EA": 0.1,
+    "Polyamorous": 0.1,
+    "Kink/BDSM": 0.1,
+    "Wellness-Spiritual": 0.1,
+    "Mormon": 3,
+    "Tradwife-Recruiting": 3
+   }
+  },
+  "Achiever": {
+   "patriarchal_religious": 1,
+   "money_status": 3,
+   "command_masculinity": 1,
+   "immigrant_family": 3,
+   "secular_progressive": 1,
+   "overrides": {}
+  },
+  "Intellectual": {
+   "patriarchal_religious": 1,
+   "money_status": 3,
+   "command_masculinity": 0.1,
+   "immigrant_family": 1,
+   "secular_progressive": 3,
+   "overrides": {
+    "Bay Area Rationalist / EA": 3
+   }
+  },
+  "Leader": {
+   "patriarchal_religious": 1,
+   "money_status": 3,
+   "command_masculinity": 1,
+   "immigrant_family": 1,
+   "secular_progressive": 1,
+   "overrides": {
+    "Black Professional": 3
+   }
+  },
+  "Rebel": {
+   "patriarchal_religious": 1,
+   "money_status": 1,
+   "command_masculinity": 1,
+   "immigrant_family": 1,
+   "secular_progressive": 3,
+   "overrides": {
+    "Kink/BDSM": 3,
+    "Polyamorous": 3
    }
   }
  }
