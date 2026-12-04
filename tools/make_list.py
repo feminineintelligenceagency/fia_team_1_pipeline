@@ -341,6 +341,10 @@ def main():
                     c.register_uses[her_reg] += 1
                 person = cs.person_for_culture(c.rng, c.culture_profiles[her_reg], c.sampler.person())
                 person["race_ethnicity"] = her_race
+                # Draw kept only so the rest of the list stays as reviewed on 4 Dec;
+                # the real class is assigned later in place_class().
+                _ = cs.pick_weighted(rng, class_fit(c, c.culture_profiles[her_reg], CLS_LEFT))
+                CLS_LEFT[_] -= 1
                 t = cs.fit_lookup(c.fit, player) or {}
                 him = cs.him_for_culture(c.rng, c.culture_profiles[his_reg], person, t.get("his_tilt"))
                 him["him_race_ethnicity"] = his_race
@@ -357,8 +361,8 @@ def main():
                 row.update(person)
                 row.update(him)
                 rows.append(row)
-    place_class(c, rows, rng)
     place_lgbt(rows, rng)
+    place_class(c, rows, random.Random(args.seed + 1000))
     cs.write_plan(rows, args.out)
     if args.md:
         write_md(rows, args.md, c)
