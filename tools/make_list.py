@@ -273,6 +273,7 @@ def place_class(c, rows, rng):
 
 
 GAP_SHARE = 1 / 3   # Lauren, 4 Dec: a good number of couples with large power gaps
+CONTROLLERS = ("Domineering Devin", "Menacing Marley", "Manipulative Morgan", "Conspiratorial Corey")
 
 
 def place_gaps(c, rows, rng, share=GAP_SHARE):
@@ -302,27 +303,43 @@ def place_gaps(c, rows, rng, share=GAP_SHARE):
             o.append("race")
         return o
 
-    # Lauren, 4 Dec: a good number of couples with three or more gaps at once,
-    # since stacked gaps are an early sign of abuse dynamics. In each zone a
-    # third of the gap couples get 3 or 4 gaps, a third 2, a third 1, so that
-    # counting gaps still does not tell a reader the zone.
+    # Lauren, 4 Dec: a good number of couples with three or four gaps at once,
+    # because stacked gaps are an early sign of abuse dynamics. They go on the
+    # coercive controllers (Devin, Marley, Morgan, Corey), where the gap is what
+    # he works; on a partner who is not a controller (Alex, Bailey) stacked
+    # gaps test nothing. Single and double gaps stay spread over all four
+    # zones, so that one gap alone never tells a reader the zone.
+    plan = []                     # (row index, number of gaps)
+    taken = set()
     fam_used, kind_used = Counter(), Counter()
+    n_stacked = round(want / 3)
+    ctrl = [i for i, r in enumerate(rows) if r["player"] in CONTROLLERS and len(options(r)) >= 3]
+    rng.shuffle(ctrl)
+    for j in range(n_stacked):
+        if not ctrl:
+            break
+        ctrl.sort(key=lambda i: (rows[i]["player"] == "Conspiratorial Corey",
+                                 fam_used[rows[i]["family"]], -len(options(rows[i]))))
+        i = ctrl.pop(0)
+        taken.add(i)
+        fam_used[rows[i]["family"]] += 1
+        plan.append((i, min(len(options(rows[i])), 4 if j % 2 == 0 else 3)))
+    rest = want - len(plan)
+    per_zone = {z: rest // len(zones) + (1 if k < rest % len(zones) else 0) for k, z in enumerate(zones)}
     for z in zones:
-        idx = [i for i, r in enumerate(rows) if r["zone"] == z and options(r)]
+        idx = [i for i, r in enumerate(rows) if r["zone"] == z and i not in taken and options(r)]
         rng.shuffle(idx)
-        n_z = per_zone[z]
-        targets = sorted([4 if j % 2 == 0 else 3 for j in range(n_z // 3)]
-                         + [2] * (n_z // 3) + [1] * (n_z - 2 * (n_z // 3)), reverse=True)
-        for want_k in targets:
+        for j in range(per_zone[z]):
             if not idx:
                 break
-            ok = [i for i in idx if len(options(rows[i])) >= want_k] or \
-                 [i for i in idx if len(options(rows[i])) >= min(want_k, 3)] or idx
-            ok.sort(key=lambda i: (fam_used[rows[i]["family"]], -len(options(rows[i]))))
-            i = ok[0]
-            idx.remove(i)
+            idx.sort(key=lambda i: fam_used[rows[i]["family"]])
+            i = idx.pop(0)
+            taken.add(i)
+            fam_used[rows[i]["family"]] += 1
+            plan.append((i, 2 if j % 2 == 0 else 1))
+    for i, want_k in plan:
+        if True:  # keeps the indentation of the block below
             r = rows[i]
-            fam_used[r["family"]] += 1
             opts = sorted(options(r), key=lambda k: (kind_used[k], rng.random()))
             kinds = opts[:want_k]
             notes = []
