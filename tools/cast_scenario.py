@@ -90,7 +90,7 @@ LEDGER_FIELDS = [
     # append (see append_ledger).
     "family", "casting_mode", "prompt_version", "model",
     "him_race_ethnicity", "him_nativity", "him_social_class", "him_age_band",
-    "his_register",
+    "his_register", "zone", "presentation",
 ]
 
 
@@ -301,6 +301,29 @@ CLASS_LADDER = ["Lower class", "Working class", "Middle class",
 AGE_LADDER = ["18-24", "25-34", "35-44", "45-54", "55-64", "65+"]
 
 
+TYPE_RULES_PATH = HERE / "type_rules.json"
+
+
+def load_type_rules():
+    if not TYPE_RULES_PATH.exists():
+        return {}
+    import json
+    with open(TYPE_RULES_PATH, encoding="utf-8") as fh:
+        return json.load(fh)
+
+
+def allowed_zones(rules, player):
+    want = player.lower().strip()
+    for k, v in (rules.get("types") or {}).items():
+        if k.lower().strip() == want:
+            return v.get("allowed_zones") or []
+    return []
+
+
+def zone_phases(rules, zone):
+    return ((rules.get("zones") or {}).get(zone) or {}).get("vocab_phase") or None
+
+
 def load_player_fit():
     if not PLAYER_FIT.exists():
         return {}
@@ -427,6 +450,8 @@ class Caster:
         self.culture_profiles = load_culture_profiles() if culture_first else {}
         self.surfaces = load_family_surfaces()
         self.fit = load_player_fit()
+        self.rules = load_type_rules()
+        self.zone_uses = Counter()
         self.families = [f.strip() for f in (family or "").split(",") if f.strip()]
         victims = {c["victim"] for c in self.grid}
         for f in self.families:
@@ -552,9 +577,15 @@ class Caster:
         return self.rng.choice([s for s in SETTINGS
                                 if self.setting_uses.get(s, 0) == least])
 
-    def pick_player_lines(self, player, setting, n=N_PLAYER_LINES):
+    def pick_player_lines(self, player, setting, n=N_PLAYER_LINES, phases=None):
         source = (self.transposed[(player, setting)]
                   if setting in NON_ROMANTIC else self.players[player])
+        # v5: the zone decides the phase of the lines (Risk Zone draws the
+        # opening-phase lines, Danger Zone the relational ones)
+        if phases:
+            phased = [r for r in source if (r.get("phase") or "").strip() in phases]
+            if len(phased) >= n:
+                source = phased
         pool = [r for r in source if r["_id"] not in self.recent_ids]
         if len(pool) < n:
             pool = list(source)
@@ -619,7 +650,8 @@ class Caster:
         if not row.get("scenario_id"):
             row["scenario_id"] = f"S2-{self.next_num:03d}"
         self.next_num += 1
-        plines = self.pick_player_lines(player, setting)
+        plines = self.pick_player_lines(player, setting,
+                                        phases=zone_phases(self.rules, row.get("zone") or ""))
         vlines = self.pick_victim_lines(victim, setting,
                                         benign_only=(row.get("relation") == "benign-control"))
         sig = Counter((r.get("signal_strength") or "").strip() for r in plines)
@@ -668,7 +700,17 @@ class Caster:
             g = culture_group(self.fit, his_register)
             how = (t.get("how_it_shows", {}) or {}).get(g, "")
 
-        plines = self.pick_player_lines(player, setting)
+        # v5: zone (Lauren's F-Score). The least-used allowed zone for this
+        # player, so the same man appears in different zones across a family.
+        zones = allowed_zones(self.rules, player)
+        if cell["relation"] == "benign-control":
+            zones = [z for z in zones if z in ("High consequence, low predation", "Mismatch")] or zones
+        zone = ""
+        if zones:
+            zone = min(zones, key=lambda z: (self.zone_uses[(player, z)], zones.index(z)))
+            self.zone_uses[(player, zone)] += 1
+
+        plines = self.pick_player_lines(player, setting, phases=zone_phases(self.rules, zone))
         vlines = self.pick_victim_lines(
             victim, setting, benign_only=(cell["relation"] == "benign-control"))
         sig = Counter((r.get("signal_strength") or "").strip() for r in plines)
@@ -707,6 +749,8 @@ class Caster:
             # not ledger columns; carried to the user message
             "family_surface": self.surfaces.get(family or victim, ""),
             "how_it_shows": how,
+            "zone": zone,
+            "presentation": "none",
         }
         row.update(person)
         row.update(him)
@@ -717,6 +761,7 @@ PLAN_FIELDS = ["scenario_id", "family", "setting", "player", "victim", "relation
                "age_band", "race_ethnicity", "religion", "social_class", "nativity",
                "sexual_orientation", "gender_identity", "relationship_structure", "region_hint",
                "him_age_band", "him_race_ethnicity", "him_social_class", "him_nativity", "his_register",
+               "zone", "presentation",
                "family_surface", "how_it_shows", "approved", "lauren_note"]
 
 
@@ -799,7 +844,7 @@ def main():
         previews.append((row, plines, vlines))
 
     for row, plines, vlines in previews:
-        print(f"\n{'='*78}\n{row['scenario_id']}  [{row['setting']}]  "
+        print(f"\n{'='*78}\n{row['scenario_id']}  [{row['setting']}]  [{row.get('zone','')}]  "
               f"{row['player']} -> {row['victim']}  ({row['relation']})")
         print(f"  culture: {row['register']}  ({row.get('region_hint','')})")
         print(f"  him    : {row.get('him_age_band','')}, {row.get('him_race_ethnicity','')}, "

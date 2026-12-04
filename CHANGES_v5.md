@@ -63,6 +63,12 @@ His register and her community are now drawn separately. His comes from his type
 
 Three "her" communities were added with no vocabulary rows (the model writes them from its own knowledge): Mainstream liberal professional, Mainstream suburban, Latino Catholic / Mexican American. The plan and the ledger carry `his_register`.
 
+## 4c. Zones (Lauren's F-Score) and presentation (4 Dec, later)
+
+Every cast now has a `zone`: Danger Zone (abuse is happening), Risk Zone (early warning signs, nothing has landed yet), High consequence, low predation (it hurt, he gains nothing), Mismatch (he is just not that interested). The type limits the zones (`allowed_zones` in `tools/type_rules.json`): Devin, Marley, Morgan and Corey are always Danger or Risk; Ainsley can be any of the four; Toby and Bailey as controls are High consequence or Mismatch. The caster gives a player who appears twice in a family two different zones, so the set contains same-man-different-zone pairs. The zone picks the phase of the vocabulary lines (Risk Zone draws the opening-phase lines), adds a block to the prompt saying what the post must and must not contain and what the honest one-year prediction is, and adds rules to the validator (Risk Zone: at most one abuse move and no Coercive Control or Psychopathy / Terror; High consequence and Mismatch: no abuse moves, no trauma). The zone is written into the output file for the key.
+
+`presentation` (none, autistic, ADHD) is separate from type and zone and can be attached to any cast: an autistic Devin is still Devin.
+
 ## 4b. Input documents checked against Drive and Notion (4 Dec, afternoon)
 
 | Input | Repo had | Latest found | Action |
