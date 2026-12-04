@@ -420,6 +420,15 @@ def build_user_message(cast, linguistic_profile_json, allowed_traits, profile_ha
                       "`community_vocabulary`. She does not talk the way his scene talks. How the two communities "
                       "meet is part of the story.")
     how = cast.get("how_it_shows") or ""
+    who_block = ""
+    if (cast.get("partner_gender") or "").strip().lower() == "woman":
+        who_block += ("\nThe player in this post is a WOMAN: she and the poster are a lesbian couple. "
+                      "Wherever these instructions say he, him or his about the player, write a woman "
+                      "(she, her). The player's type works the same way in a woman.\n")
+    if (cast.get("gender_identity") or "").strip().lower() == "transgender":
+        who_block += ("\nThe poster is a trans woman. That is part of her life and can show in a detail, "
+                      "the way her age or her job does. It is not what the post is about, and it is not "
+                      "the player's lever unless the type and the zone make it one.\n")
 
     if benign:
         # v5: Lauren, 4 Dec. There is no "benign control". A low-predation post
@@ -529,7 +538,7 @@ WHO THE PLAYER IS
 {him if him else "choose to fit the cast and the register"}
 {his_line}
 {("How this type usually shows in the player's community: " + how) if how else ""}
-
+{who_block}
 The player's type is recognisable from what the player does, never from where
 the player's family is from. Use the line above for the lever and the register
 the player would use here, and give the player an ordinary job and standing

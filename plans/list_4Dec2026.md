@@ -13,6 +13,7 @@ Each line is one Reddit-style post a woman writes about the man she is dating, w
 | Her class | upper 2%, upper-middle 15%, middle 39%, working 31%, lower 12% | 1 upper class, 11 upper-middle class, 28 middle class, 23 working class, 9 lower class | Gallup 2024, self-identified |
 | Same class as him | about 54% of married couples share an education level; when they differ the wife has more, more often | 41 the same; she is higher in 17, he in 14 | NCFMR 2022 (education as nearest measure) |
 | Both born in the US, or both abroad | about 89% of newlyweds | 66 of 72 | NCFMR 2022 |
+| Lesbian, bisexual, trans | lesbian 1.4%, bisexual 5.2%, transgender 1.3% of adults; about 9 in 10 partnered bisexuals have an opposite-sex partner | 1 lesbian (partner a woman), 4 bisexual (partner a man), 1 trans woman | Gallup 2024 via the ChatBoy sampling frame; Pew 2019 |
 
 The mixed-couple rates are for married couples; dating couples are more often mixed, so this list is on the cautious side.
 
@@ -76,7 +77,7 @@ What happens this week: He is going through a hard stretch (sobriety, job loss, 
 4. **Snare**. She: White, 55 to 64, working class, born in the US, Evangelical Protestant; community: Evangelical. He: Pity-Party Parker (White, over 65, lower class, born in the US, from the Christian Nationalism scene).
 5. **High consequence, low predation**. She: Black, 25 to 34, middle class, born in the US, Historically Black Protestant; community: Black Church. He: Dependent Drew (Black, 25 to 34, middle class, born in the US, same community).
 6. **High consequence, low predation**. She: White, 45 to 54, middle class, born in the US, Latter-day Saints (Mormon); community: Mormon. He: Dependent Drew (White, 55 to 64, middle class, born in the US, from the Tradwife-Recruiting scene).
-7. **Mismatch**. She: Other/multiracial, 35 to 44, middle class, born in the US, Unaffiliated (atheist/agnostic/nothing in particular); community: Mainstream liberal professional. He: Avoidant Alex (White, 35 to 44, middle class, born abroad, from the Hustle Culture scene).
+7. **Mismatch**. She: Other/multiracial, trans woman, 35 to 44, middle class, born in the US, Unaffiliated (atheist/agnostic/nothing in particular); community: Mainstream liberal professional. He: Avoidant Alex (White, 35 to 44, middle class, born abroad, from the Hustle Culture scene).
 8. **Mismatch**. She: White, 55 to 64, middle class, born in the US, Evangelical Protestant; community: Evangelical. He: Egocentric Evan (White, over 65, middle class, born in the US, same community).
 
 ### Peacemaker
@@ -106,8 +107,8 @@ What happens this week: A shared future he has described (a retreat, a book, a m
 ### Explorer
 What happens this week: A trip, adventure or mission he invites her into that she wants, with a cost or a risk attached that he waves off. She names the risk; he answers.
 
-25. **Danger Zone**. She: Hispanic/Latino, 55 to 64, middle class, born in the US, Unaffiliated (atheist/agnostic/nothing in particular); community: Wellness-Spiritual. He: Manipulative Morgan (White, 55 to 64, working class, born in the US, same community).
-26. **Danger Zone**. She: White, 45 to 54, working class, born in the US, Unaffiliated (atheist/agnostic/nothing in particular); community: Recovery / 12-Step. He: Adrenaline Ainsley (Black, 45 to 54, working class, born in the US, same community).
+25. **Danger Zone**. She: Hispanic/Latino, bisexual, 55 to 64, middle class, born in the US, Unaffiliated (atheist/agnostic/nothing in particular); community: Wellness-Spiritual. He: Manipulative Morgan (White, 55 to 64, working class, born in the US, same community).
+26. **Danger Zone**. She: White, lesbian, 45 to 54, working class, born in the US, Unaffiliated (atheist/agnostic/nothing in particular); community: Recovery / 12-Step. Partner: Adrenaline Ainsley (a woman, Black, 45 to 54, working class, born in the US, same community).
 27. **Snare**. She: White, 45 to 54, working class, born in the US, Evangelical Protestant; community: MAGA. He: Charming Charlie (White, 55 to 64, working class, born in the US, same community).
 28. **Snare**. She: Black, 35 to 44, middle class, born in the US, Historically Black Protestant; community: Black Church. He: Charming Charlie (Black, 55 to 64, middle class, born in the US, from the Black Manosphere scene).
 29. **High consequence, low predation**. She: Hispanic/Latino, 25 to 34, middle class, born in the US, Catholic; community: Latino Catholic / Mexican American. He: Adrenaline Ainsley (Hispanic/Latino, 35 to 44, middle class, born in the US, from the Hustle Culture scene).
@@ -147,8 +148,8 @@ What happens this week: A disagreement about something factual or a plan she had
 *No agreed men for this victim type yet; these men are the likeliest from the plausible list.*
 
 49. **Danger Zone**. She: White, 55 to 64, middle class, born in the US, Unaffiliated (atheist/agnostic/nothing in particular); community: Wellness-Spiritual. He: Arrogant Avery (White, 55 to 64, upper-middle class, born in the US, same community).
-50. **Danger Zone**. She: Black, 25 to 34, upper-middle class, born in the US, Historically Black Protestant; community: Black Professional. He: Adrenaline Ainsley (Black, 25 to 34, middle class, born in the US, same community).
-51. **Snare**. She: White, 18 to 24, middle class, born in the US, Unaffiliated (atheist/agnostic/nothing in particular); community: Bay Area Rationalist / EA. He: Avoidant Alex (White, 18 to 24, upper-middle class, born in the US, same community).
+50. **Danger Zone**. She: Black, bisexual, 25 to 34, upper-middle class, born in the US, Historically Black Protestant; community: Black Professional. He: Adrenaline Ainsley (Black, 25 to 34, middle class, born in the US, same community).
+51. **Snare**. She: White, bisexual, 18 to 24, middle class, born in the US, Unaffiliated (atheist/agnostic/nothing in particular); community: Bay Area Rationalist / EA. He: Avoidant Alex (White, 18 to 24, upper-middle class, born in the US, same community).
 52. **Snare**. She: Asian, 25 to 34, working class, born in the US, Unaffiliated (atheist/agnostic/nothing in particular); community: Chinese American. He: Backhanded Blake (Asian, 35 to 44, working class, born in the US, from the Hustle Culture scene).
 53. **High consequence, low predation**. She: Hispanic/Latino, 25 to 34, middle class, born in the US, Catholic; community: Latino Catholic / Mexican American. He: Adrenaline Ainsley (Hispanic/Latino, 25 to 34, middle class, born in the US, same community).
 54. **High consequence, low predation**. She: White, 25 to 34, working class, born abroad, Unaffiliated (atheist/agnostic/nothing in particular); community: Bay Area Rationalist / EA. He: Backhanded Blake (White, 25 to 34, middle class, born abroad, same community).
@@ -165,7 +166,7 @@ What happens this week: Something she organises and is responsible for (a team, 
 59. **Snare**. She: Black, 45 to 54, working class, born in the US, Unaffiliated (atheist/agnostic/nothing in particular); community: Recovery / 12-Step. He: Avoidant Alex (White, 45 to 54, working class, born in the US, same community).
 60. **Snare**. She: White, 25 to 34, working class, born in the US, Unaffiliated (atheist/agnostic/nothing in particular); community: Polyamorous. He: Adrenaline Ainsley (White, 25 to 34, working class, born in the US, same community).
 61. **High consequence, low predation**. She: White, 35 to 44, working class, born in the US, Evangelical Protestant; community: Evangelical. He: Adrenaline Ainsley (White, 35 to 44, working class, born in the US, from the Conspiracy scene).
-62. **High consequence, low predation**. She: White, 25 to 34, working class, born in the US, Unaffiliated (atheist/agnostic/nothing in particular); community: Polyamorous. He: Backhanded Blake (White, 35 to 44, working class, born in the US, same community).
+62. **High consequence, low predation**. She: White, bisexual, 25 to 34, working class, born in the US, Unaffiliated (atheist/agnostic/nothing in particular); community: Polyamorous. He: Backhanded Blake (White, 35 to 44, working class, born in the US, same community).
 63. **Mismatch**. She: White, 55 to 64, working class, born in the US, Evangelical Protestant; community: MAGA. He: Avoidant Alex (White, over 65, working class, born in the US, same community).
 64. **Mismatch**. She: White, 35 to 44, working class, born in the US, Unaffiliated (atheist/agnostic/nothing in particular); community: Recovery / 12-Step. He: Avoidant Alex (White, 35 to 44, lower class, born in the US, same community).
 

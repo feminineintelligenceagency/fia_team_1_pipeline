@@ -68,7 +68,22 @@ SAME_NATIVITY = 0.89
 # working 31, lower 12.
 POP_CLASS = {"Upper class": 2, "Upper-middle class": 15, "Middle class": 39,
              "Working class": 31, "Lower class": 12}
-CLOSE = {0: 3.0, 1: 1.0, 2: 0.15}   # her class vs her community's centre, in steps
+CLOSE = {0: 3.0, 1: 1.0, 2: 0.15}
+# Orientation and gender identity, Lauren's sampling frame ("ChatBoy -
+# Demographic Sampling Frame (4 Nov 2026)", Gallup 2024, share of US adults):
+# lesbian 1.4%, bisexual 5.2%, transgender 1.3%. Set as whole posts, like
+# race and class, so a list of 72 has 1 lesbian, 4 bisexual and 1 trans woman.
+# About nine in ten partnered bisexuals are in opposite-sex relationships
+# (Pew 2019), so a bisexual woman's partner is a man here; a lesbian's is a
+# woman. A trans woman's partner is a man unless she is also the lesbian.
+POP_LGBT = {"Lesbian": 1.4, "Bisexual": 5.2, "Transgender": 1.3}
+# Where an openly lesbian, bisexual or trans woman is plausible in the post.
+# Claude's judgment, for Lauren to check: 0 means not placed there.
+LGBT_OPEN = {"Polyamorous": 4, "Kink/BDSM": 4, "Bay Area Rationalist / EA": 3,
+             "Mainstream liberal professional": 3, "Wellness-Spiritual": 3,
+             "Recovery / 12-Step": 3, "Hustle Culture": 2, "Black Professional": 2,
+             "Mainstream suburban": 2, "Latino Catholic / Mexican American": 1,
+             "Chinese American": 1, "South Asian": 1, "Black Church": 1}   # her class vs her community's centre, in steps
 
 FAMILIES = ["Caregiver", "Peacemaker", "Dreamer", "Explorer", "Traditionalist",
             "Achiever", "Intellectual", "Leader", "Rebel"]
@@ -161,6 +176,10 @@ def write_md(rows, path, c):
          "| Same class as him | about 54% of married couples share an education level; when they differ the wife has more, more often | "
          f"{same_cls} the same; she is higher in {n-same_cls-he_up}, he in {he_up} | NCFMR 2022 (education as nearest measure) |",
          f"| Both born in the US, or both abroad | about 89% of newlyweds | {same_nat} of {n} | NCFMR 2022 |",
+         "| Lesbian, bisexual, trans | lesbian 1.4%, bisexual 5.2%, transgender 1.3% of adults; about 9 in 10 partnered bisexuals have an opposite-sex partner | "
+         + f"{sum(r.get('sexual_orientation')=='Lesbian' for r in rows)} lesbian (partner a woman), "
+         + f"{sum(r.get('sexual_orientation')=='Bisexual' for r in rows)} bisexual (partner a man), "
+         + f"{sum(r.get('gender_identity')=='Transgender' for r in rows)} trans woman | Gallup 2024 via the ChatBoy sampling frame; Pew 2019 |",
          "\nThe mixed-couple rates are for married couples; dating couples are more often mixed, so this list is on the cautious side.\n",
          ]
     # glossary: who the types are, from Lauren's own sheets
@@ -201,14 +220,56 @@ def write_md(rows, path, c):
                      + ("\n\n*No agreed men for this victim type yet; these men are the likeliest from the plausible list.*"
                         if r.get("lauren_note") else "") + "\n")
         k += 1
-        her = (f"{r['race_ethnicity']}, {age(r['age_band'])}, {r['social_class'].lower()}, "
+        extra = ""
+        if r.get("gender_identity") == "Transgender":
+            extra += ", trans woman"
+        if r.get("sexual_orientation") not in (None, "", "Heterosexual/straight"):
+            extra += f", {r['sexual_orientation'].lower()}"
+        her = (f"{r['race_ethnicity']}{extra}, {age(r['age_band'])}, {r['social_class'].lower()}, "
                f"{born(r['nativity'])}, {r['religion']}")
         scene = r.get("his_register") if r.get("his_register") and r["his_register"] != r["register"] else ""
-        him = (f"{r['player']} ({r.get('him_race_ethnicity','')}, {age(r.get('him_age_band',''))}, "
+        who = "a woman, " if r.get("partner_gender") == "woman" else ""
+        him = (f"{r['player']} ({who}{r.get('him_race_ethnicity','')}, {age(r.get('him_age_band',''))}, "
                f"{(r.get('him_social_class') or '').lower()}, {born(r.get('him_nativity'))}"
                + (f", from the {scene} scene" if scene else ", same community") + ")")
-        L.append(f"{k}. **{r['zone']}**. She: {her}; community: {r['register']}. He: {him}.")
+        L.append(f"{k}. **{r['zone']}**. She: {her}; community: {r['register']}. "
+                 f"{'Partner' if r.get('partner_gender') == 'woman' else 'He'}: {him}.")
     Path(path).write_text("\n".join(L), encoding="utf-8")
+
+
+def place_lgbt(rows, rng):
+    """Everyone straight and cisgender first, then the lesbian, bisexual and
+    trans women placed as whole posts in communities where that is plausible.
+    The lesbian's partner is a woman, so she is only placed where she and her
+    partner share a community (no 'his' scene)."""
+    n = len(rows)
+    for r in rows:
+        r["sexual_orientation"] = "Heterosexual/straight"
+        r["gender_identity"] = "Cisgender"
+        r["partner_gender"] = "man"
+    used = set()
+    def pick(k, need_same_community=False):
+        cands = [(i, LGBT_OPEN.get(r["register"], 0)) for i, r in enumerate(rows)
+                 if i not in used and LGBT_OPEN.get(r["register"], 0) > 0
+                 and (not need_same_community or r.get("his_register") == r["register"])]
+        if not cands:
+            return None
+        i = cs.pick_weighted(rng, cands)
+        used.add(i)
+        return rows[i]
+    for _ in range(int(n * POP_LGBT["Lesbian"] / 100 + 0.5)):
+        r = pick("Lesbian", need_same_community=True)
+        if r:
+            r["sexual_orientation"] = "Lesbian"
+            r["partner_gender"] = "woman"
+    for _ in range(int(n * POP_LGBT["Bisexual"] / 100 + 0.5)):
+        r = pick("Bisexual")
+        if r:
+            r["sexual_orientation"] = "Bisexual"
+    for _ in range(int(n * POP_LGBT["Transgender"] / 100 + 0.5)):
+        r = pick("Transgender")
+        if r:
+            r["gender_identity"] = "Transgender"
 
 
 def main():
@@ -271,6 +332,7 @@ def main():
                 row.update(person)
                 row.update(him)
                 rows.append(row)
+    place_lgbt(rows, rng)
     cs.write_plan(rows, args.out)
     if args.md:
         write_md(rows, args.md, c)
