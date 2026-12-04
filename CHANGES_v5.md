@@ -125,6 +125,8 @@ Set `OPENAI_GENERATOR_MODEL` in `.env`; the model name is now recorded in the le
 Lauren decided the posts are written first and the test pairs chosen afterwards by reading them. `tools/make_list.py` replaces the pair caster (now in `plans/archive/`). It gives eight posts per victim type, two per zone, and matches the couples to US figures: her race (2020 Census), the couple's race by Pew's intermarriage rates by sex, her class (Gallup 2024), the couple's class gap (NCFMR 2022, education as the nearest measure), and birthplace (NCFMR 2022). The steps are in the README under "The test set: three steps". `--seed 21` reproduces `plans/list_4Dec2026.csv` exactly.
 
 
-## 4f. "Benign" renamed "non-predatory" (4 Dec)
+## 4f. No "benign control" (4 Dec)
 
 Lauren: Toby and Bailey are not harmless; they can have serious consequences and be hard to deal with. The label `benign-control` said otherwise, and it was in the prompt the model reads. It is now `non-predatory` in the casting grid, the plan, the code and the prompt, and the prompt lets their cost be large and lets them fail to repair it. The old value is still accepted when reading older plans.
+
+Later the same morning Lauren put it more precisely: there is no "benign control" at all. A post with no predation belongs in the High consequence, low predation quadrant (or Mismatch), like life with a partner who is depressed or has bipolar disorder: serious consequences, very hard, but a different thing from predation or grooming. So the zone, not the man's type, now decides whether a post is low-predation, in the prompt, the validator and the choice of her vocabulary. The `relation` column is gone from the plan CSV; the casting grid keeps its internal label only to know which men may be cast for which women.
