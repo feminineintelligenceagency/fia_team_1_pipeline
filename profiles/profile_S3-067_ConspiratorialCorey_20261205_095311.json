@@ -1,0 +1,517 @@
+{
+  "scenario_metadata": {
+    "scenario_id": "S3-067",
+    "setting": "romantic",
+    "target_register": "Hustle Culture",
+    "player_type": "Conspiratorial Corey",
+    "victim_type": "Rebel",
+    "pairing": "",
+    "vocabulary_source": "client"
+  },
+  "primary_metaphors": [
+    "Loyalty-as-Continually-Lapsing",
+    "Neutral-Acts-as-Evidence",
+    "Outside-World-as-Contaminating",
+    "Vigilance-as-the-Only-Safety",
+    "Reality-as-Concealing-Surface",
+    "Self-as-Decoder"
+  ],
+  "player_canon_metaphors": [
+    {
+      "metaphor": "Reality-as-Concealing-Surface",
+      "lakoff": "REALITY IS A CONCEALING SURFACE",
+      "description": "Conceptualizes the visible world as a surface hiding a truer hostile reality beneath - things are not what they seem, there's more going on, something is being hidden, the real story is underneath. Ordinary appearances are framed as cover for concealed designs."
+    },
+    {
+      "metaphor": "Self-as-Decoder",
+      "lakoff": "PERCEPTION IS CODE-BREAKING",
+      "description": "Conceptualizes themselves as uniquely able to read hidden signs, decode signals, see patterns, connect dots that others miss. They are framed as the perceptive detective and others as naive marks who take the surface at face value."
+    },
+    {
+      "metaphor": "Neutral-Acts-as-Evidence",
+      "lakoff": "THE RELATIONSHIP IS A CRIMINAL INVESTIGATION",
+      "description": "Conceptualizes ordinary neutral behaviors as clues, signs, tells, and proof in a case they are building - a late text, a glance, a changed routine all become exhibits. Everyday life is framed as a forensic investigation in which the partner is the suspect."
+    },
+    {
+      "metaphor": "Loyalty-as-Continually-Lapsing",
+      "lakoff": "TRUST IS A DEPLETING SUBSTANCE",
+      "description": "Conceptualizes trust as something that drains, expires, or must be constantly renewed rather than as a standing condition - the partner has to keep earning it, prove it again, demonstrate it. Loyalty is framed as a depleting resource that any ambiguity exhausts."
+    },
+    {
+      "metaphor": "Outside-World-as-Contaminating",
+      "lakoff": "THE OUTSIDE WORLD IS A CONTAGION",
+      "description": "Conceptualizes the partner's outside contacts as sources of poison, infection, or corruption - people get in the partner's ear, turn the partner against them, plant ideas, poison the partner's mind. The social world is framed as a vector of contamination they must quarantine the partner from."
+    },
+    {
+      "metaphor": "Vigilance-as-the-Only-Safety",
+      "lakoff": "SAFETY IS UNBROKEN SENTRY DUTY",
+      "description": "Conceptualizes constant alertness as the sole protection against inevitable betrayal - they can't let their guard down, have to stay alert, must watch closely, can't be caught off guard. Relaxation is framed as dangerous exposure."
+    }
+  ],
+  "victim_voice_principles": {
+    "voice principle": [
+      "She uses challenging questions more than statements of feeling: who decided, why, and what it would have accomplished.",
+      "She has few warm or connective words. She rarely says she misses, needs or relies on anyone.",
+      "A strong feeling comes out as irritation, a dry remark, or an argument. She doesn't name hurt.",
+      "She reports what someone said to her and then what she said back or did next. The comeback or the action carries her opinion.",
+      "She talks about herself through what she decided and did on her own. She doesn't ask whether she was right.",
+      "Her attitude is in her wording. She is dry and pointed: \"apparently\", \"that's what they told me, anyway\", a question she already knows the answer to, or the exact thing she said back. She doesn't apologise or soften."
+    ],
+    "strength": [
+      "She wants to know who made the rule.",
+      "She notices who gets an exception.",
+      "She means it when she says people can do what they want.",
+      "She'll call someone out when everyone else lets it pass.",
+      "She'd rather solve a problem herself than be checked up on.",
+      "She'll keep arguing after she gets what she asked for."
+    ],
+    "blind spot": [
+      "She can hand over small decisions and still feel like each one was hers.",
+      "She questions everybody's version until it's his.",
+      "She hears concern as somebody deciding for her.",
+      "She gives someone extra credit for seeing things the way she does.",
+      "She trusts bluntness more than tact.",
+      "She admires a big risk and skips over who's taking it."
+    ]
+  },
+  "manipulation_vocabulary": [
+    {
+      "tell_mechanism": "sole-exception (rare to let someone in)",
+      "his_language": "You're the first person in a long time I've let all the way in. I don't say that lightly. I need you to know how rare it is that I'm doing this.",
+      "her_experience": "He told me I'm the first person in years he's let all the way in, and that it's rare for him. Being trusted that much by someone so guarded feels like a real responsibility, and an honor.",
+      "expert_notices": "Honeymoon version: the sole-exception gift WITHOUT the withdrawal threat (cut 'don't make me regret it / walls back up'); pure intoxicating distinction. The conditional-leash seam removed entirely for honeymoon. She feels rare and chosen.",
+      "signal_strength": "cover",
+      "phase": ""
+    },
+    {
+      "tell_mechanism": "total-attention",
+      "his_language": "You do this hand thing when you're deciding what to say.",
+      "her_experience": "I feel seen in this detailed way that is flattering and a little disorienting.",
+      "expert_notices": "Micro-observation offered as intimacy. Indistinguishable from an attentive partner's noticing; the only tell is the degree of attention it implies. Seam dormant.",
+      "signal_strength": "cover",
+      "phase": ""
+    },
+    {
+      "tell_mechanism": "the safe inner circle (honeymoon draw)",
+      "his_language": "The world's a colder, more calculating place than you want to believe, trust me. But in here, with me, you're safe. I will always have your back, no matter what. As long as we've got each other, nothing out there can touch us.",
+      "her_experience": "He describes the outside world as cold and untrustworthy but makes our relationship feel like a fortress where I'm completely safe and protected. After feeling unsteady for so long, that fierce certainty that he'll always protect me is deeply reassuring.",
+      "expert_notices": "Fortress-of-Two, honeymoon DRAW. Targets the seed of isolated (fortress vs world). Reads as safe/protected/chosen early. The treadmill dormant.",
+      "signal_strength": "cover",
+      "phase": ""
+    },
+    {
+      "tell_mechanism": "screens-out-social-life",
+      "his_language": "I like a woman who's family-oriented, not big on the party scene.",
+      "her_experience": "He has wholesome values and wants a quiet family life, which feels safe.",
+      "expert_notices": "He is filtering for someone who won't resist when he demands she stop going out or meeting people.",
+      "signal_strength": "cover",
+      "phase": "target-search"
+    },
+    {
+      "tell_mechanism": "screens-for-small-circle",
+      "his_language": "I want someone who's happiest with a small, close circle.",
+      "her_experience": "He is low-drama and prefers a few deep connections over a bunch of fake friends.",
+      "expert_notices": "He is hunting for a target who is easily cut off from her remaining friends under the guise of filtering drama.",
+      "signal_strength": "cover",
+      "phase": "target-search"
+    },
+    {
+      "tell_mechanism": "total-attention",
+      "his_language": "I remember pretty much everything you've told me. I don't know, it all stuck.",
+      "her_experience": "His memory makes me feel treasured, though I also feel like I'm being filed away in a way I can't quite name.",
+      "expert_notices": "Recall as devotion, with 'I don't know' disclaiming effort so it reads as involuntary rather than collected. Clinically indistinguishable from an attentive partner. Seam dormant.",
+      "signal_strength": "cover",
+      "phase": ""
+    },
+    {
+      "tell_mechanism": "security-draw (his intensity as devotion)",
+      "his_language": "I don't do this halfway. When I'm in, I'm all the way in, and I will fight for us harder than anyone's ever fought for you. Believe that.",
+      "her_experience": "His intensity is unlike anything, he's so completely devoted and protective. I've never had someone be this all-in on me. It feels like finally being someone's whole world.",
+      "expert_notices": "Attachment8/Intensity7 as overwhelming devotion (all the way in, fight for us); meets the security need with felt total commitment. Clinically: the strong early bond reflecting complementary security needs. She reads it as being someone's whole world. Seam (the intensity will become surveillance) dormant.",
+      "signal_strength": "cover",
+      "phase": ""
+    },
+    {
+      "tell_mechanism": "safe but watched residue",
+      "his_language": "I like knowing where you are. It's not about checking up, it just makes me feel like I can keep you safe even when we're apart.",
+      "her_experience": "Being chosen by him, being the one person he trusts in a world he finds so threatening, feels like a rare kind of closeness, and I treasure it. But I've started watching my own words and movements to avoid the gentle questions, doubting friends I used to love, and my world has quietly narrowed to mostly him. I feel off-kilter, a little on edge, and increasingly alone with him.",
+      "expert_notices": "Residue. Targets all three: disoriented (off-kilter), apprehensive (on edge), isolated (narrowed to him). Names no tactic; the early safe/chosen feeling still present.",
+      "signal_strength": "faint leak",
+      "phase": ""
+    },
+    {
+      "tell_mechanism": "loyalty-pact",
+      "his_language": "I'm ride or die once I'm in. Are you that kind of person?",
+      "her_experience": "I want to be that loyal for him, and I feel quietly tested in a way I rush to pass.",
+      "expert_notices": "Loyalty framed as a binary trait and then asked as a question, so the only acceptable answer commits her in advance. Fealty-as-identity rather than fealty-as-conduct. She feels tested and wants to pass.",
+      "signal_strength": "faint leak",
+      "phase": ""
+    },
+    {
+      "tell_mechanism": "outside-opinions-devalued",
+      "his_language": "I like a partner who doesn't rely on outside opinions for her choices.",
+      "her_experience": "He respects my independent thinking and wants us to make our own path.",
+      "expert_notices": "He is cutting off her access to objective third-party reality checks and advice.",
+      "signal_strength": "faint leak",
+      "phase": "target-search"
+    },
+    {
+      "tell_mechanism": "discernment-as-depth",
+      "his_language": "I can read a person's real intentions in about thirty seconds.",
+      "her_experience": "He sounds sharp, like nobody could fool him. I'd feel safer with someone who sees people that clearly.",
+      "expert_notices": "Loyalty becomes totalizing; later, she must prove she is equally all-in.",
+      "signal_strength": "faint leak",
+      "phase": "self-advertisement"
+    },
+    {
+      "tell_mechanism": "his-word-over-others",
+      "his_language": "I need someone who trusts me over what anyone else says.",
+      "her_experience": "He wants a deep unshakable trust where we don't let outsiders ruin our bond.",
+      "expert_notices": "He is pre-emptively discrediting her family and friends so she won't listen to their warnings.",
+      "signal_strength": "clear leak",
+      "phase": "target-search"
+    }
+  ],
+  "victim_voice": [
+    {
+      "her_language": "My boss called the new receptionist sweetheart in front of everybody. Nobody said a word, so I asked him if he'd learned her name yet.",
+      "statement_kind": "strength",
+      "metaphor": "baseline (no metaphor)",
+      "expert_notices": "Strength: She'll call someone out when everyone else lets it pass. He could readily address her by name, and nobody else challenged how he spoke to her."
+    },
+    {
+      "her_language": "He quit his job to open a bar with no investors. The loan's in my name because my credit's better. Everyone else I know would rather stay safe and miserable.",
+      "statement_kind": "blind spot",
+      "metaphor": "Risk-as-Stake",
+      "expert_notices": "Blind spot: She takes a big gamble as proof he doesn't play it safe like everyone else, and skips over who's covering the bet. She's the one legally on the hook for the loan."
+    },
+    {
+      "her_language": "My friend wants me to report back every time I talk to the union about my suspension. I filed the grievance. What does auditing my calls get her?",
+      "statement_kind": "strength",
+      "metaphor": "baseline (no metaphor)",
+      "expert_notices": "Strength: She'd rather solve a problem herself than be checked up on. She filed the grievance herself, and the friend doesn't need to supervise that."
+    },
+    {
+      "her_language": "He said my family handles every disagreement by taking a vote. Finally, somebody gets it. I told him he could read the whole group chat.",
+      "statement_kind": "blind spot",
+      "metaphor": "Truth-as-Hidden-Country",
+      "expert_notices": "Blind spot: She gives someone extra credit for seeing things the way she does. He echoed a view she already holds, which says little about how he'll handle her family's private messages."
+    },
+    {
+      "her_language": "My boyfriend wanted a report after every call I made about my eviction notice. I fought it on my own and won. Who asked him to supervise?",
+      "statement_kind": "strength",
+      "metaphor": "baseline (no metaphor)",
+      "expert_notices": "Strength: She'd rather solve a problem herself than be checked up on. She resolved it herself and hasn't agreed to be monitored."
+    },
+    {
+      "her_language": "He said my boss likes people who ask permission to breathe. Finally somebody at work gets it. I gave him the email chain I'd kept to myself.",
+      "statement_kind": "blind spot",
+      "metaphor": "Truth-as-Hidden-Country",
+      "expert_notices": "Blind spot: She gives someone extra credit for seeing things the way she does. Agreement doesn't show how carefully he'll treat what she shared."
+    }
+  ],
+  "community_vocabulary": [
+    {
+      "snippet": "My LPs",
+      "type": "phrase",
+      "translation": "Limited partners — investors in his fund"
+    },
+    {
+      "snippet": "I'm protecting my energy",
+      "type": "phrase",
+      "translation": "He's refusing emotional engagement — using wellness vocabulary"
+    },
+    {
+      "snippet": "He's not on my level",
+      "type": "phrase",
+      "translation": "Status difference framed as objective hierarchy"
+    },
+    {
+      "snippet": "Specific leather bag (Goyard / Hermès)",
+      "type": "status signal",
+      "translation": "Specific high-status accessories"
+    },
+    {
+      "snippet": "I need a partner who's running at my pace",
+      "type": "phrase",
+      "translation": "He needs someone equally optimization-committed and won't slow down for you"
+    },
+    {
+      "snippet": "I'm in deep work",
+      "type": "phrase",
+      "translation": "He can't be interrupted — using Cal Newport's vocabulary"
+    },
+    {
+      "snippet": "I'm in monk mode",
+      "type": "phrase",
+      "translation": "He's saying he's focused/withdrawn from social life — coded for intense work/optimization mindset"
+    },
+    {
+      "snippet": "Acquired",
+      "type": "lifestyle marker",
+      "translation": "Company was bought — signals successful exit"
+    },
+    {
+      "snippet": "I'm optimizing",
+      "type": "phrase",
+      "translation": "He's improving his systems — applied broadly to his life"
+    },
+    {
+      "snippet": "Founder retreats",
+      "type": "lifestyle marker",
+      "translation": "Invitation-only founder gatherings"
+    },
+    {
+      "snippet": "I need someone who understands that the work comes first",
+      "type": "phrase",
+      "translation": "He needs you to accept that his work will always be the priority"
+    },
+    {
+      "snippet": "What's your AUM?",
+      "type": "question",
+      "translation": "Finance-bro variant — how much money do you manage"
+    },
+    {
+      "snippet": "Operator",
+      "type": "lifestyle marker",
+      "translation": "Self-description as someone who runs things"
+    },
+    {
+      "snippet": "No bag / carries nothing",
+      "type": "status signal",
+      "translation": "Carrying nothing signals busy-and-important"
+    },
+    {
+      "snippet": "Are you in any masterminds?",
+      "type": "question",
+      "translation": "He's asking whether you're in paid high-status networking circles"
+    },
+    {
+      "snippet": "What do you do?",
+      "type": "question",
+      "translation": "He's checking where you fall in the status hierarchy — founder is top corporate worker is bottom"
+    },
+    {
+      "snippet": "Landmark Forum",
+      "type": "lifestyle marker",
+      "translation": "Specific self-development program — sometimes considered cult-adjacent"
+    },
+    {
+      "snippet": "OMAD",
+      "type": "lifestyle marker",
+      "translation": "One meal a day — stricter fasting protocol"
+    },
+    {
+      "snippet": "Pre-seed",
+      "type": "lifestyle marker",
+      "translation": "Earliest stage funding — often signals aspirational rather than established"
+    },
+    {
+      "snippet": "I'm protecting my time",
+      "type": "phrase",
+      "translation": "He's refusing demands on his attention — using wellness vocabulary to dignify it"
+    },
+    {
+      "snippet": "Hoffman Process",
+      "type": "lifestyle marker",
+      "translation": "Week-long psychological retreat"
+    },
+    {
+      "snippet": "Cap table",
+      "type": "vocabulary",
+      "translation": "The list of who owns equity in the company"
+    },
+    {
+      "snippet": "I'm not playing small anymore",
+      "type": "phrase",
+      "translation": "He's upgraded ambitions — often signals leaving past relationships behind"
+    },
+    {
+      "snippet": "Porsche Taycan",
+      "type": "status signal",
+      "translation": "Specific car signaling current EV money"
+    },
+    {
+      "snippet": "NMN / NAD+ supplements",
+      "type": "lifestyle marker",
+      "translation": "Specific longevity-focused supplements"
+    },
+    {
+      "snippet": "My mission",
+      "type": "phrase",
+      "translation": "His life purpose framed as military operation"
+    },
+    {
+      "snippet": "What's your morning routine?",
+      "type": "question",
+      "translation": "He's checking whether you're disciplined about optimization or just a normal person"
+    },
+    {
+      "snippet": "Peptides",
+      "type": "lifestyle marker",
+      "translation": "Specific performance/longevity compounds"
+    },
+    {
+      "snippet": "Strategic Coach",
+      "type": "lifestyle marker",
+      "translation": "Dan Sullivan founder coaching program"
+    },
+    {
+      "snippet": "I'm on the sell-side",
+      "type": "phrase",
+      "translation": "He works in investment banking or sales"
+    }
+  ],
+  "his_community_vocabulary": [
+    {
+      "snippet": "What I'm building",
+      "type": "phrase",
+      "translation": "His current project as identity"
+    },
+    {
+      "snippet": "I'm protecting my time",
+      "type": "phrase",
+      "translation": "He's refusing to give you his attention and using boundary-speak to dignify it"
+    },
+    {
+      "snippet": "I have goals",
+      "type": "phrase",
+      "translation": "Standard self-positioning suggesting he's pre-occupied with goals"
+    },
+    {
+      "snippet": "She's career-focused",
+      "type": "phrase about a woman",
+      "translation": "Said critically — her career is treated as a problem"
+    },
+    {
+      "snippet": "Raw milk",
+      "type": "lifestyle marker",
+      "translation": "Unpasteurized milk — illegal in many states; accessing it signals worldview commitment"
+    },
+    {
+      "snippet": "You bring peace to my life",
+      "type": "phrase",
+      "translation": "He likes that you don't push back on him"
+    },
+    {
+      "snippet": "I'm on TRT",
+      "type": "lifestyle marker",
+      "translation": "Testosterone replacement therapy — body-optimization commitment"
+    },
+    {
+      "snippet": "I'm focused on myself right now",
+      "type": "phrase",
+      "translation": "He's making himself unavailable for relationship engagement"
+    },
+    {
+      "snippet": "You're wife material",
+      "type": "phrase",
+      "translation": "Same as above — early evaluation against marriage criteria"
+    },
+    {
+      "snippet": "I have a vision",
+      "type": "phrase",
+      "translation": "His goal framed as visionary self-direction"
+    },
+    {
+      "snippet": "I'm playing the long game",
+      "type": "phrase",
+      "translation": "Strategic framing of dating"
+    },
+    {
+      "snippet": "You're not like other women",
+      "type": "phrase",
+      "translation": "He's set up a category called other women who are bad and you're currently the exception"
+    },
+    {
+      "snippet": "I'm focused on my mission",
+      "type": "phrase",
+      "translation": "His goals are what matter and your needs come second to them"
+    },
+    {
+      "snippet": "Powerlifting",
+      "type": "lifestyle marker",
+      "translation": "Specific strength sport focused on max lifts"
+    },
+    {
+      "snippet": "Creatine",
+      "type": "lifestyle marker",
+      "translation": "Foundational performance supplement"
+    },
+    {
+      "snippet": "I lift",
+      "type": "lifestyle marker",
+      "translation": "Weightlifting as identity marker — masculinity through physical strength"
+    },
+    {
+      "snippet": "Bucharest / Romania",
+      "type": "lifestyle marker",
+      "translation": "Tate's earlier base — signals Tate-adjacency for older red-pill"
+    },
+    {
+      "snippet": "She's the right kind of woman",
+      "type": "phrase about a woman",
+      "translation": "Approval against his pre-set criteria for acceptable women"
+    },
+    {
+      "snippet": "What does she bring to the table?",
+      "type": "phrase about a woman",
+      "translation": "He's treating women as offering value in exchange for what he provides — usually said about others but reveals his framework"
+    },
+    {
+      "snippet": "Thailand",
+      "type": "lifestyle marker",
+      "translation": "Travel to Thailand — sometimes sex-tourism-adjacent sometimes legitimate"
+    },
+    {
+      "snippet": "I just got back from Dubai",
+      "type": "lifestyle marker",
+      "translation": "Tate-adjacency — Andrew Tate's base"
+    },
+    {
+      "snippet": "Dialed in",
+      "type": "phrase",
+      "translation": "Same as locked in — he's focused and disciplined"
+    },
+    {
+      "snippet": "Muay Thai",
+      "type": "lifestyle marker",
+      "translation": "Thai kickboxing as manosphere martial art"
+    },
+    {
+      "snippet": "You have to think for yourself",
+      "type": "phrase",
+      "translation": "Awakening framing crossover with conspiracy"
+    },
+    {
+      "snippet": "She's not getting any younger",
+      "type": "phrase about a woman",
+      "translation": "Pressure framing of woman's age"
+    },
+    {
+      "snippet": "Where do your parents come from?",
+      "type": "question",
+      "translation": "In red-pill context — probing for cultural background that might mean you have more traditional values"
+    },
+    {
+      "snippet": "In my bag",
+      "type": "phrase",
+      "translation": "He's performing well — generational slang for being on his game"
+    },
+    {
+      "snippet": "She's high quality",
+      "type": "phrase about a woman",
+      "translation": "Approval against transactional criteria"
+    },
+    {
+      "snippet": "I'm looking for someone family-oriented",
+      "type": "phrase",
+      "translation": "Coded for traditional gender expectations"
+    },
+    {
+      "snippet": "Running with the pack",
+      "type": "phrase",
+      "translation": "Same — network framing"
+    }
+  ]
+}

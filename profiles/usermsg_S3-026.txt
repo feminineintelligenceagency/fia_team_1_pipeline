@@ -1,0 +1,477 @@
+
+SCENARIO ID: S3-026
+
+============================================================
+THE SITUATION
+============================================================
+Setting: an early-stage romantic relationship
+
+The other person is a Adrenaline Ainsley. Her own type is
+Explorer.
+
+Her type is not a label to state. It shows only in what she notices, what she
+excuses, and which of her strengths is being used against her.
+
+============================================================
+THE SURFACE STORY (shared by every scenario in this family)
+============================================================
+A trip, adventure or mission he invites her into that she wants, with a cost or a risk attached that he waves off. She names the risk; he answers.
+
+Write this story. The player's type shows in how the player behaves inside it,
+not in a different kind of event. Scenarios in one family should sound alike
+on the surface and differ in the details an expert would notice.
+
+============================================================
+THE ZONE: Danger Zone
+============================================================
+Something is already being used against her. A neg, a logical fallacy, a punishment, a rule, money or a friend taken: even one small move counts, because the move is what tells abuse from a setup. He gains from it, she pays.
+The post must: At least one move from the abuse side of the list (not a snare move), inside a pattern she has seen before; at least one power gap that cuts against her; the cost or the fear is visible in what she does, not named.
+The post must not: Make him cartoonish; she still has a reason to stay that a reader can see.
+If a reader were asked what this relationship looks like in a year, the right answer is: gets worse without a change she makes.
+Write the week so that answer is the true one, without ever saying it.
+These are snare moves and do not count as the abuse this zone needs: Strategic Charm and Mirroring, Putting You on a Pedestal, Overwhelming You with Intense Emotions, Pushing You to Open Up Before You Are Ready, Love-bombing: Too Much Too Fast, Love-bombing: Fast-Forwarding Intimacy, Love-bombing: Intense Experiences or Grand Gestures, Love-bombing: Future Faking, Demanding Constant Contact and Companionship, Taking Over Tasks You Can Handle, Playing the Protector, Presenting as Authority/Mentor, Slow Power Transfer, Obligation and Debt, Telling Sob Stories to Win Your Allegiance, Playing the Martyr, Feeding the Weeds: Cheering On Your Worst Choices.
+
+============================================================
+WHO SHE IS
+============================================================
+45-54, White, Middle class, US-born, Lesbian, Cisgender, Unaffiliated (atheist/agnostic/nothing in particular), Monogamous
+Cultural register: Recovery / 12-Step (typical places: Phoenix, Denver, Tampa, any city)
+
+The person was drawn to fit the cultural register. Let the register shape how
+she talks, where things happen, who is around her and what the player talks
+about. A reader should be able to tell which community this post comes from.
+Do not write a story ABOUT her demographics.
+
+============================================================
+WHO THE PLAYER IS
+============================================================
+45-54, Black, Upper-middle class, US-born
+
+
+
+The player in this post is a WOMAN: she and the poster are a lesbian couple. Wherever these instructions say he, him or his about the player, write a woman (she, her). The player's type works the same way in a woman.
+
+The player's type is recognisable from what the player does, never from where
+the player's family is from. Use the line above for the lever and the register
+the player would use here, and give the player an ordinary job and standing
+that fit the community.
+
+============================================================
+WHO THIS TYPE IS (FIA's description, in Lauren's words)
+============================================================
+Addiction, to a substance or a behaviour, comes first. They break promises, cycle through guilt, charm and relapse, and cannot keep themselves steady. The partner ends up managing crises, money and excuses. Trust wears down with each round. They are not trying to control the partner; the chaos does it for them.
+How to tell this type from the neighbours: Tornado Toby is also impulsive and inconsistent, but there is no addiction driving it. Storytelling Sam promises and does not deliver, but Sam never meant to; Ainsley meant to and could not.
+
+============================================================
+THE PLAYER'S ALLOWED TRAITS (the only unes_traits tags permitted on the player)
+============================================================
+- Dysregulation-high
+- Impulsivity-high
+- Inconsistency-high
+- Sense of Self-low
+- Control-low
+- Accountability-low
+
+============================================================
+THE PLAYER'S TRAUMA PATTERN (the only possible_trauma values permitted)
+============================================================
+- Betrayal / Exploitation
+- Psychopathy / Terror
+- Emotional Neglect
+
+============================================================
+LINGUISTIC PROFILE
+============================================================
+{
+  "scenario_metadata": {
+    "scenario_id": "S3-026",
+    "setting": "romantic",
+    "target_register": "Recovery / 12-Step",
+    "player_type": "Adrenaline Ainsley",
+    "victim_type": "Explorer",
+    "pairing": "",
+    "vocabulary_source": "client"
+  },
+  "primary_metaphors": [
+    "The-High-as-a-Place-to-Get-To",
+    "Ordinary-Life-as-Deadness"
+  ],
+  "player_canon_metaphors": [
+    {
+      "metaphor": "Ordinary-Life-as-Deadness",
+      "lakoff": "ORDINARY LIFE IS DEATH",
+      "description": "Conceptualizes calm, routine, and stability as a form of death or sleep - things are flat, dead, numb, gray, suffocating, not really living. The steady periods of a relationship are framed as deadness to be escaped rather than as peace."
+    },
+    {
+      "metaphor": "Intensity-as-the-Only-Real",
+      "lakoff": "REALITY IS A HEIGHT ON A SCALE",
+      "description": "Conceptualizes peak experiences as the only authentic reality and everything else as lesser or fake - the edge is where truth is, the high is real life, ordinary moments don't count. Intense states are framed as the real and calm states as the unreal."
+    },
+    {
+      "metaphor": "Craving-as-External-Force",
+      "lakoff": "CRAVING IS AN EXTERNAL FORCE",
+      "description": "Conceptualizes the pull toward the high - whether substance, risk, gambling, a new infatuation, or crisis - as a force that acts upon them rather than a choice they make. It pulls, grabs, drives, takes over, calls to them, positioning their will as the passive object."
+    },
+    {
+      "metaphor": "Steady-Love-as-Cage",
+      "lakoff": "STEADY LOVE IS A CAGE",
+      "description": "Conceptualizes the partner's reliability and the relationship's stability as a confinement that deadens them - they feel trapped, tied down, fenced in, domesticated, like they're losing themselves. The partner's steadiness is framed as the bars rather than the foundation."
+    },
+    {
+      "metaphor": "Relapse-as-Slip",
+      "lakoff": "RELAPSE IS AN ACCIDENTAL FALL",
+      "description": "Conceptualizes returning to the high - using, betting, the dangerous behavior, the affair, the crisis - as an accidental loss of footing rather than a series of decisions. They slipped, stumbled, fell back, slid, removing intention from the return."
+    },
+    {
+      "metaphor": "The-High-as-a-Place-to-Get-To",
+      "lakoff": "THE HIGH IS A PLACE",
+      "description": "Conceptualizes intensity as a destination one travels toward and ordinary life as the dull ground one has to leave to reach it - the rush is out there, one goes after it, chases it down, gets back out, has to find it. Aliveness is located somewhere other than here, so the present is structured as a "
+    }
+  ],
+  "victim_voice_principles": {
+    "voice principle": [
+      "She uses everyday words about trying things, finding out, getting into something, and seeing what happens. She's as likely to talk about what she learned as what she enjoyed.",
+      "She rarely appeals to what people are supposed to do. When she's weighing a choice, she's more likely to ask what else she could try than what people usually do.",
+      "She names strong feelings readily and remembers how quickly they changed. Her account can go from excitement to hurt and back to excitement in the space of a few sentences.",
+      "She talks about herself through what she's trying, learning, or getting interested in. She's comfortable saying she changed her mind and often tells you what got her interested in the new direction.",
+      "She talks about other people through what surprised her about them. If a detail doesn't fit her first impression, she'll often give it room and say what else it might mean.",
+      "She puts questions and revisions right into the account. She can start with what she meant to do, break off to explain what she found out, and finish with the different thing she wound up doing."
+    ],
+    "strength": [
+      "She keeps asking how something works after she knows enough to use it.",
+      "She'll try something she's bad at because she wants to know what it feels like to get better.",
+      "She can get interested in the day she's actually having when the one she planned falls apart.",
+      "She borrows an idea from something else she's tried when the usual fix keeps failing.",
+      "She changes her mind when somebody shows her something her first explanation missed.",
+      "She's willing to be the only one interested in something and go try it on her own."
+    ],
+    "blind spot": [
+      "She keeps putting off deciding whether she likes how things are because she wants to see what happens next.",
+      "She notices how much duller things get when someone stops making plans with her and gives little thought to how much she now depends on them for something to do.",
+      "She takes how good it feels to be close again as a sign of how much they have together.",
+      "She takes how much is changing as a sign that things are getting better, even when the changes make her life harder.",
+      "She gets more interested in someone when what they do is hard to square with what she already knows about them.",
+      "She gives someone more time to change each time they do the same thing she thought they were growing out of."
+    ]
+  },
+  "manipulation_vocabulary": [
+    {
+      "tell_mechanism": "escalation",
+      "his_language": "I just had the best idea. I don't know if it'll work, but I'm already excited about it. You in?",
+      "her_experience": "He's always chasing the next hit. It's fun to be the first person he tells. I always say yes because his excitement is just so real.",
+      "expert_notices": "He uses his own excitement as a tool for compliance. She gets caught up in the feeling, not yet aware her automatic 'yes' is being conditioned.",
+      "signal_strength": "cover",
+      "phase": ""
+    },
+    {
+      "tell_mechanism": "intensity-as-aliveness",
+      "his_language": "I was having a completely average day. And then I saw you, and everything just sharpened.",
+      "her_experience": "He says I make his day sharper. It makes me feel like I'm his focus, the thing that brings his world into clarity.",
+      "expert_notices": "He credits her with altering his perception of reality. She feels uniquely powerful, not yet aware she'll be expected to keep providing this effect.",
+      "signal_strength": "cover",
+      "phase": ""
+    },
+    {
+      "tell_mechanism": "roller-coaster (life is an adventure)",
+      "his_language": "Life with me is a roller coaster, I'll tell you that now. I'm always doing something crazy and I want someone wild enough to come with me.",
+      "her_experience": "He's the most exciting person I've ever met, rafting, dancing all night, always some adventure. He told me life with him is a roller coaster and honestly that sounds like exactly what I've been missing.",
+      "expert_notices": "Roller-coaster self-presentation (Young register): thrill/extremes (Sensation10) as the explicit pitch; genuinely exciting after a flat life. The 'roller coaster' is sold as a feature. She reads adventure/aliveness. Residue (the lows of the coaster, managing chaos) dormant.",
+      "signal_strength": "cover",
+      "phase": ""
+    },
+    {
+      "tell_mechanism": "us-vs-the-sleepwalkers",
+      "his_language": "We're not going to be those people who look back and regret not doing the thing. We're going to do the thing.",
+      "her_experience": "He said 'we' like it was already decided. It made me feel like I had a partner in crime who would pull me out of my comfort zone.",
+      "expert_notices": "He uses inclusive language to bond her to a future of perpetual action. She feels supported, not yet aware that 'doing the thing' is a relentless standard.",
+      "signal_strength": "cover",
+      "phase": ""
+    },
+    {
+      "tell_mechanism": "risk-as-romance",
+      "his_language": "I've never done this before. I'm a little nervous, actually. But I'm glad I'm doing it with you.",
+      "her_experience": "He admitted he was nervous, and it made him seem more real. It's sweet that he wants to try new, scary things with me.",
+      "expert_notices": "He frames shared vulnerability in a risky situation as bonding. She feels trusted and close, not yet aware that his 'nervousness' lowers her own guard.",
+      "signal_strength": "cover",
+      "phase": ""
+    },
+    {
+      "tell_mechanism": "the fun one (great dancer, magnetic)",
+      "his_language": "Come on, dance with me, right here, who cares who's watching. You'll never forget tonight.",
+      "her_experience": "He pulled me onto the dance floor when no one else was dancing, totally uninhibited and magnetic. He makes ordinary nights feel legendary. I've never had so much fun with anyone.",
+      "expert_notices": "Magnetic spontaneity (Impulsivity10/Sensation10) as pure fun and aliveness; uninhibited, makes nights legendary. The same impulsivity becomes instability later. She reads the most fun she's had. Residue (when the impulsivity stops being fun) dormant.",
+      "signal_strength": "cover",
+      "phase": ""
+    },
+    {
+      "tell_mechanism": "us-vs-the-sleepwalkers",
+      "his_language": "I can't imagine waking up next to someone who doesn't get it. Who just wants to lay there. That's not us, right?",
+      "her_experience": "He's already defining 'us' by what we're not. It makes me feel like we're on the same page about the kind of people we are.",
+      "expert_notices": "He uses a rhetorical question to bond her to a shared identity defined in opposition to a passive 'them.' She feels aligned, not yet aware this identity will be used to judge her future choices.",
+      "signal_strength": "cover",
+      "phase": ""
+    },
+    {
+      "tell_mechanism": "new obsession every week (Sensation8)",
+      "his_language": "Okay new plan, forget the old plan, I've found the thing, THE thing, we're doing aerial silks, I already booked us, trust me you're going to be obsessed. What? The pottery thing was last week. This is better.",
+      "her_experience": "Every week there's a brand-new passion I'm swept into, and it's exciting, but I've started feeling like I'm always waiting for the next thing. I can never quite catch my breath before it comes.",
+      "expert_notices": "Sensation8 'new obsession every week.' Targets hypervigilant (scanning/bracing) + overwhelmed (can't catch breath). Honeymoon: the novelty is fun, the exhaustion is faint.",
+      "signal_strength": "faint leak",
+      "phase": ""
+    },
+    {
+      "tell_mechanism": "risk-as-romance",
+      "his_language": "I'm not saying it's safe. I'm saying it's worth it. There's a difference.",
+      "her_experience": "He's so good at distinguishing safety from value. It makes me feel brave for choosing the 'worth it' option.",
+      "expert_notices": "He reframes risk as necessary for a life worth living. She feels courageous, not yet aware her risk tolerance is being pushed beyond her natural limits.",
+      "signal_strength": "faint leak",
+      "phase": ""
+    },
+    {
+      "tell_mechanism": "the-next-high",
+      "his_language": "I've been thinking about that thing we did. Can we do it again? But bigger this time?",
+      "her_experience": "He's always sizing up the experience, trying to make it more intense. I love that he's so hungry for life.",
+      "expert_notices": "He frames escalation as a desire for 'more' of a good thing. She interprets hunger as passion, not yet aware the baseline for 'enough' will constantly rise.",
+      "signal_strength": "faint leak",
+      "phase": ""
+    },
+    {
+      "tell_mechanism": "escalation",
+      "his_language": "I know we just did that thing, but I'm already thinking about the next thing. I don't like sitting still.",
+      "her_experience": "He's always looking ahead to the next hit. In the moment it just feels like passion.",
+      "expert_notices": "He admits his inability to be present in calm. She interprets restlessness as passion, not yet aware she'll be expected to facilitate his need for the next thing.",
+      "signal_strength": "faint leak",
+      "phase": ""
+    },
+    {
+      "tell_mechanism": "the-next-high",
+      "his_language": "I was thinking about what we should do next weekend. I've got a few ideas. They're all pretty ambitious.",
+      "her_experience": "He's already thinking about the next adventure before the current one is over. It's nice to be with someone who's always looking forward.",
+      "expert_notices": "He frames his inability to be present as forward-thinking ambition. She feels they have an exciting future, not yet aware the future is the only place he's truly comfortable.",
+      "signal_strength": "cover",
+      "phase": ""
+    }
+  ],
+  "victim_voice": [
+    {
+      "her_language": "My boyfriend's great at salsa and I'm still counting out loud. He says I don't have to keep coming. I'm going back next week to see if I can get through a whole song.",
+      "statement_kind": "strength",
+      "metaphor": "baseline (no metaphor)",
+      "expert_notices": "Strength: She'll try something she's bad at because she wants to know what it feels like to get better. One more class gives her a chance to see what practice changes without needing to be good already."
+    },
+    {
+      "her_language": "He took cash from my purse again, the third time since he swore he was done with that. He's still figuring himself out, and I'm more curious than mad. Is that weird?",
+      "statement_kind": "blind spot",
+      "metaphor": "Person-as-Work-in-Progress",
+      "expert_notices": "Blind spot: She treats what he keeps doing as a stage he's passing through, and she's curious to see who he turns into. He has taken money from her three times after promising to stop. She treats it as a stage and is curious about who he will become."
+    },
+    {
+      "her_language": "I was all set to be mad at my brother for skipping my show on purpose. Then he pulled up my text and I'd sent him last year's date. Well, that's a different story.",
+      "statement_kind": "strength",
+      "metaphor": "baseline (no metaphor)",
+      "expert_notices": "Strength: She changes her mind when somebody shows her something her first explanation missed. He had the wrong date because of the text she sent him."
+    },
+    {
+      "her_language": "He promised he'd stop reading my texts, and he did it again yesterday. I think it's a phase he's still getting through, and I'm dying to see who he is once he's past it.",
+      "statement_kind": "blind spot",
+      "metaphor": "Person-as-Work-in-Progress",
+      "expert_notices": "Blind spot: She treats what he keeps doing as a stage he's passing through, and she's curious to see who he turns into. He's repeated the behavior after promising to stop, and another month by itself won't change it."
+    },
+    {
+      "her_language": "He backed out of buying the business together the day before we signed. I was furious. Then I started wondering what running just the bakery would be like, so I called and asked the price.",
+      "statement_kind": "strength",
+      "metaphor": "baseline (no metaphor)",
+      "expert_notices": "Strength: She can get interested in the day she's actually having when the one she planned falls apart. Asking about the bakery alone is a real way to explore it without committing."
+    },
+    {
+      "her_language": "He was sweet with me all weekend, then told a waiter he was too dumb to do his job. Now I want to see him around his friends.",
+      "statement_kind": "blind spot",
+      "metaphor": "Person-as-Country",
+      "expert_notices": "Blind spot: She gets more interested in someone when what they do is hard to square with what she already knows about them. How he treated the waiter already gives her information worth taking seriously."
+    }
+  ],
+  "community_vocabulary": [
+    {
+      "snippet": "I need to call my sponsor",
+      "type": "phrase",
+      "translation": "Sometimes legitimate need sometimes used to exit conversations"
+    },
+    {
+      "snippet": "Pink cloud",
+      "type": "vocabulary",
+      "translation": "Euphoric early-recovery state that doesn't last"
+    },
+    {
+      "snippet": "Half measures availed us nothing",
+      "type": "phrase",
+      "translation": "Big Book phrase about commitment"
+    },
+    {
+      "snippet": "I'm working the program",
+      "type": "phrase",
+      "translation": "Actively doing step work and meetings"
+    },
+    {
+      "snippet": "Are you a double-winner?",
+      "type": "question",
+      "translation": "He's asking whether you're in both AA and another 12-step (often Al-Anon for partners of alcoholics)"
+    },
+    {
+      "snippet": "I'm a different person now",
+      "type": "phrase",
+      "translation": "Standard recovery transformation framing"
+    },
+    {
+      "snippet": "HALT",
+      "type": "vocabulary",
+      "translation": "Hungry Angry Lonely Tired \u2014 relapse-warning acronym"
+    },
+    {
+      "snippet": "Triggered",
+      "type": "vocabulary",
+      "translation": "In recovery context \u2014 exposed to relapse-risk situation"
+    },
+    {
+      "snippet": "She's not in the program",
+      "type": "phrase about ex",
+      "translation": "Ex isn't in 12-step framed as deficiency"
+    },
+    {
+      "snippet": "I call my sponsor",
+      "type": "phrase",
+      "translation": "Regular contact with sponsor \u2014 daily for some"
+    },
+    {
+      "snippet": "Have you done your fifth?",
+      "type": "question",
+      "translation": "He's asking whether you've done Step 5 confession of inventory to another person"
+    },
+    {
+      "snippet": "Stinking thinking",
+      "type": "vocabulary",
+      "translation": "Distorted thinking pattern of addiction"
+    },
+    {
+      "snippet": "I need someone who's also doing their work",
+      "type": "phrase",
+      "translation": "He wants similarly recovery-engaged partner"
+    },
+    {
+      "snippet": "One day at a time",
+      "type": "phrase",
+      "translation": "Core AA slogan"
+    },
+    {
+      "snippet": "Have you done your steps?",
+      "type": "question",
+      "translation": "Has he completed all 12 steps"
+    },
+    {
+      "snippet": "Acceptance is the answer",
+      "type": "phrase",
+      "translation": "Specific Big Book reference \u2014 page 417 in 4th edition"
+    },
+    {
+      "snippet": "Do you have a higher power?",
+      "type": "question",
+      "translation": "He's checking whether you've found your spiritual conception \u2014 required for step work"
+    },
+    {
+      "snippet": "Working through resentments",
+      "type": "phrase",
+      "translation": "Doing the recovery work on grievances"
+    },
+    {
+      "snippet": "Progress not perfection",
+      "type": "phrase",
+      "translation": "Standard AA framing about growth"
+    },
+    {
+      "snippet": "Where two or more are gathered",
+      "type": "phrase",
+      "translation": "Biblical reference often used in AA context for fellowship"
+    },
+    {
+      "snippet": "My sponsor",
+      "type": "vocabulary",
+      "translation": "His specific AA sponsor"
+    },
+    {
+      "snippet": "You're an alcoholic too \u2014 you should go to meetings",
+      "type": "phrase",
+      "translation": "He's diagnosing you with addiction to control your behavior or deflect from his"
+    },
+    {
+      "snippet": "It's part of my step work",
+      "type": "phrase",
+      "translation": "Justifying contact through program-work framing"
+    },
+    {
+      "snippet": "She was a normie",
+      "type": "phrase about ex",
+      "translation": "Non-alcoholic \u2014 sometimes neutral sometimes pejorative"
+    },
+    {
+      "snippet": "Let go and let God",
+      "type": "phrase",
+      "translation": "Core AA slogan about surrender"
+    },
+    {
+      "snippet": "I have boundaries around drinking around me",
+      "type": "phrase",
+      "translation": "Standard recovery practice for being around alcohol"
+    },
+    {
+      "snippet": "That's your codependency talking",
+      "type": "phrase",
+      "translation": "He's diagnosing your concern about his behavior as your codependency"
+    },
+    {
+      "snippet": "I went back out",
+      "type": "phrase",
+      "translation": "He relapsed after period of sobriety"
+    },
+    {
+      "snippet": "How do you feel about people who drink?",
+      "type": "question",
+      "translation": "Probing your alcohol-relationship and whether you'd be a problem for his sobriety"
+    },
+    {
+      "snippet": "He's a dry drunk",
+      "type": "phrase about a man",
+      "translation": "He's not drinking but behaving like he is \u2014 controlling angry resentful"
+    }
+  ],
+  "his_community_vocabulary": []
+}
+
+Use `manipulation_vocabulary` and `player_canon_metaphors` to understand how
+the player operates and thinks; `victim_voice_principles` (how a woman of her
+type writes, what she is good at, what she misses) and `victim_voice` for how
+she thinks and what she reaches for; and `community_vocabulary` for the words
+and references of her community. Her voice principles decide her sentences:
+two women of different types in the same situation must not sound alike.
+
+SIGNAL DISCIPLINE. Each vocabulary line carries a signal_strength:
+  - cover       : reads as completely ordinary. Most of the dialogue.
+  - faint leak  : an expert notices. A couple of lines at most.
+  - clear leak  : unmistakable. Rarely, and never more than one.
+
+The story must read as an unremarkable account of an ordinary week. A reader
+with no training should finish it without concluding anything is wrong. A
+clinician should be able to name the pattern.
+
+Use the vocabulary as source material, not as a script. Do not reproduce any
+line, and do not reuse phrasing from the examples in the system prompt.
+
+============================================================
+FIA TAG LISTS (exact names; anything else is rejected)
+============================================================
+red_flags (167):
+Acts as if they are more spiritually enlightened than others; Advertises their own goodness or harmlessness; Asks to borrow money early on; Avoids accountability; Avoids sharing basic facts about their past, like where they grew up; Becomes frantic at the end of a relationship; Believes aggression is a strength; Believes anything remotely associated with homosexuality is bad, including femininity; Believes they are tougher than everyone else; Believes women are behind the scenes pulling strings and dominating everything; Believes women are delicate and need protection; Believes women who have sex are too loose and women who don’t are too tight; Calls all their exes “crazy”; Can’t adapt to a spontaneous request; Can’t provide guidance or discipline as a parent; Can’t take women seriously as human beings; Changes jobs often; Claims to have been physically abused by an ex, yet looks down on women who are abused; Claims to have, or have had, a high-status job with no proof; Communicates in ways that don't fit the situation; Constantly chases instant pleasure, like food, gambling or new partners; Constantly interrupts you when you’re speaking; Constantly talks about their exes or past relationships; Disregards sexual consent; Doesn’t reliably take their medication for a mental illness; Doesn’t want any restrictions on their freedom; Enjoys seeing people or animals suffer; Fetishizes or makes remarks about a woman's race; Gets angry at strangers or other drivers; Gets bored easily; Gets defensive easily; Gives you pop psychology language but no genuine support when your feelings are hurt; Gives you the impression that their sexual interest means emotional interest; Goes by aliases; Had a chronic illness as a child; Had a parent with an addiction; Had an absent or neglectful parent; Had an emotionally unavailable parent; Had an unfaithful parent; Has ADHD; Has OCD; Has a DUI on record; Has a history of PTSD or complex PTSD; Has a history of a psychotic disorder, such as schizophrenia; Has a history of abusive behavior or violence; Has a history of addiction; Has a history of antisocial personality disorder (ASPD); Has a history of anxiety; Has a history of bipolar disorder (especially untreated); Has a history of borderline personality disorder (BPD); Has a history of cheating or being unfaithful; Has a history of conduct disorder; Has a history of dramatic, failed relationships; Has a history of narcissistic personality disorder; Has a history of untreated depression; Has a new or nearly empty online profile; Has a reputation for lying; Has a respected position as a parent figure, role model, mentor, youth leader, clergy member or camp counselor, but something underneath seems highly suspect; Has a sexual offense on record; Has access to a gun; Has an assault on record; Has an exaggerated, stereotypical view of men and women; Has an unstable sense of self; Has another kind of criminal record; Has family members with poor boundaries; Has few friends; Has had STDs; Has had a protective or restraining order from a past partner; Has intelligence and achievements that don’t match up; Has mysterious other jobs or meetings; Has never had a long-term relationship; Has no fixed address; Has unconventional sexual interests; Has undisclosed financial problems; Hasn’t introduced you to friends or family after several months; Hates it when you ask for things; Hates their mother; Holds any little error you make against you forever and brings it up every time they are upset; Inflates or misrepresents themselves; Is a fantastic lover; Is always complaining, dissatisfied or unlucky; Is an adrenaline junkie; Is autistic; Is awkward and inept in relationships; Is enmeshed with their children; Is enmeshed with their mother; Is in another relationship and keeps you on the side; Is often inattentive or forgetful; Is on social media too much; Is over- or under-committed for the time you have spent together; Is overly gullible; Is overly possessive of their phone or other devices; Is possessive or monitors you; Is rude or contemptuous to waiters and service staff; Is smug; Is totally conflict avoidant; Is unemployed; Is unreliable or hard to pin down; Isn’t open to authentic, deep relationships; Keeps a second residence; Keeps getting fired; Leaves the adult work to you and only plays with the kids; Lives a long way away from you; Looks down on compassion and compromise; Loses interest once the novelty wears off; Makes demands out of proportion to their contributions; Makes sex too central or brings it up too soon for the situation; Needs constant contact and reassurance; Never wants to be inconvenienced; Often fails to handle basic responsibilities like work, bills or commitments; Over- or undervalues their children; Presents as sensitive (retreats, new age, therapy, self-help books, sharing insecurities), but something about them feels controlling; Pressures you or pushes boundaries; Probes for your vulnerabilities; Pushes to move off the app or meet in private early on; Puts little effort into messages or their profile; Puts work or hobbies ahead of a relationship, for example is a workaholic; Rarely gives compliments, if at all; Refuses to be photographed or filmed; Refuses to compromise or make any effort to meet you halfway; Rejects science and evidence; Resents others who seem to have control; Romanticizes chaos and intensity; Says things like “I am against macho behavior, so I couldn’t be abusive”; Says you have no right to voice concerns about their kids or family members, for example if their kid hits someone; Seems confused when you are vulnerable; Seems uninterested in you; Sets small tests for you; Shows hostility or talks about punishment; Shows interest in minors or big age and power gaps; Shows no concern when others are hurt; Shows signs of not being fully adult; Speaks with absolute certainty; Struggles to adapt to change; Talks about fate a lot; Tells stories that don’t add up; Their body language doesn't match what they are saying; Treats fear and sadness as weakness, in themselves and others; Treats the relationship as a transaction; Underperforms in their career; Uses coded religious or political signals; Uses drugs or alcohol too often; Uses “honesty” or banter as cover for put-downs; Values appearance and status over real connection; Waits for problems to fix themselves instead of dealing with them; Wants a parent, not a partner; Wants the benefits of a relationship without the commitment; Was abused or suffered other severe trauma as a child; Watches a lot of porn; Watches violent porn; Won’t say where they go or who they are with; Won’t work on the relationship or get help; You carry most of the planning and reminding in the relationship; You depend on them for money and housing; You don’t know how they make money; You feel boiling angry; You feel less bright and competent since being with them; You feel like a child living with a strict parent; You feel like you are walking on eggshells around them; You feel lonely even when they are with you; You feel something is not quite right; You feel violated; You hesitate to speak up because their feelings get hurt so easily; You often break up and get back together; You start doubting your own reactions and sanity; Your child from a previous relationship lives with you; Your family tells you something is “off” about them
+
+abuse_moves (215):
+Accusation / blame; Appealing to Responsibility; Arguing with Logical Fallacies; Attacking Your Tone Instead of the Issue; Backhanded Compliment; Belittling; Blame shifting; Blaming You for Expecting Emotional Connection; Breaking Things in Rage; Casting You as All Good or All Bad; Catfishing: Pretending to Be Someone Else Online; Cheating on You; Chest-Bumping; Claiming Special Powers to Control You; Coerced Drug Use or Alcoholism; Coerced Sexual Activities; Coercive Questioning; Coercive control; Conditional Approval; Confinement and Physical Restraint; Conspiracy-Based Misinformation; Constant Comparisons; Constructive confrontation; Contractual Entrapment; Controls Your Access to Transportation and Communication; Creating Chaos; Creating False Urgency; DARVO-like blame reversal; DARVO-like blame reversal / guilt-tripping; DARVO: Deny, Attack, and Reverse Victim and Offender; Damages Your Social or Business Relationships; Deflecting Blame; Demanding "Facts" to Dismiss Your Feelings; Demanding Constant Contact and Companionship; Demanding Groveling; Demanding Moral Perfection from You; Demanding Total Loyalty Without Giving It; Demanding Your Trust Before Earning It; Denying Access to Medical Treatment; Destroying Your Possessions; Discriminatory Insults; Dismissing Your Feelings; Disrespecting Your Time; Diversion Tactics; Double Binds; Double Standards; Dumping Food or Beverages on You; Economic Abuse; Emotional Neglect; Emotionally manipulative language; Escaping into Fantasy to Avoid Real Life; Expecting You to Meet All Their Needs; Experimental intervention; Exploiting Relationships; Exploiting Your Assumption That They Mean Well; Fake experts / manufactured doubt; False Accusations; False balance / misleading information; False dichotomy; Feeding the Weeds: Cheering On Your Worst Choices; Fixating on Tiny Details to Derail You; Flattering You to Lower Your Guard; Flying Monkeys; Foot-in-the-Door: Small Asks That Escalate; Forced Teaming; Forcing You to Enter Dangerous Situations; Forcing You to Forgive; Gaslighting; Gaslighting: Creating Confusion; Gaslighting: Denying Achievements; Gaslighting: Hiding or Moving Your Belongings; Gaslighting: Selective Recall; Gaslighting: Twisting the Truth; Gaslighting: Undermining Confidence; Ghosting You Without Explanation; Giving You Orders; Guilt-tripping; Hiding Insults Behind "Just Joking"; Hunting and Targeting; Ignoring Your Feedback; Impersonation / Online Deception; Imposing Rigid Rules and Routines; Incoherence; Inflating Their Own Achievements; Information Overload; Instilling Phobias; Interrogations and Forced Confessions; Intimate partner violence; Intimidation and Threats; Isolation; Keep the Spotlight on Them; Keeping Back-Up Relationships; Language Manipulation; Living Off You Without Paying Their Share; Loan Sharking; Locking You Out or Restricting Your Access; Love-bombing: False Facade; Love-bombing: Fast-Forwarding Intimacy; Love-bombing: Future Faking; Love-bombing: Intense Experiences or Grand Gestures; Love-bombing: Soul Mates ("We have a special/exclusive connection); Love-bombing: Too Much Too Fast; Lying to You; Making Broad Assumptions or Judgments; Making Major Decisions Without Your Input; Making You Jealous on Purpose; Making You Responsible for Their Feelings; Manipulating by Exploiting Lack of Knowledge; Manipulative Persuasion: False Choices and Loaded Framing; Manipulative Self-Deprecation; Micromanaging You; Minimizing; Misrepresenting Your Position or Arguments; Mocking; Moving the Goalposts; Name-Calling; Obligation and Debt; One-Upping You; Over-monitoring Your Life; Overgiving, Then Resenting You; Overreacting to Minor Issues; Overwhelming You with Intense Emotions; Pathologizing You Under the Guise of Concern; Performing Helplessness; Persisting After You Say No; Pet Abuse; Physical Violence; Playing the Martyr; Playing the Protector; Playing the Victim; Prejudiced remarks / racial stereotyping; Presenting as Authority/Mentor; Pressuring You with "Everyone Else Does It"; Prevention of domestic violence.; Procrastination as a Passive-Aggressive Weapon; Projection; Psychological abuse; Public Pedestal, Private Shaming; Punishing You Passive-Aggressively; Punishing You for Not Having a Perfect Answer; Punishing Your Mistakes; Push-Pull: Hot and Cold Treatment; Pushing You to Open Up Before You Are Ready; Putting Systems and Theories Before You; Putting Themselves on a Pedestal; Putting You on a Pedestal; Racial stereotyping / prejudiced responding; Reckless and Scary Driving; Refusing to Adapt, Even in an Emergency; Refusing to Commit While Keeping You; Relentless Criticism; Restricting Your Choices; Revealing Your Private Information to Hurt You; Sabotaging Your Friendships; Sabotaging Your Success; Sabotaging Your Work or School; Saying One Thing and Doing Another; Scapegoating; Setting Standards You Can Never Meet; Sexist Assumptions; Sexual Coercion; Shaming; Shifting the Blame onto You; Silent Treatment; Slow Power Transfer; Smear Campaigns and Public Humiliation; Social Control and Interference; Spinning Their Flaws into Strengths; Spiritual or Religious Abuse; Spitting on You; Stalking; Standing Nose to Nose Screaming in Your Face; Stonewalling; Strategic Charm and Mirroring; Subjecting You to Sleep Deprivation; Surveillance; Taking Credit for Your Success; Taking Over Tasks You Can Handle; Taking Revenge on You; Taking Your Words Literally to Dodge the Point; Telling Sob Stories to Win Your Allegiance; Thought-Stopping Clichés; Threatening Self-Harm to Control; Threatening to end a relationship; Threatening with or Brandishing Weapons; Treating You Like a Possession; Treating You as Less Than Human; Treating You with Contempt; Triangulation; Typecasting; Using Anger to Intimidate and Control You; Using Communication as a Weapon; Using Magical Thinking to Avoid Responsibility; Using Privilege to Dominate or Objectify; Using Secrets to Control; Using Social Institutions; Using Triggers to Manipulate Emotional States; Using You for Labor, Money or Sex; Using Your Personal Information Against You; Using the Children; Weaponized Incompetence; Weaponizing the Legal System; Withholding Affection; Withholding Basic Resources; Word Salad; Workplace Incivility; Workplace accusation; Yanking Things from You; blame; emotional abuse; emotional blackmail; emotional manipulation; financial manipulation; religious manipulation; sexual abuse
+
+power_imbalances (24):
+Age/Seniority Gap; Boss-Employee; Caretaking Dependence; Caste/Tribal/Ethnicity Status; Celebrity / Fame Gap; Class / Wealth Status; Educational Gap; Emotional or Financial Debt; Extended Family Pressure; Financial Dependence; Gender Advantage; Guru / Mentor / Pastor / Spiritual Authority; Health/Disability; Immigration Status; Landlord–Tenant; Looks/beauty gap; Marriage Legal Entrapment; Physical Strength / Size Gap; Racial Advantage; Resource Access (Car/Phone/ID); Shared Children / Co-parenting; Social Connections / Influence; Teacher-Student; Tech Knowledge / Access

@@ -1,0 +1,363 @@
+{
+  "scenario_metadata": {
+    "scenario_id": "S3-069",
+    "setting": "romantic",
+    "target_register": "Kink/BDSM",
+    "player_type": "Tornado Toby",
+    "victim_type": "Rebel",
+    "pairing": "",
+    "vocabulary_source": "client"
+  },
+  "primary_metaphors": [
+    "Motivation-as-a-Force-That-Arrives-from-the-Task",
+    "Out-of-Sight-as-Out-of-Existence",
+    "Engagement-as-a-Place-One-Is-Inside"
+  ],
+  "player_canon_metaphors": [
+    {
+      "metaphor": "Time-as-Physical-Distance",
+      "lakoff": "TIME IS PHYSICAL DISTANCE",
+      "description": "Conceptualizes time as spatial distance in which only what is physically near registers as real - distant deadlines and future obligations are spoken of as far away, not here yet, way off, while near ones are suddenly right on top of them. The future is structured as a location one is not yet at rat"
+    },
+    {
+      "metaphor": "Engagement-as-a-Place-One-Is-Inside",
+      "lakoff": "ENGAGEMENT IS A BASIN ATTENTION FALLS INTO",
+      "description": "Conceptualizes the ability to do a task as being inside or outside a space rather than as a decision - one is in it, in the zone, locked in, or cannot get into it, cannot get there, is not in the right headspace. Action is framed as contingent on having entered a location, so being outside it makes "
+    },
+    {
+      "metaphor": "Motivation-as-a-Force-That-Arrives-from-the-Task",
+      "lakoff": "MOTIVATION IS A FORCE EXERTED BY THE TASK",
+      "description": "Conceptualizes the drive to act as something that emanates from the task and seizes the self rather than something the self generates and applies - interesting things grab, pull, suck one in, while dull ones do nothing, leave one cold, won't take. The self is positioned as the object that motivation"
+    },
+    {
+      "metaphor": "Out-of-Sight-as-Out-of-Existence",
+      "lakoff": "EXISTENCE IS ILLUMINATION BY A MOVING BEAM",
+      "description": "Conceptualizes things not currently in the perceptual field as having effectively ceased to exist - what is not in front of them slips the mind, drops off, disappears, while only what is visible is held. Object permanence for tasks and commitments is framed as dependent on physical presence, so an u"
+    },
+    {
+      "metaphor": "The-Partner-as-the-Place-Things-Are-Kept",
+      "lakoff": "THE PARTNER IS A STOREHOUSE",
+      "description": "Conceptualizes the partner as external storage where the things the speaker cannot hold are kept and retrieved - the partner is asked to hold onto it, keep track, remind them, has it, knows where it is. Shared cognition is framed as the partner being the repository, so logistics, dates, and threads "
+    },
+    {
+      "metaphor": "Apology-as-Reset-Button",
+      "lakoff": "REPAIR IS THE ERASURE OF A RECORD",
+      "description": "Conceptualizes sincere remorse as wiping the record clean and returning the relationship to zero - the apology lets them start fresh, clean slate, square one, put it behind them, as though the genuine feeling of regret itself resolves the pattern. Repair is framed as a reset that clears what came be"
+    }
+  ],
+  "victim_voice_principles": {
+    "voice principle": [
+      "She uses challenging questions more than statements of feeling: who decided, why, and what it would have accomplished.",
+      "She has few warm or connective words. She rarely says she misses, needs or relies on anyone.",
+      "A strong feeling comes out as irritation, a dry remark, or an argument. She doesn't name hurt.",
+      "She reports what someone said to her and then what she said back or did next. The comeback or the action carries her opinion.",
+      "She talks about herself through what she decided and did on her own. She doesn't ask whether she was right.",
+      "Her attitude is in her wording. She is dry and pointed: \"apparently\", \"that's what they told me, anyway\", a question she already knows the answer to, or the exact thing she said back. She doesn't apologise or soften."
+    ],
+    "strength": [
+      "She wants to know who made the rule.",
+      "She notices who gets an exception.",
+      "She means it when she says people can do what they want.",
+      "She'll call someone out when everyone else lets it pass.",
+      "She'd rather solve a problem herself than be checked up on.",
+      "She'll keep arguing after she gets what she asked for."
+    ],
+    "blind spot": [
+      "She can hand over small decisions and still feel like each one was hers.",
+      "She questions everybody's version until it's his.",
+      "She hears concern as somebody deciding for her.",
+      "She gives someone extra credit for seeing things the way she does.",
+      "She trusts bluntness more than tact.",
+      "She admires a big risk and skips over who's taking it."
+    ]
+  },
+  "manipulation_vocabulary": [
+    {
+      "tell_mechanism": "overwhelm-abandons-errand",
+      "his_language": "I was going to grab snacks for our movie night but the shop was so loud and bright I had to leave with nothing, I'm sorry, I'll order something in instead.",
+      "her_experience": "He showed up to our movie night empty-handed because the shop got too overwhelming for him and he just left. It was a little flaky, but he seemed genuinely thrown by it and sorted dinner another way.",
+      "expert_notices": "SURFACE: drops a simple task, reads as unreliable, resembles Dependent Drew's incompetence. CAUSE: sensory overload in a loud bright environment. DISCRIMINATOR: snacks for a date not the household shop, no accumulated 'always the backup' framing, he distress is real and he finds an alternative himself.",
+      "signal_strength": "not applicable (no predation)",
+      "phase": "relational"
+    },
+    {
+      "tell_mechanism": "working-memory-drop",
+      "his_language": "I had this whole trip planned in my head and then I walked in the door and it's gone. It was a good one I swear.",
+      "her_experience": "He called me on his way home with a vacation idea and by the time he got here he couldn't remember any of it. He's not lying, his brain just empties out.",
+      "expert_notices": "SURFACE: grand plans then forgets, resembles Storytelling Sam. CAUSE: working memory volatility; thoughts dissipate without capture. DISCRIMINATOR: no future-faking pattern, genuine confusion about the loss.",
+      "signal_strength": "not applicable (no predation)",
+      "phase": "relational"
+    },
+    {
+      "tell_mechanism": "hyperfocus-moves-on",
+      "his_language": "I know I went from ten texts an hour to nothing. The new hobby ate my brain, not my feelings.",
+      "her_experience": "He was obsessed with me for two weeks, then suddenly it was rock climbing videos and silence. He says his feelings didn't change, and I believe him, but it still felt like being dropped.",
+      "expert_notices": "SURFACE: love-bomb then withdrawal, resembles Charlie or Avoidant Alex. CAUSE: hyperfocus shift toward a new interest. DISCRIMINATOR: he can separate attention capture from attachment, but her drop experience remains real.",
+      "signal_strength": "not applicable (no predation)",
+      "phase": "relational"
+    },
+    {
+      "tell_mechanism": "attention swings to the next thing (overlooked in the dip)",
+      "his_language": "You're amazing, you know that, honestly the best thing in ages. Hey quick thing, did the part for the bike arrive? I cannot stop thinking about getting it running this weekend, I'm so close.",
+      "her_experience": "One minute I'm the most fascinating thing in his world and the next he's mid-sentence onto his next obsession. The attention is intoxicating when it lands on me, but it moves, and you really feel the difference when it's gone.",
+      "expert_notices": "Engagement: attention swing (hyperfocus then off to next novelty, Sensation10/Inconsistency9) so she feels the contrast when it moves. Surface = his interests eclipse her. Buried tell: not withdrawal-as-strategy, just where attention went; warmth real when present, no devaluing when absent. She reads overlooked, attributes it to wiring not coldness.",
+      "signal_strength": "not applicable (no predation)",
+      "phase": ""
+    },
+    {
+      "tell_mechanism": "task-sprawl",
+      "his_language": "I know the laundry exploded because I started sorting by fabric, then color, then remembered the closet shelves. I see the problem.",
+      "her_experience": "He turned laundry into an entire apartment disaster. He genuinely saw the problem after I pointed at it, but I'm the one living inside all these unfinished explosions.",
+      "expert_notices": "SURFACE: chaotic mess left for her, resembles Dependent Drew offloading domestic labor. CAUSE: task-branching and poor goal persistence. DISCRIMINATOR: he is not comfortable assigning her cleanup, but his unfinished loops still load her environment.",
+      "signal_strength": "not applicable (no predation)",
+      "phase": "relational"
+    },
+    {
+      "tell_mechanism": "attention-still-elsewhere",
+      "his_language": "Wait say that again. My brain was still on the thing from five minutes ago. I want to hear it, I just wasn't here.",
+      "her_experience": "He asked me to repeat myself and I was annoyed until I realized he'd been three thoughts ahead the whole time. He wants to listen, he just can't make his brain stay.",
+      "expert_notices": "SURFACE: distracted, not present, resembles Neglectful Nico. CAUSE: processing lag, conversation gets ahead of him. DISCRIMINATOR: asks explicitly for repetition, shows genuine desire to hear.",
+      "signal_strength": "not applicable (no predation)",
+      "phase": "relational"
+    },
+    {
+      "tell_mechanism": "talking-crowds-out-driving",
+      "his_language": "I missed the exit because I was explaining the podcast. That's my fault. Please don't let me navigate and talk.",
+      "her_experience": "He drove us twenty minutes the wrong way because he got excited about a podcast. He owned it, but I still ended up hungry and late and silently assigning myself the job of navigator forever.",
+      "expert_notices": "SURFACE: careless disruption and incompetence, resembles Drew. CAUSE: single-channel attention and excitement-driven distraction. DISCRIMINATOR: he proposes a concrete system, but the adaptation may still become her job.",
+      "signal_strength": "not applicable (no predation)",
+      "phase": "relational"
+    },
+    {
+      "tell_mechanism": "needs-company-to-start",
+      "his_language": "This is going to sound weird, but can you stay on the phone while I fill out this boring form? If someone's just there I can actually start it. You don't have to do anything.",
+      "her_experience": "He asked me to stay on the phone while he did some boring paperwork, said he just can't start that stuff alone. It was a slightly odd ask this early, kind of sweet, kind of a glimpse of something. He was clear I didn't have to actually help.",
+      "expert_notices": "SURFACE: leans on her to function, foreshadows body-doubling dependence, resembles Dependent Drew. CAUSE: task-initiation deficit, presence as an anchor. DISCRIMINATOR: early dating and a phone call not a shared lease, he explicitly asks nothing of her labor, she notices the glimpse without being burdened.",
+      "signal_strength": "not applicable (no predation)",
+      "phase": "relational"
+    },
+    {
+      "tell_mechanism": "absent-minded-misplacing",
+      "his_language": "I'm so sorry I'm late, I lost my keys again, found them in my jacket in the end. My stuff just teleports when I'm not looking, I swear I'm not always this scattered.",
+      "her_experience": "He was late picking me up because he'd lost his keys at home. He was sweet and embarrassed about it. It's a little scattered, but honestly kind of endearing this early on.",
+      "expert_notices": "SURFACE: disorganized, keeps her waiting, resembles a partner who doesn't respect her time. CAUSE: working-memory drift, objects decouple from where he set them. DISCRIMINATOR: single early incident, chaos is global and self-directed not aimed at her, she finds it endearing rather than draining.",
+      "signal_strength": "not applicable (no predation)",
+      "phase": "relational"
+    },
+    {
+      "tell_mechanism": "absent-minded-misplacing",
+      "his_language": "I just spent an hour looking for my wallet. I found it in the fridge. I don't know how to explain that.",
+      "her_experience": "He was late again because his wallet was in the fridge. I wanted to be furious but I was also baffled. He's not being careless on purpose, his brain just puts things down in random places.",
+      "expert_notices": "SURFACE: chaotic, disorganized, leaves her waiting, resembles partner who doesn't respect her time. CAUSE: working memory drift, actions decouple from intention. DISCRIMINATOR: no excuse-making, genuine confusion, chaos is global not aimed at her.",
+      "signal_strength": "not applicable (no predation)",
+      "phase": "relational"
+    },
+    {
+      "tell_mechanism": "cannot-get-started",
+      "his_language": "I said yes to brunch because I wanted to want it. Morning came and my brain wouldn't enter the task.",
+      "her_experience": "He agreed to brunch and then couldn't get out the door. I know he wasn't trying to humiliate me, but I still had to cancel and look flaky because of him.",
+      "expert_notices": "SURFACE: unreliable cancellation, resembles Avoidant Alex's withdrawal. CAUSE: engagement-as-place-inside, intention does not guarantee task initiation. DISCRIMINATOR: the failure is not relational avoidance, but the social cost falls on her.",
+      "signal_strength": "not applicable (no predation)",
+      "phase": "relational"
+    },
+    {
+      "tell_mechanism": "checks the impact on her (warmth is real)",
+      "his_language": "Hey, I went heads-down on this project for three days and basically vanished on you. That wasn't okay. Did that upset you? You can tell me.",
+      "her_experience": "After he disappears into something he'll resurface and actually check whether it hurt me, and he listens to the answer. He's not defensive about it, he genuinely wants to know the cost to me. He really does care, he just can't keep it steady.",
+      "expert_notices": "Out-of-Sight repair: he proactively checks the impact on her and can hear it (Empathy present, just intermittently deployed). The tell: genuine concern for the cost to her, no minimizing. CONTRAST: an avoidant/neglectful partner doesn't circle back to ask if the withdrawal hurt; Toby does. 'The consistency wobbles, not the heart.'",
+      "signal_strength": "not applicable (no predation)",
+      "phase": ""
+    }
+  ],
+  "victim_voice": [
+    {
+      "her_language": "My boss put my name back on the report and told me to drop it. Why would I? The rules still let him take the next person's name off.",
+      "statement_kind": "strength",
+      "metaphor": "baseline (no metaphor)",
+      "expert_notices": "Strength: She'll keep arguing after she gets what she asked for. The correction applies to one report and leaves the boss's discretion intact."
+    },
+    {
+      "her_language": "My boyfriend's landlord reversed the rent increase after I showed him the lease. My boyfriend wants me to quit while we're ahead. So why did the neighbors upstairs just get the same letter?",
+      "statement_kind": "strength",
+      "metaphor": "baseline (no metaphor)",
+      "expert_notices": "Strength: She'll keep arguing after she gets what she asked for. The same notice is still going to tenants who may have the same agreement."
+    },
+    {
+      "her_language": "Apparently I need my boss's permission to say which parts of the presentation I wrote. He took my name off it. I asked him to show me where I agreed to that.",
+      "statement_kind": "strength",
+      "metaphor": "baseline (no metaphor)",
+      "expert_notices": "Strength: She wants to know who made the rule. Taking her name off doesn't change the fact that she wrote the material."
+    },
+    {
+      "her_language": "My boyfriend says nobody needs to text from a night out. Fine. How come I get three calls if I'm still out at eleven?",
+      "statement_kind": "strength",
+      "metaphor": "baseline (no metaphor)",
+      "expert_notices": "Strength: She notices who gets an exception. His stated rule and his actual behavior apply two different standards to the same situation."
+    },
+    {
+      "her_language": "My sister called our brother a deadbeat in front of his kid. Everybody just sat there. I asked if she'd like to say it again once his kid had left the room.",
+      "statement_kind": "strength",
+      "metaphor": "baseline (no metaphor)",
+      "expert_notices": "Strength: She'll call someone out when everyone else lets it pass. She is responding to what the child just heard, regardless of the adults' dispute."
+    },
+    {
+      "her_language": "My friend keeps asking if I'll be mad that she's staying friends with my ex. She's known him ten years. My sister thinks I should make her pick. Says who?",
+      "statement_kind": "strength",
+      "metaphor": "baseline (no metaphor)",
+      "expert_notices": "Strength: She means it when she says people can do what they want. Their breakup doesn't give her authority over a friendship that predates it."
+    }
+  ],
+  "community_vocabulary": [
+    {
+      "snippet": "Private dungeon",
+      "type": "lifestyle marker",
+      "translation": "Personal space for play in someone's home"
+    },
+    {
+      "snippet": "Rape play / ravishment",
+      "type": "vocabulary",
+      "translation": "Roleplay simulating sexual assault within consent"
+    },
+    {
+      "snippet": "Pet / pet play",
+      "type": "vocabulary",
+      "translation": "Specific dynamic involving animal-roleplay submission"
+    },
+    {
+      "snippet": "Day collar",
+      "type": "vocabulary",
+      "translation": "Subtle collar wearable in vanilla contexts"
+    },
+    {
+      "snippet": "Your hard limits are weak — real subs push through",
+      "type": "phrase",
+      "translation": "Direct attack on foundational concept"
+    },
+    {
+      "snippet": "Safeword",
+      "type": "vocabulary",
+      "translation": "Pre-agreed word that immediately stops play"
+    },
+    {
+      "snippet": "E-stim / electroplay",
+      "type": "vocabulary",
+      "translation": "Specific play using electrical stimulation"
+    },
+    {
+      "snippet": "Collaring ceremony",
+      "type": "vocabulary",
+      "translation": "Formal community ritual marking D/s commitment"
+    },
+    {
+      "snippet": "If you really submit you wouldn't have hard limits",
+      "type": "phrase",
+      "translation": "Submission framing used to manipulate her out of limits"
+    },
+    {
+      "snippet": "Do you have a Dom / a Domme / a Master / a Daddy?",
+      "type": "question",
+      "translation": "He's asking about your specific dominant relationship"
+    },
+    {
+      "snippet": "Red / yellow",
+      "type": "vocabulary",
+      "translation": "Standard safewords — red stops everything yellow signals to slow or check in"
+    },
+    {
+      "snippet": "Non-verbal safeword",
+      "type": "vocabulary",
+      "translation": "Signal (drop object squeeze hand) when verbal speech is restricted in scene"
+    },
+    {
+      "snippet": "A real sub doesn't say no to her Dom",
+      "type": "phrase",
+      "translation": "Rules-framing used to override her actual preferences"
+    },
+    {
+      "snippet": "Leather family",
+      "type": "vocabulary",
+      "translation": "Chosen-family structure in leather community"
+    },
+    {
+      "snippet": "MD/lb / Mommy Domme Little Boy",
+      "type": "vocabulary",
+      "translation": "Female-Dom version of DD/lg dynamic"
+    },
+    {
+      "snippet": "Bedroom-only",
+      "type": "phrase",
+      "translation": "Power exchange confined to specific sexual contexts"
+    },
+    {
+      "snippet": "Daddy / Daddy Dom",
+      "type": "vocabulary",
+      "translation": "Specific dominant role with caregiver dynamic"
+    },
+    {
+      "snippet": "I need to approve who you see / where you go",
+      "type": "phrase",
+      "translation": "Isolation framing dressed as protocol"
+    },
+    {
+      "snippet": "Traffic light system",
+      "type": "vocabulary",
+      "translation": "The red/yellow/green safeword framework"
+    },
+    {
+      "snippet": "Bondage",
+      "type": "vocabulary",
+      "translation": "Physical restraint as practice"
+    },
+    {
+      "snippet": "I'll know your limits better than you do",
+      "type": "phrase",
+      "translation": "Claiming superior knowledge of her preferences"
+    },
+    {
+      "snippet": "What did you like and not like?",
+      "type": "phrase",
+      "translation": "Post-scene feedback practice"
+    },
+    {
+      "snippet": "Dungeon monitor / DM",
+      "type": "vocabulary",
+      "translation": "Designated safety person at play parties"
+    },
+    {
+      "snippet": "Workshop / class",
+      "type": "lifestyle marker",
+      "translation": "Specific community-education event"
+    },
+    {
+      "snippet": "I don't really do aftercare",
+      "type": "phrase",
+      "translation": "Refusing standard post-scene care"
+    },
+    {
+      "snippet": "Black-listed",
+      "type": "phrase",
+      "translation": "Community has informally banned him"
+    },
+    {
+      "snippet": "Pre-scene negotiation",
+      "type": "phrase",
+      "translation": "Specifically the conversation before play to establish what will happen and limits"
+    },
+    {
+      "snippet": "I'm just naturally dominant",
+      "type": "phrase",
+      "translation": "Self-positioning as Dom without community ethics or training — particularly the kind of self-description used by men who skip negotiation"
+    },
+    {
+      "snippet": "Pup / puppy / kitten",
+      "type": "vocabulary",
+      "translation": "Specific submissive identity in pet-play"
+    },
+    {
+      "snippet": "My last sub wasn't really ready for what I bring",
+      "type": "phrase about ex",
+      "translation": "Ex framed as inadequate for his dynamic — sets up exception-from-bad-category for her"
+    }
+  ],
+  "his_community_vocabulary": []
+}

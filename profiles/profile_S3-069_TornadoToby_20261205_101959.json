@@ -1,0 +1,365 @@
+{
+  "scenario_metadata": {
+    "scenario_id": "S3-069",
+    "setting": "romantic",
+    "target_register": "Kink/BDSM",
+    "player_type": "Tornado Toby",
+    "victim_type": "Rebel",
+    "pairing": "",
+    "vocabulary_source": "client"
+  },
+  "primary_metaphors": [
+    "Motivation-as-a-Force-That-Arrives-from-the-Task",
+    "Apology-as-Reset-Button",
+    "Time-as-Physical-Distance",
+    "Engagement-as-a-Place-One-Is-Inside",
+    "Out-of-Sight-as-Out-of-Existence"
+  ],
+  "player_canon_metaphors": [
+    {
+      "metaphor": "Time-as-Physical-Distance",
+      "lakoff": "TIME IS PHYSICAL DISTANCE",
+      "description": "Conceptualizes time as spatial distance in which only what is physically near registers as real - distant deadlines and future obligations are spoken of as far away, not here yet, way off, while near ones are suddenly right on top of them. The future is structured as a location one is not yet at rat"
+    },
+    {
+      "metaphor": "Engagement-as-a-Place-One-Is-Inside",
+      "lakoff": "ENGAGEMENT IS A BASIN ATTENTION FALLS INTO",
+      "description": "Conceptualizes the ability to do a task as being inside or outside a space rather than as a decision - one is in it, in the zone, locked in, or cannot get into it, cannot get there, is not in the right headspace. Action is framed as contingent on having entered a location, so being outside it makes "
+    },
+    {
+      "metaphor": "Motivation-as-a-Force-That-Arrives-from-the-Task",
+      "lakoff": "MOTIVATION IS A FORCE EXERTED BY THE TASK",
+      "description": "Conceptualizes the drive to act as something that emanates from the task and seizes the self rather than something the self generates and applies - interesting things grab, pull, suck one in, while dull ones do nothing, leave one cold, won't take. The self is positioned as the object that motivation"
+    },
+    {
+      "metaphor": "Out-of-Sight-as-Out-of-Existence",
+      "lakoff": "EXISTENCE IS ILLUMINATION BY A MOVING BEAM",
+      "description": "Conceptualizes things not currently in the perceptual field as having effectively ceased to exist - what is not in front of them slips the mind, drops off, disappears, while only what is visible is held. Object permanence for tasks and commitments is framed as dependent on physical presence, so an u"
+    },
+    {
+      "metaphor": "The-Partner-as-the-Place-Things-Are-Kept",
+      "lakoff": "THE PARTNER IS A STOREHOUSE",
+      "description": "Conceptualizes the partner as external storage where the things the speaker cannot hold are kept and retrieved - the partner is asked to hold onto it, keep track, remind them, has it, knows where it is. Shared cognition is framed as the partner being the repository, so logistics, dates, and threads "
+    },
+    {
+      "metaphor": "Apology-as-Reset-Button",
+      "lakoff": "REPAIR IS THE ERASURE OF A RECORD",
+      "description": "Conceptualizes sincere remorse as wiping the record clean and returning the relationship to zero - the apology lets them start fresh, clean slate, square one, put it behind them, as though the genuine feeling of regret itself resolves the pattern. Repair is framed as a reset that clears what came be"
+    }
+  ],
+  "victim_voice_principles": {
+    "voice principle": [
+      "She uses challenging questions more than statements of feeling: who decided, why, and what it would have accomplished.",
+      "She has few warm or connective words. She rarely says she misses, needs or relies on anyone.",
+      "A strong feeling comes out as irritation, a dry remark, or an argument. She doesn't name hurt.",
+      "She reports what someone said to her and then what she said back or did next. The comeback or the action carries her opinion.",
+      "She talks about herself through what she decided and did on her own. She doesn't ask whether she was right.",
+      "Her attitude is in her wording. She is dry and pointed: \"apparently\", \"that's what they told me, anyway\", a question she already knows the answer to, or the exact thing she said back. She doesn't apologise or soften."
+    ],
+    "strength": [
+      "She wants to know who made the rule.",
+      "She notices who gets an exception.",
+      "She means it when she says people can do what they want.",
+      "She'll call someone out when everyone else lets it pass.",
+      "She'd rather solve a problem herself than be checked up on.",
+      "She'll keep arguing after she gets what she asked for."
+    ],
+    "blind spot": [
+      "She can hand over small decisions and still feel like each one was hers.",
+      "She questions everybody's version until it's his.",
+      "She hears concern as somebody deciding for her.",
+      "She gives someone extra credit for seeing things the way she does.",
+      "She trusts bluntness more than tact.",
+      "She admires a big risk and skips over who's taking it."
+    ]
+  },
+  "manipulation_vocabulary": [
+    {
+      "tell_mechanism": "follow-through slips (reads as overlooked)",
+      "his_language": "I know I said I'd get the tickets and I completely spaced, sorry. I forget stuff if I don't do it right away. Can you grab them? You're better at this anyway.",
+      "her_experience": "He means well but the follow-through isn't there, so things land on me by default. Individually it's never a huge deal, but lately I've caught myself feeling like the designated responsible one, which isn't quite the vibe I signed up for.",
+      "expert_notices": "Motivation-as-Force-from-Task: poor follow-through (low Goal-persistence) defaults things to her, mild and early (chart: 'struggles with follow-through'). Surface = mildly inconsiderate. Buried tell: content-blind (drops his OWN things too), 'you're better at it' is relief not strategic flattery (Exploitation3 not 8), no entitlement. She feels the creep toward responsible-one.",
+      "signal_strength": "not applicable (no predation)",
+      "phase": ""
+    },
+    {
+      "tell_mechanism": "forgotten-date-big-repair",
+      "his_language": "I am so incredibly sorry I forgot our six-month anniversary, I had it on my mental list but it just slipped down into the dark. Let's celebrate tonight instead, I'll cook your favorite pasta and we can start completely fresh.",
+      "her_experience": "He completely forgot our six-month anniversary date. When I called him out, his face fell and he stayed up until midnight cooking this elaborate meal to make it up to me, swearing we were on a fresh slate. The food was amazing, but I'm realizing his intense romantic resets are just the other side of him completely spacing on me.",
+      "expert_notices": "SURFACE: hot and cold cycles, love-bombing after neglect, resembles Charming Charlie. CAUSE: apology-as-reset-button frame where intense affective empathy drives a dramatic repair attempt to clear the emotional debt. DISCRIMINATOR: his grand gestures are responses to genuine personal shame and a desire to connect, never a strategic cover to keep her off-balance or hide a pattern of exploitation.",
+      "signal_strength": "not applicable (no predation)",
+      "phase": "relational"
+    },
+    {
+      "tell_mechanism": "far-deadline-not-felt",
+      "his_language": "I know I said I'd call the landlord on Tuesday, but that deadline felt like it was miles away when we talked about it. Suddenly it's Friday and the office is closed and I'm kicking myself for letting it slip.",
+      "her_experience": "He promised he would call the landlord about our leak by Tuesday, and he just completely let it slide until the weekend. Now we're stuck with a wet bathroom for two more days. He's incredibly apologetic and mad at himself, but the real-world consequence falls on both of us. It's hard to trust his promises when time just evaporates on him.",
+      "expert_notices": "SURFACE: unreliable, neglects household safety, empty promises, resembles Nico. CAUSE: time-as-physical-distance frame where future tasks lack cognitive urgency until they arrive precipitously. DISCRIMINATOR: his remorse is authentic and directed inward as self-reproach rather than deflecting blame onto her or the landlord, though the logistical cost to her remains unmitigated.",
+      "signal_strength": "not applicable (no predation)",
+      "phase": "relational"
+    },
+    {
+      "tell_mechanism": "motivation-drops-mid-task",
+      "his_language": "I didn't finish cleaning the kitchen because the motivation just completely drained out of me halfway through the dishes. I was standing there and it felt like my brain went offline, so I had to leave the room.",
+      "her_experience": "He left the kitchen half-cleaned with the water still in the sink because he said his brain went offline. It looked like pure, lazy defiance. I ended up finishing it because I couldn't stand the smell. He's not an aggressive guy, but the way he just drops tasks whenever he feels like it leaves me doing all the actual work of keeping this place livable.",
+      "expert_notices": "SURFACE: lazy, strategic incompetence, leaves chores for her, resembles Dependent Drew. CAUSE: engagement-as-a-place-you're-inside frame combined with an interest-based nervous system that stalls out on routine tasks. DISCRIMINATOR: there is no underlying stance of entitlement or belief that cleaning is her job; he is genuinely paralyzed by executive exhaustion, though the domestic deficit still defaults to her.",
+      "signal_strength": "not applicable (no predation)",
+      "phase": "relational"
+    },
+    {
+      "tell_mechanism": "infectious enthusiasm (the draw, edged)",
+      "his_language": "Forget the plan, I've got a better one, come on. I know you wanted the dinner thing but trust me this'll be more fun, you can do dinner anytime. Get your shoes, this is happening, tonight, right now.",
+      "her_experience": "His spontaneous ideas usually are more fun, so I go along with the whirlwind. Though I have noticed the plan that gets tossed is usually mine, and the better idea is usually his. It's exciting, but I'm rarely the one steering.",
+      "expert_notices": "Engagement/impulse draw, EDGED: the magnetism is real and exciting (why she's hooked) but already runs on his impulse, quietly overriding her plans. Surface = a bit self-centred. Buried tell: enthusiasm sweeping her in, NOT a dominance play (Dominance2), no sense he's owed compliance. She notices the asymmetry lightly.",
+      "signal_strength": "not applicable (no predation)",
+      "phase": ""
+    },
+    {
+      "tell_mechanism": "needs-company-to-start",
+      "his_language": "I can't start cleaning alone. If you sit on the couch and talk at me, I can start moving.",
+      "her_experience": "I don't want to be his mother, but somehow my presence is the button that makes him start chores. It works, which is almost more annoying because now I know how to get it done.",
+      "expert_notices": "SURFACE: offloading domestic initiation, resembles Dependent Drew. CAUSE: body-doubling helps task entry. DISCRIMINATOR: he is not asking her to do the chore, but her labor becomes the activation system.",
+      "signal_strength": "not applicable (no predation)",
+      "phase": "relational"
+    },
+    {
+      "tell_mechanism": "hyperfocus on her (dazzling, the draw)",
+      "his_language": "I went down a rabbit hole about your hometown last night, I know way too much about it now, the old diner, the flood, all of it. I just wanted to know where you're from.",
+      "her_experience": "When something grabs his attention he goes all the way in, and lately that's been me, learning everything about my hometown, my favourite music, the lot. The depth of his focus when it's on me is intoxicating.",
+      "expert_notices": "Hyperfocus as devotion: intense focus on her (genuine early draw) from his absorption-engine, NOT strategy (Deception2). Marker shown, non-predatory intent. CONTRAST: resembles love-bombing, lacks predatory aim. She reads intoxicating attention. The same engine produces the later overlooked-feeling.",
+      "signal_strength": "not applicable (no predation)",
+      "phase": ""
+    },
+    {
+      "tell_mechanism": "interrupts-before-thought-goes",
+      "his_language": "I interrupted because the thought was leaving. That's not an excuse. I wrote it down now, go back, I want to hear the rest.",
+      "her_experience": "He cuts me off constantly, and it makes me feel like my stories are just launchpads for his brain. Then he catches himself and tries, but I am tired of having to fight for the end of my own sentences.",
+      "expert_notices": "SURFACE: self-absorbed conversational dominance, resembles Egocentric Evan. CAUSE: working-memory urgency and thought-loss anxiety. DISCRIMINATOR: he redirects attention back to her and uses a system, not superiority, though the interruption still hurts.",
+      "signal_strength": "not applicable (no predation)",
+      "phase": "relational"
+    },
+    {
+      "tell_mechanism": "asks-for-stop-cue",
+      "his_language": "I'm really excited about this new thing and I want to tell you everything. Tap my arm when I'm info-dumping. I won't notice I'm doing it.",
+      "her_experience": "He talked at me for twenty minutes about his new hobby and I felt like furniture. Then he asked me to tap him. He wants to be reined in, he just can't feel when he's gone too far.",
+      "expert_notices": "SURFACE: self-absorbed, monologues, resembles Egocentric Evan. CAUSE: monotropic enthusiasm as connection, not admiration-seeking. DISCRIMINATOR: explicit invitation for a cue to stop, no expectation she should just listen.",
+      "signal_strength": "not applicable (no predation)",
+      "phase": "relational"
+    },
+    {
+      "tell_mechanism": "impulse-purchase",
+      "his_language": "I saw this vintage espresso machine on the way over and I just had to grab it, I know it was kind of impulsive, but imagine the coffee. I get like this when something cool grabs me.",
+      "her_experience": "He turned up to our date carrying this random espresso machine he'd impulse-bought on the way. It was funny and a bit much at the same time. He's clearly someone who leaps before he looks, which is exciting but I clocked it.",
+      "expert_notices": "SURFACE: impulsive spending, slightly chaotic, resembles Adrenaline Ainsley's impulse-chasing. CAUSE: novelty-driven dopamine pull, motivation seized by the new object. DISCRIMINATOR: his own money and his own purchase, no shared finances, she finds it endearing but notices the impulsivity; cost is foreshadowed not incurred.",
+      "signal_strength": "not applicable (no predation)",
+      "phase": "relational"
+    },
+    {
+      "tell_mechanism": "working-memory-drop",
+      "his_language": "You texted me to bring the book and I read it, pictured grabbing it, and then it just evaporated. I'm so sorry. If it's not literally in my hand I lose it.",
+      "her_experience": "I asked him to bring a book he'd promised to lend me and he completely blanked, even though he'd read the text. He wasn't blowing me off, his brain just dropped it. A little annoying, but he was mortified.",
+      "expert_notices": "SURFACE: ignores her request, reads as not caring, resembles Neglectful Nico's low follow-through. CAUSE: out-of-sight-as-out-of-existence, the intention left memory once off-screen. DISCRIMINATOR: early dating, a borrowed book not a shared household task, genuine confusion and ownership, no minimizing.",
+      "signal_strength": "not applicable (no predation)",
+      "phase": "relational"
+    },
+    {
+      "tell_mechanism": "hyperfocus-lateness",
+      "his_language": "I am so sorry I'm late for our dinner, I got completely lost in a project at the workshop and looked up and it was already past eight. I set an alarm for next time, I swear.",
+      "her_experience": "He showed up flustered and late to our dinner because he'd lost track of time at his workshop. The apology was so genuine I couldn't really stay annoyed. Hopefully the alarm thing helps.",
+      "expert_notices": "SURFACE: unreliable, late to a date, resembles Charming Charlie's casualness. CAUSE: hyperfocus plus time-blindness collapsed the hour. DISCRIMINATOR: early dating, one occasion not a tallied pattern, he proactively proposes a fix, remorse is sincere.",
+      "signal_strength": "not applicable (no predation)",
+      "phase": "relational"
+    }
+  ],
+  "victim_voice": [
+    {
+      "her_language": "Dad says if I go to Mom's wedding I'm choosing sides. It's my call, and it's his call whether he comes to mine. I didn't ask him to pick.",
+      "statement_kind": "strength",
+      "metaphor": "baseline (no metaphor)",
+      "expert_notices": "Strength: She means it when she says people can do what they want. She accepts his freedom to decide even if it costs her his presence."
+    },
+    {
+      "her_language": "My boyfriend wants to read every email I send the neighbor about the noise before it goes out. I already talked to her and we worked it out. What's left to check?",
+      "statement_kind": "strength",
+      "metaphor": "baseline (no metaphor)",
+      "expert_notices": "Strength: She'd rather solve a problem herself than be checked up on. She settled the issue directly without asking him to review what she said."
+    },
+    {
+      "her_language": "The gym dropped my boyfriend's cancellation fee, so he says we're good. I'm still asking why they charge it when the contract says they won't.",
+      "statement_kind": "strength",
+      "metaphor": "baseline (no metaphor)",
+      "expert_notices": "Strength: She'll keep arguing after she gets what she asked for. The contract gives her a concrete reason to challenge the practice after securing the exception."
+    },
+    {
+      "her_language": "My brother told his wife to shut up in front of everyone. Apparently we were all supposed to pretend we'd missed that. I asked him to say it again.",
+      "statement_kind": "strength",
+      "metaphor": "baseline (no metaphor)",
+      "expert_notices": "Strength: She'll call someone out when everyone else lets it pass. He said it where everyone could hear and nobody else challenged him."
+    },
+    {
+      "her_language": "My boyfriend says couples should be able to read each other's messages. I reached for his phone and suddenly he believes in privacy. How's that supposed to work?",
+      "statement_kind": "strength",
+      "metaphor": "baseline (no metaphor)",
+      "expert_notices": "Strength: She notices who gets an exception. His response shows a different standard as soon as his own messages are involved."
+    },
+    {
+      "her_language": "Apparently I need my boyfriend's permission to apply out of state. Since when was that his call?",
+      "statement_kind": "strength",
+      "metaphor": "baseline (no metaphor)",
+      "expert_notices": "Strength: She wants to know who made the rule. Applying gives her information before they have to discuss a move."
+    }
+  ],
+  "community_vocabulary": [
+    {
+      "snippet": "Orgasm control / orgasm denial / edging",
+      "type": "vocabulary",
+      "translation": "Specific practice categories"
+    },
+    {
+      "snippet": "Sensation play",
+      "type": "vocabulary",
+      "translation": "Practices involving sensory experience — ice wax electricity"
+    },
+    {
+      "snippet": "Play party",
+      "type": "lifestyle marker",
+      "translation": "Community event where scenes happen"
+    },
+    {
+      "snippet": "Rigger",
+      "type": "vocabulary",
+      "translation": "Top who does rope bondage"
+    },
+    {
+      "snippet": "Topspace / domspace",
+      "type": "vocabulary",
+      "translation": "Altered state top can enter during intense play"
+    },
+    {
+      "snippet": "If you really love me you'll be 24/7",
+      "type": "phrase",
+      "translation": "Love framing used to pressure expanded dynamic"
+    },
+    {
+      "snippet": "Have you done [specific practice]?",
+      "type": "question",
+      "translation": "He's asking about your experience with specific kink activities"
+    },
+    {
+      "snippet": "Soft limits",
+      "type": "vocabulary",
+      "translation": "Activities the person is hesitant about but may try in right context"
+    },
+    {
+      "snippet": "Play partner",
+      "type": "vocabulary",
+      "translation": "Someone you do scenes with — may or may not be romantic partner"
+    },
+    {
+      "snippet": "Chastity",
+      "type": "vocabulary",
+      "translation": "Specific practice involving genital restraint"
+    },
+    {
+      "snippet": "Breath play",
+      "type": "vocabulary",
+      "translation": "Specific edge-play involving breath restriction — high-risk category"
+    },
+    {
+      "snippet": "I'm just naturally dominant",
+      "type": "phrase",
+      "translation": "Self-positioning as Dom without community ethics or training — particularly the kind of self-description used by men who skip negotiation"
+    },
+    {
+      "snippet": "Spanking / paddling / caning / flogging",
+      "type": "vocabulary",
+      "translation": "Specific impact practices in increasing intensity"
+    },
+    {
+      "snippet": "Little / babygirl",
+      "type": "vocabulary",
+      "translation": "Submissive partner in DD/lg dynamic — age-regression-adjacent"
+    },
+    {
+      "snippet": "She's on the whisper network for him",
+      "type": "phrase",
+      "translation": "Community has warnings about specific person"
+    },
+    {
+      "snippet": "That's just sub-frenzy / you're just in subspace",
+      "type": "phrase",
+      "translation": "Her objections or concerns dismissed as altered state rather than valid"
+    },
+    {
+      "snippet": "What are your hard and soft limits?",
+      "type": "phrase",
+      "translation": "Standard ethical-negotiation question"
+    },
+    {
+      "snippet": "I'll know your limits better than you do",
+      "type": "phrase",
+      "translation": "Claiming superior knowledge of her preferences"
+    },
+    {
+      "snippet": "Real Doms / true Doms / experienced Doms",
+      "type": "phrase",
+      "translation": "Authority-citation framing that pretends to invoke community consensus"
+    },
+    {
+      "snippet": "DD/lg / Daddy Dom Little Girl",
+      "type": "vocabulary",
+      "translation": "Specific power-exchange dynamic involving caregiver/regressive roles"
+    },
+    {
+      "snippet": "Top",
+      "type": "vocabulary",
+      "translation": "The active partner who does things during BDSM activity"
+    },
+    {
+      "snippet": "Negotiation",
+      "type": "vocabulary",
+      "translation": "Pre-scene discussion of what will happen — required ethical practice"
+    },
+    {
+      "snippet": "Traffic light system",
+      "type": "vocabulary",
+      "translation": "The red/yellow/green safeword framework"
+    },
+    {
+      "snippet": "Do you have a fetish?",
+      "type": "question",
+      "translation": "Direct probe for specific kink interest"
+    },
+    {
+      "snippet": "Day collar",
+      "type": "vocabulary",
+      "translation": "Subtle collar wearable in vanilla contexts"
+    },
+    {
+      "snippet": "Real subs trust their Doms completely",
+      "type": "phrase",
+      "translation": "Trust framed as unconditional rather than earned"
+    },
+    {
+      "snippet": "Lifestyle dynamic",
+      "type": "phrase",
+      "translation": "D/s relationship outside of scenes only"
+    },
+    {
+      "snippet": "I trained my last sub to do that",
+      "type": "phrase",
+      "translation": "Authority-claim through prior partner used to pressure her"
+    },
+    {
+      "snippet": "A real sub doesn't say no to her Dom",
+      "type": "phrase",
+      "translation": "Rules-framing used to override her actual preferences"
+    },
+    {
+      "snippet": "Leather community",
+      "type": "phrase",
+      "translation": "Specific older subculture within BDSM — particularly gay-male-originated"
+    }
+  ],
+  "his_community_vocabulary": []
+}

@@ -1,0 +1,667 @@
+{
+  "cast": {
+    "scenario_id": "S3-026",
+    "created_utc": "2026-12-05T18:10:24+00:00",
+    "seed": "",
+    "setting": "romantic",
+    "register": "Recovery / 12-Step",
+    "player": "Adrenaline Ainsley",
+    "victim": "Explorer",
+    "relation": "",
+    "age_band": "45-54",
+    "race_ethnicity": "White",
+    "religion": "Unaffiliated (atheist/agnostic/nothing in particular)",
+    "social_class": "Middle class",
+    "nativity": "US-born",
+    "sexual_orientation": "Lesbian",
+    "gender_identity": "Cisgender",
+    "relationship_structure": "Monogamous",
+    "n_cover": 7,
+    "n_faint": 5,
+    "n_clear": 0,
+    "player_vocab_source": "client",
+    "player_line_ids": "H-cb00d8bdf1a9 H-d961a8357846 H-8be8669ff018 H-48db6e1319d1 H-ec3d3b28f79a H-662674f46477 H-1d855800651c H-af4ce05069be H-c351565a9349 H-a12c4b5361eb H-4362523e225b H-e312335e528f",
+    "victim_line_ids": "EXP-18 EXP-08 EXP-03 EXP-22 EXP-29 EXP-35",
+    "output_file": "",
+    "status": "cast",
+    "family": "Explorer",
+    "casting_mode": "from-plan",
+    "prompt_version": "v5",
+    "model": "gpt-5.5",
+    "him_race_ethnicity": "Black",
+    "him_nativity": "US-born",
+    "him_social_class": "Upper-middle class",
+    "him_age_band": "45-54",
+    "his_register": "Recovery / 12-Step",
+    "zone": "Danger Zone",
+    "presentation": "none",
+    "partner_gender": "woman",
+    "region_hint": "Phoenix, Denver, Tampa, any city",
+    "power_gap": "",
+    "family_surface": "A trip, adventure or mission he invites her into that she wants, with a cost or a risk attached that he waves off. She names the risk; he answers.",
+    "approved": "yes",
+    "lauren_note": ""
+  },
+  "failures": [
+    "snippet[2]: invalid unmet_need 'Connection — empathy & mutual understanding'",
+    "snippet[10]: invalid unmet_need 'Connection — empathy & mutual understanding'",
+    "snippet[22]: red_flags on a snippet that is not about the player"
+  ],
+  "result": {
+    "scenario_id": "S3-026",
+    "player_type": "Adrenaline Ainsley",
+    "architecture_name": "Camille pulls her into risky plans, then treats practical concerns as the problem when the cost lands on her.",
+    "culture": "Recovery / 12-Step",
+    "demographics": "45-54, White, Middle class, US-born, Lesbian, Cisgender, Unaffiliated (atheist/agnostic/nothing in particular), Monogamous",
+    "geographic_setting": "Phoenix, urban recovery community with weekend desert trips",
+    "core_behaviors": [
+      "invites her into a last-minute adventure with a work cost",
+      "promises to cover logistics and then fails to do it",
+      "frames a practical limit as controlling",
+      "uses recovery language to close the issue"
+    ],
+    "satellite_signals": "Camille has higher income and more social standing in the recovery circle, while the narrator supplies the car, pays in the moment, and has an early hourly work obligation.",
+    "dismissible_red_flags": "The trip sounds fun and Camille does pay her back later, so a general reader could see this as a messy but exciting early dating moment. The recovery language also makes the conflict sound like two sober people trying to handle fear and acceptance.",
+    "scenario": "I (49F, white) have been seeing Camille (52F, Black) for seven weeks. I’m a dental hygienist in Phoenix, and she’s a commercial real estate broker I met through a recovery picnic.\n\nLast Friday she asked me to drive to Sedona that night because someone from her old home group was doing a night hike and had an extra spot. I wanted to go. I’ve never tried hiking in the dark, and Camille is good at finding things I would not think to try. I said I had patients at 6 a.m. and my Subaru needs tires, so I could go if we kept it short and she could use her card for gas.\n\nShe said I was making the fun small before we even left. Her exact words were, “If you need a perfect itinerary, I can ask somebody from the rooms who still likes to live a little.” That stung, but I also get that she spent years scared to do anything without drinking, and now she wants her sober life to feel bigger. I still said yes after she agreed we would turn around early and handle the gas.\n\nOnce we got there, Camille wanted to keep going because the group was taking a longer route. We were out there longer than she told me. She had also left her card at home, so I paid. When I said in the car that I needed her to stick to the plan next time, she said, “You’re being controlling.” Then she quoted Page 417 and said I was fighting reality instead of accepting the night we actually had.\n\nA couple weeks ago, we had planned a quiet dinner after my home group, and she changed it to a late speaker meeting because a newcomer she knew was going. I moved my first patient the next morning, and Camille sent me money the next day, so I figured she understood the cost.\n\nShe’s one year sober, and people at my noon meeting like her shares. She makes ordinary weekends feel new, which matters to me right now. Do I keep the cabin date with Camille next weekend?",
+    "snippets": [
+      {
+        "quote": "seeing Camille (52F, Black) for seven weeks",
+        "kind_of_signal": [
+          "Cultural/Demographic Information",
+          "Power Information"
+        ],
+        "unes_traits": [
+          "Not Found"
+        ],
+        "unmet_need": [
+          "Safety"
+        ],
+        "possible_trauma": [
+          "Not Found"
+        ],
+        "red_flags": [],
+        "abuse_moves": [],
+        "power_imbalances": [
+          "Age/Seniority Gap"
+        ],
+        "cultural_source": "none",
+        "reasoning": "The opening gives the short length of the relationship and Camille's age. The age gap is not huge, but it adds to Camille's greater standing this early."
+      },
+      {
+        "quote": "a commercial real estate broker",
+        "kind_of_signal": [
+          "Power Information"
+        ],
+        "unes_traits": [
+          "Not Found"
+        ],
+        "unmet_need": [
+          "Fairness"
+        ],
+        "possible_trauma": [
+          "Not Found"
+        ],
+        "red_flags": [],
+        "abuse_moves": [],
+        "power_imbalances": [
+          "Class / Wealth Status"
+        ],
+        "cultural_source": "none",
+        "reasoning": "Camille has a higher-income job than the narrator. That matters when the narrator ends up paying for the trip logistics."
+      },
+      {
+        "quote": "met through a recovery picnic",
+        "kind_of_signal": [
+          "Cultural/Demographic Information"
+        ],
+        "unes_traits": [
+          "Not Found"
+        ],
+        "unmet_need": [
+          "Connection — empathy & mutual understanding"
+        ],
+        "possible_trauma": [
+          "Not Found"
+        ],
+        "red_flags": [],
+        "abuse_moves": [],
+        "power_imbalances": [
+          "Social Connections / Influence"
+        ],
+        "cultural_source": "Recovery / 12-Step social event",
+        "reasoning": "This places them inside a sober community rather than a general dating app context. It also means Camille's reputation in the group can shape how the narrator reads her."
+      },
+      {
+        "quote": "drive to Sedona that night",
+        "kind_of_signal": [
+          "Behavioral Red Flag"
+        ],
+        "unes_traits": [
+          "Impulsivity-high"
+        ],
+        "unmet_need": [
+          "Safety"
+        ],
+        "possible_trauma": [
+          "Betrayal / Exploitation"
+        ],
+        "red_flags": [
+          "Is an adrenaline junkie"
+        ],
+        "abuse_moves": [
+          "Creating False Urgency"
+        ],
+        "power_imbalances": [
+          "Resource Access (Car/Phone/ID)"
+        ],
+        "cultural_source": "none",
+        "reasoning": "Camille proposes a same-night trip that depends on the narrator driving. The excitement is real, but the urgency skips over ordinary planning."
+      },
+      {
+        "quote": "someone from her old home group",
+        "kind_of_signal": [
+          "Cultural/Demographic Information",
+          "Power Information"
+        ],
+        "unes_traits": [
+          "Not Found"
+        ],
+        "unmet_need": [
+          "Autonomy"
+        ],
+        "possible_trauma": [
+          "Not Found"
+        ],
+        "red_flags": [],
+        "abuse_moves": [],
+        "power_imbalances": [
+          "Social Connections / Influence"
+        ],
+        "cultural_source": "home group as a 12-Step community practice",
+        "reasoning": "The plan is tied to Camille's recovery network. It gives Camille social weight and makes the narrator feel less free to treat it as just a date idea."
+      },
+      {
+        "quote": "I had patients at 6 a.m.",
+        "kind_of_signal": [
+          "Internal Red Flag",
+          "Power Information"
+        ],
+        "unes_traits": [
+          "Not Found"
+        ],
+        "unmet_need": [
+          "Safety",
+          "Agency"
+        ],
+        "possible_trauma": [
+          "Not Found"
+        ],
+        "red_flags": [],
+        "abuse_moves": [],
+        "power_imbalances": [
+          "Class / Wealth Status"
+        ],
+        "cultural_source": "none",
+        "reasoning": "The narrator names a real work obligation before agreeing. Her job has an early consequence while Camille's plan stays flexible."
+      },
+      {
+        "quote": "my Subaru needs tires",
+        "kind_of_signal": [
+          "Internal Red Flag",
+          "Power Information"
+        ],
+        "unes_traits": [
+          "Not Found"
+        ],
+        "unmet_need": [
+          "Safety"
+        ],
+        "possible_trauma": [
+          "Not Found"
+        ],
+        "red_flags": [],
+        "abuse_moves": [],
+        "power_imbalances": [
+          "Resource Access (Car/Phone/ID)"
+        ],
+        "cultural_source": "none",
+        "reasoning": "She names the car risk clearly. The trip still proceeds using her resource, which puts the practical danger on her."
+      },
+      {
+        "quote": "she could use her card for gas",
+        "kind_of_signal": [
+          "Behavioral Red Flag",
+          "Power Information"
+        ],
+        "unes_traits": [
+          "Accountability-low"
+        ],
+        "unmet_need": [
+          "Fairness",
+          "Safety"
+        ],
+        "possible_trauma": [
+          "Betrayal / Exploitation"
+        ],
+        "red_flags": [
+          "Avoids accountability"
+        ],
+        "abuse_moves": [
+          "Saying One Thing and Doing Another"
+        ],
+        "power_imbalances": [
+          "Class / Wealth Status"
+        ],
+        "cultural_source": "none",
+        "reasoning": "Camille agrees to cover a basic cost in advance. This promise matters because she later does not have the card."
+      },
+      {
+        "quote": "making the fun small before we even left",
+        "kind_of_signal": [
+          "Behavioral Red Flag",
+          "Loaded Language"
+        ],
+        "unes_traits": [
+          "Dysregulation-high"
+        ],
+        "unmet_need": [
+          "Worth",
+          "Autonomy"
+        ],
+        "possible_trauma": [
+          "Emotional Neglect"
+        ],
+        "red_flags": [
+          "Romanticizes chaos and intensity"
+        ],
+        "abuse_moves": [
+          "Dismissing Your Feelings"
+        ],
+        "power_imbalances": [],
+        "cultural_source": "none",
+        "reasoning": "Camille turns a practical safety concern into an attack on the mood of the trip. It pressures the narrator to prove she is still fun."
+      },
+      {
+        "quote": "If you need a perfect itinerary",
+        "kind_of_signal": [
+          "Behavioral Red Flag",
+          "Loaded Language"
+        ],
+        "unes_traits": [
+          "Accountability-low"
+        ],
+        "unmet_need": [
+          "Worth",
+          "Reality"
+        ],
+        "possible_trauma": [
+          "Emotional Neglect"
+        ],
+        "red_flags": [
+          "Uses “honesty” or banter as cover for put-downs"
+        ],
+        "abuse_moves": [
+          "Backhanded Compliment",
+          "Manipulative Persuasion: False Choices and Loaded Framing"
+        ],
+        "power_imbalances": [],
+        "cultural_source": "none",
+        "reasoning": "The phrase exaggerates the narrator's request into a demand for perfection. It makes her reasonable condition sound uptight."
+      },
+      {
+        "quote": "somebody from the rooms",
+        "kind_of_signal": [
+          "Loaded Language",
+          "Cultural/Demographic Information"
+        ],
+        "unes_traits": [
+          "Control-low"
+        ],
+        "unmet_need": [
+          "Connection — empathy & mutual understanding",
+          "Worth"
+        ],
+        "possible_trauma": [
+          "Emotional Neglect"
+        ],
+        "red_flags": [
+          "Pressures you or pushes boundaries"
+        ],
+        "abuse_moves": [
+          "Triangulation"
+        ],
+        "power_imbalances": [
+          "Social Connections / Influence"
+        ],
+        "cultural_source": "Recovery / 12-Step phrase for people in the fellowship",
+        "reasoning": "Camille brings the recovery community into a private disagreement. The phrase suggests she can replace the narrator with someone more compliant from their shared circle."
+      },
+      {
+        "quote": "I still said yes",
+        "kind_of_signal": [
+          "Internal Red Flag"
+        ],
+        "unes_traits": [
+          "Not Found"
+        ],
+        "unmet_need": [
+          "Agency",
+          "Safety"
+        ],
+        "possible_trauma": [
+          "Not Found"
+        ],
+        "red_flags": [],
+        "abuse_moves": [],
+        "power_imbalances": [],
+        "cultural_source": "none",
+        "reasoning": "The narrator gives way after the dig even though the work and car issues remain. It shows her curiosity and interest carrying her past her own condition."
+      },
+      {
+        "quote": "she agreed we would turn around early",
+        "kind_of_signal": [
+          "Behavioral Red Flag"
+        ],
+        "unes_traits": [
+          "Inconsistency-high"
+        ],
+        "unmet_need": [
+          "Reality",
+          "Safety"
+        ],
+        "possible_trauma": [
+          "Betrayal / Exploitation"
+        ],
+        "red_flags": [
+          "Is unreliable or hard to pin down"
+        ],
+        "abuse_moves": [
+          "Saying One Thing and Doing Another"
+        ],
+        "power_imbalances": [],
+        "cultural_source": "none",
+        "reasoning": "Camille makes a clear agreement that is easy to check later. The problem is not the plan changing once, but that she uses agreement to get the trip started."
+      },
+      {
+        "quote": "Camille wanted to keep going",
+        "kind_of_signal": [
+          "Behavioral Red Flag"
+        ],
+        "unes_traits": [
+          "Impulsivity-high"
+        ],
+        "unmet_need": [
+          "Safety",
+          "Agency"
+        ],
+        "possible_trauma": [
+          "Betrayal / Exploitation"
+        ],
+        "red_flags": [
+          "Constantly chases instant pleasure, like food, gambling or new partners"
+        ],
+        "abuse_moves": [
+          "Foot-in-the-Door: Small Asks That Escalate"
+        ],
+        "power_imbalances": [],
+        "cultural_source": "none",
+        "reasoning": "After getting the narrator there, Camille pushes past the original limit. It is a small escalation that lets her chase the experience while the narrator bears the next-day cost."
+      },
+      {
+        "quote": "longer than she told me",
+        "kind_of_signal": [
+          "Behavioral Red Flag"
+        ],
+        "unes_traits": [
+          "Inconsistency-high"
+        ],
+        "unmet_need": [
+          "Reality",
+          "Fairness"
+        ],
+        "possible_trauma": [
+          "Betrayal / Exploitation"
+        ],
+        "red_flags": [
+          "You carry most of the planning and reminding in the relationship"
+        ],
+        "abuse_moves": [
+          "Disrespecting Your Time"
+        ],
+        "power_imbalances": [],
+        "cultural_source": "none",
+        "reasoning": "The actual trip does not match Camille's earlier description. Early on, this teaches the narrator that Camille's timing cannot be relied on."
+      },
+      {
+        "quote": "left her card at home",
+        "kind_of_signal": [
+          "Behavioral Red Flag",
+          "Power Information"
+        ],
+        "unes_traits": [
+          "Control-low"
+        ],
+        "unmet_need": [
+          "Fairness",
+          "Safety"
+        ],
+        "possible_trauma": [
+          "Betrayal / Exploitation"
+        ],
+        "red_flags": [
+          "Often fails to handle basic responsibilities like work, bills or commitments"
+        ],
+        "abuse_moves": [
+          "Using You for Labor, Money or Sex"
+        ],
+        "power_imbalances": [
+          "Class / Wealth Status"
+        ],
+        "cultural_source": "none",
+        "reasoning": "Camille fails to bring the payment method she promised to use. Because she has more financial status, the failure lands as especially unfair."
+      },
+      {
+        "quote": "I paid",
+        "kind_of_signal": [
+          "Internal Red Flag",
+          "Power Information"
+        ],
+        "unes_traits": [
+          "Not Found"
+        ],
+        "unmet_need": [
+          "Fairness"
+        ],
+        "possible_trauma": [
+          "Not Found"
+        ],
+        "red_flags": [],
+        "abuse_moves": [],
+        "power_imbalances": [
+          "Emotional or Financial Debt"
+        ],
+        "cultural_source": "none",
+        "reasoning": "The narrator covers the cost in the moment. This is the visible price of Camille's disorganization and pressure."
+      },
+      {
+        "quote": "You’re being controlling",
+        "kind_of_signal": [
+          "Behavioral Red Flag",
+          "Loaded Language"
+        ],
+        "unes_traits": [
+          "Accountability-low"
+        ],
+        "unmet_need": [
+          "Reality",
+          "Worth"
+        ],
+        "possible_trauma": [
+          "Emotional Neglect"
+        ],
+        "red_flags": [
+          "Gets defensive easily"
+        ],
+        "abuse_moves": [
+          "Blame shifting",
+          "DARVO-like blame reversal"
+        ],
+        "power_imbalances": [],
+        "cultural_source": "You're being controlling",
+        "reasoning": "Camille answers a request to keep agreements by making the narrator the problem. In a recovery setting, this phrase carries extra weight because control is already a charged idea."
+      },
+      {
+        "quote": "quoted Page 417",
+        "kind_of_signal": [
+          "Loaded Language",
+          "Cultural/Demographic Information"
+        ],
+        "unes_traits": [
+          "Accountability-low"
+        ],
+        "unmet_need": [
+          "Reality",
+          "Morality"
+        ],
+        "possible_trauma": [
+          "Emotional Neglect"
+        ],
+        "red_flags": [
+          "Uses coded religious or political signals"
+        ],
+        "abuse_moves": [
+          "Thought-Stopping Clichés",
+          "Using Social Institutions"
+        ],
+        "power_imbalances": [
+          "Guru / Mentor / Pastor / Spiritual Authority"
+        ],
+        "cultural_source": "Page 417",
+        "reasoning": "Camille uses a familiar recovery reference to shut down the narrator's practical complaint. The shared language makes it harder for the narrator to separate acceptance from being dismissed."
+      },
+      {
+        "quote": "changed it to a late speaker meeting",
+        "kind_of_signal": [
+          "Behavioral Red Flag",
+          "Cultural/Demographic Information"
+        ],
+        "unes_traits": [
+          "Impulsivity-high"
+        ],
+        "unmet_need": [
+          "Safety",
+          "Agency"
+        ],
+        "possible_trauma": [
+          "Betrayal / Exploitation"
+        ],
+        "red_flags": [
+          "Romanticizes chaos and intensity"
+        ],
+        "abuse_moves": [
+          "Making Major Decisions Without Your Input"
+        ],
+        "power_imbalances": [
+          "Social Connections / Influence"
+        ],
+        "cultural_source": "12-Step speaker meeting",
+        "reasoning": "The earlier incident shows the same pattern in a milder form. Camille turns an agreed date into a recovery-community event because the more urgent thing attracts her."
+      },
+      {
+        "quote": "I moved my first patient",
+        "kind_of_signal": [
+          "Internal Red Flag",
+          "Power Information"
+        ],
+        "unes_traits": [
+          "Not Found"
+        ],
+        "unmet_need": [
+          "Fairness",
+          "Agency"
+        ],
+        "possible_trauma": [
+          "Not Found"
+        ],
+        "red_flags": [],
+        "abuse_moves": [],
+        "power_imbalances": [
+          "Class / Wealth Status"
+        ],
+        "cultural_source": "none",
+        "reasoning": "The narrator changes her work schedule to absorb the fallout. The cost is practical and visible rather than just emotional."
+      },
+      {
+        "quote": "sent me money the next day",
+        "kind_of_signal": [
+          "Power Information"
+        ],
+        "unes_traits": [
+          "Not Found"
+        ],
+        "unmet_need": [
+          "Fairness"
+        ],
+        "possible_trauma": [
+          "Not Found"
+        ],
+        "red_flags": [],
+        "abuse_moves": [],
+        "power_imbalances": [
+          "Emotional or Financial Debt"
+        ],
+        "cultural_source": "none",
+        "reasoning": "Camille repairs part of the material cost after the fact. That helps explain why the narrator keeps seeing her, even though the timing and blame remain unresolved."
+      },
+      {
+        "quote": "She’s one year sober",
+        "kind_of_signal": [
+          "Cultural/Demographic Information",
+          "Power Information"
+        ],
+        "unes_traits": [
+          "Not Found"
+        ],
+        "unmet_need": [
+          "Safety"
+        ],
+        "possible_trauma": [
+          "Not Found"
+        ],
+        "red_flags": [
+          "Has a history of addiction"
+        ],
+        "abuse_moves": [],
+        "power_imbalances": [
+          "Social Connections / Influence"
+        ],
+        "cultural_source": "I'm one year sober",
+        "reasoning": "One year of sobriety gives Camille status in this community. It also gives the narrator a reason to read Camille's intensity as growth rather than ongoing instability."
+      },
+      {
+        "quote": "people at my noon meeting like her shares",
+        "kind_of_signal": [
+          "Cultural/Demographic Information",
+          "Power Information"
+        ],
+        "unes_traits": [
+          "Not Found"
+        ],
+        "unmet_need": [
+          "Reality",
+          "Autonomy"
+        ],
+        "possible_trauma": [
+          "Not Found"
+        ],
+        "red_flags": [],
+        "abuse_moves": [],
+        "power_imbalances": [
+          "Social Connections / Influence"
+        ],
+        "cultural_source": "12-Step meeting shares",
+        "reasoning": "Camille is admired by people the narrator sees regularly. That social approval makes it easier to doubt her own discomfort."
+      }
+    ]
+  }
+}

@@ -1,0 +1,366 @@
+{
+  "scenario_metadata": {
+    "scenario_id": "S3-038",
+    "setting": "romantic",
+    "target_register": "Mormon",
+    "player_type": "Blunt Bailey",
+    "victim_type": "Traditionalist",
+    "pairing": "",
+    "vocabulary_source": "client"
+  },
+  "primary_metaphors": [
+    "Communication-as-Literal-Exchange",
+    "Social-World-as-Foreign-System-to-Decode",
+    "Attention-as-Single-Deep-Channel",
+    "Sensory-Input-as-Unfiltered",
+    "Detail-as-Prior-to-Gestalt",
+    "Care-as-Action-Rather-Than-Display"
+  ],
+  "player_canon_metaphors": [
+    {
+      "metaphor": "Detail-as-Prior-to-Gestalt",
+      "lakoff": "A SITUATION IS A STRUCTURE ASSEMBLED FROM PARTS",
+      "description": "Conceptualizes the world as assembled from particulars rather than resolved from wholes - the specifics come first and the big picture is built up out of them, rather than a gist arriving first and details filling in afterward. This is weak central coherence experienced from the inside: the parts ar"
+    },
+    {
+      "metaphor": "Attention-as-Single-Deep-Channel",
+      "lakoff": "ATTENTION IS A TUNNEL",
+      "description": "Conceptualizes attention as one bright tunnel rather than a distributed floodlight - engagement means being fully inside a single channel of interest or activity, and being pulled out of it is costly and disorienting rather than a simple redirection. This is monotropism: a small number of interests "
+    },
+    {
+      "metaphor": "Social-World-as-Foreign-System-to-Decode",
+      "lakoff": "THE SOCIAL WORLD IS A FOREIGN LANGUAGE",
+      "description": "Conceptualizes social interaction as a foreign system whose rules must be consciously learned and applied rather than intuited in real time - reading a room, inferring subtext, and tracking unspoken expectation are effortful decoding tasks rather than automatic perception. The drive toward explicit "
+    },
+    {
+      "metaphor": "Sensory-Input-as-Unfiltered",
+      "lakoff": "SENSORY EXPERIENCE IS A DRAW ON A SCARCE SUPPLY OF ATTENTION",
+      "description": "Conceptualizes sensory and environmental input as arriving at full strength without a filter that turns down the irrelevant - sounds, textures, lights, and changes come in raw and loud rather than pre-attenuated into background. This grounds the need for predictability and routine in something physi"
+    },
+    {
+      "metaphor": "Communication-as-Literal-Exchange",
+      "lakoff": "COMMUNICATION IS AN EXCHANGE OF EXPLICIT OBJECTS",
+      "description": "Conceptualizes communication as the exchange of explicit literal content rather than as layered implication - meaning is what is actually said, and information not stated is genuinely not transmitted. This follows from the effortful, non-automatic decoding of subtext: the literal channel is the reli"
+    },
+    {
+      "metaphor": "Care-as-Action-Rather-Than-Display",
+      "lakoff": "LOVE IS WORK PERFORMED FOR A PARTNER",
+      "description": "Conceptualizes love as expressed through doing, fixing, sharing interests, and reliable practical support rather than through the conventional displays of affect, verbal affirmation, and emotional mirroring. The affective empathy is present internally but its expression does not take the expected so"
+    }
+  ],
+  "victim_voice_principles": {
+    "voice principle": [
+      "She uses everyday words about keeping your word, doing your part, and being there when you said you would. She talks about duty in terms of what somebody actually does.",
+      "She explains why something matters by saying how long people have done it, who counts on it, or what it keeps running.",
+      "She has few words for how exposed or hurt she feels. When something shakes her, she's more likely to give the date, say what was agreed, or explain what's still unfinished.",
+      "She talks about herself in terms of what she was supposed to do and whether she did it. When she asks for reassurance, it often comes out as a question about whether she handled something properly.",
+      "She describes other people through what she's known them to do over time. She gives an established reputation more weight than a bad day.",
+      "She tends to put the facts in order and state them plainly. Her questions are usually narrow and practical, and she uses little emotional preamble."
+    ],
+    "strength": [
+      "She remembers what she agreed to do after everyone else has stopped talking about it.",
+      "She keeps showing up for people when being there becomes inconvenient.",
+      "She remembers why people do things a certain way and can explain who depends on it.",
+      "She settles who's doing what early enough for everyone to plan around it.",
+      "She takes care of the regular work that only gets noticed when nobody does it.",
+      "She says plainly when she got her part wrong and takes care of what she can fix."
+    ],
+    "blind spot": [
+      "She keeps making plans around what someone promised long after they've stopped following through.",
+      "She takes a familiar custom as reason enough to go along without asking why this person is bringing it up now.",
+      "She assumes someone is doing their share because it's always been understood to be theirs.",
+      "She feels bad for doubting someone she's loyal to and gives less thought to what made her doubt them.",
+      "She takes the years she's already spent with someone as a reason to spend more years with them.",
+      "She takes agreement from people who see things the same way she does as a separate check on her judgment."
+    ]
+  },
+  "manipulation_vocabulary": [
+    {
+      "tell_mechanism": "assumed-she-already-knew",
+      "his_language": "I didn't say anything about your haircut because I figured you already knew it looked good.",
+      "her_experience": "I waited all night for him to say something about my haircut and got nothing. Then this was his explanation. Insane, but also apparently a compliment in his language.",
+      "expert_notices": "SURFACE: withholding praise, resembles Nico or Blake. CAUSE: literal assumption that obvious facts need not be stated. DISCRIMINATOR: when told compliments matter, this is a learnable rule, not a refusal to affirm.",
+      "signal_strength": "not applicable (no predation)",
+      "phase": "relational"
+    },
+    {
+      "tell_mechanism": "misses the cue, owns it (reads as callous, non-predatory)",
+      "his_language": "You said you were fine. Twice. I can't tell what you mean if you don't say it. I'm starting to learn that 'fine' said like that means the opposite.",
+      "her_experience": "He missed that I obviously wasn't fine and then pointed out I'd said I was, which is technically true and beside the point and maddening. But he's actually started learning my tells, he'll now sometimes ask 'is that a real fine?' He's studying it like a language.",
+      "expert_notices": "Social-World-as-Foreign-System (reads as callous/technicality, frustrating, real cost) BUT he LEARNS the pattern over time ('studying it like a language'). The non-predatory engine: a literal processing gap he actively works to close (Accountability8), not willful evasion weaponized to win. She's frustrated (legit) but sees the genuine effort to learn.",
+      "signal_strength": "not applicable (no predation)",
+      "phase": ""
+    },
+    {
+      "tell_mechanism": "I'm just telling you the truth' (and it's true)",
+      "his_language": "You asked what I actually thought about your manager. I think he's mismanaging you. You didn't want to hear that, but you asked.",
+      "her_experience": "He'll say 'I'm just telling you the truth' and the thing is, he actually is, every time. He doesn't shade things or spin them. It can sting, but I've never once caught him in even a small lie, so when he tells me something good I know it's real too.",
+      "expert_notices": "Communication-as-Literal-Exchange + Deception0/Trust8: 'I'm just telling you the truth' is the HONEST mirror of a manipulator's identical cover-phrase. The tell is that the content CHECKS OUT, consistently. CONTRAST: a gaslighter uses 'just being honest' to license cruelty/distortion; Bailey's is literally accurate. She reads trustworthy.",
+      "signal_strength": "not applicable (no predation)",
+      "phase": ""
+    },
+    {
+      "tell_mechanism": "takes-words-literally",
+      "his_language": "You said you were not hungry when I asked at five o'clock. I bought one burrito for myself because that is what you said. I did not know you meant you wanted half of mine.",
+      "her_experience": "I told him I wasn't hungry earlier, so he went out and bought exactly one burrito for himself and ate it right in front of me while I watched. I felt so unloved and invisible. When I got upset, he looked completely baffled and said he was just following my exact words. It is exhausting how literal he is.",
+      "expert_notices": "SURFACE: selfish, thoughtless, withholds food, resembles Nico's cold neglect. CAUSE: literal communication framework where unstated social scripts and hints fail to transmit. DISCRIMINATOR: he lacks any intent to punish or deprive her; once the hidden rule that 'not hungry' can change is explicitly stated, he immediately offers to go back out and buy her food.",
+      "signal_strength": "not applicable (no predation)",
+      "phase": "relational"
+    },
+    {
+      "tell_mechanism": "genuine shame + permanent change (THE boundary tell)",
+      "his_language": "No, you're right, that was yours and I went into it and that's not okay, I feel sick that I did that. I genuinely didn't see the line but that's not an excuse, it was there. I won't touch your phone again. I mean that, it won't happen again.",
+      "her_experience": "When I explained why it crossed a line he was genuinely mortified, not performing sorry to smooth it over, actually ashamed. And here's the part that matters: he never did it again. Not once. With my ex 'sorry' meant 'until next time.' With him, corrected once means corrected for good.",
+      "expert_notices": "THE BOUNDARY DISCRIMINATOR (8): genuine shame (Empathy7/Accountability8) + PERMANENT change. CONTRAST: a predator violates boundaries because he feels entitled and correction yields performed contrition then repetition (erosion IS the goal, Dominance10/Exploitation10); Bailey violated from not-perceiving, is truly ashamed, and STOPS for good. Correction works permanently. 'Sorry meant until next time' vs 'corrected once means corrected for good' is the whole tell.",
+      "signal_strength": "not applicable (no predation)",
+      "phase": ""
+    },
+    {
+      "tell_mechanism": "he comes back (the return, a tell)",
+      "his_language": "I'm back. Sorry I went quiet for a while, I needed to reset. Can we pick this back up? I do want to sort it out.",
+      "her_experience": "After he shuts down he always comes back, usually pretty soon, and wants to genuinely finish the conversation. It's never the cold open-ended freeze-out I've had from other men where you're left guessing for days whether you even still have a relationship. He resets and he returns.",
+      "expert_notices": "Return as tell (DISCRIMINATOR 3): withdrawal is TEMPORARY and regulation-driven; he returns and re-engages, names 'not to punish you.' CONTRAST: psychopath's withholding is open-ended/strategic (the silence is the weapon, kept on to destabilize); Bailey's ends when regulated. She contrasts with the strategic freeze-out.",
+      "signal_strength": "not applicable (no predation)",
+      "phase": ""
+    },
+    {
+      "tell_mechanism": "plans-to-stay-steady",
+      "his_language": "I planned the whole trip by hour. I know you like spontaneity. If you want to change something, tell me when and I'll rebuild it. I just can't go without a plan.",
+      "her_experience": "He sent me a spreadsheet for our weekend away and I felt suffocated. But he also said I could change anything, he just needed a starting structure. He's not trapping me in the plan, he's building himself scaffolding. I changed dinner one night and he just nodded and adjusted.",
+      "expert_notices": "SURFACE: controlling, rigid, demands adherence to schedule, resembles Domineering Devin. CAUSE: change-aversion and sensory regulation; unpredictability is costly. DISCRIMINATOR: zero resistance to her changes, no punishment for deviation, and he framed the plan as his need, not her obligation.",
+      "signal_strength": "not applicable (no predation)",
+      "phase": "relational"
+    },
+    {
+      "tell_mechanism": "needs-solo-time",
+      "his_language": "I'm going to read for a few hours. You can stay or go out with your friends. I don't need you to entertain me. I just need you to not be upset that I'm not entertaining you.",
+      "her_experience": "He said this and disappeared into a book while I was sitting right there, and my first thought was 'does he even like me.' But then I went out with my friends and when I came back he was exactly where I left him, happy to see me. He wasn't rejecting me, he was just full on his thing.",
+      "expert_notices": "SURFACE: neglectful, uninterested, prioritizes solitary activity over her, resembles Avoidant Alex or Neglectful Nico. CAUSE: monotropic attention; deep focus is costly to exit and re-enter, not a measure of his regard. DISCRIMINATOR: he actively supports her independent social life, shows zero jealousy or possessiveness, and is genuinely glad to see her return.",
+      "signal_strength": "not applicable (no predation)",
+      "phase": "relational"
+    },
+    {
+      "tell_mechanism": "environmental order (physical control, anxiety)",
+      "his_language": "I moved the kitchen stuff back, sorry. I reach for things without looking and when they've moved it throws off my morning. Not saying your way was wrong.",
+      "her_experience": "He likes his physical space arranged exactly a certain way and gets unsettled when things move, which could come across as rigid or controlling. But he's almost apologetic about it, it's clearly his own need for a predictable environment, not him imposing his taste on me.",
+      "expert_notices": "Environmental/physical control as anxiety-management (not dominance): needs his environment predictable to function; apologetic, frames it as 'a me thing' not 'your way is wrong.' DISCRIMINATOR 6 cont'd: zero contempt or imposition-of-superiority (vs Avery/Devin). She reads it as his need, not his power play.",
+      "signal_strength": "not applicable (no predation)",
+      "phase": ""
+    },
+    {
+      "tell_mechanism": "precise-about-feelings",
+      "his_language": "I don't know if I'd call it love yet. But I've changed my whole routine around you, and I don't do that.",
+      "her_experience": "I said something sweet and he answered with this very unsweet inventory of evidence. It wasn't the movie version, but I keep thinking about it because he doesn't say things just to make the moment smoother.",
+      "expert_notices": "SURFACE: emotionally withholding, resembles Avoidant Alex. CAUSE: literal threshold for verbal commitment and care expressed through action. DISCRIMINATOR: he is not avoiding attachment, he is refusing to use words before they are true.",
+      "signal_strength": "not applicable (no predation)",
+      "phase": "relational"
+    },
+    {
+      "tell_mechanism": "single-demand-capacity",
+      "his_language": "I can't meet your friends at a loud bar and make a good impression at the same time. Pick one and I'll do it well.",
+      "her_experience": "He made meeting my friends sound like a work assignment, which was not exactly romantic. Part of me was embarrassed, but part of me appreciated that he was trying to not botch it instead of pretending he'd be fine.",
+      "expert_notices": "SURFACE: rigid, socially cold, seems like he is making demands around her friends, resembles Domineering Devin or Neglectful Nico. CAUSE: social decoding plus sensory load limits. DISCRIMINATOR: he is trying to meet her people successfully and asks for one clear objective, not restricting her from seeing them.",
+      "signal_strength": "not applicable (no predation)",
+      "phase": "relational"
+    },
+    {
+      "tell_mechanism": "food-texture-overload",
+      "his_language": "The food at your sister's was hard for me. There was nothing plain and every bite had a texture I wasn't expecting. I'm not saying she's a bad cook. I just spent the whole meal getting through the food instead of talking.",
+      "her_experience": "He told my sister her dinner was 'hard for him' and I wanted to sink into the floor. But later I realized he didn't insult her, he just described his experience exactly. She actually appreciated it. And now she sets aside a plain plate for him.",
+      "expert_notices": "SURFACE: rude, ungrateful, socially inappropriate, resembles Backhanded Blake's honest-criticism-as-honesty. CAUSE: literal description of sensory experience, not evaluation of her sister's worth (Deception 0, low social performance). DISCRIMINATOR: no contempt, no scorekeeping, and he accepts the accommodation without entitlement; the relationship improved.",
+      "signal_strength": "not applicable (no predation)",
+      "phase": "relational"
+    }
+  ],
+  "victim_voice": [
+    {
+      "her_language": "My boyfriend says we'll sort the deposit after signing. What's each of us supposed to pay? I do my part once we've agreed what it is.",
+      "statement_kind": "strength",
+      "metaphor": "baseline (no metaphor)",
+      "expert_notices": "Strength: She settles who's doing what early enough for everyone to plan around it. A deposit becomes a real obligation after signing, so both need the amount first."
+    },
+    {
+      "her_language": "My brother wants to stop calling Dad on Sundays. Dad saves up things to tell us all week, and that's the one day he knows we'll answer.",
+      "statement_kind": "strength",
+      "metaphor": "baseline (no metaphor)",
+      "expert_notices": "Strength: She remembers why people do things a certain way and can explain who depends on it. A dependable time to talk gives Dad a familiar chance to reach his family."
+    },
+    {
+      "her_language": "My boss said we'd figure out holiday coverage later. I asked which days she was counting on me now. The rest of us have families making plans.",
+      "statement_kind": "strength",
+      "metaphor": "baseline (no metaphor)",
+      "expert_notices": "Strength: She settles who's doing what early enough for everyone to plan around it. Her coworkers' families can't make firm plans until they know who is expected at work."
+    },
+    {
+      "her_language": "I told our sitter in February I'd keep her on until the custody hearing. My husband wants me to let her go now, but she turned down another job on my word.",
+      "statement_kind": "strength",
+      "metaphor": "baseline (no metaphor)",
+      "expert_notices": "Strength: She remembers what she agreed to do after everyone else has stopped talking about it. The employee declined another job because she was counting on that promise."
+    },
+    {
+      "her_language": "My fiancé wants me to give notice before we've settled who pays what after the move. My boss and my landlord both need dates. I said we settle it first, like my parents did.",
+      "statement_kind": "strength",
+      "metaphor": "baseline (no metaphor)",
+      "expert_notices": "Strength: She settles who's doing what early enough for everyone to plan around it. It will be harder to adjust what she can pay after she gives notice."
+    },
+    {
+      "her_language": "'Nobody pays you to do that,' my boss said about me checking the timesheets. I've caught missing hours every pay period for six years, and people count on that pay.",
+      "statement_kind": "strength",
+      "metaphor": "baseline (no metaphor)",
+      "expert_notices": "Strength: She takes care of the regular work that only gets noticed when nobody does it. It catches missing hours that could cost coworkers their pay."
+    }
+  ],
+  "community_vocabulary": [
+    {
+      "snippet": "Keeping the law of chastity",
+      "type": "phrase",
+      "translation": "Following the LDS sexual restrictions"
+    },
+    {
+      "snippet": "Relief Society president",
+      "type": "lifestyle marker",
+      "translation": "Leader of adult women's organization in a ward"
+    },
+    {
+      "snippet": "Wearing my garments",
+      "type": "phrase",
+      "translation": "Active practice of wearing temple garments"
+    },
+    {
+      "snippet": "I'm taking a break from church",
+      "type": "phrase",
+      "translation": "Reducing attendance without leaving"
+    },
+    {
+      "snippet": "Are you sealed?",
+      "type": "question",
+      "translation": "Asked about marriage — temple-sealed marriages are eternal in LDS doctrine"
+    },
+    {
+      "snippet": "MTC / Missionary Training Center",
+      "type": "lifestyle marker",
+      "translation": "Training facility before mission deployment"
+    },
+    {
+      "snippet": "He comes from a strong LDS family",
+      "type": "phrase about a man",
+      "translation": "Family standing in LDS community is established"
+    },
+    {
+      "snippet": "Daily scripture study",
+      "type": "lifestyle marker",
+      "translation": "Standard active-member practice"
+    },
+    {
+      "snippet": "I don't drink coffee",
+      "type": "phrase",
+      "translation": "LDS-specific dietary signal"
+    },
+    {
+      "snippet": "Sealed in the temple",
+      "type": "phrase",
+      "translation": "Married in temple ceremony with eternal sealing"
+    },
+    {
+      "snippet": "Temple session",
+      "type": "lifestyle marker",
+      "translation": "Attending temple ceremony"
+    },
+    {
+      "snippet": "Civil marriage then sealed",
+      "type": "phrase",
+      "translation": "Married civilly then temple-sealed later — sometimes because of family circumstances"
+    },
+    {
+      "snippet": "Temple work",
+      "type": "phrase",
+      "translation": "Ordinances performed in temple including for deceased ancestors"
+    },
+    {
+      "snippet": "He's an elder",
+      "type": "phrase about a man",
+      "translation": "He's been ordained to the elder office in Melchizedek priesthood"
+    },
+    {
+      "snippet": "Bishop's interview",
+      "type": "lifestyle marker",
+      "translation": "Periodic worthiness interview with bishop"
+    },
+    {
+      "snippet": "He's a bishop",
+      "type": "phrase about a man",
+      "translation": "He leads a ward congregation as bishop"
+    },
+    {
+      "snippet": "Saving myself for marriage",
+      "type": "phrase",
+      "translation": "Direct chastity commitment framing"
+    },
+    {
+      "snippet": "Cultural Mormon",
+      "type": "vocabulary",
+      "translation": "Identifies with LDS culture but doesn't believe doctrine"
+    },
+    {
+      "snippet": "I received an answer to my prayer",
+      "type": "phrase",
+      "translation": "Specific revelation claim"
+    },
+    {
+      "snippet": "The First Presidency",
+      "type": "vocabulary",
+      "translation": "The top three leaders of the church"
+    },
+    {
+      "snippet": "Five kids / six kids / seven kids",
+      "type": "lifestyle marker",
+      "translation": "Large families are common and signal traditional commitment"
+    },
+    {
+      "snippet": "Are you a temple recommend holder?",
+      "type": "question",
+      "translation": "He's checking whether you're qualified to enter the temple — signals full active membership"
+    },
+    {
+      "snippet": "I read my scriptures",
+      "type": "phrase",
+      "translation": "Daily scripture-reading practice"
+    },
+    {
+      "snippet": "Building an eternal family",
+      "type": "phrase",
+      "translation": "Marriage and parenthood framed as eternal project"
+    },
+    {
+      "snippet": "He's a stake president",
+      "type": "phrase about a man",
+      "translation": "He leads a stake of several wards"
+    },
+    {
+      "snippet": "I prayed about it",
+      "type": "phrase",
+      "translation": "Standard LDS decision-making framing"
+    },
+    {
+      "snippet": "Less-active",
+      "type": "vocabulary",
+      "translation": "Member who's reduced attendance but hasn't left"
+    },
+    {
+      "snippet": "He's a good priesthood holder",
+      "type": "phrase about a man",
+      "translation": "He's an active worthy LDS man"
+    },
+    {
+      "snippet": "Fast offering",
+      "type": "vocabulary",
+      "translation": "Additional contribution from fasting one Sunday per month"
+    },
+    {
+      "snippet": "Family Home Evening / FHE",
+      "type": "lifestyle marker",
+      "translation": "Monday evening family religious gathering"
+    }
+  ],
+  "his_community_vocabulary": []
+}

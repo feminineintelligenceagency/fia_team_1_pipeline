@@ -1,0 +1,362 @@
+{
+  "scenario_metadata": {
+    "scenario_id": "S3-026",
+    "setting": "romantic",
+    "target_register": "Recovery / 12-Step",
+    "player_type": "Adrenaline Ainsley",
+    "victim_type": "Explorer",
+    "pairing": "",
+    "vocabulary_source": "client"
+  },
+  "primary_metaphors": [
+    "The-High-as-a-Place-to-Get-To",
+    "Ordinary-Life-as-Deadness"
+  ],
+  "player_canon_metaphors": [
+    {
+      "metaphor": "Ordinary-Life-as-Deadness",
+      "lakoff": "ORDINARY LIFE IS DEATH",
+      "description": "Conceptualizes calm, routine, and stability as a form of death or sleep - things are flat, dead, numb, gray, suffocating, not really living. The steady periods of a relationship are framed as deadness to be escaped rather than as peace."
+    },
+    {
+      "metaphor": "Intensity-as-the-Only-Real",
+      "lakoff": "REALITY IS A HEIGHT ON A SCALE",
+      "description": "Conceptualizes peak experiences as the only authentic reality and everything else as lesser or fake - the edge is where truth is, the high is real life, ordinary moments don't count. Intense states are framed as the real and calm states as the unreal."
+    },
+    {
+      "metaphor": "Craving-as-External-Force",
+      "lakoff": "CRAVING IS AN EXTERNAL FORCE",
+      "description": "Conceptualizes the pull toward the high - whether substance, risk, gambling, a new infatuation, or crisis - as a force that acts upon them rather than a choice they make. It pulls, grabs, drives, takes over, calls to them, positioning their will as the passive object."
+    },
+    {
+      "metaphor": "Steady-Love-as-Cage",
+      "lakoff": "STEADY LOVE IS A CAGE",
+      "description": "Conceptualizes the partner's reliability and the relationship's stability as a confinement that deadens them - they feel trapped, tied down, fenced in, domesticated, like they're losing themselves. The partner's steadiness is framed as the bars rather than the foundation."
+    },
+    {
+      "metaphor": "Relapse-as-Slip",
+      "lakoff": "RELAPSE IS AN ACCIDENTAL FALL",
+      "description": "Conceptualizes returning to the high - using, betting, the dangerous behavior, the affair, the crisis - as an accidental loss of footing rather than a series of decisions. They slipped, stumbled, fell back, slid, removing intention from the return."
+    },
+    {
+      "metaphor": "The-High-as-a-Place-to-Get-To",
+      "lakoff": "THE HIGH IS A PLACE",
+      "description": "Conceptualizes intensity as a destination one travels toward and ordinary life as the dull ground one has to leave to reach it - the rush is out there, one goes after it, chases it down, gets back out, has to find it. Aliveness is located somewhere other than here, so the present is structured as a "
+    }
+  ],
+  "victim_voice_principles": {
+    "voice principle": [
+      "She uses everyday words about trying things, finding out, getting into something, and seeing what happens. She's as likely to talk about what she learned as what she enjoyed.",
+      "She rarely appeals to what people are supposed to do. When she's weighing a choice, she's more likely to ask what else she could try than what people usually do.",
+      "She names strong feelings readily and remembers how quickly they changed. Her account can go from excitement to hurt and back to excitement in the space of a few sentences.",
+      "She talks about herself through what she's trying, learning, or getting interested in. She's comfortable saying she changed her mind and often tells you what got her interested in the new direction.",
+      "She talks about other people through what surprised her about them. If a detail doesn't fit her first impression, she'll often give it room and say what else it might mean.",
+      "She puts questions and revisions right into the account. She can start with what she meant to do, break off to explain what she found out, and finish with the different thing she wound up doing."
+    ],
+    "strength": [
+      "She keeps asking how something works after she knows enough to use it.",
+      "She'll try something she's bad at because she wants to know what it feels like to get better.",
+      "She can get interested in the day she's actually having when the one she planned falls apart.",
+      "She borrows an idea from something else she's tried when the usual fix keeps failing.",
+      "She changes her mind when somebody shows her something her first explanation missed.",
+      "She's willing to be the only one interested in something and go try it on her own."
+    ],
+    "blind spot": [
+      "She keeps putting off deciding whether she likes how things are because she wants to see what happens next.",
+      "She notices how much duller things get when someone stops making plans with her and gives little thought to how much she now depends on them for something to do.",
+      "She takes how good it feels to be close again as a sign of how much they have together.",
+      "She takes how much is changing as a sign that things are getting better, even when the changes make her life harder.",
+      "She gets more interested in someone when what they do is hard to square with what she already knows about them.",
+      "She gives someone more time to change each time they do the same thing she thought they were growing out of."
+    ]
+  },
+  "manipulation_vocabulary": [
+    {
+      "tell_mechanism": "escalation",
+      "his_language": "I just had the best idea. I don't know if it'll work, but I'm already excited about it. You in?",
+      "her_experience": "He's always chasing the next hit. It's fun to be the first person he tells. I always say yes because his excitement is just so real.",
+      "expert_notices": "He uses his own excitement as a tool for compliance. She gets caught up in the feeling, not yet aware her automatic 'yes' is being conditioned.",
+      "signal_strength": "cover",
+      "phase": ""
+    },
+    {
+      "tell_mechanism": "intensity-as-aliveness",
+      "his_language": "I was having a completely average day. And then I saw you, and everything just sharpened.",
+      "her_experience": "He says I make his day sharper. It makes me feel like I'm his focus, the thing that brings his world into clarity.",
+      "expert_notices": "He credits her with altering his perception of reality. She feels uniquely powerful, not yet aware she'll be expected to keep providing this effect.",
+      "signal_strength": "cover",
+      "phase": ""
+    },
+    {
+      "tell_mechanism": "roller-coaster (life is an adventure)",
+      "his_language": "Life with me is a roller coaster, I'll tell you that now. I'm always doing something crazy and I want someone wild enough to come with me.",
+      "her_experience": "He's the most exciting person I've ever met, rafting, dancing all night, always some adventure. He told me life with him is a roller coaster and honestly that sounds like exactly what I've been missing.",
+      "expert_notices": "Roller-coaster self-presentation (Young register): thrill/extremes (Sensation10) as the explicit pitch; genuinely exciting after a flat life. The 'roller coaster' is sold as a feature. She reads adventure/aliveness. Residue (the lows of the coaster, managing chaos) dormant.",
+      "signal_strength": "cover",
+      "phase": ""
+    },
+    {
+      "tell_mechanism": "us-vs-the-sleepwalkers",
+      "his_language": "We're not going to be those people who look back and regret not doing the thing. We're going to do the thing.",
+      "her_experience": "He said 'we' like it was already decided. It made me feel like I had a partner in crime who would pull me out of my comfort zone.",
+      "expert_notices": "He uses inclusive language to bond her to a future of perpetual action. She feels supported, not yet aware that 'doing the thing' is a relentless standard.",
+      "signal_strength": "cover",
+      "phase": ""
+    },
+    {
+      "tell_mechanism": "risk-as-romance",
+      "his_language": "I've never done this before. I'm a little nervous, actually. But I'm glad I'm doing it with you.",
+      "her_experience": "He admitted he was nervous, and it made him seem more real. It's sweet that he wants to try new, scary things with me.",
+      "expert_notices": "He frames shared vulnerability in a risky situation as bonding. She feels trusted and close, not yet aware that his 'nervousness' lowers her own guard.",
+      "signal_strength": "cover",
+      "phase": ""
+    },
+    {
+      "tell_mechanism": "the fun one (great dancer, magnetic)",
+      "his_language": "Come on, dance with me, right here, who cares who's watching. You'll never forget tonight.",
+      "her_experience": "He pulled me onto the dance floor when no one else was dancing, totally uninhibited and magnetic. He makes ordinary nights feel legendary. I've never had so much fun with anyone.",
+      "expert_notices": "Magnetic spontaneity (Impulsivity10/Sensation10) as pure fun and aliveness; uninhibited, makes nights legendary. The same impulsivity becomes instability later. She reads the most fun she's had. Residue (when the impulsivity stops being fun) dormant.",
+      "signal_strength": "cover",
+      "phase": ""
+    },
+    {
+      "tell_mechanism": "us-vs-the-sleepwalkers",
+      "his_language": "I can't imagine waking up next to someone who doesn't get it. Who just wants to lay there. That's not us, right?",
+      "her_experience": "He's already defining 'us' by what we're not. It makes me feel like we're on the same page about the kind of people we are.",
+      "expert_notices": "He uses a rhetorical question to bond her to a shared identity defined in opposition to a passive 'them.' She feels aligned, not yet aware this identity will be used to judge her future choices.",
+      "signal_strength": "cover",
+      "phase": ""
+    },
+    {
+      "tell_mechanism": "new obsession every week (Sensation8)",
+      "his_language": "Okay new plan, forget the old plan, I've found the thing, THE thing, we're doing aerial silks, I already booked us, trust me you're going to be obsessed. What? The pottery thing was last week. This is better.",
+      "her_experience": "Every week there's a brand-new passion I'm swept into, and it's exciting, but I've started feeling like I'm always waiting for the next thing. I can never quite catch my breath before it comes.",
+      "expert_notices": "Sensation8 'new obsession every week.' Targets hypervigilant (scanning/bracing) + overwhelmed (can't catch breath). Honeymoon: the novelty is fun, the exhaustion is faint.",
+      "signal_strength": "faint leak",
+      "phase": ""
+    },
+    {
+      "tell_mechanism": "risk-as-romance",
+      "his_language": "I'm not saying it's safe. I'm saying it's worth it. There's a difference.",
+      "her_experience": "He's so good at distinguishing safety from value. It makes me feel brave for choosing the 'worth it' option.",
+      "expert_notices": "He reframes risk as necessary for a life worth living. She feels courageous, not yet aware her risk tolerance is being pushed beyond her natural limits.",
+      "signal_strength": "faint leak",
+      "phase": ""
+    },
+    {
+      "tell_mechanism": "the-next-high",
+      "his_language": "I've been thinking about that thing we did. Can we do it again? But bigger this time?",
+      "her_experience": "He's always sizing up the experience, trying to make it more intense. I love that he's so hungry for life.",
+      "expert_notices": "He frames escalation as a desire for 'more' of a good thing. She interprets hunger as passion, not yet aware the baseline for 'enough' will constantly rise.",
+      "signal_strength": "faint leak",
+      "phase": ""
+    },
+    {
+      "tell_mechanism": "escalation",
+      "his_language": "I know we just did that thing, but I'm already thinking about the next thing. I don't like sitting still.",
+      "her_experience": "He's always looking ahead to the next hit. In the moment it just feels like passion.",
+      "expert_notices": "He admits his inability to be present in calm. She interprets restlessness as passion, not yet aware she'll be expected to facilitate his need for the next thing.",
+      "signal_strength": "faint leak",
+      "phase": ""
+    },
+    {
+      "tell_mechanism": "the-next-high",
+      "his_language": "I was thinking about what we should do next weekend. I've got a few ideas. They're all pretty ambitious.",
+      "her_experience": "He's already thinking about the next adventure before the current one is over. It's nice to be with someone who's always looking forward.",
+      "expert_notices": "He frames his inability to be present as forward-thinking ambition. She feels they have an exciting future, not yet aware the future is the only place he's truly comfortable.",
+      "signal_strength": "cover",
+      "phase": ""
+    }
+  ],
+  "victim_voice": [
+    {
+      "her_language": "My boyfriend's great at salsa and I'm still counting out loud. He says I don't have to keep coming. I'm going back next week to see if I can get through a whole song.",
+      "statement_kind": "strength",
+      "metaphor": "baseline (no metaphor)",
+      "expert_notices": "Strength: She'll try something she's bad at because she wants to know what it feels like to get better. One more class gives her a chance to see what practice changes without needing to be good already."
+    },
+    {
+      "her_language": "He took cash from my purse again, the third time since he swore he was done with that. He's still figuring himself out, and I'm more curious than mad. Is that weird?",
+      "statement_kind": "blind spot",
+      "metaphor": "Person-as-Work-in-Progress",
+      "expert_notices": "Blind spot: She treats what he keeps doing as a stage he's passing through, and she's curious to see who he turns into. He has taken money from her three times after promising to stop. She treats it as a stage and is curious about who he will become."
+    },
+    {
+      "her_language": "I was all set to be mad at my brother for skipping my show on purpose. Then he pulled up my text and I'd sent him last year's date. Well, that's a different story.",
+      "statement_kind": "strength",
+      "metaphor": "baseline (no metaphor)",
+      "expert_notices": "Strength: She changes her mind when somebody shows her something her first explanation missed. He had the wrong date because of the text she sent him."
+    },
+    {
+      "her_language": "He promised he'd stop reading my texts, and he did it again yesterday. I think it's a phase he's still getting through, and I'm dying to see who he is once he's past it.",
+      "statement_kind": "blind spot",
+      "metaphor": "Person-as-Work-in-Progress",
+      "expert_notices": "Blind spot: She treats what he keeps doing as a stage he's passing through, and she's curious to see who he turns into. He's repeated the behavior after promising to stop, and another month by itself won't change it."
+    },
+    {
+      "her_language": "He backed out of buying the business together the day before we signed. I was furious. Then I started wondering what running just the bakery would be like, so I called and asked the price.",
+      "statement_kind": "strength",
+      "metaphor": "baseline (no metaphor)",
+      "expert_notices": "Strength: She can get interested in the day she's actually having when the one she planned falls apart. Asking about the bakery alone is a real way to explore it without committing."
+    },
+    {
+      "her_language": "He was sweet with me all weekend, then told a waiter he was too dumb to do his job. Now I want to see him around his friends.",
+      "statement_kind": "blind spot",
+      "metaphor": "Person-as-Country",
+      "expert_notices": "Blind spot: She gets more interested in someone when what they do is hard to square with what she already knows about them. How he treated the waiter already gives her information worth taking seriously."
+    }
+  ],
+  "community_vocabulary": [
+    {
+      "snippet": "I need to call my sponsor",
+      "type": "phrase",
+      "translation": "Sometimes legitimate need sometimes used to exit conversations"
+    },
+    {
+      "snippet": "Pink cloud",
+      "type": "vocabulary",
+      "translation": "Euphoric early-recovery state that doesn't last"
+    },
+    {
+      "snippet": "Half measures availed us nothing",
+      "type": "phrase",
+      "translation": "Big Book phrase about commitment"
+    },
+    {
+      "snippet": "I'm working the program",
+      "type": "phrase",
+      "translation": "Actively doing step work and meetings"
+    },
+    {
+      "snippet": "Are you a double-winner?",
+      "type": "question",
+      "translation": "He's asking whether you're in both AA and another 12-step (often Al-Anon for partners of alcoholics)"
+    },
+    {
+      "snippet": "I'm a different person now",
+      "type": "phrase",
+      "translation": "Standard recovery transformation framing"
+    },
+    {
+      "snippet": "HALT",
+      "type": "vocabulary",
+      "translation": "Hungry Angry Lonely Tired — relapse-warning acronym"
+    },
+    {
+      "snippet": "Triggered",
+      "type": "vocabulary",
+      "translation": "In recovery context — exposed to relapse-risk situation"
+    },
+    {
+      "snippet": "She's not in the program",
+      "type": "phrase about ex",
+      "translation": "Ex isn't in 12-step framed as deficiency"
+    },
+    {
+      "snippet": "I call my sponsor",
+      "type": "phrase",
+      "translation": "Regular contact with sponsor — daily for some"
+    },
+    {
+      "snippet": "Have you done your fifth?",
+      "type": "question",
+      "translation": "He's asking whether you've done Step 5 confession of inventory to another person"
+    },
+    {
+      "snippet": "Stinking thinking",
+      "type": "vocabulary",
+      "translation": "Distorted thinking pattern of addiction"
+    },
+    {
+      "snippet": "I need someone who's also doing their work",
+      "type": "phrase",
+      "translation": "He wants similarly recovery-engaged partner"
+    },
+    {
+      "snippet": "One day at a time",
+      "type": "phrase",
+      "translation": "Core AA slogan"
+    },
+    {
+      "snippet": "Have you done your steps?",
+      "type": "question",
+      "translation": "Has he completed all 12 steps"
+    },
+    {
+      "snippet": "Acceptance is the answer",
+      "type": "phrase",
+      "translation": "Specific Big Book reference — page 417 in 4th edition"
+    },
+    {
+      "snippet": "Do you have a higher power?",
+      "type": "question",
+      "translation": "He's checking whether you've found your spiritual conception — required for step work"
+    },
+    {
+      "snippet": "Working through resentments",
+      "type": "phrase",
+      "translation": "Doing the recovery work on grievances"
+    },
+    {
+      "snippet": "Progress not perfection",
+      "type": "phrase",
+      "translation": "Standard AA framing about growth"
+    },
+    {
+      "snippet": "Where two or more are gathered",
+      "type": "phrase",
+      "translation": "Biblical reference often used in AA context for fellowship"
+    },
+    {
+      "snippet": "My sponsor",
+      "type": "vocabulary",
+      "translation": "His specific AA sponsor"
+    },
+    {
+      "snippet": "You're an alcoholic too — you should go to meetings",
+      "type": "phrase",
+      "translation": "He's diagnosing you with addiction to control your behavior or deflect from his"
+    },
+    {
+      "snippet": "It's part of my step work",
+      "type": "phrase",
+      "translation": "Justifying contact through program-work framing"
+    },
+    {
+      "snippet": "She was a normie",
+      "type": "phrase about ex",
+      "translation": "Non-alcoholic — sometimes neutral sometimes pejorative"
+    },
+    {
+      "snippet": "Let go and let God",
+      "type": "phrase",
+      "translation": "Core AA slogan about surrender"
+    },
+    {
+      "snippet": "I have boundaries around drinking around me",
+      "type": "phrase",
+      "translation": "Standard recovery practice for being around alcohol"
+    },
+    {
+      "snippet": "That's your codependency talking",
+      "type": "phrase",
+      "translation": "He's diagnosing your concern about his behavior as your codependency"
+    },
+    {
+      "snippet": "I went back out",
+      "type": "phrase",
+      "translation": "He relapsed after period of sobriety"
+    },
+    {
+      "snippet": "How do you feel about people who drink?",
+      "type": "question",
+      "translation": "Probing your alcohol-relationship and whether you'd be a problem for his sobriety"
+    },
+    {
+      "snippet": "He's a dry drunk",
+      "type": "phrase about a man",
+      "translation": "He's not drinking but behaving like he is — controlling angry resentful"
+    }
+  ],
+  "his_community_vocabulary": []
+}

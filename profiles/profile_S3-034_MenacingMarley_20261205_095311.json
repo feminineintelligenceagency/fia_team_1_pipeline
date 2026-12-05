@@ -1,0 +1,366 @@
+{
+  "scenario_metadata": {
+    "scenario_id": "S3-034",
+    "setting": "romantic",
+    "target_register": "Mainstream suburban",
+    "player_type": "Menacing Marley",
+    "victim_type": "Traditionalist",
+    "pairing": "",
+    "vocabulary_source": "client"
+  },
+  "primary_metaphors": [
+    "Threat-as-Atmosphere",
+    "Isolation-as-Protection",
+    "Relationship-as-Sovereign-Territory",
+    "Punishment-as-Justice",
+    "Partner-as-Property",
+    "Obedience-as-Love-Proof"
+  ],
+  "player_canon_metaphors": [
+    {
+      "metaphor": "Relationship-as-Sovereign-Territory",
+      "lakoff": "THE RELATIONSHIP IS A SOVEREIGN TERRITORY",
+      "description": "Conceptualizes the relationship as a domain they rule and the partner as a subject within their jurisdiction. The partner's independent action is framed as rebellion, insubordination, or stepping out of line rather than as ordinary autonomy."
+    },
+    {
+      "metaphor": "Partner-as-Property",
+      "lakoff": "THE PARTNER IS PROPERTY",
+      "description": "Conceptualizes the partner as something they own - the partner is theirs, belongs to them, was taken from them, is theirs to keep. Other people's attention to the partner is framed as theft or trespass against their property."
+    },
+    {
+      "metaphor": "Threat-as-Atmosphere",
+      "lakoff": "VIOLENCE IS A BUILDING NATURAL FORCE",
+      "description": "Conceptualizes the relationship climate through pressure, temperature, and weather - things are heating up, the pressure is building, they're about to blow, the partner needs to not set them off. Violence is framed as a natural force building in the environment rather than as their choice."
+    },
+    {
+      "metaphor": "Obedience-as-Love-Proof",
+      "lakoff": "LOVE IS FEALTY",
+      "description": "Conceptualizes the partner's love as measured by compliance and submission - if the partner loved them the partner would obey, defer, not question, do as told. Love is framed as fealty rather than as mutual care."
+    },
+    {
+      "metaphor": "Isolation-as-Protection",
+      "lakoff": "THE RELATIONSHIP IS A FORTRESS",
+      "description": "Conceptualizes cutting the partner off from others as keeping the partner safe - the outside world is dangerous, the partner's friends are bad influences, the partner's family poisons the partner, only they truly protect the partner. Isolation is framed as a fortress against threat."
+    },
+    {
+      "metaphor": "Punishment-as-Justice",
+      "lakoff": "RETALIATION IS A JUDICIAL SENTENCE",
+      "description": "Conceptualizes their retaliation as deserved consequence - the partner had it coming, the partner brought it on themselves, they're teaching the partner a lesson, the partner needs to learn. Punishment is framed as the just administration of correction rather than as abuse."
+    }
+  ],
+  "victim_voice_principles": {
+    "voice principle": [
+      "She uses everyday words about keeping your word, doing your part, and being there when you said you would. She talks about duty in terms of what somebody actually does.",
+      "She explains why something matters by saying how long people have done it, who counts on it, or what it keeps running.",
+      "She has few words for how exposed or hurt she feels. When something shakes her, she's more likely to give the date, say what was agreed, or explain what's still unfinished.",
+      "She talks about herself in terms of what she was supposed to do and whether she did it. When she asks for reassurance, it often comes out as a question about whether she handled something properly.",
+      "She describes other people through what she's known them to do over time. She gives an established reputation more weight than a bad day.",
+      "She tends to put the facts in order and state them plainly. Her questions are usually narrow and practical, and she uses little emotional preamble."
+    ],
+    "strength": [
+      "She remembers what she agreed to do after everyone else has stopped talking about it.",
+      "She keeps showing up for people when being there becomes inconvenient.",
+      "She remembers why people do things a certain way and can explain who depends on it.",
+      "She settles who's doing what early enough for everyone to plan around it.",
+      "She takes care of the regular work that only gets noticed when nobody does it.",
+      "She says plainly when she got her part wrong and takes care of what she can fix."
+    ],
+    "blind spot": [
+      "She keeps making plans around what someone promised long after they've stopped following through.",
+      "She takes a familiar custom as reason enough to go along without asking why this person is bringing it up now.",
+      "She assumes someone is doing their share because it's always been understood to be theirs.",
+      "She feels bad for doubting someone she's loyal to and gives less thought to what made her doubt them.",
+      "She takes the years she's already spent with someone as a reason to spend more years with them.",
+      "She takes agreement from people who see things the same way she does as a separate check on her judgment."
+    ]
+  },
+  "manipulation_vocabulary": [
+    {
+      "tell_mechanism": "fiery passion (disproportionate)",
+      "his_language": "I think about you every second. It's intense, I know, but that's what real feeling is.",
+      "her_experience": "",
+      "expert_notices": "Intensity as proof of love; pre-empts 'too intense' by defining intensity AS real feeling. Heat, magnetic early.",
+      "signal_strength": "cover",
+      "phase": ""
+    },
+    {
+      "tell_mechanism": "up-position framing",
+      "his_language": "I'm just a really passionate man. When I care about someone, I care all the way.",
+      "her_experience": "",
+      "expert_notices": "Lovely surface. Up-position: defines his intensity as a fixed admirable trait SHE accommodates ('that's just how I am'). Pre-frames future possessiveness as passion.",
+      "signal_strength": "cover",
+      "phase": ""
+    },
+    {
+      "tell_mechanism": "protector frame / behavior-steering (benevolent frame)",
+      "his_language": "I just want to make sure you're safe. Text me when you get in?",
+      "her_experience": "",
+      "expert_notices": "Warm, normal, friend-test passes easily. Behavior-steering: installs the check-in. Up-position: his peace of mind sets her routine. Protection framed; threat is the world, never him.",
+      "signal_strength": "cover",
+      "phase": ""
+    },
+    {
+      "tell_mechanism": "take-charge real-man",
+      "his_language": "Don't worry about it, I've already taken care of it. I handle things.",
+      "her_experience": "",
+      "expert_notices": "Dominance10 as decisiveness. Reads as competence/strength after passive exes. Removes her from her own decisions, courteously.",
+      "signal_strength": "cover",
+      "phase": ""
+    },
+    {
+      "tell_mechanism": "constant-communication love-bomb",
+      "his_language": "Morning. What's your day looking like?",
+      "her_experience": "",
+      "expert_notices": "Pure presence, totally normal. Establishes the daily-contact baseline that later becomes an expectation. No tell in words; the tell is it's the first thread of a tether.",
+      "signal_strength": "cover",
+      "phase": ""
+    },
+    {
+      "tell_mechanism": "fiery passion (disproportionate)",
+      "his_language": "I've never wanted anyone the way I want you. It's almost too much, I can't think straight.",
+      "her_experience": "",
+      "expert_notices": "Intensity9 as passion. Magnetic ('never wanted anyone like this'); the 'almost too much' is the faint seam of disproportion. Heat, not coldness (vs Morgan).",
+      "signal_strength": "cover",
+      "phase": ""
+    },
+    {
+      "tell_mechanism": "love-as-ownership",
+      "his_language": "I don't really do lukewarm. When I'm in, I'm all in.",
+      "her_experience": "",
+      "expert_notices": "Redefines love as his intense possessive version, framed as superior to normal relationships. Recruits her into believing the intensity IS love.",
+      "signal_strength": "faint leak",
+      "phase": ""
+    },
+    {
+      "tell_mechanism": "authority-gaslighting (behavioral compliance)",
+      "his_language": "I'm staying calm here. One of us has to be the level-headed one.",
+      "her_experience": "",
+      "expert_notices": "Positions his calm as the authority to lead and her emotion as the problem. Bancroft Water Torturer: calm-as-weapon. Aimed at who decides/leads, not who's factually right.",
+      "signal_strength": "faint leak",
+      "phase": ""
+    },
+    {
+      "tell_mechanism": "strong/weak story",
+      "his_language": "Some guy at work figured he could talk down to me. He learned pretty quick.",
+      "her_experience": "",
+      "expert_notices": "Conflict aimed OUTWARD (not at her) = early-safe. Strong/weak frame: disrespect met with putting-in-place. Previews the unpredictable temper and the respect-engine. Not admiration (vs Evan).",
+      "signal_strength": "faint leak",
+      "phase": ""
+    },
+    {
+      "tell_mechanism": "up-position framing",
+      "his_language": "I'll be honest, I'm a jealous guy. It's only because I'm so crazy about you.",
+      "her_experience": "",
+      "expert_notices": "Confesses possessiveness as a charming flaw rooted in love. Behavior-steering: invites her to accept/manage his jealousy as the price of being loved this hard. Up-position: this is who I am, you adjust.",
+      "signal_strength": "faint leak",
+      "phase": ""
+    },
+    {
+      "tell_mechanism": "authority-gaslighting (behavioral compliance)",
+      "his_language": "You're too worked up to think about this clearly right now. Let me handle it.",
+      "her_experience": "",
+      "expert_notices": "Reframes her emotion as unfitness to ACT/decide, then takes the decision (behavioral authority). Distinct from Avery (who'd say she's WRONG) and Morgan (clinical 'dysregulated'). Marley = his right to decide. Water Torturer calm.",
+      "signal_strength": "clear leak",
+      "phase": ""
+    },
+    {
+      "tell_mechanism": "respect-as-compliance",
+      "his_language": "I give a lot in a relationship, I just hope for the same back.",
+      "her_experience": "",
+      "expert_notices": "Frames compliance as fairness/reciprocity. 'How this works' asserts his rules as natural law. Respect = mutual submission to his authority.",
+      "signal_strength": "faint leak",
+      "phase": ""
+    }
+  ],
+  "victim_voice": [
+    {
+      "her_language": "My brother thinks we should stop having Dad sign off on what we take from his savings. He's counted on knowing where his money goes for twenty years.",
+      "statement_kind": "strength",
+      "metaphor": "baseline (no metaphor)",
+      "expert_notices": "Strength: She remembers why people do things a certain way and can explain who depends on it. Getting his approval lets him decide what happens to his money."
+    },
+    {
+      "her_language": "He says new wives leave their old job in his family. His sisters did when they married. I told my boss I wouldn't be back.",
+      "statement_kind": "blind spot",
+      "metaphor": "Custom-as-Worn-Path",
+      "expert_notices": "Blind spot: She takes a familiar custom as reason enough to go along without asking why this person is bringing it up now. His family history doesn't explain why he needs her to quit or how doing so will affect her."
+    },
+    {
+      "her_language": "My brother wants to stop calling Dad on Sundays. Dad saves up things to tell us all week, and that's the one day he knows we'll answer.",
+      "statement_kind": "strength",
+      "metaphor": "baseline (no metaphor)",
+      "expert_notices": "Strength: She remembers why people do things a certain way and can explain who depends on it. A dependable time to talk gives Dad a familiar chance to reach his family."
+    },
+    {
+      "her_language": "I've worked the front desk at my uncle's practice since I was nineteen, and he just cut my pay again without a word. My sister says leave. You don't throw away fourteen years.",
+      "statement_kind": "blind spot",
+      "metaphor": "Time-as-Deposit",
+      "expert_notices": "Blind spot: She takes the years she's already spent with someone as a reason to spend more years with them. Her pay was cut again without discussion. She gives the fourteen years as the reason to stay, although the years do not change what he is doing now."
+    },
+    {
+      "her_language": "My sister wants us to pay Mom's bills ourselves instead of sending her the money. We've always sent it so she can buy what she needs without asking either of us. Isn't that worth keeping?",
+      "statement_kind": "strength",
+      "metaphor": "baseline (no metaphor)",
+      "expert_notices": "Strength: She remembers why people do things a certain way and can explain who depends on it. Mom can make everyday decisions without needing her children's approval."
+    },
+    {
+      "her_language": "My husband told me he was at work, but his coworker said he'd left at five. Eleven years he's provided for us. I was raised to stand by my husband, not check up on him.",
+      "statement_kind": "blind spot",
+      "metaphor": "Loyalty-as-Debt",
+      "expert_notices": "Blind spot: She feels bad for doubting someone she's loyal to and gives less thought to what made her doubt them. The discrepancy gave her a reasonable question to ask, even if there turns out to be a simple explanation."
+    }
+  ],
+  "community_vocabulary": [],
+  "his_community_vocabulary": [
+    {
+      "snippet": "Most women don't...",
+      "type": "phrase",
+      "translation": "Setting up a contrast where you are the rare exception"
+    },
+    {
+      "snippet": "Lion mentality",
+      "type": "phrase",
+      "translation": "Self-positioning using lion imagery — coded masculinity framing"
+    },
+    {
+      "snippet": "Masculine frame",
+      "type": "phrase",
+      "translation": "He's calling his psychological positioning a tactical asset he holds in interactions with women"
+    },
+    {
+      "snippet": "How old is she?",
+      "type": "phrase about a woman",
+      "translation": "He's evaluating women based on age against the wall — the supposed point at which women lose value"
+    },
+    {
+      "snippet": "She's the right kind of woman",
+      "type": "phrase about a woman",
+      "translation": "Approval against his pre-set criteria for acceptable women"
+    },
+    {
+      "snippet": "I have goals",
+      "type": "phrase",
+      "translation": "Standard self-positioning suggesting he's pre-occupied with goals"
+    },
+    {
+      "snippet": "Apex predator",
+      "type": "phrase",
+      "translation": "Self-positioning at top of imagined social hierarchy"
+    },
+    {
+      "snippet": "I do OMAD",
+      "type": "lifestyle marker",
+      "translation": "One meal a day fasting — discipline-as-identity marker"
+    },
+    {
+      "snippet": "Eastern Europe",
+      "type": "lifestyle marker",
+      "translation": "Travel to Eastern Europe pre-war Ukraine Poland Czech Republic — sometimes signals sex-tourism adjacency"
+    },
+    {
+      "snippet": "I'm on my purpose",
+      "type": "phrase",
+      "translation": "He's pursuing his goals and treating your needs as secondary to that mission"
+    },
+    {
+      "snippet": "Carnivore diet",
+      "type": "lifestyle marker",
+      "translation": "Eats only meat and animal products — strong manosphere signal"
+    },
+    {
+      "snippet": "She's been through a lot of guys",
+      "type": "phrase about a woman",
+      "translation": "Sexual history framed as accumulation of damage"
+    },
+    {
+      "snippet": "She has a past",
+      "type": "phrase about a woman",
+      "translation": "Same coded reference to sexual history"
+    },
+    {
+      "snippet": "Mouth taping at night",
+      "type": "lifestyle marker",
+      "translation": "Taping mouth shut during sleep for nasal breathing"
+    },
+    {
+      "snippet": "I have a vision",
+      "type": "phrase",
+      "translation": "His goal framed as visionary self-direction"
+    },
+    {
+      "snippet": "I'm protecting my time",
+      "type": "phrase",
+      "translation": "He's refusing to give you his attention and using boundary-speak to dignify it"
+    },
+    {
+      "snippet": "I'm investing in myself",
+      "type": "phrase",
+      "translation": "Same as working on myself — self-focus framing"
+    },
+    {
+      "snippet": "She doesn't have much to offer",
+      "type": "phrase about a woman",
+      "translation": "Same evaluation made negatively"
+    },
+    {
+      "snippet": "Mewing / jawline work",
+      "type": "lifestyle marker",
+      "translation": "Tongue posture exercises for jawline appearance"
+    },
+    {
+      "snippet": "She has baggage",
+      "type": "phrase about a woman",
+      "translation": "Same as has issues — past experiences treated as damage"
+    },
+    {
+      "snippet": "Look...",
+      "type": "vocabulary",
+      "translation": "Conversational opener common in manosphere speech"
+    },
+    {
+      "snippet": "What I'm building",
+      "type": "phrase",
+      "translation": "His current project as identity"
+    },
+    {
+      "snippet": "I need a partner who supports the vision",
+      "type": "phrase",
+      "translation": "He wants a partner who subordinates her life to his goals"
+    },
+    {
+      "snippet": "I'm pretty intentional with my time",
+      "type": "phrase",
+      "translation": "Coded availability-management — he won't be available much"
+    },
+    {
+      "snippet": "Tongkat ali",
+      "type": "lifestyle marker",
+      "translation": "Herbal supplement for testosterone"
+    },
+    {
+      "snippet": "I'm on TRT",
+      "type": "lifestyle marker",
+      "translation": "Testosterone replacement therapy — body-optimization commitment"
+    },
+    {
+      "snippet": "Sun gazing",
+      "type": "lifestyle marker",
+      "translation": "Looking at sun at sunrise as optimization practice"
+    },
+    {
+      "snippet": "The herd",
+      "type": "phrase",
+      "translation": "Conformist-people framing"
+    },
+    {
+      "snippet": "She's too independent",
+      "type": "phrase about a woman",
+      "translation": "He's criticizing a woman for not needing a man"
+    },
+    {
+      "snippet": "How many kids do you want?",
+      "type": "question",
+      "translation": "Specifically looking for a large number signals he wants a traditional family arrangement"
+    }
+  ]
+}

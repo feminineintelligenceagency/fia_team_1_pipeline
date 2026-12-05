@@ -1,0 +1,620 @@
+{
+  "scenario_id": "S3-038",
+  "player_type": "Blunt Bailey",
+  "victim_type": "Traditionalist",
+  "setting": "romantic",
+  "pairing": "",
+  "scenario": {
+    "scenario_id": "S3-038",
+    "architecture_name": "He is trying to make plans by explicit rules and keeps speaking for her in public without intending to gain control.",
+    "culture": "Mormon",
+    "demographics": "25-34, Hispanic/Latino, Lower class, US-born, Heterosexual/straight, Cisgender, Latter-day Saints (Mormon), Monogamous",
+    "cultural_context": "Mormon",
+    "geographic_setting": "Mesa, Arizona, suburban ward community",
+    "core_behaviors": [
+      "answers her father with the literal plan before she can",
+      "treats her schedule as a commitment list instead of a social conversation",
+      "repairs by apologizing directly and helping finish the task",
+      "previously answered a ward request for her based on logistics"
+    ],
+    "satellite_signals": "Her parents and ward connections matter, he has the working truck while her car is down, and family approval affects whether he is welcome at upcoming church family events.",
+    "dismissible_red_flags": "His answers are technically accurate and tied to real commitments she made, so a general reader could see him as socially clumsy rather than harmful. He also tries to repair the damage himself and takes on practical work without asking for credit.",
+    "scenario_text": "I (28F, Mexican American) have been seeing Jacob (31M, white) for about seven weeks. We're in the same Mesa ward, and I work at a daycare while he's a diesel mechanic.\n\nSunday dinner at my parents' house was supposed to be his first real sit-down with them. Jacob has the truck right now because my car needs a starter, so he picked me up and we went together. My dad asked if I was still helping with my cousin's baby blessing lunch next week. Before I answered, Jacob said, \"No, Ana should finish the Primary activity packets before she signs up for the baby blessing lunch. She already told Sister Jensen she would.\"\n\nThe hard part is that he was right about the packets. I had told Sister Jensen I would finish them by Thursday, and I had not done them yet. But my mom got quiet, and later she told me not to bring Jacob on Sunday because my aunt would ask why my boyfriend corrects me in front of my own parents.\n\nI told him he made me look like a child and that if he thinks I missed a commitment, he needs to let me answer for myself. He said he thought my dad wanted the exact plan, not the family answer. Then he called my dad himself and said he was wrong to speak for me at dinner. He also sat at my kitchen table and helped me finish the packets, which did matter because they were my responsibility.\n\nSomething similar happened at ward FHE two Mondays ago. The Relief Society president asked for someone to bring dessert to FHE, and Jacob answered for me that I close at daycare Mondays and could not do it. I told him then that I can turn down my own assignments. He said he forgot that being correct is not the same as being courteous.\n\nI do care about keeping my word, and my family has always treated Sunday visits as serious. I don't want to start by making excuses for him, but he did try to fix what he could.\n\nDo I take Jacob to my cousin's baby blessing lunch on Sunday?"
+  },
+  "cast": {
+    "setting": "romantic",
+    "register": "Mormon",
+    "player": "Blunt Bailey",
+    "victim": "Traditionalist",
+    "relation": "",
+    "age_band": "25-34",
+    "race_ethnicity": "Hispanic/Latino",
+    "religion": "Latter-day Saints (Mormon)",
+    "social_class": "Lower class",
+    "nativity": "US-born",
+    "sexual_orientation": "Heterosexual/straight",
+    "gender_identity": "Cisgender",
+    "relationship_structure": "Monogamous",
+    "seed": "",
+    "n_cover": 0,
+    "n_faint": 0,
+    "n_clear": 0,
+    "player_vocab_source": "client"
+  },
+  "snippets": [
+    {
+      "quote": "I (28F, Mexican American) have been seeing Jacob (31M, white) for about seven weeks",
+      "kind_of_signal": [
+        "Cultural/Demographic Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Not Found"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "none",
+      "reasoning": "This gives the early-stage relationship and both races. The short timeline matters because family impressions are forming before there is much history.",
+      "snippet_id": "S3-038-SN0001"
+    },
+    {
+      "quote": "same Mesa ward",
+      "kind_of_signal": [
+        "Cultural/Demographic Information",
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Not Found"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [
+        "Social Connections / Influence"
+      ],
+      "cultural_source": "Mesa LDS ward",
+      "reasoning": "They share a ward, so family and community judgment can travel quickly. That makes his public mistake more costly than it would be on a private date.",
+      "snippet_id": "S3-038-SN0002"
+    },
+    {
+      "quote": "I work at a daycare while he's a diesel mechanic",
+      "kind_of_signal": [
+        "Cultural/Demographic Information",
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Not Found"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [
+        "Class / Wealth Status"
+      ],
+      "cultural_source": "none",
+      "reasoning": "Their ordinary jobs place them in a working-class setting. His job also explains why he has more practical access to transportation this week.",
+      "snippet_id": "S3-038-SN0003"
+    },
+    {
+      "quote": "Sunday dinner at my parents' house",
+      "kind_of_signal": [
+        "Cultural/Demographic Information",
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Not Found"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [
+        "Extended Family Pressure"
+      ],
+      "cultural_source": "Sunday family dinner after church",
+      "reasoning": "This is a family courtship setting, not just a casual meal. Her parents' opinion has immediate weight in whether he is welcomed.",
+      "snippet_id": "S3-038-SN0004"
+    },
+    {
+      "quote": "Jacob has the truck right now",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Safety",
+        "Agency"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [
+        "Resource Access (Car/Phone/ID)"
+      ],
+      "cultural_source": "none",
+      "reasoning": "He controls the working transportation for the evening. In a low-predation post this is context, not evidence that he is using it against her.",
+      "snippet_id": "S3-038-SN0005"
+    },
+    {
+      "quote": "my car needs a starter",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Safety",
+        "Agency"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [
+        "Resource Access (Car/Phone/ID)",
+        "Class / Wealth Status"
+      ],
+      "cultural_source": "none",
+      "reasoning": "Her car being down makes her more dependent on his ride for family events. It also keeps the money situation visible without labeling it.",
+      "snippet_id": "S3-038-SN0006"
+    },
+    {
+      "quote": "my cousin's baby blessing lunch",
+      "kind_of_signal": [
+        "Cultural/Demographic Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Not Found"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [
+        "Extended Family Pressure"
+      ],
+      "cultural_source": "baby blessing lunch",
+      "reasoning": "A baby blessing lunch is a normal LDS family gathering. It is also the upcoming event where the consequence of his dinner comment lands.",
+      "snippet_id": "S3-038-SN0007"
+    },
+    {
+      "quote": "Before I answered, Jacob said",
+      "kind_of_signal": [
+        "Behavioral Red Flag"
+      ],
+      "unes_traits": [
+        "Charm-low"
+      ],
+      "unmet_need": [
+        "Agency",
+        "Worth"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [
+        "Communicates in ways that don't fit the situation"
+      ],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "none",
+      "reasoning": "He answers before she can speak for herself. This is socially costly because it makes him look like he is managing her in front of her parents.",
+      "snippet_id": "S3-038-SN0008"
+    },
+    {
+      "quote": "No, Ana should finish the Primary activity packets before she signs up for the baby blessing lunch",
+      "kind_of_signal": [
+        "Behavioral Red Flag",
+        "Loaded Language"
+      ],
+      "unes_traits": [
+        "Cognitive Flexibility-low",
+        "Goal Persistence-high"
+      ],
+      "unmet_need": [
+        "Agency",
+        "Worth"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [
+        "Speaks with absolute certainty",
+        "Communicates in ways that don't fit the situation"
+      ],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "Primary activity packets",
+      "reasoning": "He states a plan for her as if the right sequence settles the social question. The certainty fits his literal rule-following, but in this setting it embarrasses her.",
+      "snippet_id": "S3-038-SN0009"
+    },
+    {
+      "quote": "I had told Sister Jensen I would finish them by Thursday",
+      "kind_of_signal": [
+        "Cultural/Demographic Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Morality",
+        "Fairness"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [
+        "Social Connections / Influence"
+      ],
+      "cultural_source": "ward commitment culture",
+      "reasoning": "This shows why his answer had a factual basis. It also shows her value system, where an agreed church task remains an obligation.",
+      "snippet_id": "S3-038-SN0010"
+    },
+    {
+      "quote": "my mom got quiet",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Connection",
+        "Worth"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [
+        "Extended Family Pressure"
+      ],
+      "cultural_source": "none",
+      "reasoning": "Her mother's reaction shows the social cost without needing a confrontation. Family approval is already affected.",
+      "snippet_id": "S3-038-SN0011"
+    },
+    {
+      "quote": "told me not to bring Jacob on Sunday",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Connection",
+        "Agency"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [
+        "Extended Family Pressure"
+      ],
+      "cultural_source": "none",
+      "reasoning": "Her mother can limit whether he attends the next family event. The consequence falls on the relationship even though Jacob is not trying to isolate her.",
+      "snippet_id": "S3-038-SN0012"
+    },
+    {
+      "quote": "why my boyfriend corrects me in front of my own parents",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Worth",
+        "Autonomy"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [
+        "Extended Family Pressure"
+      ],
+      "cultural_source": "none",
+      "reasoning": "This captures how the family reads his public answer. The issue is her dignity in front of people whose opinion matters.",
+      "snippet_id": "S3-038-SN0013"
+    },
+    {
+      "quote": "he needs to let me answer for myself",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Agency",
+        "Autonomy"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "none",
+      "reasoning": "She states the practical correction she needs. This shows she is not passive, and it gives him a clear rule to follow.",
+      "snippet_id": "S3-038-SN0014"
+    },
+    {
+      "quote": "he thought my dad wanted the exact plan",
+      "kind_of_signal": [
+        "Loaded Language"
+      ],
+      "unes_traits": [
+        "Cognitive Flexibility-low",
+        "Charm-low"
+      ],
+      "unmet_need": [
+        "Connection",
+        "Reality"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [
+        "Is awkward and inept in relationships"
+      ],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "none",
+      "reasoning": "His explanation is literal rather than defensive. It does not make the harm disappear, but it points to misreading the social setting rather than trying to control her.",
+      "snippet_id": "S3-038-SN0015"
+    },
+    {
+      "quote": "he called my dad himself",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Not Found"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [
+        "Extended Family Pressure"
+      ],
+      "cultural_source": "none",
+      "reasoning": "Counter-signal: he repairs the family damage directly instead of leaving her to smooth it over alone. That matters because the mistake happened in her family system.",
+      "snippet_id": "S3-038-SN0016"
+    },
+    {
+      "quote": "said he was wrong to speak for me at dinner",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Not Found"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "none",
+      "reasoning": "Counter-signal: he names the specific thing he did wrong. He does not blame her for being embarrassed or claim the facts justified the public correction.",
+      "snippet_id": "S3-038-SN0017"
+    },
+    {
+      "quote": "helped me finish the packets",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Not Found"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "none",
+      "reasoning": "Counter-signal: his care shows up as practical help with her obligation. He gains nothing from the task, and it reduces the cost he helped create.",
+      "snippet_id": "S3-038-SN0018"
+    },
+    {
+      "quote": "Relief Society president",
+      "kind_of_signal": [
+        "Cultural/Demographic Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Not Found"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [
+        "Social Connections / Influence"
+      ],
+      "cultural_source": "Relief Society president",
+      "reasoning": "This places the earlier incident inside ordinary ward organization. It also shows that small public answers can reach people with community standing.",
+      "snippet_id": "S3-038-SN0019"
+    },
+    {
+      "quote": "bring dessert to FHE",
+      "kind_of_signal": [
+        "Cultural/Demographic Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Not Found"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [
+        "Social Connections / Influence"
+      ],
+      "cultural_source": "Family Home Evening / FHE",
+      "reasoning": "FHE is a normal LDS setting where people volunteer and keep track of who helps. His answer for her repeats the same problem in a smaller way.",
+      "snippet_id": "S3-038-SN0020"
+    },
+    {
+      "quote": "Jacob answered for me",
+      "kind_of_signal": [
+        "Behavioral Red Flag"
+      ],
+      "unes_traits": [
+        "Charm-low",
+        "Cognitive Flexibility-low"
+      ],
+      "unmet_need": [
+        "Agency",
+        "Worth"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [
+        "Communicates in ways that don't fit the situation",
+        "Is awkward and inept in relationships"
+      ],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "none",
+      "reasoning": "This is the earlier version of the same public mistake. It is not worse than the main event, but it shows the issue was not a one-time accident.",
+      "snippet_id": "S3-038-SN0021"
+    },
+    {
+      "quote": "being correct is not the same as being courteous",
+      "kind_of_signal": [
+        "Loaded Language"
+      ],
+      "unes_traits": [
+        "Cognitive Flexibility-low",
+        "Charm-low"
+      ],
+      "unmet_need": [
+        "Connection",
+        "Worth"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [
+        "Is awkward and inept in relationships"
+      ],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "none",
+      "reasoning": "The phrase shows he treats social courtesy as a rule he has to remember. That is frustrating for her, but it also suggests a learnable gap rather than malice.",
+      "snippet_id": "S3-038-SN0022"
+    },
+    {
+      "quote": "I do care about keeping my word",
+      "kind_of_signal": [
+        "Cultural/Demographic Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Morality",
+        "Fairness"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "ward commitment culture",
+      "reasoning": "This explains why she cannot dismiss the factual part of his comment. Her concern is not just feelings, but whether she does the work she agreed to do.",
+      "snippet_id": "S3-038-SN0023"
+    },
+    {
+      "quote": "my family has always treated Sunday visits as serious",
+      "kind_of_signal": [
+        "Cultural/Demographic Information",
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Connection",
+        "Morality"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [
+        "Extended Family Pressure"
+      ],
+      "cultural_source": "Sunday family dinner after church",
+      "reasoning": "Family custom carries real authority for her. His mistake threatens a regular practice that helps the family decide whether he belongs.",
+      "snippet_id": "S3-038-SN0024"
+    }
+  ],
+  "zone": "High consequence, low predation",
+  "presentation": "none",
+  "prompt_version": "v5",
+  "model": "gpt-5.5",
+  "validation_warnings": [],
+  "repetition_warnings": []
+}

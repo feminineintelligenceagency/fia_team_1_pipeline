@@ -1,0 +1,749 @@
+{
+  "cast": {
+    "scenario_id": "S3-034",
+    "created_utc": "2026-12-05T17:53:27+00:00",
+    "seed": "",
+    "setting": "romantic",
+    "register": "Mainstream suburban",
+    "player": "Menacing Marley",
+    "victim": "Traditionalist",
+    "relation": "",
+    "age_band": "25-34",
+    "race_ethnicity": "Hispanic/Latino",
+    "religion": "Catholic",
+    "social_class": "Upper-middle class",
+    "nativity": "Foreign-born",
+    "sexual_orientation": "Heterosexual/straight",
+    "gender_identity": "Cisgender",
+    "relationship_structure": "Monogamous",
+    "n_cover": 0,
+    "n_faint": 11,
+    "n_clear": 1,
+    "player_vocab_source": "client",
+    "player_line_ids": "H-1d3d1f21ba88 H-d03f68d35b53 H-65ec8ade8852 H-50b9572bfe20 H-f8027e6a37de H-8a7c80d30257 H-67a8111702ea H-8549789cad03 H-2760c6909fe5 H-e22f26bb49aa H-25b9a3b7b74e H-d798b805b6f3",
+    "victim_line_ids": "TRA-13 TRA-31 TRA-26 TRA-24 TRA-17 TRA-36",
+    "output_file": "",
+    "status": "cast",
+    "family": "Traditionalist",
+    "casting_mode": "from-plan",
+    "prompt_version": "v5",
+    "model": "gpt-5.5",
+    "him_race_ethnicity": "White",
+    "him_nativity": "US-born",
+    "him_social_class": "Upper-middle class",
+    "him_age_band": "55-64",
+    "his_register": "Red Pill",
+    "zone": "Danger Zone",
+    "presentation": "none",
+    "partner_gender": "man",
+    "region_hint": "suburbs of Columbus, Phoenix, Charlotte, Kansas City, Sacramento",
+    "power_gap": "age: he is about 30 years older; birthplace: she is an immigrant, he was born in the US; race: he is white, she is Hispanic/Latino",
+    "family_surface": "A courtship or faith-community step with family present (a dinner with her parents, a conversation with her father, a parish or ward event). He asserts a rule or a plan for her in front of them.",
+    "approved": "yes",
+    "lauren_note": ""
+  },
+  "failures": [
+    "post is 405 words (must be 280-380)",
+    "26 snippets (must be 17-24)"
+  ],
+  "result": {
+    "scenario_id": "S3-034",
+    "player_type": "Menacing Marley",
+    "architecture_name": "He is using public authority, punishment, and uncertainty to make her prove respect by complying.",
+    "culture": "Mainstream suburban",
+    "demographics": "25-34, Hispanic/Latino, Upper-middle class, Foreign-born, Heterosexual/straight, Cisgender, Catholic, Monogamous",
+    "geographic_setting": "Columbus, Ohio suburbs, parish and upper-middle-class suburban environment",
+    "core_behaviors": [
+      "announces a church plan for her in front of her father",
+      "uses her not growing up in the US to overrule her judgment",
+      "punishes a private objection by leaving and canceling access",
+      "monitors where she is and makes social plans conditional on compliance"
+    ],
+    "satellite_signals": "The large age gap, his local status, her parents' approval of clear courtship roles, his condo in Dublin, and his Red Pill language all make his authority easier to accept.",
+    "dismissible_red_flags": "A general reader could read the church pickup plan as old-fashioned courtship, the photo request as concern, and the canceled dinner as a normal fight. His parish helpfulness and clear interest in marriage give her family a reason to view him as serious.",
+    "scenario": "I (31F, Latina) have been seeing Glenn (60M, white) for about seven weeks. On Saturday I invited him to St. Matthew's parish hall because my parents were helping and I thought it was time for them to meet him.\n\nAfter my dad asked how we met, Glenn told him he would pick me up for church from now on because “a serious woman doesn't arrive separate from her man.” I had not agreed. I said I had promised my mom I would help count the raffle envelopes afterward and I drive myself because I open the dental office on Mondays. Glenn said I should let him handle that and that he knew how these things look here better than I do since I did not grow up here. My dad got quiet, and I kept the envelope job because it had been assigned two weeks ago.\n\nWhen we got to the parking lot, I told Glenn not to make plans for me in front of my parents. He said I had corrected him to show off and that he was leaving because “I don't reward disrespect.” I was supposed to go to his condo in Dublin after, but I went home because I still had to finish the parish count.\n\nEarlier this month he did a smaller version at my sister's birthday. He asked for a photo of where I was, and when I sent it late, he said he could not take me seriously if I acted casual about courtship. I moved coffee with my cousin the next morning so I could call him before brunch and settle it.\n\nI know this sounds strict. He also stayed late last week to stack chairs at St. Matthew's and he thanked my mother properly, which matters to me. My parents have been married 34 years, and my father says a man should be clear if he means marriage. Glenn is clear. He is a commercial real estate broker, talks about being on his purpose, and has already said he wants a wife who supports what he is building.\n\nYesterday he texted that if I bring up Saturday again, he will cancel coming to my parents' anniversary dinner. I said I need him to speak to me privately before announcing plans. He answered that I can choose peace or choose drama. Should I still bring Glenn to my parents' anniversary dinner Friday?",
+    "snippets": [
+      {
+        "quote": "31F, Latina",
+        "kind_of_signal": [
+          "Cultural/Demographic Information",
+          "Power Information"
+        ],
+        "unes_traits": [
+          "Not Found"
+        ],
+        "unmet_need": [
+          "Agency"
+        ],
+        "possible_trauma": [
+          "Not Found"
+        ],
+        "red_flags": [],
+        "abuse_moves": [],
+        "power_imbalances": [
+          "Racial Advantage",
+          "Immigration Status"
+        ],
+        "cultural_source": "Latina immigrant in mainstream suburban Catholic setting",
+        "reasoning": "Her age and background matter because he later uses her not growing up here to claim superior judgment. It places her in a weaker position when family and local customs are involved."
+      },
+      {
+        "quote": "Glenn (60M, white)",
+        "kind_of_signal": [
+          "Cultural/Demographic Information",
+          "Power Information"
+        ],
+        "unes_traits": [
+          "Not Found"
+        ],
+        "unmet_need": [
+          "Safety"
+        ],
+        "possible_trauma": [
+          "Not Found"
+        ],
+        "red_flags": [],
+        "abuse_moves": [],
+        "power_imbalances": [
+          "Age/Seniority Gap",
+          "Racial Advantage"
+        ],
+        "cultural_source": "none",
+        "reasoning": "He is almost thirty years older and holds the racial advantage in the setting. That makes his confidence easier for others to read as authority."
+      },
+      {
+        "quote": "about seven weeks",
+        "kind_of_signal": [
+          "Power Information"
+        ],
+        "unes_traits": [
+          "Not Found"
+        ],
+        "unmet_need": [
+          "Safety"
+        ],
+        "possible_trauma": [
+          "Not Found"
+        ],
+        "red_flags": [],
+        "abuse_moves": [],
+        "power_imbalances": [
+          "Age/Seniority Gap"
+        ],
+        "cultural_source": "none",
+        "reasoning": "The relationship is very new for him to be making public plans about how she will attend church. The short time makes the authority claim stand out."
+      },
+      {
+        "quote": "St. Matthew's parish hall",
+        "kind_of_signal": [
+          "Cultural/Demographic Information"
+        ],
+        "unes_traits": [
+          "Not Found"
+        ],
+        "unmet_need": [
+          "Connection"
+        ],
+        "possible_trauma": [
+          "Not Found"
+        ],
+        "red_flags": [],
+        "abuse_moves": [],
+        "power_imbalances": [],
+        "cultural_source": "Catholic parish hall",
+        "reasoning": "This places the event inside her ordinary faith and family community. His behavior happens where her parents and parish expectations can influence her response."
+      },
+      {
+        "quote": "my parents were helping",
+        "kind_of_signal": [
+          "Cultural/Demographic Information",
+          "Power Information"
+        ],
+        "unes_traits": [
+          "Not Found"
+        ],
+        "unmet_need": [
+          "Agency"
+        ],
+        "possible_trauma": [
+          "Not Found"
+        ],
+        "red_flags": [],
+        "abuse_moves": [],
+        "power_imbalances": [
+          "Extended Family Pressure"
+        ],
+        "cultural_source": "family volunteering at parish event",
+        "reasoning": "Her parents are present and involved, so their reaction matters. This gives his public statement more pressure than it would have privately."
+      },
+      {
+        "quote": "he would pick me up for church from now on",
+        "kind_of_signal": [
+          "Behavioral Red Flag"
+        ],
+        "unes_traits": [
+          "Control-high",
+          "Dominance-high"
+        ],
+        "unmet_need": [
+          "Agency",
+          "Autonomy"
+        ],
+        "possible_trauma": [
+          "Coercive Control"
+        ],
+        "red_flags": [
+          "Pressures you or pushes boundaries"
+        ],
+        "abuse_moves": [
+          "Giving You Orders",
+          "Making Major Decisions Without Your Input"
+        ],
+        "power_imbalances": [
+          "Age/Seniority Gap",
+          "Gender Advantage"
+        ],
+        "cultural_source": "none",
+        "reasoning": "He announces a standing plan for her before asking her. It is framed as courtship, but it removes her say in her own transportation and routine."
+      },
+      {
+        "quote": "a serious woman doesn't arrive separate from her man",
+        "kind_of_signal": [
+          "Behavioral Red Flag",
+          "Loaded Language"
+        ],
+        "unes_traits": [
+          "Dominance-high",
+          "Control-high"
+        ],
+        "unmet_need": [
+          "Autonomy",
+          "Worth"
+        ],
+        "possible_trauma": [
+          "Coercive Control"
+        ],
+        "red_flags": [
+          "Has an exaggerated, stereotypical view of men and women",
+          "Uses coded religious or political signals"
+        ],
+        "abuse_moves": [
+          "Sexist Assumptions",
+          "Treating You Like a Possession"
+        ],
+        "power_imbalances": [
+          "Gender Advantage",
+          "Age/Seniority Gap"
+        ],
+        "cultural_source": "Red Pill gender-role language adapted to church setting",
+        "reasoning": "He turns a logistics question into a test of whether she is a proper woman. The phrase makes separate arrival sound morally wrong instead of ordinary."
+      },
+      {
+        "quote": "I had not agreed",
+        "kind_of_signal": [
+          "Internal Red Flag"
+        ],
+        "unes_traits": [
+          "Not Found"
+        ],
+        "unmet_need": [
+          "Agency"
+        ],
+        "possible_trauma": [
+          "Not Found"
+        ],
+        "red_flags": [],
+        "abuse_moves": [],
+        "power_imbalances": [],
+        "cultural_source": "none",
+        "reasoning": "She notes the factual problem plainly. The issue is not the ride itself, but that her agreement was skipped."
+      },
+      {
+        "quote": "I had promised my mom",
+        "kind_of_signal": [
+          "Internal Red Flag",
+          "Cultural/Demographic Information"
+        ],
+        "unes_traits": [
+          "Not Found"
+        ],
+        "unmet_need": [
+          "Fairness",
+          "Agency"
+        ],
+        "possible_trauma": [
+          "Not Found"
+        ],
+        "red_flags": [],
+        "abuse_moves": [],
+        "power_imbalances": [
+          "Extended Family Pressure"
+        ],
+        "cultural_source": "family duty around parish work",
+        "reasoning": "She explains her choice through a commitment she already made. This shows her strength in keeping obligations, which he is trying to override."
+      },
+      {
+        "quote": "count the raffle envelopes",
+        "kind_of_signal": [
+          "Cultural/Demographic Information"
+        ],
+        "unes_traits": [
+          "Not Found"
+        ],
+        "unmet_need": [
+          "Fairness"
+        ],
+        "possible_trauma": [
+          "Not Found"
+        ],
+        "red_flags": [],
+        "abuse_moves": [],
+        "power_imbalances": [],
+        "cultural_source": "Catholic parish fundraiser volunteer work",
+        "reasoning": "This is ordinary parish labor that depends on someone following through. It also explains why his plan would cost other people, not only her."
+      },
+      {
+        "quote": "he knew how these things look here better than I do since I did not grow up here",
+        "kind_of_signal": [
+          "Behavioral Red Flag",
+          "Loaded Language",
+          "Power Information"
+        ],
+        "unes_traits": [
+          "Dominance-high",
+          "Empathy-low",
+          "Control-high"
+        ],
+        "unmet_need": [
+          "Worth",
+          "Reality",
+          "Autonomy"
+        ],
+        "possible_trauma": [
+          "Coercive Control",
+          "Gaslighting (DARVO)"
+        ],
+        "red_flags": [
+          "Speaks with absolute certainty",
+          "Pressures you or pushes boundaries"
+        ],
+        "abuse_moves": [
+          "Manipulating by Exploiting Lack of Knowledge",
+          "Using Privilege to Dominate or Objectify"
+        ],
+        "power_imbalances": [
+          "Immigration Status",
+          "Racial Advantage"
+        ],
+        "cultural_source": "none",
+        "reasoning": "He uses her immigrant status to claim he understands her own public reputation better than she does. That makes disagreement look naive instead of reasonable."
+      },
+      {
+        "quote": "My dad got quiet",
+        "kind_of_signal": [
+          "Power Information"
+        ],
+        "unes_traits": [
+          "Not Found"
+        ],
+        "unmet_need": [
+          "Connection",
+          "Agency"
+        ],
+        "possible_trauma": [
+          "Not Found"
+        ],
+        "red_flags": [],
+        "abuse_moves": [],
+        "power_imbalances": [
+          "Extended Family Pressure",
+          "Gender Advantage"
+        ],
+        "cultural_source": "family deference to male courtship authority",
+        "reasoning": "Her father does not back her up in the moment. Silence from a parent makes it harder for her to challenge Glenn in front of everyone."
+      },
+      {
+        "quote": "I kept the envelope job",
+        "kind_of_signal": [
+          "Internal Red Flag"
+        ],
+        "unes_traits": [
+          "Not Found"
+        ],
+        "unmet_need": [
+          "Fairness",
+          "Agency"
+        ],
+        "possible_trauma": [
+          "Not Found"
+        ],
+        "red_flags": [],
+        "abuse_moves": [],
+        "power_imbalances": [],
+        "cultural_source": "none",
+        "reasoning": "She follows through on the earlier assignment despite the pressure. It shows competence and duty, while also showing that she has to hold the line."
+      },
+      {
+        "quote": "not to make plans for me in front of my parents",
+        "kind_of_signal": [
+          "Internal Red Flag"
+        ],
+        "unes_traits": [
+          "Not Found"
+        ],
+        "unmet_need": [
+          "Agency",
+          "Autonomy"
+        ],
+        "possible_trauma": [
+          "Not Found"
+        ],
+        "red_flags": [],
+        "abuse_moves": [],
+        "power_imbalances": [
+          "Extended Family Pressure"
+        ],
+        "cultural_source": "none",
+        "reasoning": "She makes a specific and reasonable request. The signal is in his answer to that request, not in her failing to speak."
+      },
+      {
+        "quote": "he was leaving because “I don't reward disrespect.”",
+        "kind_of_signal": [
+          "Behavioral Red Flag",
+          "Loaded Language"
+        ],
+        "unes_traits": [
+          "Conflict-high",
+          "Dominance-high",
+          "Accountability-low"
+        ],
+        "unmet_need": [
+          "Safety",
+          "Connection",
+          "Fairness"
+        ],
+        "possible_trauma": [
+          "Coercive Control",
+          "Psychopathy / Terror"
+        ],
+        "red_flags": [
+          "Shows hostility or talks about punishment",
+          "Hates it when you ask for things"
+        ],
+        "abuse_moves": [
+          "Intimidation and Threats",
+          "Using Anger to Intimidate and Control You"
+        ],
+        "power_imbalances": [
+          "Age/Seniority Gap",
+          "Gender Advantage"
+        ],
+        "cultural_source": "none",
+        "reasoning": "He treats her private objection as misbehavior that deserves punishment. The wording puts him in the role of judge and makes compliance the way to get normal contact back."
+      },
+      {
+        "quote": "his condo in Dublin",
+        "kind_of_signal": [
+          "Power Information",
+          "Cultural/Demographic Information"
+        ],
+        "unes_traits": [
+          "Not Found"
+        ],
+        "unmet_need": [
+          "Safety"
+        ],
+        "possible_trauma": [
+          "Not Found"
+        ],
+        "red_flags": [],
+        "abuse_moves": [],
+        "power_imbalances": [
+          "Class / Wealth Status"
+        ],
+        "cultural_source": "upper-middle-class Columbus suburb",
+        "reasoning": "His home in a wealthy suburb shows his resources and status. It helps explain why her family may read him as stable and desirable."
+      },
+      {
+        "quote": "I went home because I still had to finish the parish count",
+        "kind_of_signal": [
+          "Internal Red Flag",
+          "Cultural/Demographic Information"
+        ],
+        "unes_traits": [
+          "Not Found"
+        ],
+        "unmet_need": [
+          "Connection",
+          "Fairness"
+        ],
+        "possible_trauma": [
+          "Coercive Control"
+        ],
+        "red_flags": [],
+        "abuse_moves": [],
+        "power_imbalances": [],
+        "cultural_source": "Catholic parish volunteer responsibility",
+        "reasoning": "His punishment changes her evening, but she still completes the work others were counting on. The cost is visible in the plan she gives up."
+      },
+      {
+        "quote": "He asked for a photo of where I was",
+        "kind_of_signal": [
+          "Behavioral Red Flag"
+        ],
+        "unes_traits": [
+          "Control-high",
+          "Boundaries-low"
+        ],
+        "unmet_need": [
+          "Autonomy",
+          "Safety"
+        ],
+        "possible_trauma": [
+          "Coercive Control"
+        ],
+        "red_flags": [
+          "Is possessive or monitors you",
+          "Needs constant contact and reassurance"
+        ],
+        "abuse_moves": [
+          "Surveillance",
+          "Over-monitoring Your Life"
+        ],
+        "power_imbalances": [
+          "Age/Seniority Gap"
+        ],
+        "cultural_source": "none",
+        "reasoning": "The request sounds easy to excuse as interest, but it asks her to document her location. It appears again after only a few weeks of dating."
+      },
+      {
+        "quote": "he could not take me seriously if I acted casual about courtship",
+        "kind_of_signal": [
+          "Behavioral Red Flag",
+          "Loaded Language"
+        ],
+        "unes_traits": [
+          "Dominance-high",
+          "Control-high"
+        ],
+        "unmet_need": [
+          "Worth",
+          "Autonomy"
+        ],
+        "possible_trauma": [
+          "Coercive Control"
+        ],
+        "red_flags": [
+          "Sets small tests for you",
+          "Has an exaggerated, stereotypical view of men and women"
+        ],
+        "abuse_moves": [
+          "Conditional Approval",
+          "Setting Standards You Can Never Meet"
+        ],
+        "power_imbalances": [
+          "Gender Advantage",
+          "Age/Seniority Gap"
+        ],
+        "cultural_source": "traditional courtship language used as compliance test",
+        "reasoning": "He makes her seriousness depend on meeting his rule after the fact. That turns ordinary social timing into proof of character."
+      },
+      {
+        "quote": "I moved coffee with my cousin",
+        "kind_of_signal": [
+          "Internal Red Flag"
+        ],
+        "unes_traits": [
+          "Not Found"
+        ],
+        "unmet_need": [
+          "Connection",
+          "Autonomy"
+        ],
+        "possible_trauma": [
+          "Coercive Control"
+        ],
+        "red_flags": [],
+        "abuse_moves": [],
+        "power_imbalances": [],
+        "cultural_source": "none",
+        "reasoning": "She changes time with family to repair the conflict with him. It is the one place she gives way, and it rewards the monitoring demand."
+      },
+      {
+        "quote": "stayed late last week to stack chairs at St. Matthew's",
+        "kind_of_signal": [
+          "Cultural/Demographic Information"
+        ],
+        "unes_traits": [
+          "Not Found"
+        ],
+        "unmet_need": [
+          "Connection"
+        ],
+        "possible_trauma": [
+          "Not Found"
+        ],
+        "red_flags": [],
+        "abuse_moves": [],
+        "power_imbalances": [
+          "Social Connections / Influence"
+        ],
+        "cultural_source": "Catholic parish volunteering",
+        "reasoning": "This is a plausible reason she and her parents see him as serious. His helpfulness in the parish makes the later control easier to dismiss."
+      },
+      {
+        "quote": "thanked my mother properly",
+        "kind_of_signal": [
+          "Cultural/Demographic Information",
+          "Internal Red Flag"
+        ],
+        "unes_traits": [
+          "Not Found"
+        ],
+        "unmet_need": [
+          "Connection",
+          "Worth"
+        ],
+        "possible_trauma": [
+          "Not Found"
+        ],
+        "red_flags": [],
+        "abuse_moves": [],
+        "power_imbalances": [
+          "Extended Family Pressure"
+        ],
+        "cultural_source": "respectful treatment of parents in Catholic family courtship",
+        "reasoning": "She gives weight to how he behaves with her mother. That is a reasonable value, but it can make public manners count more than how he treats her privately."
+      },
+      {
+        "quote": "being on his purpose",
+        "kind_of_signal": [
+          "Cultural/Demographic Information",
+          "Loaded Language"
+        ],
+        "unes_traits": [
+          "Dominance-high"
+        ],
+        "unmet_need": [
+          "Connection",
+          "Autonomy"
+        ],
+        "possible_trauma": [
+          "Coercive Control"
+        ],
+        "red_flags": [
+          "Uses coded religious or political signals"
+        ],
+        "abuse_moves": [
+          "Putting Systems and Theories Before You"
+        ],
+        "power_imbalances": [
+          "Gender Advantage"
+        ],
+        "cultural_source": "On my purpose",
+        "reasoning": "This is Red Pill self-description about his mission and priorities. In this context it supports the idea that her role is to fit his direction."
+      },
+      {
+        "quote": "a wife who supports what he is building",
+        "kind_of_signal": [
+          "Behavioral Red Flag",
+          "Loaded Language"
+        ],
+        "unes_traits": [
+          "Dominance-high",
+          "Control-high"
+        ],
+        "unmet_need": [
+          "Agency",
+          "Connection"
+        ],
+        "possible_trauma": [
+          "Coercive Control"
+        ],
+        "red_flags": [
+          "Makes demands out of proportion to their contributions",
+          "Has an exaggerated, stereotypical view of men and women"
+        ],
+        "abuse_moves": [
+          "Conditional Approval",
+          "Treating You Like a Possession"
+        ],
+        "power_imbalances": [
+          "Gender Advantage",
+          "Class / Wealth Status"
+        ],
+        "cultural_source": "What I'm building",
+        "reasoning": "He defines the future wife by her support for his project. It sounds marriage-minded, but it makes her value depend on backing his plan."
+      },
+      {
+        "quote": "he will cancel coming to my parents' anniversary dinner",
+        "kind_of_signal": [
+          "Behavioral Red Flag"
+        ],
+        "unes_traits": [
+          "Conflict-high",
+          "Control-high",
+          "Accountability-low"
+        ],
+        "unmet_need": [
+          "Safety",
+          "Connection",
+          "Fairness"
+        ],
+        "possible_trauma": [
+          "Coercive Control",
+          "Psychopathy / Terror"
+        ],
+        "red_flags": [
+          "Shows hostility or talks about punishment",
+          "Refuses to compromise or make any effort to meet you halfway"
+        ],
+        "abuse_moves": [
+          "Threatening to end a relationship",
+          "Punishing You Passive-Aggressively"
+        ],
+        "power_imbalances": [
+          "Extended Family Pressure",
+          "Age/Seniority Gap"
+        ],
+        "cultural_source": "none",
+        "reasoning": "He threatens a family event if she returns to the issue. That makes her choose between addressing the problem and keeping peace with her parents."
+      },
+      {
+        "quote": "choose peace or choose drama",
+        "kind_of_signal": [
+          "Behavioral Red Flag",
+          "Loaded Language"
+        ],
+        "unes_traits": [
+          "Conflict-high",
+          "Dominance-high",
+          "Empathy-low"
+        ],
+        "unmet_need": [
+          "Reality",
+          "Autonomy",
+          "Safety"
+        ],
+        "possible_trauma": [
+          "Gaslighting (DARVO)",
+          "Coercive Control"
+        ],
+        "red_flags": [
+          "Communicates in ways that don't fit the situation",
+          "Hates it when you ask for things"
+        ],
+        "abuse_moves": [
+          "False dichotomy",
+          "DARVO-like blame reversal"
+        ],
+        "power_imbalances": [
+          "Age/Seniority Gap",
+          "Gender Advantage"
+        ],
+        "cultural_source": "none",
+        "reasoning": "He recasts her reasonable request as causing trouble. The choice he offers leaves no room for her actual concern."
+      }
+    ]
+  }
+}

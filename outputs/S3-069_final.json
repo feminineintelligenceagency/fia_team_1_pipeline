@@ -1,0 +1,573 @@
+{
+  "scenario_id": "S3-069",
+  "player_type": "Tornado Toby",
+  "victim_type": "Rebel",
+  "setting": "romantic",
+  "pairing": "",
+  "scenario": {
+    "scenario_id": "S3-069",
+    "architecture_name": "Kai is backing her against family pressure, but his impulsive overexplaining and poor follow-through create costs he then tries to repair.",
+    "culture": "Kink/BDSM",
+    "demographics": "25-34, White, lower class, US-born, heterosexual/straight, cisgender, unaffiliated, monogamous; player is 25-34, White, lower class, US-born.",
+    "cultural_context": "Kink/BDSM",
+    "geographic_setting": "Portland, Oregon urban kink community and working-class suburbs",
+    "core_behaviors": [
+      "backs her choice against family disapproval",
+      "overexplains private kink information while trying to defend her",
+      "forgets a ride after getting absorbed in a rope conversation",
+      "owns the mistake and tries to repair it himself"
+    ],
+    "satellite_signals": "Her aunt controls access to a car she needs for work, her family can exclude Kai from events, and the kink community markers make the privacy breach matter more.",
+    "dismissible_red_flags": "Kai is not gaining anything from the mess and he does not blame her. His mistakes can read as enthusiasm, awkward support, and forgetfulness, especially because he apologizes and tries to fix what he can.",
+    "scenario_text": "I (29F, white) have been seeing Kai (31M, white) for about seven weeks after meeting at a munch. This week I brought him to family dinner because my dad wanted to meet the guy I’m with. My family knows I go to play parties now and hates it. I told them because I was tired of making up safer hobbies for grown adults to approve.\n\nKai was on my side before we went. He said they could dislike it, but they didn’t get a vote, which is exactly why I liked him. Then Dad asked if Kai was the one who dragged me into all of that. Kai does front desk at a tattoo shop and talks fast when he thinks someone is wrong. He started explaining negotiation and the traffic light system like that would make Dad reasonable. I said, “You are explaining more than I chose to share.” He stopped, but the table had already heard enough.\n\nAfterward my aunt texted that I couldn’t borrow her car for my warehouse shift because she didn’t want to help me run around with him. I paid $68 for a Lyft because the bus would have made me late. That is not a little oops to me. Who decided my ride to work was theirs to punish?\n\nKai didn’t say I was making it too big. He said, “I made that harder. I’ll call your dad.” He called and told him he had answered a question I hadn’t asked him to answer. Dad still told my sister Kai is not welcome at her birthday.\n\nThere was a smaller version last week. Kai said he would drive me home from rope practice, then got pulled into talking with a rigger about a new suspension setup and forgot until I texted from outside. He came right away, but apparently if the new thing is in front of him, he stops tracking the old plan.\n\nI like that he doesn’t act shocked by what I do. I also don’t want a boyfriend who turns my life into fixing the aftermath, even by accident. Do I go to my sister’s birthday alone on Saturday and tell Kai to stay home?"
+  },
+  "cast": {
+    "setting": "romantic",
+    "register": "Kink/BDSM",
+    "player": "Tornado Toby",
+    "victim": "Rebel",
+    "relation": "",
+    "age_band": "25-34",
+    "race_ethnicity": "White",
+    "religion": "Unaffiliated (atheist/agnostic/nothing in particular)",
+    "social_class": "Lower class",
+    "nativity": "US-born",
+    "sexual_orientation": "Heterosexual/straight",
+    "gender_identity": "Cisgender",
+    "relationship_structure": "Monogamous",
+    "seed": "",
+    "n_cover": 0,
+    "n_faint": 0,
+    "n_clear": 0,
+    "player_vocab_source": "client"
+  },
+  "snippets": [
+    {
+      "quote": "meeting at a munch",
+      "kind_of_signal": [
+        "Cultural/Demographic Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Not Found"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "community practice: munch as a low-pressure kink social event",
+      "reasoning": "This places them in a BDSM social scene without explaining it to outsiders. It also shows the relationship began through community contact rather than a mainstream dating context.",
+      "snippet_id": "S3-069-SN0001"
+    },
+    {
+      "quote": "family dinner",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Agency",
+        "Autonomy"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [
+        "Extended Family Pressure"
+      ],
+      "cultural_source": "none",
+      "reasoning": "The family setting gives relatives access to judge her choices. Their approval has practical consequences later in the post.",
+      "snippet_id": "S3-069-SN0002"
+    },
+    {
+      "quote": "I go to play parties",
+      "kind_of_signal": [
+        "Cultural/Demographic Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Autonomy"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "Play party",
+      "reasoning": "This is the private practice her family disapproves of. The phrase matters because Kai later explains more about it than she wanted shared.",
+      "snippet_id": "S3-069-SN0003"
+    },
+    {
+      "quote": "tired of making up safer hobbies",
+      "kind_of_signal": [
+        "Cultural/Demographic Information",
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Autonomy",
+        "Worth"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [
+        "Extended Family Pressure"
+      ],
+      "cultural_source": "community stigma around BDSM disclosure",
+      "reasoning": "She has been managing family judgment by hiding part of her life. It shows why Kai's initial support feels valuable to her.",
+      "snippet_id": "S3-069-SN0004"
+    },
+    {
+      "quote": "they didn’t get a vote",
+      "kind_of_signal": [
+        "Loaded Language"
+      ],
+      "unes_traits": [
+        "Unorthodoxy-high"
+      ],
+      "unmet_need": [
+        "Agency",
+        "Autonomy"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [
+        "Extended Family Pressure"
+      ],
+      "cultural_source": "none",
+      "reasoning": "Kai frames her choice as hers, not the family's. This is a counter-signal because he is not trying to make her depend on him instead.",
+      "snippet_id": "S3-069-SN0005"
+    },
+    {
+      "quote": "does front desk at a tattoo shop",
+      "kind_of_signal": [
+        "Cultural/Demographic Information",
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Not Found"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [
+        "Class / Wealth Status"
+      ],
+      "cultural_source": "working-class alternative subculture marker",
+      "reasoning": "His job fits the register and class position without making him powerful over her. It also explains why he may sound comfortable around nontraditional scenes.",
+      "snippet_id": "S3-069-SN0006"
+    },
+    {
+      "quote": "talks fast when he thinks someone is wrong",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Reality",
+        "Autonomy"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "none",
+      "reasoning": "This sets up the way his support becomes a problem. It is not tagged as predatory because the post presents it as a bad fit for the moment, not a tactic.",
+      "snippet_id": "S3-069-SN0007"
+    },
+    {
+      "quote": "started explaining negotiation",
+      "kind_of_signal": [
+        "Behavioral Red Flag",
+        "Cultural/Demographic Information"
+      ],
+      "unes_traits": [
+        "Impulsivity-high",
+        "Control-low"
+      ],
+      "unmet_need": [
+        "Autonomy",
+        "Safety"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [
+        "Communicates in ways that don't fit the situation"
+      ],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "Negotiation",
+      "reasoning": "Kai tries to defend her by giving private context she did not choose to share. Early on, that can look like support while still costing her control over her own disclosure.",
+      "snippet_id": "S3-069-SN0008"
+    },
+    {
+      "quote": "the traffic light system",
+      "kind_of_signal": [
+        "Cultural/Demographic Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Autonomy"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "Traffic light system",
+      "reasoning": "This is a standard kink safety framework. In this family dinner, naming it makes the conversation more explicit than she wanted.",
+      "snippet_id": "S3-069-SN0009"
+    },
+    {
+      "quote": "You are explaining more than I chose to share",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Autonomy",
+        "Agency"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "none",
+      "reasoning": "She speaks up directly and names the problem in the moment. This shows she is not passively accepting the situation.",
+      "snippet_id": "S3-069-SN0010"
+    },
+    {
+      "quote": "couldn’t borrow her car",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Safety",
+        "Agency"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [
+        "Resource Access (Car/Phone/ID)",
+        "Extended Family Pressure"
+      ],
+      "cultural_source": "none",
+      "reasoning": "Her aunt has control over transportation she needs. The family disapproval turns into a concrete work problem.",
+      "snippet_id": "S3-069-SN0011"
+    },
+    {
+      "quote": "for my warehouse shift",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Safety"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [
+        "Class / Wealth Status",
+        "Resource Access (Car/Phone/ID)"
+      ],
+      "cultural_source": "none",
+      "reasoning": "Her job makes the transportation issue serious. Being late would carry real consequences, not just inconvenience.",
+      "snippet_id": "S3-069-SN0012"
+    },
+    {
+      "quote": "I paid $68 for a Lyft",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Fairness",
+        "Safety"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [
+        "Class / Wealth Status",
+        "Resource Access (Car/Phone/ID)"
+      ],
+      "cultural_source": "none",
+      "reasoning": "The cost lands on her immediately. In a lower-income situation, this is a meaningful loss from Kai's mistake even if he did not intend it.",
+      "snippet_id": "S3-069-SN0013"
+    },
+    {
+      "quote": "Kai didn’t say I was making it too big",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Reality",
+        "Worth"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "none",
+      "reasoning": "Counter-signal: he does not minimize her reaction or make her defend herself. This is part of why the post stays low-predation despite the real cost.",
+      "snippet_id": "S3-069-SN0014"
+    },
+    {
+      "quote": "I made that harder. I’ll call your dad.",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Fairness",
+        "Reality"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [
+        "Extended Family Pressure"
+      ],
+      "cultural_source": "none",
+      "reasoning": "Counter-signal: he owns his part and offers to address the person affected. He is not using the family conflict to pull her away from them.",
+      "snippet_id": "S3-069-SN0015"
+    },
+    {
+      "quote": "called and told him",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Fairness"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [
+        "Extended Family Pressure"
+      ],
+      "cultural_source": "none",
+      "reasoning": "Counter-signal: he follows through on this repair himself. The family consequence remains, but he is not leaving her to explain his words alone.",
+      "snippet_id": "S3-069-SN0016"
+    },
+    {
+      "quote": "Kai is not welcome at her birthday",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Connection",
+        "Agency"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [
+        "Extended Family Pressure"
+      ],
+      "cultural_source": "none",
+      "reasoning": "Her family can exclude him from a concrete event. The consequence continues even after Kai tries to repair it.",
+      "snippet_id": "S3-069-SN0017"
+    },
+    {
+      "quote": "drive me home from rope practice",
+      "kind_of_signal": [
+        "Cultural/Demographic Information",
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Safety"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [
+        "Resource Access (Car/Phone/ID)"
+      ],
+      "cultural_source": "community practice: rope bondage practice group",
+      "reasoning": "This shows another community setting and her reliance on him for transportation. It makes the forgotten ride more consequential than a missed text.",
+      "snippet_id": "S3-069-SN0018"
+    },
+    {
+      "quote": "got pulled into talking with a rigger",
+      "kind_of_signal": [
+        "Behavioral Red Flag",
+        "Cultural/Demographic Information"
+      ],
+      "unes_traits": [
+        "Sensation-seeking-high",
+        "Impulsivity-high",
+        "Control-low"
+      ],
+      "unmet_need": [
+        "Safety",
+        "Fairness"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [
+        "Is often inattentive or forgetful",
+        "Puts work or hobbies ahead of a relationship, for example is a workaholic"
+      ],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "Rigger",
+      "reasoning": "His attention moves to the interesting thing in front of him and he loses the plan. It is costly, but the post does not show him using the lapse to gain power.",
+      "snippet_id": "S3-069-SN0019"
+    },
+    {
+      "quote": "forgot until I texted from outside",
+      "kind_of_signal": [
+        "Behavioral Red Flag"
+      ],
+      "unes_traits": [
+        "Control-low"
+      ],
+      "unmet_need": [
+        "Safety",
+        "Worth"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [
+        "Is often inattentive or forgetful",
+        "Is unreliable or hard to pin down"
+      ],
+      "abuse_moves": [],
+      "power_imbalances": [
+        "Resource Access (Car/Phone/ID)"
+      ],
+      "cultural_source": "none",
+      "reasoning": "He misses a commitment that leaves her waiting for transportation. This is the Toby pattern of dropped follow-through rather than a pressure tactic.",
+      "snippet_id": "S3-069-SN0020"
+    },
+    {
+      "quote": "He came right away",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Safety"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [
+        "Resource Access (Car/Phone/ID)"
+      ],
+      "cultural_source": "none",
+      "reasoning": "Counter-signal: once reminded, he acts promptly instead of arguing or punishing her for asking. The repair does not erase the reliability problem, but it matters.",
+      "snippet_id": "S3-069-SN0021"
+    },
+    {
+      "quote": "doesn’t act shocked by what I do",
+      "kind_of_signal": [
+        "Cultural/Demographic Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Worth",
+        "Autonomy"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "BDSM community norm of accepting consensual kink",
+      "reasoning": "This is what draws her to him in a family context that judges her. It explains why she gives weight to his support even after the week goes badly.",
+      "snippet_id": "S3-069-SN0022"
+    }
+  ],
+  "zone": "High consequence, low predation",
+  "presentation": "none",
+  "prompt_version": "v5",
+  "model": "gpt-5.5",
+  "validation_warnings": [],
+  "repetition_warnings": []
+}

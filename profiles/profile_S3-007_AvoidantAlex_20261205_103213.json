@@ -1,0 +1,367 @@
+{
+  "scenario_metadata": {
+    "scenario_id": "S3-007",
+    "setting": "romantic",
+    "target_register": "Mainstream liberal professional",
+    "player_type": "Avoidant Alex",
+    "victim_type": "Caregiver",
+    "pairing": "",
+    "vocabulary_source": "client"
+  },
+  "primary_metaphors": [
+    "Distance-as-the-Cure-for-Closeness",
+    "Self-Work-as-Indefinite-Deferral",
+    "Warmth-as-Rationed-Resource",
+    "Commitment-as-Trap",
+    "Independence-as-Survival",
+    "Intimacy-as-Engulfment"
+  ],
+  "player_canon_metaphors": [
+    {
+      "metaphor": "Intimacy-as-Engulfment",
+      "lakoff": "INTIMACY IS ENGULFMENT",
+      "description": "Conceptualizes closeness as something that swallows, smothers, traps, or drowns them - getting too close feels like being consumed or losing themselves. Intimacy is framed as a threat to their boundaries rather than as connection."
+    },
+    {
+      "metaphor": "Independence-as-Survival",
+      "lakoff": "AUTONOMY IS A TERRITORY ONE MUST HOLD",
+      "description": "Conceptualizes self-sufficiency and distance as essential to their wellbeing - they need their freedom, can't be tied down, have to maintain independence, are a lone wolf. Autonomy is framed as a survival requirement rather than as one value to be balanced with connection."
+    },
+    {
+      "metaphor": "Commitment-as-Trap",
+      "lakoff": "COMMITMENT IS A TRAP",
+      "description": "Conceptualizes definition, labels, and future plans as a snare closing around them - putting a label on it feels like being caught, commitment feels like a cage, planning ahead feels like being locked in. Relational definition is framed as entrapment."
+    },
+    {
+      "metaphor": "Warmth-as-Rationed-Resource",
+      "lakoff": "AFFECTION IS A RATIONED SUPPLY",
+      "description": "Conceptualizes their affection and availability as a limited supply they dispense on their own terms - they give what they can, show up when they're able, have only so much to give. Warmth is framed as something they meter out rather than as the natural flow of connection."
+    },
+    {
+      "metaphor": "Distance-as-the-Cure-for-Closeness",
+      "lakoff": "WITHDRAWAL IS CONVALESCENCE",
+      "description": "Conceptualizes withdrawal as the necessary correction after intimacy - after closeness they need to pull back, recover, get space to recalibrate. Retreat is framed as the natural and needed response to having been close rather than as abandonment."
+    },
+    {
+      "metaphor": "Self-Work-as-Indefinite-Deferral",
+      "lakoff": "READINESS IS A RECEDING DESTINATION",
+      "description": "Conceptualizes their unavailability as a temporary state pending personal growth that never completes - they need to work on themselves first, aren't ready yet, have healing to do before they can commit. Growth language is framed as the reason for ongoing unavailability rather than as a real path to"
+    }
+  ],
+  "victim_voice_principles": {
+    "voice principle": [
+      "She uses everyday words about being there, checking in, getting through things together, and making sure someone's okay.",
+      "She names hurt, worry, and relief directly, and she can get personal quickly when she's trying to explain how much something matters to her.",
+      "She has fewer words for being owed something than for what she could've done better. When she describes what went wrong, she gives her own part more attention than anyone else's.",
+      "She describes people through what they're going through. She may tell you plainly what they did and spend the rest of the sentence on why it was hard for them.",
+      "She describes herself through what she did for someone and how they took it. When their reaction is hard to read, she asks whether she did enough or made things worse.",
+      "Her sentences tend to run through what she noticed, what she did about it, and how the person seemed afterward. Her questions often come at the end, when she's trying to work out what else she can do."
+    ],
+    "strength": [
+      "She picks up on what's hard for someone before they've worked out how to ask for help.",
+      "She finds something she can actually do when somebody's having a hard time.",
+      "She checks back after the part everyone else heard about is over.",
+      "She can hear something someone feels ashamed of and still make it easy for them to keep talking.",
+      "She'll tell someone when something similar happened to her so they can talk about it without having to explain every little thing.",
+      "She asks what she can put right when her help makes things harder for someone.",
+      "She'll stand up for someone she loves to anybody, including her own friends and family."
+    ],
+    "blind spot": [
+      "She plans what she can still do when she's tired and leaves out when she'll get to rest.",
+      "She assumes someone she's been there for would do the same for her without thinking back over what happens when she needs them.",
+      "She hears someone asking for something she usually keeps private as wanting to be closer to her.",
+      "She's already working out how to help by the time she notices someone's upset.",
+      "She looks for signs that someone's doing better when the same thing they do keeps hurting her.",
+      "She talks about how much someone relies on her without getting to who she can rely on herself."
+    ]
+  },
+  "manipulation_vocabulary": [
+    {
+      "tell_mechanism": "pre-excused disappearance",
+      "his_language": "I go quiet sometimes and disappear for a bit. I always come back.",
+      "her_experience": "He tells me not to follow when he leaves, so I wait frozen",
+      "expert_notices": "He announces the disappearing as a standing fact and offers 'I always come back' as the only reassurance. The return is promised and the leaving is not up for discussion, so her part is to wait.",
+      "signal_strength": "faint leak",
+      "phase": "honeymoon-wooing"
+    },
+    {
+      "tell_mechanism": "the someday-version",
+      "his_language": "I'm not fully ready for anything serious yet.",
+      "her_experience": "He frames his distance as temporary healing, so I wait and hope",
+      "expert_notices": "'Not fully' and 'yet' do the work: they imply he is partway there and will arrive, without naming when or what would change. She hears a wait that has an end.",
+      "signal_strength": "faint leak",
+      "phase": "honeymoon-wooing"
+    },
+    {
+      "tell_mechanism": "rationed warmth",
+      "his_language": "You get the version of me that actually wants to stay.",
+      "her_experience": "That feels intimate, but it also makes staying sound rare and temporary.",
+      "expert_notices": "'The version of me' implies other versions that do not want to stay, and 'actually' admits that wanting to stay is unusual for him. She is flattered as the exception while learning that leaving is his default.",
+      "signal_strength": "faint leak",
+      "phase": "honeymoon-wooing"
+    },
+    {
+      "tell_mechanism": "present-only intimacy",
+      "his_language": "Let's not get ahead of ourselves, I'm just enjoying the now with you.",
+      "her_experience": "He says living in the moment is beautiful, so I've stopped asking about the future",
+      "expert_notices": "'Get ahead of ourselves' treats any talk of the future as premature, and 'enjoying the now with you' rewards her for staying inside the present. A question about next month becomes a failure to enjoy tonight.",
+      "signal_strength": "faint leak",
+      "phase": "honeymoon-wooing"
+    },
+    {
+      "tell_mechanism": "flight-as-freedom",
+      "his_language": "Sometimes I need to disappear into my own life for a bit.",
+      "her_experience": "He says it lightly, but I feel the ground shift under what we're.",
+      "expert_notices": "'My own life' is described as a place apart from her that he disappears into. 'Need' makes it a requirement and 'for a bit' leaves it open-ended; the relationship is placed outside his own life.",
+      "signal_strength": "faint leak",
+      "phase": "honeymoon-wooing"
+    },
+    {
+      "tell_mechanism": "pre-pathologizes normal needs",
+      "his_language": "I love that you don't need me. People can be so needy.",
+      "her_experience": "He praises my starvation as strength, so I compete to be the least needy woman alive while secretly starving for him.",
+      "expert_notices": "He praises her for not needing him and then names the alternative: 'people can be so needy'. The compliment comes with a category she would fall into the moment she asked for something.",
+      "signal_strength": "faint leak",
+      "phase": "honeymoon-wooing"
+    },
+    {
+      "tell_mechanism": "intermittency pre-excused",
+      "his_language": "I come and go a little, but I mean it when I'm here.",
+      "her_experience": "He makes the coming and going sound honest, so the waiting feels like my job.",
+      "expert_notices": "'A little' minimises the coming and going, and 'I mean it when I'm here' offers sincerity during the visits as the trade. The going is announced as part of the arrangement.",
+      "signal_strength": "faint leak",
+      "phase": "honeymoon-wooing"
+    },
+    {
+      "tell_mechanism": "freedom-as-survival",
+      "his_language": "I like being with you without feeling tied down.",
+      "her_experience": "He makes freedom sound like desire, but I feel strangely unchosen.",
+      "expert_notices": "'Tied down' is the image for commitment, and 'without' makes its absence the condition of his enjoyment. He likes being with her as long as being with her binds him to nothing.",
+      "signal_strength": "faint leak",
+      "phase": "honeymoon-wooing"
+    },
+    {
+      "tell_mechanism": "flight framed as intimacy",
+      "his_language": "You're the first person in a while I haven't wanted to run from.",
+      "her_experience": "It feels like a huge compliment, even though running is now part of the story.",
+      "expert_notices": "The compliment is built on a negative: 'haven't wanted to run from'. It tells her that running is his usual response to a partner, and 'in a while' leaves her exemption looking temporary.",
+      "signal_strength": "faint leak",
+      "phase": "honeymoon-wooing"
+    },
+    {
+      "tell_mechanism": "present-only intimacy",
+      "his_language": "I'm here right now. That's all I can promise.",
+      "her_experience": "He shrinks commitment to the present moment so I can't ask for tomorrow without sounding greedy, so I swallow every future I wanted.",
+      "expert_notices": "'Right now' is offered as the whole commitment, and 'all I can promise' frames the limit as honesty. The promise covers only the moment of speaking, so there is nothing in it she can hold him to tomorrow.",
+      "signal_strength": "faint leak",
+      "phase": "honeymoon-wooing"
+    },
+    {
+      "tell_mechanism": "rationed warmth as precious",
+      "his_language": "You get a side of me nobody else gets. I'm just not big on affection.",
+      "her_experience": "He says I'm special because he gives me anything at all, so I treasure the small moments and ignore how rarely they come.",
+      "expert_notices": "The first sentence makes a small amount exclusive ('nobody else gets'); the second sets a low ceiling as a fixed trait ('just not big on affection'). Together they turn little affection into a privilege instead of a shortfall.",
+      "signal_strength": "faint leak",
+      "phase": "honeymoon-wooing"
+    },
+    {
+      "tell_mechanism": "rationed warmth as precious",
+      "his_language": "I don't give this side of myself away easily.",
+      "her_experience": "He makes his affection feel earned, so I keep trying to be someone he will choose again.",
+      "expert_notices": "'Give away' treats his tenderness as property he parts with reluctantly, and 'easily' implies she got it on merit. What she received becomes something won, and so something that can be lost again.",
+      "signal_strength": "faint leak",
+      "phase": "honeymoon-wooing"
+    }
+  ],
+  "victim_voice": [
+    {
+      "her_language": "I'm the one who organizes everything. Birthdays, the group chat, whose turn it is to host. I love it.",
+      "statement_kind": "voice sample",
+      "metaphor": "baseline (no metaphor)",
+      "expert_notices": "Competent, visible, in demand. A real role she holds in her circle and is proud of."
+    },
+    {
+      "her_language": "My boyfriend can't afford a lawyer for the custody hearing. I offered him my tax refund for one meeting, even though I'd been saving it to visit my sister.",
+      "statement_kind": "strength",
+      "metaphor": "baseline (no metaphor)",
+      "expert_notices": "Strength: She finds something she can actually do when somebody's having a hard time. Paying for one meeting addresses an immediate need while keeping her offer specific."
+    },
+    {
+      "her_language": "I'm a crier. I cry at commercials. Everybody knows this about me.",
+      "statement_kind": "voice sample",
+      "metaphor": "baseline (no metaphor)",
+      "expert_notices": "Heart on sleeve, stated cheerfully as a known fact about herself. She is expressive and unembarrassed by it."
+    },
+    {
+      "her_language": "He's sick with shame over letting his brother take the blame. I was upset too, but I held my boyfriend's hand and told him to take his time telling me how it happened.",
+      "statement_kind": "strength",
+      "metaphor": "baseline (no metaphor)",
+      "expert_notices": "Strength: She can hear something someone feels ashamed of and still make it easy for them to keep talking. He can take responsibility more fully if he's able to tell her what happened."
+    },
+    {
+      "her_language": "My sister and I talk every single day. Like every day, sometimes twice.",
+      "statement_kind": "voice sample",
+      "metaphor": "baseline (no metaphor)",
+      "expert_notices": "Dense family contact. A later drop in frequency would be visible against this and is worth asking about directly."
+    },
+    {
+      "her_language": "I covered for my coworker while her mom was in the hospital, and now our boss thinks she can't keep up. I feel sick about it. I asked her how I can fix it.",
+      "statement_kind": "strength",
+      "metaphor": "baseline (no metaphor)",
+      "expert_notices": "Strength: She asks what she can put right when her help makes things harder for someone. Her covering made the coworker look as if she could not cope. She says so and asks the coworker what would repair it, which is a fair way to fix help that backfired."
+    }
+  ],
+  "community_vocabulary": [],
+  "his_community_vocabulary": [
+    {
+      "snippet": "What do you do?",
+      "type": "question",
+      "translation": "He's checking where you fall in the status hierarchy — founder is top corporate worker is bottom"
+    },
+    {
+      "snippet": "Porsche Taycan",
+      "type": "status signal",
+      "translation": "Specific car signaling current EV money"
+    },
+    {
+      "snippet": "I need someone who understands that the work comes first",
+      "type": "phrase",
+      "translation": "He needs you to accept that his work will always be the priority"
+    },
+    {
+      "snippet": "Range Rover",
+      "type": "status signal",
+      "translation": "Specific car signaling different aesthetic — established wealth"
+    },
+    {
+      "snippet": "Term sheet",
+      "type": "vocabulary",
+      "translation": "Investment agreement document"
+    },
+    {
+      "snippet": "I'm building something",
+      "type": "phrase",
+      "translation": "He's a founder — signaling identity through what he's building"
+    },
+    {
+      "snippet": "I'm grinding",
+      "type": "phrase",
+      "translation": "He's working very hard — signals optimization-and-output worldview"
+    },
+    {
+      "snippet": "I'm on the sell-side",
+      "type": "phrase",
+      "translation": "He works in investment banking or sales"
+    },
+    {
+      "snippet": "Tesla Model S / X",
+      "type": "status signal",
+      "translation": "Specific car signaling tech early-adopter"
+    },
+    {
+      "snippet": "My vision",
+      "type": "phrase",
+      "translation": "His goal as singular guiding principle"
+    },
+    {
+      "snippet": "NMN / NAD+ supplements",
+      "type": "lifestyle marker",
+      "translation": "Specific longevity-focused supplements"
+    },
+    {
+      "snippet": "Series A / Series B / Series C",
+      "type": "lifestyle marker",
+      "translation": "Funding round terminology — signals startup scale and stage"
+    },
+    {
+      "snippet": "No bag / carries nothing",
+      "type": "status signal",
+      "translation": "Carrying nothing signals busy-and-important"
+    },
+    {
+      "snippet": "My north star",
+      "type": "phrase",
+      "translation": "His primary guiding principle"
+    },
+    {
+      "snippet": "Sauna",
+      "type": "lifestyle marker",
+      "translation": "Heat exposure as discipline marker"
+    },
+    {
+      "snippet": "Longevity clinic",
+      "type": "lifestyle marker",
+      "translation": "Specific medical infrastructure for life-extension"
+    },
+    {
+      "snippet": "I'm playing the long game",
+      "type": "phrase",
+      "translation": "He's pursuing patient strategy — often used to justify delays"
+    },
+    {
+      "snippet": "Peptides",
+      "type": "lifestyle marker",
+      "translation": "Specific performance/longevity compounds"
+    },
+    {
+      "snippet": "Functional medicine doctor",
+      "type": "lifestyle marker",
+      "translation": "Alternative medical practitioner often used by optimization-fluent"
+    },
+    {
+      "snippet": "Cap table",
+      "type": "vocabulary",
+      "translation": "The list of who owns equity in the company"
+    },
+    {
+      "snippet": "Angel from [specific founder]",
+      "type": "lifestyle marker",
+      "translation": "Angel investor who is a known founder"
+    },
+    {
+      "snippet": "I'm in monk mode",
+      "type": "phrase",
+      "translation": "He's saying he's focused/withdrawn from social life — coded for intense work/optimization mindset"
+    },
+    {
+      "snippet": "Who's your coach?",
+      "type": "question",
+      "translation": "He's checking whether you have a coach and who specifically"
+    },
+    {
+      "snippet": "Are you in any masterminds?",
+      "type": "question",
+      "translation": "He's asking whether you're in paid high-status networking circles"
+    },
+    {
+      "snippet": "Exit",
+      "type": "vocabulary",
+      "translation": "Sale of company — the goal of startup work"
+    },
+    {
+      "snippet": "What's your morning routine?",
+      "type": "question",
+      "translation": "He's checking whether you're disciplined about optimization or just a normal person"
+    },
+    {
+      "snippet": "EOS Worldwide / Traction",
+      "type": "lifestyle marker",
+      "translation": "Specific business operating system"
+    },
+    {
+      "snippet": "I'm scaling right now",
+      "type": "phrase",
+      "translation": "He's in growth phase — same as above"
+    },
+    {
+      "snippet": "PE",
+      "type": "vocabulary",
+      "translation": "Private equity"
+    },
+    {
+      "snippet": "I'm executing",
+      "type": "phrase",
+      "translation": "He's doing the work — execution as identity"
+    }
+  ]
+}

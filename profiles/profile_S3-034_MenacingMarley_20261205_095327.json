@@ -1,0 +1,365 @@
+{
+  "scenario_metadata": {
+    "scenario_id": "S3-034",
+    "setting": "romantic",
+    "target_register": "Mainstream suburban",
+    "player_type": "Menacing Marley",
+    "victim_type": "Traditionalist",
+    "pairing": "",
+    "vocabulary_source": "client"
+  },
+  "primary_metaphors": [
+    "Relationship-as-Sovereign-Territory",
+    "Threat-as-Atmosphere",
+    "Isolation-as-Protection",
+    "Obedience-as-Love-Proof",
+    "Punishment-as-Justice"
+  ],
+  "player_canon_metaphors": [
+    {
+      "metaphor": "Relationship-as-Sovereign-Territory",
+      "lakoff": "THE RELATIONSHIP IS A SOVEREIGN TERRITORY",
+      "description": "Conceptualizes the relationship as a domain they rule and the partner as a subject within their jurisdiction. The partner's independent action is framed as rebellion, insubordination, or stepping out of line rather than as ordinary autonomy."
+    },
+    {
+      "metaphor": "Partner-as-Property",
+      "lakoff": "THE PARTNER IS PROPERTY",
+      "description": "Conceptualizes the partner as something they own - the partner is theirs, belongs to them, was taken from them, is theirs to keep. Other people's attention to the partner is framed as theft or trespass against their property."
+    },
+    {
+      "metaphor": "Threat-as-Atmosphere",
+      "lakoff": "VIOLENCE IS A BUILDING NATURAL FORCE",
+      "description": "Conceptualizes the relationship climate through pressure, temperature, and weather - things are heating up, the pressure is building, they're about to blow, the partner needs to not set them off. Violence is framed as a natural force building in the environment rather than as their choice."
+    },
+    {
+      "metaphor": "Obedience-as-Love-Proof",
+      "lakoff": "LOVE IS FEALTY",
+      "description": "Conceptualizes the partner's love as measured by compliance and submission - if the partner loved them the partner would obey, defer, not question, do as told. Love is framed as fealty rather than as mutual care."
+    },
+    {
+      "metaphor": "Isolation-as-Protection",
+      "lakoff": "THE RELATIONSHIP IS A FORTRESS",
+      "description": "Conceptualizes cutting the partner off from others as keeping the partner safe - the outside world is dangerous, the partner's friends are bad influences, the partner's family poisons the partner, only they truly protect the partner. Isolation is framed as a fortress against threat."
+    },
+    {
+      "metaphor": "Punishment-as-Justice",
+      "lakoff": "RETALIATION IS A JUDICIAL SENTENCE",
+      "description": "Conceptualizes their retaliation as deserved consequence - the partner had it coming, the partner brought it on themselves, they're teaching the partner a lesson, the partner needs to learn. Punishment is framed as the just administration of correction rather than as abuse."
+    }
+  ],
+  "victim_voice_principles": {
+    "voice principle": [
+      "She uses everyday words about keeping your word, doing your part, and being there when you said you would. She talks about duty in terms of what somebody actually does.",
+      "She explains why something matters by saying how long people have done it, who counts on it, or what it keeps running.",
+      "She has few words for how exposed or hurt she feels. When something shakes her, she's more likely to give the date, say what was agreed, or explain what's still unfinished.",
+      "She talks about herself in terms of what she was supposed to do and whether she did it. When she asks for reassurance, it often comes out as a question about whether she handled something properly.",
+      "She describes other people through what she's known them to do over time. She gives an established reputation more weight than a bad day.",
+      "She tends to put the facts in order and state them plainly. Her questions are usually narrow and practical, and she uses little emotional preamble."
+    ],
+    "strength": [
+      "She remembers what she agreed to do after everyone else has stopped talking about it.",
+      "She keeps showing up for people when being there becomes inconvenient.",
+      "She remembers why people do things a certain way and can explain who depends on it.",
+      "She settles who's doing what early enough for everyone to plan around it.",
+      "She takes care of the regular work that only gets noticed when nobody does it.",
+      "She says plainly when she got her part wrong and takes care of what she can fix."
+    ],
+    "blind spot": [
+      "She keeps making plans around what someone promised long after they've stopped following through.",
+      "She takes a familiar custom as reason enough to go along without asking why this person is bringing it up now.",
+      "She assumes someone is doing their share because it's always been understood to be theirs.",
+      "She feels bad for doubting someone she's loyal to and gives less thought to what made her doubt them.",
+      "She takes the years she's already spent with someone as a reason to spend more years with them.",
+      "She takes agreement from people who see things the same way she does as a separate check on her judgment."
+    ]
+  },
+  "manipulation_vocabulary": [
+    {
+      "tell_mechanism": "polite directive (command-as-courtesy)",
+      "his_language": "Order whatever you want. Might go easy tonight though, we've got an early start.",
+      "her_experience": "",
+      "expert_notices": "Permission-then-restriction: 'order whatever' immediately qualified. Controls her choice while sounding easygoing.",
+      "signal_strength": "faint leak",
+      "phase": ""
+    },
+    {
+      "tell_mechanism": "fear-seeding / mood-management",
+      "his_language": "Sorry. I just hate the idea of losing you, you know how I'm.",
+      "her_experience": "",
+      "expert_notices": "Glimpse-level only, NO incident. The cool flat beat (unpredictable) instantly repaired with love-language. Teaches her there's a line and she's not sure where it is = the fear-seed. Repair = love-as-reset.",
+      "signal_strength": "faint leak",
+      "phase": ""
+    },
+    {
+      "tell_mechanism": "polite directive (command-as-courtesy)",
+      "his_language": "Just let me handle it. You shouldn't have to deal with people like that.",
+      "her_experience": "",
+      "expert_notices": "Takes over her business framed as sparing her. Centralizes agency in him, courteously.",
+      "signal_strength": "faint leak",
+      "phase": ""
+    },
+    {
+      "tell_mechanism": "take-charge real-man",
+      "his_language": "A man should lead. I take that seriously, taking care of my woman.",
+      "her_experience": "",
+      "expert_notices": "Traditional-masculinity framing of dominance. 'My woman' = ownership; 'lead' = his authority. Strong/weak (not admiration).",
+      "signal_strength": "faint leak",
+      "phase": ""
+    },
+    {
+      "tell_mechanism": "respect-as-compliance / up-position framing",
+      "his_language": "I'm a simple guy. If I text someone I care about, I like to hear back. That's all.",
+      "her_experience": "",
+      "expert_notices": "Unarguable on its face (who's against respect?). Up-position: HE defines respectful responsiveness as the standard. Behavior-steering: she now monitors reply speed. Bancroft: her autonomy recoded as a respect issue. Young: Conditional Decency.",
+      "signal_strength": "clear leak",
+      "phase": ""
+    },
+    {
+      "tell_mechanism": "constant-communication love-bomb",
+      "his_language": "Just thinking about you. Send me a pic of where you're at.",
+      "her_experience": "",
+      "expert_notices": "Warm/flattering surface. Faint behavior-steering: normalizes reporting her location as romance, not monitoring. Glossable as 'he's so into me'.",
+      "signal_strength": "faint leak",
+      "phase": ""
+    },
+    {
+      "tell_mechanism": "love-as-ownership / respect-as-compliance",
+      "his_language": "I'm a take-charge kind of guy. I like leading and looking after my woman.",
+      "her_experience": "",
+      "expert_notices": "Disavows control while asserting it. The denial itself is the tell. Control reframed as partnership.",
+      "signal_strength": "faint leak",
+      "phase": ""
+    },
+    {
+      "tell_mechanism": "disproportion seam (volatility latent)",
+      "his_language": "Are you serious? ... No. Forget it. Forget it, it's fine.",
+      "her_experience": "He got really intense over something small the other day, way more than it called for, and then it passed. I figured he was just stressed.",
+      "expert_notices": "The disproportion seam: reaction too big for the trigger (Dysregulation8 + slight-as-disrespect). She attributes to stress, never to a pattern. Glimpse-level, no incident.",
+      "signal_strength": "faint leak",
+      "phase": ""
+    },
+    {
+      "tell_mechanism": "polite directive (command-as-courtesy)",
+      "his_language": "Why don't you call your friend tomorrow instead, stay in with me tonight. I've barely had you to myself.",
+      "her_experience": "",
+      "expert_notices": "Directs her social time, wrapped in romantic wanting. Isolation10 as devotion. 'Had you to myself' = ownership language, gentle.",
+      "signal_strength": "faint leak",
+      "phase": ""
+    },
+    {
+      "tell_mechanism": "polite directive (command-as-courtesy)",
+      "his_language": "Text me when you get there so I know you're safe, okay?",
+      "her_experience": "",
+      "expert_notices": "Surveillance framed as care. The 'okay?' makes a monitoring requirement sound like a request. Establishes check-in expectation early.",
+      "signal_strength": "faint leak",
+      "phase": ""
+    },
+    {
+      "tell_mechanism": "up-position framing",
+      "his_language": "I love hard and I expect a lot. Most people can't handle it.",
+      "her_experience": "",
+      "expert_notices": "Up-position + strong/weak: high expectations framed as depth most people are too weak for. Recruits her to prove she's not 'most people' by meeting them.",
+      "signal_strength": "faint leak",
+      "phase": ""
+    },
+    {
+      "tell_mechanism": "strong/weak story (respect/disrespect)",
+      "his_language": "My family doesn't get to talk to me however they want either. I cut my own brother off over it.",
+      "her_experience": "",
+      "expert_notices": "Conflict trail extends to family; total non-accountability. Reads as standards; the scorched-earth pattern is the tell.",
+      "signal_strength": "faint leak",
+      "phase": ""
+    }
+  ],
+  "victim_voice": [
+    {
+      "her_language": "I gave my word in March that I'd testify. My brother's furious, but our cousin turned down a deal because she was counting on me to tell the court what I saw.",
+      "statement_kind": "strength",
+      "metaphor": "baseline (no metaphor)",
+      "expert_notices": "Strength: She remembers what she agreed to do after everyone else has stopped talking about it. Her cousin relied on it when she made a consequential decision."
+    },
+    {
+      "her_language": "He promised we'd try for a baby once he made foreman. He made foreman last spring and says the timing's off. He hasn't said no, so I turned down the travel job.",
+      "statement_kind": "blind spot",
+      "metaphor": "Promise-as-Bond",
+      "expert_notices": "Blind spot: She keeps making plans around what someone promised long after they've stopped following through. The condition he set was met last spring and he has moved the timing. She turned down a job on the strength of the original promise."
+    },
+    {
+      "her_language": "My sister says I don't have to keep visiting my husband now that he's been transferred three hours away. I committed to every week, and he asked me to keep coming.",
+      "statement_kind": "strength",
+      "metaphor": "baseline (no metaphor)",
+      "expert_notices": "Strength: She keeps showing up for people when being there becomes inconvenient. Her husband directly asked her to keep coming."
+    },
+    {
+      "her_language": "He says married people don't have private passwords. The women at church agree. Is that normal then?",
+      "statement_kind": "blind spot",
+      "metaphor": "Community-as-Yardstick",
+      "expert_notices": "Blind spot: She takes agreement from people who see things the same way she does as a separate check on her judgment. They may share his assumptions, and she still gets to decide what privacy she wants."
+    },
+    {
+      "her_language": "'Nobody pays you to do that,' my boss said about me checking the timesheets. I've caught missing hours every pay period for six years, and people count on that pay.",
+      "statement_kind": "strength",
+      "metaphor": "baseline (no metaphor)",
+      "expert_notices": "Strength: She takes care of the regular work that only gets noticed when nobody does it. It catches missing hours that could cost coworkers their pay."
+    },
+    {
+      "her_language": "He says he should approve what I send my mother. The women at church said all their husbands do that too. Is there anything unusual about it then?",
+      "statement_kind": "blind spot",
+      "metaphor": "Community-as-Yardstick",
+      "expert_notices": "Blind spot: She takes agreement from people who see things the same way she does as a separate check on her judgment. Those couples may already share one set of expectations about who approves spending."
+    }
+  ],
+  "community_vocabulary": [],
+  "his_community_vocabulary": [
+    {
+      "snippet": "She's been through a lot of guys",
+      "type": "phrase about a woman",
+      "translation": "Sexual history framed as accumulation of damage"
+    },
+    {
+      "snippet": "Carnivore diet",
+      "type": "lifestyle marker",
+      "translation": "Eats only meat and animal products — strong manosphere signal"
+    },
+    {
+      "snippet": "Cold plunge",
+      "type": "lifestyle marker",
+      "translation": "Daily ice-water immersion — currently near-universal in red-pill discipline culture"
+    },
+    {
+      "snippet": "Tulum",
+      "type": "lifestyle marker",
+      "translation": "Wellness-meets-manosphere destination in Mexico"
+    },
+    {
+      "snippet": "I lift",
+      "type": "lifestyle marker",
+      "translation": "Weightlifting as identity marker — masculinity through physical strength"
+    },
+    {
+      "snippet": "What I'm building",
+      "type": "phrase",
+      "translation": "His current project as identity"
+    },
+    {
+      "snippet": "I have plans",
+      "type": "phrase",
+      "translation": "Vague reference to future direction that justifies current behavior"
+    },
+    {
+      "snippet": "I'm just really focused on my goals right now",
+      "type": "phrase",
+      "translation": "Coded availability-management — he's not committing to a relationship"
+    },
+    {
+      "snippet": "On my purpose",
+      "type": "phrase",
+      "translation": "He's pursuing his mission rather than getting distracted by women or relationships"
+    },
+    {
+      "snippet": "Powerlifting",
+      "type": "lifestyle marker",
+      "translation": "Specific strength sport focused on max lifts"
+    },
+    {
+      "snippet": "Holding my frame",
+      "type": "phrase",
+      "translation": "He's refusing to be moved by your emotional response and treating that refusal as masculine virtue"
+    },
+    {
+      "snippet": "Methylene blue",
+      "type": "lifestyle marker",
+      "translation": "Specific compound used as supplement"
+    },
+    {
+      "snippet": "Where do your parents come from?",
+      "type": "question",
+      "translation": "In red-pill context — probing for cultural background that might mean you have more traditional values"
+    },
+    {
+      "snippet": "She's the right kind of woman",
+      "type": "phrase about a woman",
+      "translation": "Approval against his pre-set criteria for acceptable women"
+    },
+    {
+      "snippet": "I'm focused on my mission",
+      "type": "phrase",
+      "translation": "His goals are what matter and your needs come second to them"
+    },
+    {
+      "snippet": "How old is she?",
+      "type": "phrase about a woman",
+      "translation": "He's evaluating women based on age against the wall — the supposed point at which women lose value"
+    },
+    {
+      "snippet": "She's too independent",
+      "type": "phrase about a woman",
+      "translation": "He's criticizing a woman for not needing a man"
+    },
+    {
+      "snippet": "She supports my mission",
+      "type": "phrase about a woman",
+      "translation": "Approval based on her subordination to his goals"
+    },
+    {
+      "snippet": "You're not like other women",
+      "type": "phrase",
+      "translation": "He's set up a category called other women who are bad and you're currently the exception"
+    },
+    {
+      "snippet": "How many people have you been with?",
+      "type": "question",
+      "translation": "Softer version of body count question"
+    },
+    {
+      "snippet": "The herd",
+      "type": "phrase",
+      "translation": "Conformist-people framing"
+    },
+    {
+      "snippet": "Eastern Europe",
+      "type": "lifestyle marker",
+      "translation": "Travel to Eastern Europe pre-war Ukraine Poland Czech Republic — sometimes signals sex-tourism adjacency"
+    },
+    {
+      "snippet": "She's masculine",
+      "type": "phrase about a woman",
+      "translation": "Criticism of a woman for being assertive or career-focused"
+    },
+    {
+      "snippet": "Be a shark",
+      "type": "phrase",
+      "translation": "Aggressive-business framing applied broadly"
+    },
+    {
+      "snippet": "5x5 / StrongLifts",
+      "type": "lifestyle marker",
+      "translation": "Specific powerlifting program"
+    },
+    {
+      "snippet": "You have feminine energy",
+      "type": "phrase",
+      "translation": "He's complimenting you for performing femininity as he defines it"
+    },
+    {
+      "snippet": "She doesn't need a man",
+      "type": "phrase about a woman",
+      "translation": "Said critically — framing female self-sufficiency as a problem"
+    },
+    {
+      "snippet": "Sigma wolf",
+      "type": "phrase",
+      "translation": "Specific 'sigma male' framing — outside the alpha hierarchy"
+    },
+    {
+      "snippet": "Lone wolf",
+      "type": "phrase",
+      "translation": "Self-positioning as solitary-strong"
+    },
+    {
+      "snippet": "She's settling now",
+      "type": "phrase about a woman",
+      "translation": "She's looking for marriage after sexual prime"
+    }
+  ]
+}

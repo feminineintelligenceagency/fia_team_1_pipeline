@@ -1,0 +1,594 @@
+{
+  "scenario_id": "S3-007",
+  "player_type": "Avoidant Alex",
+  "victim_type": "Caregiver",
+  "setting": "romantic",
+  "pairing": "",
+  "scenario": {
+    "scenario_id": "S3-007",
+    "architecture_name": "He gives brief warmth and then drifts back into work, leaving her hoping for steadiness he is not offering.",
+    "culture": "Mainstream liberal professional",
+    "demographics": "35-44, Other/multiracial, Upper-middle class, US-born, Heterosexual/straight, Transgender, Unaffiliated, Monogamous. Player: 35-44, White, Middle class, Foreign-born.",
+    "cultural_context": "Mainstream liberal professional",
+    "geographic_setting": "Denver, urban professional and startup environment",
+    "core_behaviors": [
+      "forgets a small commitment after offering to help",
+      "repairs the practical part without moving closer emotionally",
+      "frames availability around a startup work cycle",
+      "goes quiet after closeness and returns without much follow-through"
+    ],
+    "satellite_signals": "Her policy job, his startup vocabulary, the Slack review, and the family headcount show a mainstream professional setting where her life runs on planned commitments and his does not.",
+    "dismissible_red_flags": "Each thing can pass as startup stress or early dating awkwardness. He apologizes and pays her back, so the problem looks like mismatch and bad timing rather than someone trying to use her.",
+    "scenario_text": "I (39F, mixed) have been seeing Nikolai (41M, white) for about seven weeks. I’m a policy analyst, and he runs a small analytics startup that is trying to close a pre-seed round. My sister’s brunch is Sunday, and he offered last week to pick up the cupcakes because the bakery is near his coworking space and I was taking the final version of a report through our internal Slack review.\n\nYesterday I texted him at 6:30 to make sure he had the pickup time. He didn’t answer until after the bakery had closed. He said he was sorry, his investor call ran long, and his head had been on the cap table all afternoon. He also sent me the money right away and said he should not have offered if he could not cover it. I was already near there for an errand, so I handled it, but I was upset. I told him I need to know sooner if he can’t do something he offered, because I don’t want my sister worrying about her own party. He said that was fair and that he had been in a bad work spiral.\n\nI know he is under pressure. He told me last weekend he is in a \"90-day sprint\" and mostly keeping his life narrow until the funding thing is settled. I asked if he still wanted to come Sunday, and he said yes, probably, but he did not want me to count on him like a regular plus-one yet. That stung more than the cupcakes. I can handle logistics. I just wanted him there meeting the people I care about.\n\nA similar thing happened two weeks ago after we had a really good dinner. He texted the next afternoon, then nothing for three days. When I checked that he was okay, he said he had gone into \"monk mode\" and forgot to tell people. He did call later and sounded embarrassed, so I let it go.\n\nMy sister asked for the final headcount tonight. Do I include Nikolai for my sister’s brunch or go by myself?"
+  },
+  "cast": {
+    "setting": "romantic",
+    "register": "Mainstream liberal professional",
+    "player": "Avoidant Alex",
+    "victim": "Caregiver",
+    "relation": "",
+    "age_band": "35-44",
+    "race_ethnicity": "Other/multiracial",
+    "religion": "Unaffiliated (atheist/agnostic/nothing in particular)",
+    "social_class": "Upper-middle class",
+    "nativity": "US-born",
+    "sexual_orientation": "Heterosexual/straight",
+    "gender_identity": "Transgender",
+    "relationship_structure": "Monogamous",
+    "seed": "",
+    "n_cover": 0,
+    "n_faint": 12,
+    "n_clear": 0,
+    "player_vocab_source": "client"
+  },
+  "snippets": [
+    {
+      "quote": "policy analyst",
+      "kind_of_signal": [
+        "Cultural/Demographic Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Not Found"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "mainstream liberal professional policy work",
+      "reasoning": "This places her in a professional planning culture where deadlines and clear commitments matter. It also explains why she notices logistics closely.",
+      "snippet_id": "S3-007-SN0001"
+    },
+    {
+      "quote": "small analytics startup",
+      "kind_of_signal": [
+        "Cultural/Demographic Information",
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Not Found"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [
+        "Tech Knowledge / Access"
+      ],
+      "cultural_source": "startup / tech professional setting",
+      "reasoning": "His work world gives him a different status language and a built-in reason for being hard to schedule. It is not abuse, but it shapes whose needs get organized around.",
+      "snippet_id": "S3-007-SN0002"
+    },
+    {
+      "quote": "pre-seed round",
+      "kind_of_signal": [
+        "Cultural/Demographic Information",
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Not Found"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [
+        "Tech Knowledge / Access"
+      ],
+      "cultural_source": "Pre-seed",
+      "reasoning": "This is startup funding language and shows the pressure he is under. It also gives a plausible reason she lets some absence pass.",
+      "snippet_id": "S3-007-SN0003"
+    },
+    {
+      "quote": "offered last week to pick up the cupcakes",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Safety"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "none",
+      "reasoning": "His offer made her rely on him for a family event task. The issue starts as ordinary helpfulness, not a demand or a scheme.",
+      "snippet_id": "S3-007-SN0004"
+    },
+    {
+      "quote": "near his coworking space",
+      "kind_of_signal": [
+        "Cultural/Demographic Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Not Found"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "coworking startup work culture",
+      "reasoning": "The coworking space is a mainstream startup marker and explains why the task seemed easy for him. It makes his later failure more disappointing without making it sinister.",
+      "snippet_id": "S3-007-SN0005"
+    },
+    {
+      "quote": "final version of a report",
+      "kind_of_signal": [
+        "Cultural/Demographic Information",
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Safety"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "mainstream liberal professional deadline culture",
+      "reasoning": "She had her own work deadline and was not simply available to absorb his missed task. This shows a real cost to her time even though the stakes stay modest.",
+      "snippet_id": "S3-007-SN0006"
+    },
+    {
+      "quote": "internal Slack review",
+      "kind_of_signal": [
+        "Cultural/Demographic Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Not Found"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "mainstream liberal professional workplace tools",
+      "reasoning": "Slack is an everyday professional marker in her world. It helps the post feel grounded in a liberal office setting rather than a generic dating story.",
+      "snippet_id": "S3-007-SN0007"
+    },
+    {
+      "quote": "He didn’t answer until after the bakery had closed",
+      "kind_of_signal": [
+        "Behavioral Red Flag"
+      ],
+      "unes_traits": [
+        "Inconsistency-high"
+      ],
+      "unmet_need": [
+        "Safety"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [
+        "Is unreliable or hard to pin down"
+      ],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "none",
+      "reasoning": "He became unreachable at the exact time his commitment mattered. In this low-predation scenario, it hurts because it is unreliable, not because he is trying to gain from it.",
+      "snippet_id": "S3-007-SN0008"
+    },
+    {
+      "quote": "his investor call ran long",
+      "kind_of_signal": [
+        "Cultural/Demographic Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Not Found"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [
+        "Tech Knowledge / Access"
+      ],
+      "cultural_source": "startup fundraising culture",
+      "reasoning": "This is a plausible explanation from his work world. It makes the missed errand dismissible as business pressure.",
+      "snippet_id": "S3-007-SN0009"
+    },
+    {
+      "quote": "cap table all afternoon",
+      "kind_of_signal": [
+        "Cultural/Demographic Information",
+        "Loaded Language"
+      ],
+      "unes_traits": [
+        "Superficiality-high"
+      ],
+      "unmet_need": [
+        "Connection"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [
+        "Tech Knowledge / Access"
+      ],
+      "cultural_source": "Cap table",
+      "reasoning": "The phrase shifts the emotional context into startup mechanics. It is not a manipulation move here, but it shows how business language crowds out relational follow-through.",
+      "snippet_id": "S3-007-SN0010"
+    },
+    {
+      "quote": "sent me the money right away",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Fairness"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [
+        "Emotional or Financial Debt"
+      ],
+      "cultural_source": "none",
+      "reasoning": "Counter-signal: He immediately repaired the practical cost instead of making her chase him. That matters because he is not using the mistake to get free labor or money from her.",
+      "snippet_id": "S3-007-SN0011"
+    },
+    {
+      "quote": "should not have offered if he could not cover it",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Fairness"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "none",
+      "reasoning": "Counter-signal: He names his own mistake rather than blaming her for expecting him to follow through. This keeps the post in mismatch rather than predation.",
+      "snippet_id": "S3-007-SN0012"
+    },
+    {
+      "quote": "I handled it",
+      "kind_of_signal": [
+        "Internal Red Flag"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Safety"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "none",
+      "reasoning": "She covers the gap because the family event still matters. Her competence solves the immediate problem but also leaves her carrying the disruption.",
+      "snippet_id": "S3-007-SN0013"
+    },
+    {
+      "quote": "I need to know sooner if he can’t do something he offered",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Safety",
+        "Fairness"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "none",
+      "reasoning": "She makes a reasonable request instead of silently absorbing it. This shows she is not afraid of him and is asking for basic reliability.",
+      "snippet_id": "S3-007-SN0014"
+    },
+    {
+      "quote": "a bad work spiral",
+      "kind_of_signal": [
+        "Cultural/Demographic Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Connection"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "startup overwork language",
+      "reasoning": "His explanation is framed through work stress, which fits his scene and the surface story. It gives her a Caregiver reason to keep trying.",
+      "snippet_id": "S3-007-SN0015"
+    },
+    {
+      "quote": "90-day sprint",
+      "kind_of_signal": [
+        "Cultural/Demographic Information",
+        "Loaded Language"
+      ],
+      "unes_traits": [
+        "Attachment-low"
+      ],
+      "unmet_need": [
+        "Connection"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [
+        "Puts work or hobbies ahead of a relationship, for example is a workaholic"
+      ],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "I'm running a 90-day sprint",
+      "reasoning": "The phrase makes his limited availability sound temporary and disciplined. It also tells her not to expect much closeness during the early stage.",
+      "snippet_id": "S3-007-SN0016"
+    },
+    {
+      "quote": "mostly keeping his life narrow",
+      "kind_of_signal": [
+        "Loaded Language"
+      ],
+      "unes_traits": [
+        "Enmeshment-low",
+        "Attachment-low"
+      ],
+      "unmet_need": [
+        "Connection"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [
+        "Doesn’t want any restrictions on their freedom"
+      ],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "none",
+      "reasoning": "This frames distance as a self-management choice. It is not cruel, but it gives very little room for a new partner.",
+      "snippet_id": "S3-007-SN0017"
+    },
+    {
+      "quote": "yes, probably",
+      "kind_of_signal": [
+        "Behavioral Red Flag"
+      ],
+      "unes_traits": [
+        "Inconsistency-high"
+      ],
+      "unmet_need": [
+        "Safety",
+        "Connection"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [
+        "Is unreliable or hard to pin down"
+      ],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "none",
+      "reasoning": "He gives a soft answer when she needs a headcount. In early dating this can pass as caution, but it leaves her unable to plan.",
+      "snippet_id": "S3-007-SN0018"
+    },
+    {
+      "quote": "did not want me to count on him like a regular plus-one yet",
+      "kind_of_signal": [
+        "Loaded Language"
+      ],
+      "unes_traits": [
+        "Attachment-low",
+        "Enmeshment-low"
+      ],
+      "unmet_need": [
+        "Connection",
+        "Safety"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [
+        "Wants the benefits of a relationship without the commitment"
+      ],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "none",
+      "reasoning": "He is explicit that she should not rely on him in the ordinary way for a family event. It shows mismatch more than malice, because he is not pretending to offer what he cannot give.",
+      "snippet_id": "S3-007-SN0019"
+    },
+    {
+      "quote": "I just wanted him there",
+      "kind_of_signal": [
+        "Internal Red Flag"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Connection"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "none",
+      "reasoning": "Her hurt is about presence and being met in her life, not the errand itself. This shows the gap between what she wants and what he is offering.",
+      "snippet_id": "S3-007-SN0020"
+    },
+    {
+      "quote": "then nothing for three days",
+      "kind_of_signal": [
+        "Behavioral Red Flag"
+      ],
+      "unes_traits": [
+        "Inconsistency-high",
+        "Attachment-low"
+      ],
+      "unmet_need": [
+        "Connection",
+        "Safety"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [
+        "Is unreliable or hard to pin down"
+      ],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "none",
+      "reasoning": "He disappears after a warm evening, which is consistent with avoidant distance. In this post it reads as absence and mismatch, not a tactic.",
+      "snippet_id": "S3-007-SN0021"
+    },
+    {
+      "quote": "monk mode",
+      "kind_of_signal": [
+        "Cultural/Demographic Information",
+        "Loaded Language"
+      ],
+      "unes_traits": [
+        "Attachment-low",
+        "Enmeshment-low"
+      ],
+      "unmet_need": [
+        "Connection"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [
+        "Puts work or hobbies ahead of a relationship, for example is a workaholic"
+      ],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "I'm in monk mode",
+      "reasoning": "This is hustle-culture language for withdrawing into work and self-optimization. It gives his silence a neat label without creating actual reliability.",
+      "snippet_id": "S3-007-SN0022"
+    },
+    {
+      "quote": "did call later and sounded embarrassed",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Connection"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "none",
+      "reasoning": "Counter-signal: He comes back and shows some awareness instead of punishing her for checking on him. That keeps the pattern from becoming predatory in this scenario.",
+      "snippet_id": "S3-007-SN0023"
+    },
+    {
+      "quote": "final headcount tonight",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Safety"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "none",
+      "reasoning": "The decision has a real deadline, so his vagueness affects her planning. It gives her final question a concrete reason.",
+      "snippet_id": "S3-007-SN0024"
+    }
+  ],
+  "zone": "Mismatch",
+  "presentation": "none",
+  "prompt_version": "v5",
+  "model": "gpt-5.5",
+  "validation_warnings": [],
+  "repetition_warnings": []
+}

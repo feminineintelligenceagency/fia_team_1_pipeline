@@ -1,0 +1,683 @@
+{
+  "cast": {
+    "scenario_id": "S3-067",
+    "created_utc": "2026-12-05T18:02:25+00:00",
+    "seed": "",
+    "setting": "romantic",
+    "register": "Hustle Culture",
+    "player": "Conspiratorial Corey",
+    "victim": "Rebel",
+    "relation": "",
+    "age_band": "25-34",
+    "race_ethnicity": "White",
+    "religion": "Unaffiliated (atheist/agnostic/nothing in particular)",
+    "social_class": "Working class",
+    "nativity": "Foreign-born",
+    "sexual_orientation": "Heterosexual/straight",
+    "gender_identity": "Cisgender",
+    "relationship_structure": "Monogamous",
+    "n_cover": 7,
+    "n_faint": 4,
+    "n_clear": 1,
+    "player_vocab_source": "client",
+    "player_line_ids": "H-05d6afab737b H-5f94f855c4e5 H-528fb9e3655a H-4605a54439d1 H-1cabee3d4fd8 H-ba05781b9b2a H-19816e1d8267 H-d6001a392777 H-680f54abc1ad H-dccd7bab2883 H-477661531071 H-7800235e6bd1",
+    "victim_line_ids": "REB-14 REB-11 REB-01 REB-07 REB-27 REB-23",
+    "output_file": "",
+    "status": "cast",
+    "family": "Rebel",
+    "casting_mode": "from-plan",
+    "prompt_version": "v5",
+    "model": "gpt-5.5",
+    "him_race_ethnicity": "White",
+    "him_nativity": "US-born",
+    "him_social_class": "Upper-middle class",
+    "him_age_band": "45-54",
+    "his_register": "Red Pill",
+    "zone": "Snare",
+    "presentation": "none",
+    "partner_gender": "man",
+    "region_hint": "Austin, Miami, Scottsdale, LA",
+    "power_gap": "age: he is about 20 years older; class: he is upper-middle class, she is working class; birthplace: she is an immigrant, he was born in the US",
+    "family_surface": "Something she does that goes against the grain of her family or community. He first takes her side and then uses it to separate her from them.",
+    "approved": "yes",
+    "lauren_note": ""
+  },
+  "failures": [
+    "snippet[6]: 'Coercive Control' is a Danger Zone pattern; this is Snare",
+    "snippet[7]: 'Coercive Control' is a Danger Zone pattern; this is Snare",
+    "snippet[8]: 'Coercive Control' is a Danger Zone pattern; this is Snare",
+    "snippet[10]: 'Coercive Control' is a Danger Zone pattern; this is Snare",
+    "snippet[12]: 'Coercive Control' is a Danger Zone pattern; this is Snare",
+    "snippet[13]: 'Coercive Control' is a Danger Zone pattern; this is Snare",
+    "snippet[14]: 'Coercive Control' is a Danger Zone pattern; this is Snare",
+    "snippet[16]: 'Coercive Control' is a Danger Zone pattern; this is Snare",
+    "snippet[17]: 'Coercive Control' is a Danger Zone pattern; this is Snare",
+    "snippet[21]: 'Coercive Control' is a Danger Zone pattern; this is Snare",
+    "snippet[22]: 'Coercive Control' is a Danger Zone pattern; this is Snare",
+    "post is 399 words (must be 280-380)"
+  ],
+  "result": {
+    "scenario_id": "S3-067",
+    "player_type": "Conspiratorial Corey",
+    "architecture_name": "He is backing her break from family expectations while making himself the person who pays, interprets, and filters outside voices.",
+    "culture": "Hustle Culture",
+    "demographics": "25-34, White, Working class, Foreign-born, Heterosexual/straight, Cisgender, Unaffiliated (atheist/agnostic/nothing in particular), Monogamous",
+    "geographic_setting": "Austin, urban startup and fitness scene",
+    "core_behaviors": [
+      "Pays for a founder retreat before she can decide how to handle it",
+      "Frames her family as holding her back and himself as the one who sees it",
+      "Writes a response to her mother after she says she can answer herself",
+      "Rewrites her pitch and sends frequent focus-check texts"
+    ],
+    "satellite_signals": "The age gap, his money, his car, his startup contacts, and her immigrant working-class background make his help feel useful in a world she cannot enter as easily.",
+    "dismissible_red_flags": "His help looks generous because he is paying for an opportunity and improving her pitch. His comments about her family can pass as support because they are already pressuring her to stay practical.",
+    "scenario": "I (29F, white) have been seeing Grant (49M, white) for six weeks. I was supposed to go to my family’s Sunday lunch last weekend, but I had already registered for a founder retreat info session because I’m trying to turn my side cleaning business into something bigger.\n\nMy parents think the hotel job is the safe path and my dad keeps asking when I’m done with internet business people. Grant heard the whole thing after the gym because my sister called while I was in his Tesla Model S. He said my family likes me tired because it keeps me easy to explain. Then he paid the retreat deposit before I could, saying I can pay him back after my next check or not, whatever I decide.\n\nI told him, \"I can handle my own money.\" He said he knew that, but why should my family get a vote by keeping me broke? Fair question. Who decided staying exhausted is the only honest option?\n\nThe part I’m stuck on is that later he offered to write my mom back for me, since he said she was using guilt and I was too close to it. I said, \"I can answer my own mother.\" He said of course, and then sent me a draft anyway. It was good, annoyingly. It said I wasn’t available because I was building something, not because I forgot where I came from. I used most of it.\n\nA couple weeks ago he also rewrote my one-page pitch deck without asking. He said my numbers were fine but my wording made me sound unsure, and investors punish hesitation. He knows that world. He sold a company that got acquired and now advises pre-seed founders, so apparently there are rules I didn’t get handed when I landed here at 19.\n\nHe texts a lot during the day with articles and voice notes about staying focused. If I take a while, he asks who pulled me off track. I usually answer because it takes ten seconds, and I like that somebody isn’t telling me to be practical for once.\n\nNow my sister says I’m letting a man I barely know manage the fight he encouraged me to have. Grant says they don’t understand the mission.\n\nDo I still let Grant cover the founder retreat balance on Friday?",
+    "snippets": [
+      {
+        "quote": "Grant (49M, white) for six weeks",
+        "kind_of_signal": [
+          "Power Information",
+          "Cultural/Demographic Information"
+        ],
+        "unes_traits": [
+          "Not Found"
+        ],
+        "unmet_need": [
+          "Not Found"
+        ],
+        "possible_trauma": [
+          "Not Found"
+        ],
+        "red_flags": [],
+        "abuse_moves": [],
+        "power_imbalances": [
+          "Age/Seniority Gap"
+        ],
+        "cultural_source": "none",
+        "reasoning": "The age gap is visible from the first line, and the relationship is still very new. That matters because his help and opinions arrive before trust has had much time to build."
+      },
+      {
+        "quote": "family’s Sunday lunch",
+        "kind_of_signal": [
+          "Cultural/Demographic Information"
+        ],
+        "unes_traits": [
+          "Not Found"
+        ],
+        "unmet_need": [
+          "Connection"
+        ],
+        "possible_trauma": [
+          "Not Found"
+        ],
+        "red_flags": [],
+        "abuse_moves": [],
+        "power_imbalances": [
+          "Extended Family Pressure"
+        ],
+        "cultural_source": "immigrant family Sunday meal expectation",
+        "reasoning": "This shows the family obligation she is choosing against. It also gives Grant a believable opening to take her side against her family."
+      },
+      {
+        "quote": "founder retreat info session",
+        "kind_of_signal": [
+          "Cultural/Demographic Information"
+        ],
+        "unes_traits": [
+          "Not Found"
+        ],
+        "unmet_need": [
+          "Agency"
+        ],
+        "possible_trauma": [
+          "Not Found"
+        ],
+        "red_flags": [],
+        "abuse_moves": [],
+        "power_imbalances": [
+          "Social Connections / Influence"
+        ],
+        "cultural_source": "Founder retreats",
+        "reasoning": "The event places her in a hustle culture setting where access and networks matter. It is also the opportunity Grant can pay for and mediate."
+      },
+      {
+        "quote": "side cleaning business",
+        "kind_of_signal": [
+          "Cultural/Demographic Information",
+          "Power Information"
+        ],
+        "unes_traits": [
+          "Not Found"
+        ],
+        "unmet_need": [
+          "Worth",
+          "Agency"
+        ],
+        "possible_trauma": [
+          "Not Found"
+        ],
+        "red_flags": [],
+        "abuse_moves": [],
+        "power_imbalances": [
+          "Class / Wealth Status"
+        ],
+        "cultural_source": "Bootstrapped",
+        "reasoning": "Her business is practical and self-built, not backed by wealth. It shows both her drive and the money gap Grant can step into."
+      },
+      {
+        "quote": "hotel job is the safe path",
+        "kind_of_signal": [
+          "Cultural/Demographic Information",
+          "Power Information"
+        ],
+        "unes_traits": [
+          "Not Found"
+        ],
+        "unmet_need": [
+          "Agency"
+        ],
+        "possible_trauma": [
+          "Not Found"
+        ],
+        "red_flags": [],
+        "abuse_moves": [],
+        "power_imbalances": [
+          "Extended Family Pressure",
+          "Class / Wealth Status"
+        ],
+        "cultural_source": "working-class family stability norm",
+        "reasoning": "Her family’s advice is cautious and tied to economic security. Grant can make his risk-taking sound liberating by contrasting it with this."
+      },
+      {
+        "quote": "his Tesla Model S",
+        "kind_of_signal": [
+          "Cultural/Demographic Information",
+          "Power Information"
+        ],
+        "unes_traits": [
+          "Not Found"
+        ],
+        "unmet_need": [
+          "Not Found"
+        ],
+        "possible_trauma": [
+          "Not Found"
+        ],
+        "red_flags": [],
+        "abuse_moves": [],
+        "power_imbalances": [
+          "Class / Wealth Status",
+          "Resource Access (Car/Phone/ID)"
+        ],
+        "cultural_source": "Tesla Model S / X",
+        "reasoning": "The car is a status and resource signal. It quietly shows that he can offer access she does not have at the same level."
+      },
+      {
+        "quote": "my family likes me tired",
+        "kind_of_signal": [
+          "Behavioral Red Flag",
+          "Loaded Language"
+        ],
+        "unes_traits": [
+          "Isolation-high",
+          "Trust-low",
+          "Cognitive Flexibility-high"
+        ],
+        "unmet_need": [
+          "Reality",
+          "Connection"
+        ],
+        "possible_trauma": [
+          "Coercive Control"
+        ],
+        "red_flags": [
+          "Speaks with absolute certainty"
+        ],
+        "abuse_moves": [
+          "Playing the Protector",
+          "Strategic Charm and Mirroring"
+        ],
+        "power_imbalances": [],
+        "cultural_source": "none",
+        "reasoning": "He turns her family’s practical pressure into a hostile motive. Early on, this feels like he understands her, but it also seeds distrust of people close to her."
+      },
+      {
+        "quote": "paid the retreat deposit before I could",
+        "kind_of_signal": [
+          "Behavioral Red Flag",
+          "Power Information"
+        ],
+        "unes_traits": [
+          "Control-high"
+        ],
+        "unmet_need": [
+          "Agency",
+          "Fairness"
+        ],
+        "possible_trauma": [
+          "Coercive Control"
+        ],
+        "red_flags": [],
+        "abuse_moves": [
+          "Obligation and Debt",
+          "Love-bombing: Intense Experiences or Grand Gestures"
+        ],
+        "power_imbalances": [
+          "Financial Dependence",
+          "Emotional or Financial Debt"
+        ],
+        "cultural_source": "none",
+        "reasoning": "He acts before she can decide how to pay or whether to accept help. The gesture can look generous while creating debt and speed."
+      },
+      {
+        "quote": "after my next check or not",
+        "kind_of_signal": [
+          "Behavioral Red Flag",
+          "Loaded Language"
+        ],
+        "unes_traits": [
+          "Control-high"
+        ],
+        "unmet_need": [
+          "Fairness",
+          "Agency"
+        ],
+        "possible_trauma": [
+          "Coercive Control"
+        ],
+        "red_flags": [],
+        "abuse_moves": [
+          "Obligation and Debt"
+        ],
+        "power_imbalances": [
+          "Class / Wealth Status",
+          "Emotional or Financial Debt"
+        ],
+        "cultural_source": "none",
+        "reasoning": "The casual offer makes repayment sound optional, which lowers her resistance. It also leaves the obligation undefined."
+      },
+      {
+        "quote": "I can handle my own money",
+        "kind_of_signal": [
+          "Internal Red Flag"
+        ],
+        "unes_traits": [
+          "Not Found"
+        ],
+        "unmet_need": [
+          "Agency",
+          "Autonomy"
+        ],
+        "possible_trauma": [
+          "Not Found"
+        ],
+        "red_flags": [],
+        "abuse_moves": [],
+        "power_imbalances": [],
+        "cultural_source": "none",
+        "reasoning": "She does speak up and names the issue plainly. The signal comes from what he does next, not from her failing to object."
+      },
+      {
+        "quote": "family get a vote by keeping me broke",
+        "kind_of_signal": [
+          "Behavioral Red Flag",
+          "Loaded Language"
+        ],
+        "unes_traits": [
+          "Isolation-high",
+          "Trust-low",
+          "Cognitive Flexibility-high"
+        ],
+        "unmet_need": [
+          "Reality",
+          "Connection"
+        ],
+        "possible_trauma": [
+          "Coercive Control"
+        ],
+        "red_flags": [
+          "Speaks with absolute certainty"
+        ],
+        "abuse_moves": [
+          "Playing the Protector",
+          "Feeding the Weeds: Cheering On Your Worst Choices"
+        ],
+        "power_imbalances": [
+          "Class / Wealth Status"
+        ],
+        "cultural_source": "none",
+        "reasoning": "He frames her family’s concern as a power grab and his money as the answer. That turns accepting his help into an act of independence."
+      },
+      {
+        "quote": "Who decided staying exhausted is the only honest option?",
+        "kind_of_signal": [
+          "Internal Red Flag"
+        ],
+        "unes_traits": [
+          "Not Found"
+        ],
+        "unmet_need": [
+          "Agency",
+          "Worth"
+        ],
+        "possible_trauma": [
+          "Not Found"
+        ],
+        "red_flags": [],
+        "abuse_moves": [],
+        "power_imbalances": [],
+        "cultural_source": "none",
+        "reasoning": "This shows her strength, since she questions rules that benefit other people. It also shows why his framing lands, because it matches her own resistance to being told what to do."
+      },
+      {
+        "quote": "offered to write my mom back for me",
+        "kind_of_signal": [
+          "Behavioral Red Flag"
+        ],
+        "unes_traits": [
+          "Control-high",
+          "Isolation-high"
+        ],
+        "unmet_need": [
+          "Autonomy",
+          "Agency"
+        ],
+        "possible_trauma": [
+          "Coercive Control"
+        ],
+        "red_flags": [
+          "Pressures you or pushes boundaries"
+        ],
+        "abuse_moves": [
+          "Taking Over Tasks You Can Handle",
+          "Playing the Protector"
+        ],
+        "power_imbalances": [],
+        "cultural_source": "none",
+        "reasoning": "He offers to manage a family conversation she can handle herself. In an early relationship, this starts moving her voice through him."
+      },
+      {
+        "quote": "using guilt and I was too close to it",
+        "kind_of_signal": [
+          "Behavioral Red Flag",
+          "Loaded Language"
+        ],
+        "unes_traits": [
+          "Trust-low",
+          "Cognitive Flexibility-high",
+          "Isolation-high"
+        ],
+        "unmet_need": [
+          "Reality",
+          "Autonomy"
+        ],
+        "possible_trauma": [
+          "Coercive Control"
+        ],
+        "red_flags": [
+          "Speaks with absolute certainty"
+        ],
+        "abuse_moves": [
+          "Playing the Protector",
+          "Pushing You to Open Up Before You Are Ready"
+        ],
+        "power_imbalances": [],
+        "cultural_source": "none",
+        "reasoning": "He claims he can read the family dynamic better than she can because she is inside it. That makes his interpretation feel protective while downgrading her judgment."
+      },
+      {
+        "quote": "sent me a draft anyway",
+        "kind_of_signal": [
+          "Behavioral Red Flag"
+        ],
+        "unes_traits": [
+          "Control-high"
+        ],
+        "unmet_need": [
+          "Autonomy",
+          "Agency"
+        ],
+        "possible_trauma": [
+          "Coercive Control"
+        ],
+        "red_flags": [
+          "Pressures you or pushes boundaries"
+        ],
+        "abuse_moves": [
+          "Taking Over Tasks You Can Handle",
+          "Slow Power Transfer"
+        ],
+        "power_imbalances": [],
+        "cultural_source": "none",
+        "reasoning": "He continues after she says she can answer her own mother. The act is small, but it turns her no into something he can work around."
+      },
+      {
+        "quote": "I used most of it",
+        "kind_of_signal": [
+          "Internal Red Flag"
+        ],
+        "unes_traits": [
+          "Not Found"
+        ],
+        "unmet_need": [
+          "Autonomy"
+        ],
+        "possible_trauma": [
+          "Not Found"
+        ],
+        "red_flags": [],
+        "abuse_moves": [],
+        "power_imbalances": [],
+        "cultural_source": "none",
+        "reasoning": "She gives way once because the draft is useful. This is the small handoff that can still feel like her own decision."
+      },
+      {
+        "quote": "rewrote my one-page pitch deck without asking",
+        "kind_of_signal": [
+          "Behavioral Red Flag"
+        ],
+        "unes_traits": [
+          "Control-high"
+        ],
+        "unmet_need": [
+          "Agency",
+          "Worth"
+        ],
+        "possible_trauma": [
+          "Coercive Control"
+        ],
+        "red_flags": [
+          "Pressures you or pushes boundaries"
+        ],
+        "abuse_moves": [
+          "Taking Over Tasks You Can Handle",
+          "Presenting as Authority/Mentor"
+        ],
+        "power_imbalances": [
+          "Social Connections / Influence"
+        ],
+        "cultural_source": "none",
+        "reasoning": "He takes over a work product before being invited to. Because he knows the startup world, it can pass as mentorship."
+      },
+      {
+        "quote": "investors punish hesitation",
+        "kind_of_signal": [
+          "Behavioral Red Flag",
+          "Loaded Language"
+        ],
+        "unes_traits": [
+          "Control-high",
+          "Charm-low"
+        ],
+        "unmet_need": [
+          "Worth",
+          "Reality"
+        ],
+        "possible_trauma": [
+          "Coercive Control"
+        ],
+        "red_flags": [
+          "Speaks with absolute certainty"
+        ],
+        "abuse_moves": [
+          "Presenting as Authority/Mentor"
+        ],
+        "power_imbalances": [
+          "Social Connections / Influence"
+        ],
+        "cultural_source": "none",
+        "reasoning": "He presents a harsh rule as market truth. It positions him as the person who understands consequences she cannot see yet."
+      },
+      {
+        "quote": "got acquired",
+        "kind_of_signal": [
+          "Cultural/Demographic Information",
+          "Power Information"
+        ],
+        "unes_traits": [
+          "Not Found"
+        ],
+        "unmet_need": [
+          "Not Found"
+        ],
+        "possible_trauma": [
+          "Not Found"
+        ],
+        "red_flags": [],
+        "abuse_moves": [],
+        "power_imbalances": [
+          "Class / Wealth Status",
+          "Social Connections / Influence"
+        ],
+        "cultural_source": "Acquired",
+        "reasoning": "His successful exit gives his advice status. It also makes the difference between his world and hers feel practical, not personal."
+      },
+      {
+        "quote": "pre-seed founders",
+        "kind_of_signal": [
+          "Cultural/Demographic Information",
+          "Power Information"
+        ],
+        "unes_traits": [
+          "Not Found"
+        ],
+        "unmet_need": [
+          "Not Found"
+        ],
+        "possible_trauma": [
+          "Not Found"
+        ],
+        "red_flags": [],
+        "abuse_moves": [],
+        "power_imbalances": [
+          "Social Connections / Influence"
+        ],
+        "cultural_source": "Pre-seed",
+        "reasoning": "This shows he has access to the early startup network she is trying to enter. That access makes his help hard to refuse."
+      },
+      {
+        "quote": "landed here at 19",
+        "kind_of_signal": [
+          "Cultural/Demographic Information",
+          "Power Information"
+        ],
+        "unes_traits": [
+          "Not Found"
+        ],
+        "unmet_need": [
+          "Safety",
+          "Agency"
+        ],
+        "possible_trauma": [
+          "Not Found"
+        ],
+        "red_flags": [],
+        "abuse_moves": [],
+        "power_imbalances": [
+          "Immigration Status",
+          "Educational Gap"
+        ],
+        "cultural_source": "foreign-born immigrant adulthood marker",
+        "reasoning": "She did not grow up with the same local rules and networks. That makes his confidence and contacts more powerful in the relationship."
+      },
+      {
+        "quote": "texts a lot during the day",
+        "kind_of_signal": [
+          "Behavioral Red Flag"
+        ],
+        "unes_traits": [
+          "Control-high",
+          "Isolation-high"
+        ],
+        "unmet_need": [
+          "Autonomy",
+          "Safety"
+        ],
+        "possible_trauma": [
+          "Coercive Control"
+        ],
+        "red_flags": [
+          "Needs constant contact and reassurance"
+        ],
+        "abuse_moves": [
+          "Demanding Constant Contact and Companionship"
+        ],
+        "power_imbalances": [
+          "Tech Knowledge / Access"
+        ],
+        "cultural_source": "none",
+        "reasoning": "The frequent messages can look like interest and support. Early on, they also start making him a constant presence in her workday."
+      },
+      {
+        "quote": "asks who pulled me off track",
+        "kind_of_signal": [
+          "Behavioral Red Flag",
+          "Loaded Language"
+        ],
+        "unes_traits": [
+          "Trust-low",
+          "Isolation-high",
+          "Cognitive Flexibility-high"
+        ],
+        "unmet_need": [
+          "Reality",
+          "Autonomy"
+        ],
+        "possible_trauma": [
+          "Coercive Control"
+        ],
+        "red_flags": [
+          "Is possessive or monitors you"
+        ],
+        "abuse_moves": [
+          "Playing the Protector",
+          "Demanding Constant Contact and Companionship"
+        ],
+        "power_imbalances": [],
+        "cultural_source": "none",
+        "reasoning": "He treats a delayed reply as evidence that someone interfered. The wording frames other people as threats to her focus."
+      },
+      {
+        "quote": "I usually answer because it takes ten seconds",
+        "kind_of_signal": [
+          "Internal Red Flag"
+        ],
+        "unes_traits": [
+          "Not Found"
+        ],
+        "unmet_need": [
+          "Autonomy",
+          "Safety"
+        ],
+        "possible_trauma": [
+          "Not Found"
+        ],
+        "red_flags": [],
+        "abuse_moves": [],
+        "power_imbalances": [],
+        "cultural_source": "none",
+        "reasoning": "She minimizes the cost because each reply is small. That is how the contact can become normal without feeling like a major concession."
+      }
+    ]
+  }
+}
