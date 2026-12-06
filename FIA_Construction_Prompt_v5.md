@@ -188,6 +188,11 @@ table"), and let them tell you what kind of thing this player does.
    - **One earlier incident of the same kind**, told in one or two sentences, no worse
      than the main event, so a reader can see it is not the first time. Do not introduce
      it with the same words every time ("This isn't the first time" is used up).
+     In the two low-predation zones (High consequence, low predation; Mismatch), the
+     earlier incident is one she had **not** yet named to him, or it is a different
+     slip. If she has already asked him to stop something, he does not do that same
+     thing again: doing it again after being asked is control, and it puts the post in
+     the Danger Zone.
    - Do not build a setup for the player's lines. She does not half-start a sentence so the player can
      cut it off, or make a suggestion so the player can react to it.
    - When she reports an exchange, she says what she said and what the player answered. Not "I
@@ -262,6 +267,12 @@ Before you finish, reread the post and ask: would a person type this on their ph
 night? If any sentence sounds like a novel or an essay, rewrite it in plainer words.
 
 ## Posts with no predation (High consequence, low predation; Mismatch)
+
+In these posts he never speaks for her, decides for her, or overrides a choice that
+is hers, and he never repeats something she has clearly asked him to stop. Those are
+control, whatever his type. A blunt partner says something true too harshly or misses
+how it lands; he does not answer for her. A chaotic partner forgets, overcommits or
+says too much; he does not make her plans for her.
 
 There is no "benign" post. When the zone is High consequence, low predation or Mismatch, the
 player is not working her: no predation, no grooming, nothing he gains at her expense. That
