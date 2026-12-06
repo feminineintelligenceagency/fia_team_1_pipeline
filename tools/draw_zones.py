@@ -47,7 +47,7 @@ QUADS = [
       "want different things. Her hurt comes from",
       "the gap between what she wants and what",
       "he gives.",
-      ""] + names("Mismatch")),
+      "", "No player type: he is not running a game,", "he is just not that into her."]),
     (1, 0, "High consequence,\nlow predation", "#d9ecdf",
      ["No predation, but a real, lasting cost.",
       "Like life with a partner who has ADHD, autism,",
