@@ -233,7 +233,7 @@ def write_md(rows, path, c):
         her = (f"{r['race_ethnicity']}{extra}, {age(r['age_band'])}, {r['social_class'].lower()}, "
                f"{born(r['nativity'])}, {r['religion']}")
         scene = r.get("his_register") if r.get("his_register") and r["his_register"] != r["register"] else ""
-        who = "a woman, " if r.get("partner_gender") == "woman" else ""
+        who = "a woman, " if r.get("partner_gender") == "woman" else "a man, "
         shown = "no player (just not that into her)" if r["zone"] == "Mismatch" else r["player"]
         him = (f"{shown} ({who}{r.get('him_race_ethnicity','')}, {age(r.get('him_age_band',''))}, "
                f"{(r.get('him_social_class') or '').lower()}, {born(r.get('him_nativity'))}"
@@ -241,7 +241,7 @@ def write_md(rows, path, c):
         gap = f" **Power gap**: {r['power_gap']}." if r.get("power_gap") else ""
         her += f"; together {r['how_long']}" if r.get("how_long") else ""
         L.append(f"{k}. **{r['zone']}**. She: {her}; community: {r['register']}. "
-                 f"{'Partner' if r.get('partner_gender') == 'woman' else 'He'}: {him}.{gap}")
+                 f"Partner: {him}.{gap}")
     Path(path).write_text("\n".join(L), encoding="utf-8")
 
 
@@ -351,19 +351,19 @@ def place_gaps(c, rows, rng, share=GAP_SHARE):
                 a = A.index(r["age_band"])
                 step = 3 if a + 3 < len(A) and rng.random() < 0.3 else 2
                 r["him_age_band"] = A[a + step]
-                notes.append(f"age: he is about {10 * step} years older")
+                notes.append(f"age: the partner is about {10 * step} years older")
             if "class" in kinds:
                 k = L.index(r["social_class"])
                 step = 3 if k + 3 < len(L) and rng.random() < 0.3 else 2
                 r["him_social_class"] = L[k + step]
-                notes.append(f"class: he is {r['him_social_class'].lower()}, she is {r['social_class'].lower()}")
+                notes.append(f"class: the partner is {r['him_social_class'].lower()}, she is {r['social_class'].lower()}")
             if "birthplace" in kinds:
                 r["nativity"] = "Foreign-born"
                 r["him_nativity"] = "US-born"
-                notes.append("birthplace: she is an immigrant, he was born in the US")
+                notes.append("birthplace: she is an immigrant, the partner was born in the US")
             if "race" in kinds:
                 r["him_race_ethnicity"] = "White"
-                notes.append(f"race: he is white, she is {r['race_ethnicity']}")
+                notes.append(f"race: the partner is white, she is {r['race_ethnicity']}")
             r["power_gap"] = "; ".join(notes)
 
 

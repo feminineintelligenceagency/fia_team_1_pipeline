@@ -81,7 +81,7 @@ It reads every `outputs/*_final.json` and writes `outputs/consistency_report.md`
 .venv/Scripts/python team1_pipeline.py --casts plans/list_4Dec2026.csv
 ```
 
-The list (who she is, who he is, the zone) is fixed by step 1. The posts themselves come out different on every run, because the model writes them fresh; that is expected. Posts that fail the checks are regenerated up to twice and then saved to `outputs/rejected/`.
+The list (who she is, who the partner is, the zone) is fixed by step 1. The posts themselves come out different on every run, because the model writes them fresh; that is expected. Posts that fail the checks are regenerated up to twice and then saved to `outputs/rejected/`.
 
 Test pairs (two posts that look alike on the surface but sit in different zones) are chosen after step 3, by reading the posts. They are not built into the list.
 

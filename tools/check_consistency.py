@@ -51,16 +51,16 @@ Then, separately, read the post as a careful reader would and say which of these
 zones it reads as, judging only by what the partner does, not by how dramatic it is:
 - Danger Zone: something is already being used against her (a put-down, a fallacy, a
   rule, a punishment, speaking or deciding for her, open disrespect, doing again what
-  she asked him to stop).
+  she asked them to stop).
 - Snare: the setup with nothing yet used against her (love bombing, gifts, taking over
-  tasks, big promises, constant contact, making her need him).
-- High consequence, low predation: a real cost to her, but he is not working her and
-  does not dominate her (forgetting, overcommitting, saying too much, his own rigidity).
-- Mismatch: he is simply not that interested, or they want different things.
+  tasks, big promises, constant contact, making her need them).
+- High consequence, low predation: a real cost to her, but the partner is not working her
+  and does not dominate her (forgetting, overcommitting, saying too much, their own rigidity).
+- Mismatch: the partner is simply not that interested, or they want different things.
 
 Answer only with JSON:
 {"problems": [{"quote": "...", "problem": "..."}],
- "zone_read": "<one of the four>", "zone_reason": "<one sentence, quoting his key move>"}"""
+ "zone_read": "<one of the four>", "zone_reason": "<one sentence, quoting the partner's key move>"}"""
 
 
 def cast_facts(d):
@@ -78,7 +78,7 @@ def cast_facts(d):
         if k in label:
             lines.append(f"{label[k]}: {meta[k]}")
         elif k.startswith("him_"):
-            lines.append(f"his {k[4:].replace('_', ' ')}: {meta[k]}")
+            lines.append(f"partner's {k[4:].replace('_', ' ')}: {meta[k]}")
         else:
             lines.append(f"her {k.replace('_', ' ')}: {meta[k]}")
     return "\n".join(lines) or "(none given)"
