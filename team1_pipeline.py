@@ -418,7 +418,9 @@ def build_user_message(cast, linguistic_profile_json, allowed_traits, profile_ha
                     + (f" (typical places: {cast.get('his_region_hint')})" if cast.get("his_region_hint") else "")
                     + ". The player's words and references come from `his_community_vocabulary`; hers come from "
                       "`community_vocabulary`. She does not talk the way his scene talks. How the two communities "
-                      "meet is part of the story.")
+                      "meet is part of the story. Never name his scene in the post: it shows only in his "
+                      "phrases and what he does, so someone who knows it would recognise it and an ordinary "
+                      "reader sees a man with strong opinions.")
     # 4 Dec: the per-group "how it shows" lines carried one community's details
     # (kugel, the commodore's dinner) into others and the type's worst move
     # into low-predation zones. Not used; his community vocabulary does this.
