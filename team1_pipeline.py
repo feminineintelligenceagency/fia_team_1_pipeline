@@ -584,8 +584,9 @@ the player operates and thinks; `victim_voice_principles` (how a woman of her
 type writes, what she is good at, what she misses) and `victim_voice` for how
 she thinks and what she reaches for; and `community_vocabulary` for the words
 and references of her community. These are a menu, not a checklist: use only the
-two or three that fit what happens, explain any a stranger would not know, and
-leave the rest out. Her voice principles decide her sentences:
+two or three that fit what happens, explain any a stranger would not know by
+what it is (never by what it says about class, status or him), and leave the
+rest out. Her voice principles decide her sentences:
 two women of different types in the same situation must not sound alike.
 
 SIGNAL DISCIPLINE. Each vocabulary line carries a signal_strength:

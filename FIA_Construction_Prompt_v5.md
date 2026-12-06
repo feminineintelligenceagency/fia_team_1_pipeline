@@ -153,6 +153,13 @@ table"), and let them tell you what kind of thing this player does.
      congregation", "a munch, which is a casual meetup for people in the kink scene".
      If a word would need a long explanation, leave it out. Never use more than three
      such words in a post.
+   - **Explain what a thing is, never what it signals.** The explanation gives the plain,
+     factual meaning so a stranger can follow the story. It never spells out what the
+     word says about class, status, power, his scene or the player's intent; that
+     inference is what the test asks the reader to make. "Jack and Jill, a club my mom
+     put us in as kids, with outings for families", not "...which is for well-off Black
+     families". The same for his phrases: if one needs a gloss, give its plain sense, not
+     what it reveals about him.
    - **Few names.** Name the player and at most one other person. Everyone else is
      "my mom", "my sister", "a woman from church".
    - **One main event,** told so a reader can follow it the first time. Logistics (who
@@ -454,7 +461,7 @@ The structure is flat. `scenario` is the post itself as a plain STRING, not an o
 ## Check before you answer
 
 - 300–360 words; opens with age, sex and race for both, how long (as given in the cast), both jobs, and her faith or community said plainly; his scene, if different, shows only in his words and is never named; no title.
-- Every community word explained in passing the first time; at most three; the player and at most one other person named.
+- Every community word explained in passing the first time, by what it is and never by what it signals; at most three; the player and at most one other person named.
 - At most two direct quotes; no staging; no figurative language; no em dashes or semicolons.
 - Three or four moves of the player's; main event first; one earlier incident of the same
   kind; someone who knows FIA's types could name the type.
