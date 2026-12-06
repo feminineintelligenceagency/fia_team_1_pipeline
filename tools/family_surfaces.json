@@ -1,12 +1,12 @@
 {
- "_source": "Surface stories of the five families in Lauren's 30 Nov 2026 reference set (FIA_20_POSTS_30Nov2026.csv), described by Claude 4 Dec 2026. A family = one victim type, its canon players, one surface story. Edit freely.",
+ "_source": "Surface stories of the five families in Lauren's 30 Nov 2026 reference set (FIA_20_POSTS_30Nov2026.csv), described by Claude 4 Dec 2026. A family = one victim type, its canon players, one surface story. Rewritten 6 Dec 2026 (Lauren): each story describes only the situation, never the player's move, because every zone uses the same story; what the player does in it is decided by the zone. Edit freely.",
  "Caregiver": "The player is going through a hard stretch (sobriety, job loss, a sick parent, a business under strain). A family or community event of hers is coming up. Something the player was supposed to do for it falls back on her and she covers it.",
  "Peacemaker": "A public moment in front of other people (a dinner, a cookout, a parish event, a client meal) where the player or she says or does something that lands badly on her. She smooths it over in the room and raises it afterwards.",
  "Dreamer": "A shared future the player has described (a retreat, a book, a move, a life together) that she has already acted on (gave notice, changed plans, started the work). This week a piece of it did not hold.",
- "Explorer": "A trip, adventure or mission the player invites her into that she wants, with a cost or a risk attached that the player waves off. She names the risk; the player answers.",
- "Traditionalist": "A courtship or faith-community step with family present (a dinner with her parents, a conversation with her father, a parish or ward event). The player asserts a rule or a plan for her in front of them.",
- "Achiever": "A career opening the player controls or has promised (a project, an introduction, a role). This week the player moved the goalposts and framed it as for her own good.",
- "Intellectual": "A disagreement about something factual or a plan she had reasoned through. The player treats her reasoning as a problem to be managed rather than a position to answer.",
- "Leader": "Something she organises and is responsible for (a team, an event, a household plan). The player undercuts or overrides it and calls it help.",
- "Rebel": "Something she does that goes against the grain of her family or community. The player first takes her side and then uses it to separate her from them."
+ "Explorer": "A trip, adventure or plan the player brings to her that she wants, with a cost or a risk attached. She names the risk, and the post turns on how the player answers.",
+ "Traditionalist": "A courtship or faith-community step with her family present (a dinner with her parents, a conversation with her father, a church event). Something the player says or does there, about her or about their plans, lands with her family, and she has to deal with it afterwards.",
+ "Achiever": "A career opening that matters to her (a project, a promotion, an introduction, a role) in which the player is involved: the player has a say in it, promised to help with it, or is affected by it. This week something about it changed.",
+ "Intellectual": "A disagreement about something factual, or about a plan she has reasoned through, and how the player responds when she makes her case.",
+ "Leader": "Something she organises and is responsible for (a team, an event, a household plan), and something the player did or did not do that affected it.",
+ "Rebel": "Something she does that goes against the grain of her family or community, and where the player stands as the fallout comes."
 }

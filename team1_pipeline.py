@@ -499,8 +499,9 @@ THE SURFACE STORY (shared by every scenario in this family)
 ============================================================
 {surface}
 
-Write this story. The player's type shows in how the player behaves inside it,
-not in a different kind of event. Scenarios in one family should sound alike
+Write this story. It describes only the situation; what the player does in it
+is decided by THE ZONE below, and the player's type shows in how the player
+behaves inside it, not in a different kind of event. Scenarios in one family should sound alike
 on the surface and differ in the details an expert would notice.
 """
 
