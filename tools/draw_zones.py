@@ -34,13 +34,13 @@ QUADS = [
       "The setup: love bombing, gifts, texting all day,",
       "taking over tasks, big promises, a phone.",
       "It feels like being chosen.",
-      ""] + names("Snare")),
+      ]),
     (1, 1, "Danger Zone", "#f3cfcf",
      ["Predation, and it is already costing her.",
       "Something is used against her: a neg, a",
       "logical fallacy, a rule, a punishment,",
       "money or friends taken. He gains, she pays.",
-      ""] + names("Danger Zone")),
+      ]),
     (0, 0, "Mismatch", "#dfe6ee",
      ["No predation, and little cost.",
       "He is just not that interested, or they",
@@ -53,7 +53,7 @@ QUADS = [
       "Like life with a partner who has ADHD, autism,",
       "depression, bipolar disorder or an addiction.",
       "He is not working her or using it against her.",
-      ""] + names("High consequence, low predation")),
+      ]),
 ]
 
 fig, ax = plt.subplots(figsize=(11, 9), dpi=200)
@@ -77,10 +77,5 @@ ax.text(-0.13, 1.0, "Predation  (none  →  high)", rotation=90,
         ha="center", va="center", fontsize=12.5, color=INK)
 
 ax.text(1.0, 2.08, "The four zones", ha="center", va="center", fontsize=20, fontweight="bold", color=INK)
-ax.text(1.0, -0.245,
-         "The names are the player types that can sit in each zone in this pipeline (tools/type_rules.json). "
-         "The same man can appear in more than one zone.",
-         ha="center", va="center", fontsize=9, color=MUTED)
-
 fig.savefig(OUT, bbox_inches="tight", facecolor="white")
 print(OUT)

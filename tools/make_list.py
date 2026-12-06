@@ -458,7 +458,12 @@ def main():
         used = Counter()
         for zone in ZONES:
             for _ in range(args.per_zone):
-                fits = [x for x in canon if zone in cs.allowed_zones(c.rules, x["player"])]
+                if zone == "Mismatch":
+                    # 6 Dec: no player in a Mismatch. The type only shapes who he is
+                    # (age, class, community) and is never shown; any canon type will do.
+                    fits = list(canon)
+                else:
+                    fits = [x for x in canon if zone in cs.allowed_zones(c.rules, x["player"])]
                 if not fits:
                     fits = [x for x in benign if zone in cs.allowed_zones(c.rules, x["player"])]
                 fits.sort(key=lambda x: (used[x["player"]], rng.random()))
