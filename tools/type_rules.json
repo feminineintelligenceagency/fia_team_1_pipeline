@@ -180,8 +180,7 @@
    "tell_apart": "Dependent Drew wants to be looked after; Noel wants not to be abandoned. Corey monitors out of suspicion; Noel out of fear of loss. Low sense of self: without the partner, Noel does not know who they are.",
    "allowed_zones": [
     "Danger Zone",
-    "Snare",
-    "High consequence, low predation"
+    "Snare"
    ]
   },
   "Adrenaline Ainsley": {
@@ -204,8 +203,7 @@
    "tell_apart": "Tornado Toby is also impulsive and inconsistent, but there is no addiction driving it. Storytelling Sam promises and does not deliver, but Sam never meant to; Ainsley meant to and could not.",
    "allowed_zones": [
     "Danger Zone",
-    "Snare",
-    "High consequence, low predation"
+    "Snare"
    ]
   },
   "Dependent Drew": {

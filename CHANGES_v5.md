@@ -206,4 +206,4 @@ Lauren: most player types can be in the Danger Zone, each in its own way. All 15
 
 ## 4r. Zones per type, Lauren's final word for this round (6 Dec)
 
-Tornado Toby and Blunt Bailey: High consequence, low predation only (never Danger, never Mismatch). No player type is in Mismatch (a Mismatch has no player; `make_list.py` uses any type only to shape who he is, and it is never shown). Every other type: Danger Zone and Snare, and High consequence where it was before (Avery, Blake, Noel, Parker, Ainsley, Drew: still to be confirmed by Lauren). The zone picture no longer lists types.
+Tornado Toby and Blunt Bailey: High consequence, low predation only (never Danger, never Mismatch). No player type is in Mismatch (a Mismatch has no player; `make_list.py` uses any type only to shape who he is, and it is never shown). Every other type: Danger Zone and Snare. Needy Noel and Adrenaline Ainsley are not in High consequence (Lauren: we do not know they are low predation). Avery, Blake, Drew and Parker still have High consequence, pending Lauren. The zone picture no longer lists types.
