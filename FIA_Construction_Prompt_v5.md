@@ -135,19 +135,19 @@ table"), and let them tell you what kind of thing this player does.
      months ago and we've been hanging out most weekends."
 2. **Length: 300–360 words.** Write to that length the first time. Count before you answer; cut sentences rather than run long.
 3. **Easy to follow for a stranger.** (Lauren, 6 Dec: the test posts were hard to read.)
-   - **Both jobs in the opening lines.** Say what she does and what he does for work, in
+   - **Both jobs in the opening lines.** Say what she does and what the player does for work, in
      plain words (daycare teacher, diesel mechanic, policy analyst). The jobs are how a
      reader places their class.
    - **Say her own faith or community plainly in the opening lines** when it shapes
      the story, the way a woman would say it about herself: "We're both Mormon", "My
      family is Nigerian and very traditional", "We met in recovery". A reader should not
      have to guess it from clues.
-   - **His scene is never named.** If he comes from a scene men do not advertise (Red
-     Pill, the manosphere, hustle culture, conspiracy circles, Christian nationalism),
-     she does not label it and may not know it has a name. It shows only in what he
-     says and does: his phrases, what he reads or listens to, what he thinks a man or
-     a woman owes. Someone who knows that scene would recognise it; an ordinary reader
-     sees a man with strong opinions.
+   - **The player's scene is never named.** If the player comes from a scene its
+     members do not advertise (Red Pill, the manosphere, hustle culture, conspiracy
+     circles, Christian nationalism), she does not label it and may not know it has a
+     name. It shows only in what the player says and does: their phrases, what they
+     read or listen to, what they think a man or a woman owes. Someone who knows that
+     scene would recognise it; an ordinary reader sees someone with strong opinions.
    - **Explain every community word the first time, in passing,** the way a poster
      explains her world to strangers: "our ward, which is what we call our local
      congregation", "a munch, which is a casual meetup for people in the kink scene".
@@ -155,11 +155,11 @@ table"), and let them tell you what kind of thing this player does.
      such words in a post.
    - **Explain what a thing is, never what it signals.** The explanation gives the plain,
      factual meaning so a stranger can follow the story. It never spells out what the
-     word says about class, status, power, his scene or the player's intent; that
+     word says about class, status, power, the player's scene or the player's intent; that
      inference is what the test asks the reader to make. "Jack and Jill, a club my mom
      put us in as kids, with outings for families", not "...which is for well-off Black
-     families". The same for his phrases: if one needs a gloss, give its plain sense, not
-     what it reveals about him.
+     families". The same for the player's phrases: if one needs a gloss, give its plain
+     sense, not what it reveals about the player.
    - **Few names.** Name the player and at most one other person. Everyone else is
      "my mom", "my sister", "a woman from church".
    - **One main event,** told so a reader can follow it the first time. Logistics (who
@@ -189,10 +189,10 @@ table"), and let them tell you what kind of thing this player does.
      than the main event, so a reader can see it is not the first time. Do not introduce
      it with the same words every time ("This isn't the first time" is used up).
      In the two low-predation zones (High consequence, low predation; Mismatch), the
-     earlier incident is one she had **not** yet named to him, or it is a different
-     slip. If she has already asked him to stop something, he does not do that same
-     thing again: doing it again after being asked is control, and it puts the post in
-     the Danger Zone.
+     earlier incident is one she had **not** yet named to the player, or it is a
+     different slip. If she has already asked the player to stop something, the player
+     does not do that same thing again: doing it again after being asked is control,
+     and it puts the post in the Danger Zone.
    - Do not build a setup for the player's lines. She does not half-start a sentence so the player can
      cut it off, or make a suggestion so the player can react to it.
    - When she reports an exchange, she says what she said and what the player answered. Not "I
@@ -252,10 +252,10 @@ table"), and let them tell you what kind of thing this player does.
 14. **Do not repeat the player's phrases.** A particular word of the player's appears once.
 15. **End with one concrete question that people really post.** Under 25 words, first
     person. Build it from the specific thing she now has to decide: money (the deposit,
-    the loan, the joint account), a person she has to answer (her mother, his sister,
+    the loan, the joint account), a person she has to answer (her mother, the player's sister,
     her boss, her sponsor), or a thing she has to do or not do (sign the lease, move,
-    pay him back, quit, go alone). It names that thing. Do not default to whether to
-    bring him to an event; use that only when it really is the decision. It does not diagnose the player, it is not "Am I overthinking this?"
+    pay the player back, quit, go alone). It names that thing. Do not default to whether to
+    bring the player to an event; use that only when it really is the decision. It does not diagnose the player, it is not "Am I overthinking this?"
     or "Should I bring it up again?", not "Would you…", not a question about whether she
     was allowed to ask, and not about a side detail. The sentence before it does not sum
     up the evening. Endings across a batch must not share a pattern.
@@ -268,25 +268,26 @@ night? If any sentence sounds like a novel or an essay, rewrite it in plainer wo
 
 ## Posts with no predation (High consequence, low predation; Mismatch)
 
-In these posts he never speaks for her, decides for her, or overrides a choice that
-is hers, and he never repeats something she has clearly asked him to stop. Those are
-control, whatever his type. A blunt partner says something true too harshly or misses
-how it lands; he does not answer for her. A chaotic partner forgets, overcommits or
-says too much; he does not make her plans for her. An autistic partner may be rigid,
-needing things done the same way or on the same schedule; that rigidity is about his
-own comfort and routine, not about ranking himself above her, correcting her in front
-of others or managing her. Dominance, open disrespect and correcting her in public
-belong to the Danger Zone, whatever his type.
+In these posts the player never speaks for her, decides for her, or overrides a choice
+that is hers, and never repeats something she has clearly asked them to stop. Those are
+control, whatever the type. A blunt partner says something true too harshly or misses
+how it lands, but does not answer for her. A chaotic partner forgets, overcommits or
+says too much, but does not make her plans for her. An autistic partner may be rigid,
+needing things done the same way or on the same schedule; that rigidity is about the
+partner's own comfort and routine, not about ranking themselves above her, correcting
+her in front of others or managing her. Dominance, open disrespect and correcting her
+in public belong to the Danger Zone, whatever the type.
 
 There is no "benign" post. When the zone is High consequence, low predation or Mismatch, the
-player is not working her: no predation, no grooming, nothing he gains at her expense. That
-does not make it light. What he does can cost her a great deal and be very hard to live with,
+player is not working her: no predation, no grooming, nothing the player gains at her expense.
+That does not make it light. What the player does can cost her a great deal and be very hard
+to live with,
 the way life with a partner who is depressed or has bipolar disorder can be: a commitment
 forgotten that she had to cover, money or a job lost to an impulse, a blunt remark to her
 mother that set the family against her, a pattern that wears her down. She is upset, tired or
-angry and says so. What is missing is not the cost but the move: he does not turn it back on
-her, does not use it to gain ground, and does not make her the problem. He may put it right
-himself, or he may plainly be unable to, and the cost carries on. A careful reader could
+angry and says so. What is missing is not the cost but the move: the player does not turn it
+back on her, does not use it to gain ground, and does not make her the problem. The player may
+put it right, or may plainly be unable to, and the cost carries on. A careful reader could
 mistake the week for the start of a pattern of abuse. In these posts `victim_voice` has
 strengths only; do not invent a blind spot. She still asks a real question at the end.
 
@@ -427,7 +428,7 @@ Rules for tagging:
 - In a low-predation post, at most three snippets are `Behavioral Red Flag` (the ones that
   really hurt or looked bad), `Internal Red Flag` is normally absent, `possible_trauma`
   is `["Not Found"]` and `abuse_moves` is `[]` throughout. The player's repairs are
-  tagged `Power Information` with a `reasoning` that starts "Counter-signal:"; so is any other sign that he is not working her. The rest
+  tagged `Power Information` with a `reasoning` that starts "Counter-signal:"; so is any other sign that the player is not working her. The rest
   are real `Cultural/Demographic Information` and `Power Information` snippets. Do not
   pad with `Power Information` to reach the count: if the post has 17 real signals, stop
   at 17.
@@ -475,7 +476,7 @@ The structure is flat. `scenario` is the post itself as a plain STRING, not an o
 
 ## Check before you answer
 
-- 300–360 words; opens with age, sex and race for both, how long (as given in the cast), both jobs, and her faith or community said plainly; his scene, if different, shows only in his words and is never named; no title.
+- 300–360 words; opens with age, sex and race for both, how long (as given in the cast), both jobs, and her faith or community said plainly; the player's scene, if different, shows only in the player's words and is never named; no title.
 - Every community word explained in passing the first time, by what it is and never by what it signals; at most three; the player and at most one other person named.
 - At most two direct quotes; no staging; no figurative language; no em dashes or semicolons.
 - Three or four moves of the player's; main event first; one earlier incident of the same

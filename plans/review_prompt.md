@@ -18,16 +18,16 @@ The attached list defines them. In short:
 
 - **Danger Zone**: something is already being used against her. Any abuse move counts, however small: a neg, a backhanded compliment, a logical fallacy, moving the goalposts, a rule, a punishment.
 - **Snare**: the setup, with nothing used against her yet: love bombing, big gifts, texting all day, taking over tasks she can do, big promises, giving her a phone, cheering her on into a bad decision. It feels like being chosen.
-- **High consequence, low predation**: it really costs her and can be very hard to live with, but he is not working her. Think of life with a partner who is depressed or has bipolar disorder: serious, but a different thing from predation or grooming. This is not a "harmless" or "control" category.
-- **Mismatch**: he is simply not that interested, or they want different things.
+- **High consequence, low predation**: it really costs her and can be very hard to live with, but the partner is not working her. Think of life with a partner who is depressed or has bipolar disorder: serious, but a different thing from predation or grooming. This is not a "harmless" or "control" category.
+- **Mismatch**: the partner is simply not that interested, or they want different things. There is no player type.
 
-The partner's type (for example Avoidant Alex or Menacing Marley) limits which zones he can be in. Some types are always Danger or Snare. Some can be in any zone. A person can be autistic or have ADHD and still be predatory.
+The partner's type (for example Avoidant Alex or Menacing Marley) limits which zones they can be in. Some types are always Danger or Snare. Some can be in any zone. A person can be autistic or have ADHD and still be predatory.
 
 ## How the list was built (please do not undo this without a reason)
 
 - Eight posts per women's type (nine types), two in each zone.
 - Her race and class follow US population figures (2020 Census; Gallup 2024). Whether the couple is of different races follows Pew's intermarriage rates by sex. Lesbian, bisexual and trans women appear at Gallup 2024 rates. The table at the top of the list shows the targets and sources.
-- Her community and his can differ only where his is a scene that recruits men (Red Pill, Black Manosphere, MAGA, Christian Nationalism and similar). A man from such a scene dating a woman from a mainstream community is plausible; the woman does not speak his scene's language.
+- Her community and the partner's can differ only where the partner's is a scene that recruits men (Red Pill, Black Manosphere, MAGA, Christian Nationalism and similar). A man from such a scene dating a woman from a mainstream community is plausible; the woman does not speak his scene's language.
 - Four women's types (Achiever, Intellectual, Leader, Rebel) do not yet have agreed partner types, so their partners were drawn from a plausible list. Expect that part to be weaker.
 
 ## What to check
@@ -37,7 +37,7 @@ For **every** numbered line in the list, answer these four questions:
 1. **Plausible?** Is this woman, in this community, with this partner, someone who plausibly exists in the US? Is this a true cultural picture rather than a stereotype? We want real patterns (a Patel family running motels, a Korean family running a dry cleaner) and not caricature, and not combinations that are rare to the point of being implausible.
 2. **Type fits zone?** Can this partner type, as described in the glossary, really behave in a way that puts the post in this zone?
 3. **Testable?** Could this post be written so that it does not give its zone away, so that a careful reader must look at what the partner does with the situation, not at how dramatic it is? If the combination makes the zone obvious from the first line, say so.
-4. **Change?** Keep it, change it, or cut it. If you change it, say exactly what to change (for example "make him Neglectful Nico instead of Avoidant Alex" or "move her to Mainstream suburban"), and why.
+4. **Change?** Keep it, change it, or cut it. If you change it, say exactly what to change (for example "make the partner Neglectful Nico instead of Avoidant Alex" or "move her to Mainstream suburban"), and why.
 
 Then answer these questions about the **whole set**:
 

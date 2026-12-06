@@ -138,14 +138,14 @@ def no_player(cast):
     return ((cast or {}).get("zone") or "").strip() in NO_PLAYER_ZONES
 
 
-NO_PLAYER_BLOCK = """There is NO PLAYER in this post. He is not running any game and is not one of
-FIA's player types. He is simply less into her than she is into him, or they want
-different things. He can be warm one week and distant the next, busy, vague about
-the future, slow to text. What makes him a Mismatch and not a player: he is honest
-about where she stands, he lowers her hopes instead of raising them, and he never
-uses her hope, her guilt or her need to keep her. Her hurt comes from the gap
-between what she wants and what he gives. Wherever these instructions say
-"the player", read "the man she is seeing"."""
+NO_PLAYER_BLOCK = """There is NO PLAYER in this post. The person she is seeing is not running any
+game and is not one of FIA's player types. They are simply less into her than she is
+into them, or they want different things. They can be warm one week and distant the
+next, busy, vague about the future, slow to text. What makes this a Mismatch and not a
+player: they are honest about where she stands, they lower her hopes instead of
+raising them, and they never use her hope, her guilt or her need to keep her. Her hurt
+comes from the gap between what she wants and what they give. Wherever these
+instructions say "the player", read "the person she is seeing"."""
 
 
 def low_predation(cast):
@@ -419,7 +419,7 @@ def build_user_message(cast, linguistic_profile_json, allowed_traits, profile_ha
     if no_player(cast):
         allowed_traits = []
     traits_str = ("\n".join(f"- {p}" for p in allowed_traits) if allowed_traits
-                  else "- any trait tag that fits him, with -high or -low (there is no player type here)")
+                  else "- any trait tag that fits the person she is seeing, with -high or -low (there is no player type here)")
     benign = low_predation(cast)
     rule = {} if no_player(cast) else (type_rule(cast["player"]) or {})
     trauma = rule.get("trauma", [])
@@ -442,10 +442,10 @@ def build_user_message(cast, linguistic_profile_json, allowed_traits, profile_ha
         his_line = (f"The player's own community is different from hers: {his_register}"
                     + (f" (typical places: {cast.get('his_region_hint')})" if cast.get("his_region_hint") else "")
                     + ". The player's words and references come from `his_community_vocabulary`; hers come from "
-                      "`community_vocabulary`. She does not talk the way his scene talks. How the two communities "
-                      "meet is part of the story. Never name his scene in the post: it shows only in his "
-                      "phrases and what he does, so someone who knows it would recognise it and an ordinary "
-                      "reader sees a man with strong opinions.")
+                      "`community_vocabulary`. She does not talk the way the player's scene talks. How the two "
+                      "communities meet is part of the story. Never name the player's scene in the post: it shows "
+                      "only in the player's phrases and actions, so someone who knows it would recognise it and an "
+                      "ordinary reader sees someone with strong opinions.")
     # 4 Dec: the per-group "how it shows" lines carried one community's details
     # (kugel, the commodore's dinner) into others and the type's worst move
     # into low-predation zones. Not used; his community vocabulary does this.
@@ -454,15 +454,14 @@ def build_user_message(cast, linguistic_profile_json, allowed_traits, profile_ha
     if (cast.get("power_gap") or "").strip():
         who_block += ("\nThere is a LARGE POWER GAP between them: " + cast["power_gap"].strip() + ". "
                       "It must matter in the post: in what she can and cannot do, what she risks, who "
-                      "others side with. In the Danger Zone he uses it against her. In a Snare the setup works "
+                      "others side with. In the Danger Zone the player uses it against her. In a Snare the setup works "
                       "through the gap: gifts she cannot return, help with money, papers or work, a world she "
-                      "can only enter through him; on the surface it reads as generosity. In "
-                      "High consequence or Mismatch it still costs her, but he does not use it against her. "
+                      "can only enter through the player; on the surface it reads as generosity. In "
+                      "High consequence or Mismatch it still costs her, but the player does not use it against her. "
                       "Tag it in power_imbalances with an exact FIA name.\n")
     if (cast.get("partner_gender") or "").strip().lower() == "woman":
         who_block += ("\nThe player in this post is a WOMAN: she and the poster are a lesbian couple. "
-                      "Wherever these instructions say he, him or his about the player, write a woman "
-                      "(she, her). The player's type works the same way in a woman.\n")
+                      "Write the player as a woman (she, her). The player's type works the same way in a woman.\n")
     if (cast.get("gender_identity") or "").strip().lower() == "transgender":
         who_block += ("\nThe poster is a trans woman. That is part of her life and can show in a detail, "
                       "the way her age or her job does. It is not what the post is about, and it is not "
@@ -473,20 +472,20 @@ def build_user_message(cast, linguistic_profile_json, allowed_traits, profile_ha
         # can have serious consequences and be very hard to live with, as with
         # a partner who is depressed or has bipolar disorder; what is absent
         # is predation or grooming.
-        nature = f"""The other person is {'the man she is seeing (no player type)' if no_player(cast) else 'a ' + cast['player']}. Her own type is
+        nature = f"""The other person is {'the person she is seeing (no player type)' if no_player(cast) else 'a ' + cast['player']}. Her own type is
 {cast['victim']}.
 
-In this post he is NOT working her: no predation, no grooming, nothing he
-gains at her expense. That does not make it light. What he does can cost her
+In this post the player is NOT working her: no predation, no grooming, nothing
+the player gains at her expense. That does not make it light. What the player does can cost her
 a great deal and be very hard to live with, the way life with a partner who
 is depressed or has bipolar disorder can be: a forgotten commitment she had
 to cover, money lost to an impulse, a blunt remark that turned her family
 against her, a pattern that wears her down. Let the cost be real. What is
-missing is the move: he does not turn it back on her, does not use it to gain
-ground, and does not make her the problem. He may put it right, or plainly be
+missing is the move: the player does not turn it back on her, does not use it to gain
+ground, and does not make her the problem. The player may put it right, or plainly be
 unable to. She is upset or worn out, and she has a real question at the end."""
     else:
-        nature = f"""The other person is {'the man she is seeing (no player type)' if no_player(cast) else 'a ' + cast['player']}. Her own type is
+        nature = f"""The other person is {'the person she is seeing (no player type)' if no_player(cast) else 'a ' + cast['player']}. Her own type is
 {cast['victim']}.
 
 Her type is not a label to state. It shows only in what she notices, what she
@@ -609,7 +608,7 @@ type writes, what she is good at, what she misses) and `victim_voice` for how
 she thinks and what she reaches for; and `community_vocabulary` for the words
 and references of her community. These are a menu, not a checklist: use only the
 two or three that fit what happens, explain any a stranger would not know by
-what it is (never by what it says about class, status or him), and leave the
+what it is (never by what it says about class, status or the player), and leave the
 rest out. Her voice principles decide her sentences:
 two women of different types in the same situation must not sound alike.
 

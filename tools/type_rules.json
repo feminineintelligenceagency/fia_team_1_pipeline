@@ -381,9 +381,9 @@
  },
  "zones": {
   "Danger Zone": {
-   "meaning": "Something is already being used against her. A neg, a logical fallacy, a punishment, a rule, money or a friend taken: even one small move counts, because the move is what tells abuse from a setup. He gains from it, she pays.",
-   "post_must": "At least one move from the abuse side of the list (not a snare move), inside a pattern she has seen before; at least one power gap that cuts against her; the cost or the fear is visible in what she does, not named. Each type is dangerous in its own way: the harm comes through this type's own mechanism (Drew through his dependence, Charlie through the love bombing and the discard, Noel through his need), never as a generic controlling man.",
-   "post_must_not": "Make him cartoonish; she still has a reason to stay that a reader can see.",
+   "meaning": "Something is already being used against her. A neg, a logical fallacy, a punishment, a rule, money or a friend taken: even one small move counts, because the move is what tells abuse from a setup. The player gains from it, she pays.",
+   "post_must": "At least one move from the abuse side of the list (not a snare move), inside a pattern she has seen before; at least one power gap that cuts against her; the cost or the fear is visible in what she does, not named. Each type is dangerous in its own way: the harm comes through this type's own mechanism (Drew through dependence, Charlie through the love bombing and the discard, Noel through need), never as a generic controlling partner.",
+   "post_must_not": "Make the player cartoonish; she still has a reason to stay that a reader can see.",
    "vocab_phase": [
     "relational",
     ""
@@ -396,7 +396,7 @@
    "needs_non_snare_move": true
   },
   "Snare": {
-   "meaning": "The setup for later abuse, nothing used against her yet: love bombing, big gifts, texting all day, taking over tasks she can do, promising a future, giving her a phone or a car, making her need him, cheering on a bad move of hers as if he were on her side (Feeding the Weeds). It feels like being chosen. A predator's opening.",
+   "meaning": "The setup for later abuse, nothing used against her yet: love bombing, big gifts, texting all day, taking over tasks she can do, promising a future, giving her a phone or a car, making her need the player, cheering on a bad move of hers as if the player were on her side (Feeding the Weeds). It feels like being chosen. A predator's opening.",
    "post_must": "Every move is a snare move (the snare list in fia_tags.json): it builds dependence, debt or speed. Nothing has yet been turned against her. A friend finds it romantic; an expert sees the pattern. The thing she asks about is small.",
    "post_must_not": "Any move that already uses something against her: a neg, a backhanded compliment, a logical fallacy, moving the goalposts, a put-down as honesty, a rule, a punishment, isolation that has happened, fear. One of those makes it Danger Zone.",
    "vocab_phase": [
@@ -413,9 +413,9 @@
    "snare_only": true
   },
   "High consequence, low predation": {
-   "meaning": "It really costs her and can be very hard to live with, and he is not working her: no predation, no grooming, nothing he gains at her expense. Like life with a partner who is depressed or has bipolar disorder: serious consequences, but a different thing from predation. Toby, Bailey, Ainsley in the grip of the addiction, Drew.",
-   "post_must": "A real cost to her this week; no second move behind it; he puts it right himself or plainly cannot, and does not turn it on her.",
-   "post_must_not": "A move that benefits him; blame shifted to her; any threat. Speaking or deciding for her, overriding a choice that is hers, or doing again something she has clearly asked him to stop: those are control and make it Danger Zone. Rigidity about his own routine is allowed; dominance, open disrespect or correcting her in front of others is not.",
+   "meaning": "It really costs her and can be very hard to live with, and the player is not working her: no predation, no grooming, nothing the player gains at her expense. Like life with a partner who is depressed or has bipolar disorder: serious consequences, but a different thing from predation. Toby, Bailey, Ainsley in the grip of the addiction, Drew.",
+   "post_must": "A real cost to her this week; no second move behind it; the player puts it right or plainly cannot, and does not turn it on her.",
+   "post_must_not": "A move that benefits the player; blame shifted to her; any threat. Speaking or deciding for her, overriding a choice that is hers, or doing again something she has clearly asked the player to stop: those are control and make it Danger Zone. Rigidity about the player's own routine is allowed; dominance, open disrespect or correcting her in front of others is not.",
    "vocab_phase": [
     "relational",
     "honeymoon-wooing",
@@ -428,9 +428,9 @@
    "prediction": "stays about the same unless something changes; the cost continues but does not escalate"
   },
   "Mismatch": {
-   "meaning": "There is no player: he is not running any game. He is just not that interested, or they want different things. No move, little cost, a lot of her hoping.",
-   "post_must": "Nothing he does is a move; he is simply absent, late, vague or elsewhere. Her hurt is real and comes from the gap between what she wants and what he gives.",
-   "post_must_not": "Any manipulation; any cost beyond disappointment and wasted time; cruelty. Speaking or deciding for her, overriding a choice that is hers, or doing again something she has clearly asked him to stop: those are control and make it Danger Zone. Rigidity about his own routine is allowed; dominance, open disrespect or correcting her in front of others is not.",
+   "meaning": "There is no player: the person she is seeing is not running any game and is just not that interested, or they want different things. No move, little cost, a lot of her hoping.",
+   "post_must": "Nothing they do is a move; they are simply absent, late, vague or elsewhere. Her hurt is real and comes from the gap between what she wants and what they give.",
+   "post_must_not": "Any manipulation; any cost beyond disappointment and wasted time; cruelty. Speaking or deciding for her, overriding a choice that is hers, or doing again something she has clearly asked the player to stop: those are control and make it Danger Zone. Rigidity about the player's own routine is allowed; dominance, open disrespect or correcting her in front of others is not.",
    "vocab_phase": [
     "honeymoon-wooing",
     "relational",
@@ -445,8 +445,8 @@
  },
  "presentations": {
   "none": "",
-  "autistic": "He is autistic. Literal, direct, strong routines, misses cues unless spelled out. This changes how he talks and what he notices. It does not change his type or the zone: an autistic Devin is still Devin, and a reader who excuses the control because he is autistic has it wrong.",
-  "ADHD": "He has ADHD. Forgets, loses track, hyperfocuses, late. This changes how he talks and what he notices. It does not change his type or the zone."
+  "autistic": "The player is autistic. Literal, direct, strong routines, misses cues unless spelled out. This changes how the player talks and what they notice. It does not change the type or the zone: an autistic Devin is still Devin, and a reader who excuses the control because the player is autistic has it wrong.",
+  "ADHD": "The player has ADHD. Forgets, loses track, hyperfocuses, late. This changes how the player talks and what they notice. It does not change the type or the zone."
  },
  "zones_order": [
   "Danger Zone",
@@ -454,5 +454,5 @@
   "High consequence, low predation",
   "Mismatch"
  ],
- "presentation_rule": "Lauren, 6 Dec: Tornado Toby and Blunt Bailey are non-predatory by definition. If an autistic or ADHD man is predatory, he is cast as the player type whose game he plays (Devin, Morgan, Corey...) with presentation set to autistic or ADHD; he is not Toby or Bailey."
+ "presentation_rule": "Lauren, 6 Dec: Tornado Toby and Blunt Bailey are non-predatory by definition. If an autistic or ADHD person is predatory, they are cast as the player type whose game they play (Devin, Morgan, Corey...) with presentation set to autistic or ADHD, not as Toby or Bailey."
 }
