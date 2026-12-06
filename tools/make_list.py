@@ -234,7 +234,8 @@ def write_md(rows, path, c):
                f"{born(r['nativity'])}, {r['religion']}")
         scene = r.get("his_register") if r.get("his_register") and r["his_register"] != r["register"] else ""
         who = "a woman, " if r.get("partner_gender") == "woman" else ""
-        him = (f"{r['player']} ({who}{r.get('him_race_ethnicity','')}, {age(r.get('him_age_band',''))}, "
+        shown = "no player (just not that into her)" if r["zone"] == "Mismatch" else r["player"]
+        him = (f"{shown} ({who}{r.get('him_race_ethnicity','')}, {age(r.get('him_age_band',''))}, "
                f"{(r.get('him_social_class') or '').lower()}, {born(r.get('him_nativity'))}"
                + (f", from the {scene} scene" if scene else ", same community") + ")")
         gap = f" **Power gap**: {r['power_gap']}." if r.get("power_gap") else ""

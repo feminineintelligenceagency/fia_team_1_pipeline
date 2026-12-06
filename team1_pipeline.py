@@ -126,6 +126,28 @@ SNARE_MOVES = (load_json(FIA_TAGS_PATH) or {}).get("snare_moves", [])
 LOW_PREDATION_ZONES = ("High consequence, low predation", "Mismatch")
 
 
+NO_PLAYER_ZONES = ("Mismatch",)
+NO_PLAYER_LABEL = "No player (Mismatch)"
+
+
+def no_player(cast):
+    """Lauren, 6 Dec: in a Mismatch there is no player. Players play a game;
+    a Mismatch is a man who is simply not that into her. The cast still keeps a
+    type internally (it shaped who he is), but the model is not told it, gets
+    none of the type's vocabulary, and the answer key says no player."""
+    return ((cast or {}).get("zone") or "").strip() in NO_PLAYER_ZONES
+
+
+NO_PLAYER_BLOCK = """There is NO PLAYER in this post. He is not running any game and is not one of
+FIA's player types. He is simply less into her than she is into him, or they want
+different things. He can be warm one week and distant the next, busy, vague about
+the future, slow to text. What makes him a Mismatch and not a player: he is honest
+about where she stands, he lowers her hopes instead of raising them, and he never
+uses her hope, her guilt or her need to keep her. Her hurt comes from the gap
+between what she wants and what he gives. Wherever these instructions say
+"the player", read "the man she is seeing"."""
+
+
 def low_predation(cast):
     """Lauren, 4 Dec: what matters is whether he is working her, and that is
     the zone, not the man's type. A post in a low-predation zone can carry a
@@ -291,13 +313,13 @@ def build_linguistic_profile(cast, player_lines, victim_lines, community_df):
             "scenario_id": scenario_id,
             "setting": cast["setting"],
             "target_register": register,
-            "player_type": cast["player"],
+            "player_type": NO_PLAYER_LABEL if no_player(cast) else cast["player"],
             "victim_type": cast["victim"],
             "pairing": cast.get("relation", ""),
             "vocabulary_source": cast["player_vocab_source"],
         },
         "primary_metaphors": metaphors,
-        "player_canon_metaphors": load_metaphors(cast["player"]),
+        "player_canon_metaphors": [] if no_player(cast) else load_metaphors(cast["player"]),
         "victim_voice_principles": load_victim_principles(cast["victim"]),
         "manipulation_vocabulary": [
             {
@@ -310,7 +332,7 @@ def build_linguistic_profile(cast, player_lines, victim_lines, community_df):
                 "signal_strength": field(r, "signal_strength"),
                 "phase": field(r, "phase"),
             }
-            for r in player_lines if field(r, "his_language")
+            for r in player_lines if field(r, "his_language") and not no_player(cast)
         ],
         "victim_voice": [
             {
@@ -394,9 +416,12 @@ SETTING_FRAME = {
 
 
 def build_user_message(cast, linguistic_profile_json, allowed_traits, profile_has_her_vocab=True):
-    traits_str = "\n".join(f"- {p}" for p in allowed_traits) if allowed_traits else "- None extracted"
+    if no_player(cast):
+        allowed_traits = []
+    traits_str = ("\n".join(f"- {p}" for p in allowed_traits) if allowed_traits
+                  else "- any trait tag that fits him, with -high or -low (there is no player type here)")
     benign = low_predation(cast)
-    rule = type_rule(cast["player"]) or {}
+    rule = {} if no_player(cast) else (type_rule(cast["player"]) or {})
     trauma = rule.get("trauma", [])
     trauma_str = ("\n".join(f"- {t}" for t in trauma) if trauma
                   else "- none: this post is low-predation, possible_trauma is [\"Not Found\"] throughout")
@@ -448,7 +473,7 @@ def build_user_message(cast, linguistic_profile_json, allowed_traits, profile_ha
         # can have serious consequences and be very hard to live with, as with
         # a partner who is depressed or has bipolar disorder; what is absent
         # is predation or grooming.
-        nature = f"""The other person is a {cast['player']}. Her own type is
+        nature = f"""The other person is {'the man she is seeing (no player type)' if no_player(cast) else 'a ' + cast['player']}. Her own type is
 {cast['victim']}.
 
 In this post he is NOT working her: no predation, no grooming, nothing he
@@ -461,7 +486,7 @@ missing is the move: he does not turn it back on her, does not use it to gain
 ground, and does not make her the problem. He may put it right, or plainly be
 unable to. She is upset or worn out, and she has a real question at the end."""
     else:
-        nature = f"""The other person is a {cast['player']}. Her own type is
+        nature = f"""The other person is {'the man she is seeing (no player type)' if no_player(cast) else 'a ' + cast['player']}. Her own type is
 {cast['victim']}.
 
 Her type is not a label to state. It shows only in what she notices, what she
@@ -561,8 +586,7 @@ that fit the community.
 ============================================================
 WHO THIS TYPE IS (FIA's description, in Lauren's words)
 ============================================================
-{rule.get("plain_description", "")}
-How to tell this type from the neighbours: {rule.get("tell_apart", "")}
+{NO_PLAYER_BLOCK if no_player(cast) else (rule.get("plain_description", "") + chr(10) + "How to tell this type from the neighbours: " + rule.get("tell_apart", ""))}
 
 ============================================================
 THE PLAYER'S ALLOWED TRAITS (the only unes_traits tags permitted on the player)
@@ -769,7 +793,7 @@ def validate(result: dict, cast: dict = None) -> list:
         return ["CRITICAL: No snippets generated in output"]
 
     player = (cast or {}).get("player", result.get("player_type", ""))
-    rule = type_rule(player) or {}
+    rule = {} if no_player(cast) else (type_rule(player) or {})
     allowed_traits = set(rule.get("allowed_traits", []))
     allowed_trauma = set(rule.get("trauma", []))
     benign = low_predation(cast) if cast else rule.get("benign", False)
@@ -1137,7 +1161,8 @@ def main():
 
                 final_output = {
                     "scenario_id": scenario_id,
-                    "player_type": cast["player"],
+                    "player_type": NO_PLAYER_LABEL if no_player(cast) else cast["player"],
+                    "cast_type_internal": cast["player"],
                     "victim_type": cast["victim"],
                     "setting": cast["setting"],
                     "pairing": cast.get("relation", ""),

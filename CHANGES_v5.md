@@ -189,3 +189,8 @@ Lauren: in S3-038 Blunt Bailey answered for her at church, she asked him not to,
 
 
 Lauren, on S3-038: Jacob is openly disrespectful and dominant, and repeats it; that is a Danger Zone man, not Blunt Bailey. An autistic partner may be rigid about his own routine, which is different from ranking himself above her. The prompt and the zone rules now say so. The post passed every check, so `tools/check_consistency.py` now also reads each post **blind** (it is not told the intended zone or type) and says which zone it reads as; a disagreement is flagged in the report for a human.
+
+
+## 4p. No player in a Mismatch (6 Dec)
+
+Lauren: players play games; a Mismatch is a man who is simply not that into her, so a Mismatch post names no player. The list keeps a type on each Mismatch row (it shaped who he is: age, class, community), but the prompt does not tell the model the type, gives it none of the type's vocabulary or metaphors, and describes instead a man who may be warm and then distant but is honest, lowers her hopes and never uses them. Trait tags on him are free (no type's six). The output and answer key say `player_type: "No player (Mismatch)"`, with the internal type kept as `cast_type_internal`. The zone picture and the readable list say the same.
