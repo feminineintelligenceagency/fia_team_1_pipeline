@@ -161,3 +161,7 @@ Sneha's report on the test run (3 passed, 3 rejected) found real problems; all f
 - **Speed.** The list is split into four parts so four people can run it at once.
 
 Re-checked offline against the six posts Team 3 sent: S3-007, S3-038, S3-069 and S3-067 now pass; S3-026 (one red-flag tag on a sentence about her) and S3-034 (too long, 26 snippets) still fail on real issues, which the new rewrite step is built to fix.
+
+## 4k. Readability (6 Dec, evening)
+
+Lauren found the test posts hard to read and follow. Causes: too many named people, errands told in detail, community words left unexplained (the prompt even said "she never explains it"), and several threads. The prompt now requires: both jobs in the opening lines (the jobs are how a reader places class); every community word explained in passing the first time, at most three such words; the player and at most one other person named; one main event, logistics in one short sentence at most, and the closing question coming out of the main event. The snippet range (17–24) is unchanged.
