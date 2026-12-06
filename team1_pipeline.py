@@ -60,7 +60,7 @@ METAPHORS_PATH = HERE / "2_FIA_Primary_Metaphors_LAKOFF_27Nov2026_v3.csv"
 PRINCIPLES_PATH = HERE / "5_FIA_Victim_Type_Principles_26Nov2026.csv"   # her voice, strengths, blind spots (mostly draft)
 TYPE_RULES_PATH = HERE / "tools" / "type_rules.json"   # allowed traits + trauma per type
 FIA_TAGS_PATH = HERE / "tools" / "fia_tags.json"       # Notion red flags, abuse moves, power imbalances
-N_COMMUNITY_ROWS = 30   # was 100; v5 asks for 3-5 markers, so a smaller, cleaner sample
+N_COMMUNITY_ROWS = 12   # 6 Dec: was 30; the prompt asks for 2-3 markers, and a long list pushed the model to cram in jargon
 
 # Output Directories
 OUTPUTS_DIR = HERE / "outputs"
@@ -581,7 +581,9 @@ Use `manipulation_vocabulary` and `player_canon_metaphors` to understand how
 the player operates and thinks; `victim_voice_principles` (how a woman of her
 type writes, what she is good at, what she misses) and `victim_voice` for how
 she thinks and what she reaches for; and `community_vocabulary` for the words
-and references of her community. Her voice principles decide her sentences:
+and references of her community. These are a menu, not a checklist: use only the
+two or three that fit what happens, explain any a stranger would not know, and
+leave the rest out. Her voice principles decide her sentences:
 two women of different types in the same situation must not sound alike.
 
 SIGNAL DISCIPLINE. Each vocabulary line carries a signal_strength:

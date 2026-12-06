@@ -174,3 +174,7 @@ The Mormon row of `tools/culture_profiles.csv` gave 95% white and 5% Hispanic. P
 ## 4m. Consistency check (6 Dec)
 
 Lauren spotted a plot hole in S3-007: the bakery had closed, and then she "handled" the pickup anyway. Nothing in the pipeline reads the story for sense. `tools/check_consistency.py` sends each finished post, with the cast facts, to a separate model call that only lists things that cannot all be true; it writes `outputs/consistency_report.md`. It is a report for a human, not an automatic rejection. The output JSON's `cast` block now also carries `how_long`, `power_gap`, `partner_gender` and his age, race, class, birthplace and community, so the check (and the answer key) can see the whole cast.
+
+## 4n. Fewer random facts (6 Dec, late)
+
+Lauren: the posts should make sense without random facts or unexplained jargon. The prompt now asks for two or three community markers instead of three to five; says every fact must earn its place (no job titles, brands, street names or side characters added for colour); says the story must hold together (nothing an earlier sentence made impossible; days, times and "how long ago" agree); and its final checklist asks the model to read the post once as a stranger. The model now receives 12 rows of community vocabulary instead of 30, described as a menu, not a checklist.

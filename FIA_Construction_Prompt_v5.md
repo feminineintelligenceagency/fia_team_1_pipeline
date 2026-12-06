@@ -85,7 +85,7 @@ two of her sentences with this question: could a woman of a different type have 
 this in the same situation? If yes for both, her type is not showing.
 
 **`community_vocabulary` and the cultural register.** A reader should be able to tell
-which community this post comes from. Use **three to five** markers from
+which community this post comes from. Use **two or three** markers from
 `community_vocabulary` or from your own knowledge of that community, spread through the
 post, never more than one or two in a sentence: a place, an institution, a family term,
 a food, a phrase people there actually use, what the player talks about. Each one has to
@@ -178,10 +178,16 @@ table"), and let them tell you what kind of thing this player does.
 7. **Include what the player did, not only what the player said.** If the player was late, cancelled, decided
    something for her or left her to do the player's part, say so plainly.
 8. **At most four concrete details** (a place, a food, an object, a time), each one
-   needed to explain what happened. She names things: "a pasta salad", not "something".
+   needed to explain what happened. **Every fact earns its place:** if a reader would
+   lose nothing by deleting it, delete it. No job titles, brand names, street names or
+   side characters added for colour. She names things: "a pasta salad", not "something".
    A stranger must be able to follow who was where, what time things were meant to
    happen and what time they did, and why she did each thing she did. Every "because"
    must give a reason that explains the thing it is attached to.
+   **The story must hold together.** Nothing happens that an earlier sentence made
+   impossible (a shop that had closed is then used, she drives a car she said she does
+   not have, someone is in two places). Days, times and "how long ago" agree with each
+   other and with how long they have been together.
 9. **Race is given once, in the opening line, and not repeated** unless it is part of
    what happened. She does not add "we're both white" or explain her background.
    Beyond the opening line, background shows through one or two ordinary markers: a
@@ -442,7 +448,8 @@ The structure is flat. `scenario` is the post itself as a plain STRING, not an o
 - At most two direct quotes; no staging; no figurative language; no em dashes or semicolons.
 - Three or four moves of the player's; main event first; one earlier incident of the same
   kind; someone who knows FIA's types could name the type.
-- Three to five cultural markers, spread out; a reader can tell the community. Markers can be places, foods, jobs or customs a stranger understands; only words a stranger would not know count toward the three explained terms.
+- Two or three cultural markers; a reader can tell the community. Markers are places, foods, jobs or customs a stranger understands; any word a stranger would not know is explained in passing.
+- Read it once as a stranger would. Nothing contradicts anything earlier; every day, time and errand fits; every fact is needed; nothing needs a second reading to follow.
 - At least one real gap in age, money, status or power, shown through facts.
 - She told the player what she wanted, in her own words; she gave way once; she never
   describes herself.
