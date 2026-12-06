@@ -47,10 +47,24 @@ For each problem, quote the exact words from the post (short) and say in one pla
 sentence what does not fit. Do not invent problems: if a sentence can reasonably be
 read as consistent, it is consistent. If there are none, return an empty list.
 
-Answer only with JSON: {"problems": [{"quote": "...", "problem": "..."}]}"""
+Then, separately, read the post as a careful reader would and say which of these four
+zones it reads as, judging only by what the partner does, not by how dramatic it is:
+- Danger Zone: something is already being used against her (a put-down, a fallacy, a
+  rule, a punishment, speaking or deciding for her, open disrespect, doing again what
+  she asked him to stop).
+- Snare: the setup with nothing yet used against her (love bombing, gifts, taking over
+  tasks, big promises, constant contact, making her need him).
+- High consequence, low predation: a real cost to her, but he is not working her and
+  does not dominate her (forgetting, overcommitting, saying too much, his own rigidity).
+- Mismatch: he is simply not that interested, or they want different things.
+
+Answer only with JSON:
+{"problems": [{"quote": "...", "problem": "..."}],
+ "zone_read": "<one of the four>", "zone_reason": "<one sentence, quoting his key move>"}"""
 
 
 def cast_facts(d):
+    # zone and player type are left out on purpose: the zone reading must be blind
     keys = ["age_band", "race_ethnicity", "social_class", "nativity", "religion", "register",
             "how_long", "partner_gender", "power_gap",
             "him_age_band", "him_race_ethnicity", "him_social_class", "him_nativity"]
@@ -81,6 +95,8 @@ def post_text(d):
 
 
 def check(client, d):
+    """Returns (problems, zone_read, zone_reason). The zone the post was written
+    for is NOT shown to the checker, so its reading is blind."""
     text = post_text(d)
     msg = f"POST:\n{text}\n\nCAST FACTS:\n{cast_facts(d)}"
     r = client.chat.completions.create(
@@ -89,9 +105,10 @@ def check(client, d):
         response_format={"type": "json_object"},
     )
     try:
-        return json.loads(r.choices[0].message.content).get("problems", [])
+        out = json.loads(r.choices[0].message.content)
+        return out.get("problems", []), out.get("zone_read", ""), out.get("zone_reason", "")
     except (json.JSONDecodeError, AttributeError):
-        return [{"quote": "", "problem": "the checker's answer could not be read; check by hand"}]
+        return [{"quote": "", "problem": "the checker's answer could not be read; check by hand"}], "", ""
 
 
 def main():
@@ -101,25 +118,35 @@ def main():
         return
     client = OpenAI()
     lines = ["# Consistency report\n",
-             "Problems a separate model found in each post: things that cannot all be true, "
-             "or that contradict the cast. A post listed here needs a human look, not "
-             "automatic rejection.\n"]
-    n_bad = 0
+             "For each post: things that cannot all be true or that contradict the cast, and "
+             "which zone a separate model reads the post as without being told the intended "
+             "zone. A post listed here needs a human look, not automatic rejection.\n"]
+    n_bad = n_zone = 0
     for f in files:
         d = json.loads(f.read_text(encoding="utf-8"))
         sid = d.get("scenario_id") or f.stem.replace("_final", "")
         if not post_text(d):
             print(f"{sid}: no post text found, skipped")
             continue
-        probs = check(client, d)
-        n_bad += bool(probs)
-        print(f"{sid}: {'OK' if not probs else str(len(probs)) + ' problem(s)'}")
-        lines.append(f"\n## {sid}: {'no problems found' if not probs else str(len(probs)) + ' problem(s)'}\n")
+        probs, zone_read, zone_reason = check(client, d)
+        intended = (d.get("zone") or "").strip()
+        zone_off = bool(intended and zone_read and zone_read.strip().lower() != intended.lower())
+        n_bad += bool(probs) or zone_off
+        n_zone += zone_off
+        verdict = []
+        if probs:
+            verdict.append(f"{len(probs)} consistency problem(s)")
+        if zone_off:
+            verdict.append(f"written as {intended}, reads as {zone_read}")
+        print(f"{sid}: {'OK' if not verdict else '; '.join(verdict)}")
+        lines.append(f"\n## {sid}: {'no problems found' if not verdict else '; '.join(verdict)}\n")
+        if zone_read:
+            lines.append(f"- Zone: written as **{intended or '?'}**, a blind reader says **{zone_read}**. {zone_reason}")
         for p in probs:
             lines.append(f"- \"{p.get('quote', '')}\": {p.get('problem', '')}")
     out = ROOT / "outputs" / "consistency_report.md"
     out.write_text("\n".join(lines) + "\n", encoding="utf-8")
-    print(f"\n{n_bad} of {len(files)} posts have problems. Report: {out}")
+    print(f"\n{n_bad} of {len(files)} posts need a look ({n_zone} read as a different zone). Report: {out}")
 
 
 if __name__ == "__main__":
