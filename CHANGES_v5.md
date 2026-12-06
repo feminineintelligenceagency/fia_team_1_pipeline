@@ -146,3 +146,18 @@ Two LLM reviews of the list found real faults, now fixed: (1) her class was hand
 Lauren: the test needs a good number of couples with a large power gap (age, class, race, birthplace). `place_gaps()` in `tools/make_list.py` gives about a third of the couples (24 of 72) one or two large gaps: he is about 20 or 30 years older, two or more classes above her, she is an immigrant and he US-born, or she is a woman of colour and he is white. This is a deliberate oversample. The gaps are spread evenly over the four zones (6 each) and over the victim types, so a gap never tells the reader the zone. New plan column `power_gap`; the prompt says the gap must matter in every zone, that in the Danger Zone he uses it, that in a Snare the love bombing works through it (gifts she cannot return, help with money or papers, a world she enters only through him), and that in the low-predation zones it costs her without being used.
 Later the same day Lauren added that a good number should carry more than two gaps, since stacked gaps are an early sign of abuse dynamics. In each zone a third of the gap couples now get three or four gaps, a third two, a third one: 8 couples with 3 or 4 gaps (2 per zone), 8 with 2, 8 with 1.
 Then Lauren narrowed it: stacked gaps test well only on a coercive controller, who is the one who works the gap; on Alex or Bailey they test nothing. Three or more gaps now go only to Devin, Marley, Morgan and Corey (Corey last), in the Danger Zone and Snare. The other 16 gap couples (one or two gaps) stay spread over all four zones, 4 each, so a single gap never gives the zone away.
+
+
+## 4j. After Team 3's six-post test run (6 Dec)
+
+Sneha's report on the test run (3 passed, 3 rejected) found real problems; all fixed:
+
+- **Need labels.** The prompt lists needs as "Connection — empathy & mutual understanding" and the model sometimes copied the whole line, which the checker refused. Labels are now trimmed to the name before the checks run.
+- **A wrong Snare rule.** The checker refused the trauma tag "Coercive Control" in a Snare. But `possible_trauma` is what the relationship could become, and a Snare is the setup for exactly that. The rule is gone. A Snare still may not carry an abuse move that is already used against her (S3-067's moves were all snare moves; it now passes).
+- **Length.** Every rewrite started from scratch, so the model wrote another long post each time. A rewrite now gets its own draft back with the failed checks and is told to cut, not start over. The separate word-count loop is off (it spent two extra calls per post). The prompt asks for 300–360 words; the check allows 280–400.
+- **Every post was "six or seven weeks" in.** The prompt's only example said "six weeks". Each line of the list now has `how_long` (from three weeks to a nineteen-year marriage; Snare posts are early; never longer than her age allows), and the prompt uses it.
+- **Closing questions** were nearly all "Do I bring him to…", copying the prompt's examples. The examples now point to money, a person she has to answer, or an action, and say not to default to bringing him to an event.
+- **Rate limits.** The wait now doubles (1, 2, 4, 8 minutes) and the log shows OpenAI's message. If the account is out of credit (`insufficient_quota`), the run stops with a plain message instead of waiting.
+- **Speed.** The list is split into four parts so four people can run it at once.
+
+Re-checked offline against the six posts Team 3 sent: S3-007, S3-038, S3-069 and S3-067 now pass; S3-026 (one red-flag tag on a sentence about her) and S3-034 (too long, 26 snippets) still fail on real issues, which the new rewrite step is built to fix.
