@@ -1148,12 +1148,17 @@ def main():
                         "dismissible_red_flags": result.get("dismissible_red_flags", ""),
                         "scenario_text": scenario_text,
                     },
-                    "cast": {k: cast[k] for k in (
+                    "cast": {k: cast.get(k, "") for k in (
                         "setting", "register", "player", "victim", "relation",
                         "age_band", "race_ethnicity", "religion", "social_class",
                         "nativity", "sexual_orientation", "gender_identity",
                         "relationship_structure", "seed",
                         "n_cover", "n_faint", "n_clear", "player_vocab_source",
+                        # 6 Dec: the rest of the plan row, so the answer key and the
+                        # consistency check see the whole cast
+                        "family", "partner_gender", "how_long", "power_gap",
+                        "him_age_band", "him_race_ethnicity", "him_social_class",
+                        "him_nativity", "his_register",
                     )},
                     "snippets": result.get("snippets", []),
                     "zone": cast.get("zone", ""),

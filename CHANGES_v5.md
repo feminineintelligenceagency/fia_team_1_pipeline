@@ -169,3 +169,8 @@ Lauren found the test posts hard to read and follow. Causes: too many named peop
 ## 4l. Mormon race weights corrected (6 Dec)
 
 The Mormon row of `tools/culture_profiles.csv` gave 95% white and 5% Hispanic. Pew's Religious Landscape Study 2023-24 gives Latter-day Saint adults as 72% white, 12% Hispanic, 6% Black, 1% Asian and 7% other or multiracial; the row now uses those figures. `plans/list_4Dec2026.csv` was made before this change and is kept as it is, because it was already being run; `make_list.py --seed 21` will no longer reproduce it exactly.
+
+
+## 4m. Consistency check (6 Dec)
+
+Lauren spotted a plot hole in S3-007: the bakery had closed, and then she "handled" the pickup anyway. Nothing in the pipeline reads the story for sense. `tools/check_consistency.py` sends each finished post, with the cast facts, to a separate model call that only lists things that cannot all be true; it writes `outputs/consistency_report.md`. It is a report for a human, not an automatic rejection. The output JSON's `cast` block now also carries `how_long`, `power_gap`, `partner_gender` and his age, race, class, birthplace and community, so the check (and the answer key) can see the whole cast.
