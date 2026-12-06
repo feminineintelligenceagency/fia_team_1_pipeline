@@ -66,6 +66,14 @@ To make a **new** list under the same rules, change the seed and the file names,
 .venv/Scripts/python team1_pipeline.py --casts plans/list_4Dec2026_part1.csv
 ```
 
+**Consistency check after writing.** The pipeline's checks are about form. To have a separate model read each finished post for things that cannot all be true (a shop that had closed is then used, a timeline that does not add up, a job or age that changes, details that contradict the cast), run:
+
+```bash
+.venv/Scripts/python tools/check_consistency.py
+```
+
+It reads every `outputs/*_final.json` and writes `outputs/consistency_report.md`. A post listed there needs a human look.
+
 **3. Write the posts**
 
 ```bash
