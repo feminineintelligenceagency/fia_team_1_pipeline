@@ -202,3 +202,8 @@ Lauren, on Avoidant Alex: he belongs in the Danger Zone too, because the hot-and
 ## 4q. Every player type can be in the Danger Zone (6 Dec)
 
 Lauren: most player types can be in the Danger Zone, each in its own way. All 15 player types now allow the Danger Zone (Dependent Drew and Charming Charlie were the last ones out). The Danger Zone rule says the harm must come through the type's own mechanism, not a generic controlling man. Tornado Toby and Blunt Bailey stay non-predatory by definition: if an autistic or ADHD man is predatory, he is cast as the type whose game he plays, with the presentation field set to autistic or ADHD (`presentation_rule` in `tools/type_rules.json`). The current list is unchanged.
+
+
+## 4r. Zones per type, Lauren's final word for this round (6 Dec)
+
+Tornado Toby and Blunt Bailey: High consequence, low predation only (never Danger, never Mismatch). No player type is in Mismatch (a Mismatch has no player; `make_list.py` uses any type only to shape who he is, and it is never shown). Every other type: Danger Zone and Snare, and High consequence where it was before (Avery, Blake, Noel, Parker, Ainsley, Drew: still to be confirmed by Lauren). The zone picture no longer lists types.
