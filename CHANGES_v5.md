@@ -165,3 +165,7 @@ Re-checked offline against the six posts Team 3 sent: S3-007, S3-038, S3-069 and
 ## 4k. Readability (6 Dec, evening)
 
 Lauren found the test posts hard to read and follow. Causes: too many named people, errands told in detail, community words left unexplained (the prompt even said "she never explains it"), and several threads. The prompt now requires: both jobs in the opening lines (the jobs are how a reader places class); every community word explained in passing the first time, at most three such words; the player and at most one other person named; one main event, logistics in one short sentence at most, and the closing question coming out of the main event. The snippet range (17–24) is unchanged.
+
+## 4l. Mormon race weights corrected (6 Dec)
+
+The Mormon row of `tools/culture_profiles.csv` gave 95% white and 5% Hispanic. Pew's Religious Landscape Study 2023-24 gives Latter-day Saint adults as 72% white, 12% Hispanic, 6% Black, 1% Asian and 7% other or multiracial; the row now uses those figures. `plans/list_4Dec2026.csv` was made before this change and is kept as it is, because it was already being run; `make_list.py --seed 21` will no longer reproduce it exactly.
