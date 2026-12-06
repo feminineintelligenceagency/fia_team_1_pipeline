@@ -327,16 +327,19 @@
    ],
    "trauma": [
     "Emotional Neglect",
-    "Betrayal / Exploitation"
+    "Betrayal / Exploitation",
+    "Obsessive Attachment / Enmeshment"
    ],
    "benign": false,
-   "trauma_provenance": "reference set 30 Nov (EN 2); Betrayal added by Claude, confirm",
+   "trauma_provenance": "reference set 30 Nov (EN 2); Betrayal added by Claude, confirm; Obsessive Attachment / Enmeshment added for Lauren's point (6 Dec) that the hot-and-cold cycle builds strong trauma bonds",
    "plain_description": "Warm when it suits them, gone when it does not. Closeness stays just out of reach behind busyness, excuses and emotional walls. The hot and cold pattern keeps the partner hoping and uncertain, living on small doses of attention. They keep the upper hand by never committing to anything.",
    "tell_apart": "Charlie is intense and then gone; Alex is never fully there in the first place. Blake withdraws from tasks; Alex withdraws from closeness.",
    "allowed_zones": [
+    "Danger Zone",
     "Snare",
     "Mismatch"
-   ]
+   ],
+   "zone_note": "Lauren, 6 Dec: Alex belongs in the Danger Zone too; the hot-and-cold cycle does a lot of damage and builds strong trauma bonds. Mismatch stays in this list only so the caster can use his profile for a man with no player type; in a Mismatch post he is not named as Alex."
   },
   "Charming Charlie": {
    "allowed_traits": [

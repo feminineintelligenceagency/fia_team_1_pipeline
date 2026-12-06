@@ -194,3 +194,6 @@ Lauren, on S3-038: Jacob is openly disrespectful and dominant, and repeats it; t
 ## 4p. No player in a Mismatch (6 Dec)
 
 Lauren: players play games; a Mismatch is a man who is simply not that into her, so a Mismatch post names no player. The list keeps a type on each Mismatch row (it shaped who he is: age, class, community), but the prompt does not tell the model the type, gives it none of the type's vocabulary or metaphors, and describes instead a man who may be warm and then distant but is honest, lowers her hopes and never uses them. Trait tags on him are free (no type's six). The output and answer key say `player_type: "No player (Mismatch)"`, with the internal type kept as `cast_type_internal`. The zone picture and the readable list say the same.
+
+
+Lauren, on Avoidant Alex: he belongs in the Danger Zone too, because the hot-and-cold cycle does a lot of damage and builds strong trauma bonds. `allowed_zones` for Alex is now Danger Zone, Snare (and Mismatch, used only internally, since a Mismatch post names no player). His trauma pattern gains Obsessive Attachment / Enmeshment (the trauma bond). The current list is unchanged; new lists can cast Alex in the Danger Zone.
