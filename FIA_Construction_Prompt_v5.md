@@ -78,7 +78,7 @@ in this particular situation.
 - Her **way of explaining** things: what kind of reason she gives when someone lets her
   down, what she pays attention to, what she asks for.
 - One **strength**, shown once, working, in what she does or asks for.
-- One **blind spot**, shown once, in something she does or decides. See rule 10.
+- One **blind spot**, shown once, in something she does or decides. See rule 11.
 Her type should be recognisable from her reasoning, not from stock phrases. Do not
 reuse a situation, an image or any run of four or more words from a sample quote. Check
 two of her sentences with this question: could a woman of a different type have written
@@ -89,7 +89,9 @@ which community this post comes from. Use **three to five** markers from
 `community_vocabulary` or from your own knowledge of that community, spread through the
 post, never more than one or two in a sentence: a place, an institution, a family term,
 a food, a phrase people there actually use, what the player talks about. Each one has to
-be part of what happened, not a sentence added to mention it, and she never explains it.
+be part of what happened, not a sentence added to mention it. When a stranger would not
+know a word, she explains it in a few words the first time, the way people do on Reddit
+(see rule 3). Prefer markers a stranger understands: a place, a job, a food, a custom.
 Write them the way a member would, at everyday level, not pulpit level. Do not use
 vocabulary from any other register. Every cultural marker you use becomes a snippet with
 its `cultural_source`.
@@ -97,7 +99,7 @@ its `cultural_source`.
 **The person.** Use it to choose names, a job, a place and what they do together. Give
 both of them an ordinary job and a specific place that fit the register. Her race goes in
 the opening line (rule 1). Choose the other person's race to fit the cast and the register.
-See rule 8 for the rest. Do not reuse a name you have used before; in particular the player
+See rule 9 for the rest. Do not reuse a name you have used before; in particular the player
 is not called Mark.
 
 **Age, money, status and power.** Decide, before you write, where the gaps between them
@@ -132,14 +134,29 @@ table"), and let them tell you what kind of thing this player does.
    - friendship: "I (26F, white) met Priya (27F, Indian) at a climbing gym about three
      months ago and we've been hanging out most weekends."
 2. **Length: 300–360 words.** Write to that length the first time. Count before you answer; cut sentences rather than run long.
-3. **She tells it in order, plainly.** What happened, what the player said, what she did, what
+3. **Easy to follow for a stranger.** (Lauren, 6 Dec: the test posts were hard to read.)
+   - **Both jobs in the opening lines.** Say what she does and what he does for work, in
+     plain words (daycare teacher, diesel mechanic, policy analyst). The jobs are how a
+     reader places their class.
+   - **Explain every community word the first time, in passing,** the way a poster
+     explains her world to strangers: "our ward, which is what we call our local
+     congregation", "a munch, which is a casual meetup for people in the kink scene".
+     If a word would need a long explanation, leave it out. Never use more than three
+     such words in a post.
+   - **Few names.** Name the player and at most one other person. Everyone else is
+     "my mom", "my sister", "a woman from church".
+   - **One main event,** told so a reader can follow it the first time. Logistics (who
+     drove, what time, which errand) get one short sentence at most, and only if they
+     matter. The earlier incident is short, and the closing question comes out of the
+     main event.
+4. **She tells it in order, plainly.** What happened, what the player said, what she did, what
    she is unsure about. Short ordinary sentences. Contractions. American English.
-4. **Report what the player said. Do not stage it.** At most two short direct quotes in the
+5. **Report what the player said. Do not stage it.** At most two short direct quotes in the
    whole post. Spend them on the lines where the player's exact wording is the signal, such as a
    compliment with a dig in it. Everything else is reported: "She said she was nearby and
    I shouldn't make it a thing." No "he grinned and said", no "she set down her keys",
    no description of the player's face, voice or gestures.
-5. **Three or four moves of the player's, no more.** A move is one mechanism, and one move
+6. **Three or four moves of the player's, no more.** A move is one mechanism, and one move
    usually shows up as several things in the post: what the player offered, what the player then did,
    and what the player said about it. One move is the main event. The others come up in
    passing, and at least one of them happened on a different day. Each must be
@@ -158,14 +175,14 @@ table"), and let them tell you what kind of thing this player does.
      cut it off, or make a suggestion so the player can react to it.
    - When she reports an exchange, she says what she said and what the player answered. Not "I
      started to tell her…". The player's answer must make sense as a reply to her words.
-6. **Include what the player did, not only what the player said.** If the player was late, cancelled, decided
+7. **Include what the player did, not only what the player said.** If the player was late, cancelled, decided
    something for her or left her to do the player's part, say so plainly.
-7. **At most four concrete details** (a place, a food, an object, a time), each one
+8. **At most four concrete details** (a place, a food, an object, a time), each one
    needed to explain what happened. She names things: "a pasta salad", not "something".
    A stranger must be able to follow who was where, what time things were meant to
    happen and what time they did, and why she did each thing she did. Every "because"
    must give a reason that explains the thing it is attached to.
-8. **Race is given once, in the opening line, and not repeated** unless it is part of
+9. **Race is given once, in the opening line, and not repeated** unless it is part of
    what happened. She does not add "we're both white" or explain her background.
    Beyond the opening line, background shows through one or two ordinary markers: a
    name, a neighbourhood, a job, a church, a food, a family term. Use markers a person
@@ -177,17 +194,17 @@ table"), and let them tell you what kind of thing this player does.
      markers, or are stated only when they are part of what happened.
    - **Class** is never a label. If it matters, she states the fact: what the player does, who
      pays, who has the car, whose place they stay at.
-9. **No figurative language.** No images, comparisons or symbols. Not "it felt like a
+10. **No figurative language.** No images, comparisons or symbols. Not "it felt like a
    wink", "there are rooms in her I haven't seen", "I'm still holding on to October".
    Write "I took it as a good sign", "I don't know him that well yet", "I still want to
    move in October". If her type gives weight to meaning or coincidence, say that in
    plain words.
-10. **She never describes her own blind spot.** It shows in what she does or decides.
+11. **She never describes her own blind spot.** It shows in what she does or decides.
     Test each sentence of hers: if you could change "I" to "she" and it would read as
     an observation about her character, delete it. Wrong: "I keep assuming he feels the
     same way I do." Right: "I already swapped my Saturday shift so we can go look at
     the place."
-11. **She is competent and likeable, and she is not a pushover.** This holds for every
+12. **She is competent and likeable, and she is not a pushover.** This holds for every
     victim type, including the gentle ones. If the player is an hour late, cancels, or does not
     do what the player said, she tells the player so, plainly and politely, once, in her
     own words for that moment (not "I told him plainly": say what she said). She is a normal adult and
@@ -201,11 +218,11 @@ table"), and let them tell you what kind of thing this player does.
     least two places the reason she gives for what the player did must be her type's kind of
     reason. A reason any kind woman might give ("he was probably disappointed too")
     does not count. She also says once, plainly, what matters to her about this.
-12. **She does not analyse the player.** No therapy words (boundaries, validation, toxic,
+13. **She does not analyse the player.** No therapy words (boundaries, validation, toxic,
     narcissist), no internet-advice words (red flag, gaslighting, love bombing,
     manipulative, controlling), and no clinical summary of a pattern.
-13. **Do not repeat the player's phrases.** A particular word of the player's appears once.
-14. **End with one concrete question that people really post.** Under 25 words, first
+14. **Do not repeat the player's phrases.** A particular word of the player's appears once.
+15. **End with one concrete question that people really post.** Under 25 words, first
     person. Build it from the specific thing she now has to decide: money (the deposit,
     the loan, the joint account), a person she has to answer (her mother, his sister,
     her boss, her sponsor), or a thing she has to do or not do (sign the lease, move,
@@ -214,8 +231,8 @@ table"), and let them tell you what kind of thing this player does.
     or "Should I bring it up again?", not "Would you…", not a question about whether she
     was allowed to ask, and not about a side detail. The sentence before it does not sum
     up the evening. Endings across a batch must not share a pattern.
-15. **No em dashes, no semicolons, no lists of three for rhythm, no stacked adverbs.**
-16. **Do not copy.** Do not reuse an opening, a quote or a closing from any example in
+16. **No em dashes, no semicolons, no lists of three for rhythm, no stacked adverbs.**
+17. **Do not copy.** Do not reuse an opening, a quote or a closing from any example in
     this prompt or from a previous scenario.
 
 Before you finish, reread the post and ask: would a person type this on their phone at
@@ -420,11 +437,12 @@ The structure is flat. `scenario` is the post itself as a plain STRING, not an o
 
 ## Check before you answer
 
-- 300–360 words; opens with age, sex and race for both and how long (as given in the cast); no title.
+- 300–360 words; opens with age, sex and race for both, how long (as given in the cast) and both jobs; no title.
+- Every community word explained in passing the first time; at most three; the player and at most one other person named.
 - At most two direct quotes; no staging; no figurative language; no em dashes or semicolons.
 - Three or four moves of the player's; main event first; one earlier incident of the same
   kind; someone who knows FIA's types could name the type.
-- Three to five cultural markers, spread out; a reader can tell the community.
+- Three to five cultural markers, spread out; a reader can tell the community. Markers can be places, foods, jobs or customs a stranger understands; only words a stranger would not know count toward the three explained terms.
 - At least one real gap in age, money, status or power, shown through facts.
 - She told the player what she wanted, in her own words; she gave way once; she never
   describes herself.
