@@ -186,3 +186,6 @@ Lauren, on explaining community words: explain what a thing is, never what it si
 ## 4o. No control in the low-predation zones (6 Dec)
 
 Lauren: in S3-038 Blunt Bailey answered for her at church, she asked him not to, and he did it again at her parents' table. Speaking for her and repeating something after being asked to stop are control, not bluntness. The prompt's "earlier incident of the same kind" rule produced this. Now, in High consequence and Mismatch posts, the earlier incident is one she had not yet named to him, or a different slip; he never repeats something she has asked him to stop, and he never speaks or decides for her or overrides her choice. The two zones' `post_must_not` in `tools/type_rules.json` say the same, and the prompt's low-predation section says what bluntness and chaos look like instead.
+
+
+Lauren, on S3-038: Jacob is openly disrespectful and dominant, and repeats it; that is a Danger Zone man, not Blunt Bailey. An autistic partner may be rigid about his own routine, which is different from ranking himself above her. The prompt and the zone rules now say so. The post passed every check, so `tools/check_consistency.py` now also reads each post **blind** (it is not told the intended zone or type) and says which zone it reads as; a disagreement is flagged in the report for a human.

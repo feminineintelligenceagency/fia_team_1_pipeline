@@ -272,7 +272,11 @@ In these posts he never speaks for her, decides for her, or overrides a choice t
 is hers, and he never repeats something she has clearly asked him to stop. Those are
 control, whatever his type. A blunt partner says something true too harshly or misses
 how it lands; he does not answer for her. A chaotic partner forgets, overcommits or
-says too much; he does not make her plans for her.
+says too much; he does not make her plans for her. An autistic partner may be rigid,
+needing things done the same way or on the same schedule; that rigidity is about his
+own comfort and routine, not about ranking himself above her, correcting her in front
+of others or managing her. Dominance, open disrespect and correcting her in public
+belong to the Danger Zone, whatever his type.
 
 There is no "benign" post. When the zone is High consequence, low predation or Mismatch, the
 player is not working her: no predation, no grooming, nothing he gains at her expense. That
