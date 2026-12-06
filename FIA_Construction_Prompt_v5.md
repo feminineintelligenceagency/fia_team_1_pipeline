@@ -138,6 +138,10 @@ table"), and let them tell you what kind of thing this player does.
    - **Both jobs in the opening lines.** Say what she does and what he does for work, in
      plain words (daycare teacher, diesel mechanic, policy analyst). The jobs are how a
      reader places their class.
+   - **Say their faith or community plainly in the opening lines** when it shapes the
+     story: "We're both Mormon", "My family is Nigerian and very traditional", "We met
+     in recovery", "He's big into the Red Pill stuff online". A reader should not have
+     to guess it from clues. If he belongs to a different scene from hers, say that too.
    - **Explain every community word the first time, in passing,** the way a poster
      explains her world to strangers: "our ward, which is what we call our local
      congregation", "a munch, which is a casual meetup for people in the kink scene".
@@ -443,7 +447,7 @@ The structure is flat. `scenario` is the post itself as a plain STRING, not an o
 
 ## Check before you answer
 
-- 300–360 words; opens with age, sex and race for both, how long (as given in the cast) and both jobs; no title.
+- 300–360 words; opens with age, sex and race for both, how long (as given in the cast), both jobs, and their faith or community said plainly; no title.
 - Every community word explained in passing the first time; at most three; the player and at most one other person named.
 - At most two direct quotes; no staging; no figurative language; no em dashes or semicolons.
 - Three or four moves of the player's; main event first; one earlier incident of the same
