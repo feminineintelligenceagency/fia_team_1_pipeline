@@ -60,6 +60,12 @@ To make a **new** list under the same rules, change the seed and the file names,
 .venv/Scripts/python team1_pipeline.py --casts plans/test6_4Dec2026.csv
 ```
 
+**Running the full list on several machines.** `plans/list_4Dec2026_part1.csv` to `part4.csv` split the 72 posts into four sets of 18 (every fourth line, so each part has all zones). Each person runs one part with their own key, then everyone sends their `outputs/` and `outputs/rejected/` files:
+
+```bash
+.venv/Scripts/python team1_pipeline.py --casts plans/list_4Dec2026_part1.csv
+```
+
 **3. Write the posts**
 
 ```bash

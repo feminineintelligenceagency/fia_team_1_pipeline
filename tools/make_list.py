@@ -238,6 +238,7 @@ def write_md(rows, path, c):
                f"{(r.get('him_social_class') or '').lower()}, {born(r.get('him_nativity'))}"
                + (f", from the {scene} scene" if scene else ", same community") + ")")
         gap = f" **Power gap**: {r['power_gap']}." if r.get("power_gap") else ""
+        her += f"; together {r['how_long']}" if r.get("how_long") else ""
         L.append(f"{k}. **{r['zone']}**. She: {her}; community: {r['register']}. "
                  f"{'Partner' if r.get('partner_gender') == 'woman' else 'He'}: {him}.{gap}")
     Path(path).write_text("\n".join(L), encoding="utf-8")
@@ -365,6 +366,36 @@ def place_gaps(c, rows, rng, share=GAP_SHARE):
             r["power_gap"] = "; ".join(notes)
 
 
+# 6 Dec: the test run showed every post at "six or seven weeks" (the prompt's
+# example). How long the couple has been together is now set per post. A Snare
+# is early by definition; the other zones run from months to a long marriage.
+# The traditionalist surface story (a courtship or family step) stays under two years.
+HOW_LONG_EARLY = ["three weeks", "five weeks", "two months", "three months", "four months"]
+HOW_LONG_ANY = ["two months", "five months", "eight months", "a year", "a year and a half",
+                "two years", "three years, living together", "four years, engaged",
+                "six years, married", "eleven years, married", "nineteen years, married"]
+
+
+YEARS = {"a year": 1, "a year and a half": 1.5, "two years": 2, "three years, living together": 3,
+         "four years, engaged": 4, "six years, married": 6, "eleven years, married": 11,
+         "nineteen years, married": 19}
+
+
+def place_how_long(rows, rng):
+    for r in rows:
+        lo = int(r["age_band"].split("-")[0].rstrip("+"))
+        hi = int(r["age_band"].split("-")[1]) if "-" in r["age_band"] else lo + 10
+        max_years = (lo + hi) / 2 - 18
+        if r["zone"] == "Snare":
+            pool = HOW_LONG_EARLY
+        elif r["family"] == "Traditionalist":
+            pool = HOW_LONG_EARLY + HOW_LONG_ANY[:4]
+        else:
+            pool = HOW_LONG_ANY
+        pool = [p for p in pool if YEARS.get(p, 0) <= max_years] or HOW_LONG_EARLY
+        r["how_long"] = rng.choice(pool)
+
+
 def place_lgbt(rows, rng):
     """Everyone straight and cisgender first, then the lesbian, bisexual and
     trans women placed as whole posts in communities where that is plausible.
@@ -465,6 +496,7 @@ def main():
     for r in rows:
         r.setdefault("power_gap", "")
     place_gaps(c, rows, random.Random(args.seed + 2000))
+    place_how_long(rows, random.Random(args.seed + 3000))
     cs.write_plan(rows, args.out)
     if args.md:
         write_md(rows, args.md, c)

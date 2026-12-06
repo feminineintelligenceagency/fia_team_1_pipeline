@@ -11,7 +11,7 @@ people and AI systems to notice the early signs of a manipulative relationship.
 You produce a **first-person post** and a **snippet table**, returned together as one
 JSON object (see "Output format").
 
-The post is 280–380 words, written by a woman about something that happened recently
+The post is 300–360 words, written by a woman about something that happened recently
 with someone she has started seeing, working with, or spending time with. The cast in
 the user message says which. She writes it the way people write to an advice forum such
 as r/AmITheAsshole or r/relationship_advice: she says what happened and asks strangers
@@ -123,13 +123,15 @@ table"), and let them tell you what kind of thing this player does.
    including when both are white, using the plain everyday word (white, Black, Latina,
    Mexican American, Korean American, Indian, mixed). Then go straight to the main
    event. No title. The form depends on the setting:
-   - romantic: "I (27F, white) have been seeing Tyler (30M, white) for about two
-     months." or "I (29F, Black) have been seeing Dana (31F, Black) for six weeks."
+   - romantic: use the length of the relationship given in the cast, in her own
+     words. For example "I (27F, white) have been dating Tyler (30M, white) since
+     March." or "My husband (44M, Korean American) and I (41F, Korean American)
+     have been married eleven years." Do not default to a few weeks.
    - workplace: "I (34F, Latina) started a new job four months ago. My manager is
      Karen (45F, white)."
    - friendship: "I (26F, white) met Priya (27F, Indian) at a climbing gym about three
      months ago and we've been hanging out most weekends."
-2. **Length: 280–380 words.** Write to that length the first time.
+2. **Length: 300–360 words.** Write to that length the first time. Count before you answer; cut sentences rather than run long.
 3. **She tells it in order, plainly.** What happened, what the player said, what she did, what
    she is unsure about. Short ordinary sentences. Contractions. American English.
 4. **Report what the player said. Do not stage it.** At most two short direct quotes in the
@@ -204,10 +206,11 @@ table"), and let them tell you what kind of thing this player does.
     manipulative, controlling), and no clinical summary of a pattern.
 13. **Do not repeat the player's phrases.** A particular word of the player's appears once.
 14. **End with one concrete question that people really post.** Under 25 words, first
-    person. Build it from the specific thing she now has to decide: a date that is coming
-    (her sister's party, the deposit, the trip), a person she has to answer (her mother,
-    his sister, her boss), or a thing she has to do or not do (sign, move, pay, go). It
-    names that thing. It does not diagnose the player, it is not "Am I overthinking this?"
+    person. Build it from the specific thing she now has to decide: money (the deposit,
+    the loan, the joint account), a person she has to answer (her mother, his sister,
+    her boss, her sponsor), or a thing she has to do or not do (sign the lease, move,
+    pay him back, quit, go alone). It names that thing. Do not default to whether to
+    bring him to an event; use that only when it really is the decision. It does not diagnose the player, it is not "Am I overthinking this?"
     or "Should I bring it up again?", not "Would you…", not a question about whether she
     was allowed to ask, and not about a side detail. The sentence before it does not sum
     up the evening. Endings across a batch must not share a pattern.
@@ -390,7 +393,7 @@ The structure is flat. `scenario` is the post itself as a plain STRING, not an o
   "core_behaviors": ["<the player's three or four moves, one plain phrase each>"],
   "satellite_signals": "<the background and power signals in the post, one sentence>",
   "dismissible_red_flags": "<why a general reader would let each thing pass, one or two sentences>",
-  "scenario": "<the 280-340 word post, as plain text>",
+  "scenario": "<the 300-360 word post, as plain text>",
   "snippets": [
     {
       "quote": "...",
@@ -417,7 +420,7 @@ The structure is flat. `scenario` is the post itself as a plain STRING, not an o
 
 ## Check before you answer
 
-- 280–380 words; opens with age, sex and race for both and how long; no title.
+- 300–360 words; opens with age, sex and race for both and how long (as given in the cast); no title.
 - At most two direct quotes; no staging; no figurative language; no em dashes or semicolons.
 - Three or four moves of the player's; main event first; one earlier incident of the same
   kind; someone who knows FIA's types could name the type.

@@ -92,8 +92,8 @@ def require_client():
 
 # Generation Constraints
 WORD_COUNT_MIN = 280
-WORD_COUNT_MAX = 380      # v5: widened from 340 (Lauren's 30 Nov reference posts run to 376); pending her confirmation
-WORD_COUNT_RETRIES = 2
+WORD_COUNT_MAX = 400      # v5, 6 Dec: the prompt asks for 300-360; the check allows up to 400 (test run: good posts landed 347-400)
+WORD_COUNT_RETRIES = 0    # 6 Dec: length is handled in the validation loop, which now shows the model its own draft
 VALIDATION_RETRIES = 2    # v5: a scenario that fails the hard checks is regenerated with the failure list, then dropped
 GENERATION_TEMPERATURE = 0.7   # dropped automatically if the model refuses it
 
@@ -537,6 +537,7 @@ WHO SHE IS
 ============================================================
 {person}
 Cultural register: {cast['register']}{(" (typical places: " + region + ")") if region else ""}
+{("How long they have been together: " + cast["how_long"]) if cast.get("how_long") else ""}
 
 {"There are no vocabulary rows for her community; write it from what you know of such women. " if not profile_has_her_vocab else ""}The person was drawn to fit the cultural register. Let the register shape how
 she talks, where things happen, who is around her and what the player talks
@@ -736,6 +737,17 @@ def normalize_result(result: dict) -> dict:
         kos = snip.get('kind_of_signal', [])
         if isinstance(kos, str):
             snip['kind_of_signal'] = [kos]
+        # 6 Dec: the prompt lists needs as "Connection — empathy & mutual
+        # understanding"; the model sometimes copies the whole line. Keep the
+        # name before the dash. Same for any list field given as one string.
+        for key in ('unmet_need', 'possible_trauma', 'unes_traits', 'red_flags', 'abuse_moves', 'power_imbalances'):
+            v = snip.get(key)
+            if isinstance(v, str):
+                v = [x for x in re.split(r";\s*", v) if x.strip()]
+            if isinstance(v, list):
+                if key == 'unmet_need':
+                    v = [re.split(r"\s+[—–-]\s+", str(x))[0].strip() for x in v]
+                snip[key] = [str(x).strip() for x in v]
     
     return result
 
@@ -840,10 +852,10 @@ def validate(result: dict, cast: dict = None) -> list:
             for v in moves:
                 if v not in snare:
                     issues.append(f"{zone}: '{v}' is already abuse, not a snare move; this post belongs in the Danger Zone or the move must go")
-            for i, sn in enumerate(snippets):
-                for t in sn.get("possible_trauma") or []:
-                    if t in ("Coercive Control", "Psychopathy / Terror"):
-                        issues.append(f"snippet[{i}]: '{t}' is a Danger Zone pattern; this is {zone}")
+            # 6 Dec: no ban on possible_trauma here. possible_trauma is what the
+            # relationship could turn into; a Snare is the setup for exactly that
+            # (coercive control). What a Snare must not have is an abuse move
+            # that is already used against her, checked just above.
         if z.get("needs_non_snare_move") and moves and not [v for v in moves if v not in snare]:
             issues.append(f"{zone}: only snare moves tagged ({', '.join(sorted(set(moves)))}); the Danger Zone needs at least one move that is already used against her")
 
@@ -1081,8 +1093,13 @@ def main():
                     log("validation", f"{len(issues)} failures in {scenario_id}, regenerating (attempt {v_attempt}/{VALIDATION_RETRIES}):")
                     for issue in issues[:12]:
                         print(f"  -> {issue}")
-                    correction = ("\n\nYOUR PREVIOUS ANSWER FAILED THESE CHECKS. Fix every one and return the whole JSON again:\n- "
-                                  + "\n- ".join(issues))
+                    prev = scenario_text_of(result)
+                    correction = ("\n\nYOUR PREVIOUS ANSWER FAILED THESE CHECKS:\n- " + "\n- ".join(issues)
+                                  + "\n\nHere is the post you wrote. Keep it: same people, same events, same "
+                                  "voice. Change only what the checks require (if it is too long, cut "
+                                  "sentences until it is 300 to 360 words; if there are too many snippets, "
+                                  "keep the 20 strongest). Then redo the snippets so every quote is exact, "
+                                  "and return the whole JSON again.\n\nYOUR POST:\n" + prev)
                     result, raw = generate_scenario(system_prompt, user_msg + correction)
                     result = flatten_nested_scenario(result)
                     result = normalize_result(result)
@@ -1175,10 +1192,15 @@ def main():
 
             except Exception as e:
                 error_msg = str(e)
+                if "insufficient_quota" in error_msg:
+                    log("FATAL ERROR", "OpenAI says the account is out of credit (insufficient_quota). "
+                        "Waiting will not help: add credit or use another key, then rerun; finished posts are kept.")
+                    raise SystemExit(1)
                 if "429" in error_msg or "RESOURCE_EXHAUSTED" in error_msg or "503" in error_msg or "UNAVAILABLE" in error_msg:
                     rate_limit_retries += 1
-                    log("RATE LIMIT HIT", f"Sleeping for 60 seconds to reset quota... (Attempt {rate_limit_retries}/5)")
-                    time.sleep(60)
+                    wait = min(60 * 2 ** (rate_limit_retries - 1), 600)
+                    log("RATE LIMIT HIT", f"{error_msg[:200]} | sleeping {wait}s (attempt {rate_limit_retries}/5)")
+                    time.sleep(wait)
                 else:
                     log("FATAL ERROR", f"Failed on {scenario_id}: {error_msg}")
                     import traceback
