@@ -106,7 +106,7 @@ What happens this week: A shared future the player has described (a retreat, a b
 24. **Mismatch**. She: Hispanic/Latino, 35 to 44, working class, born in the US, Catholic; together eight months; community: Latino Catholic / Mexican American. Partner: no player (just not that into her) (a man, Hispanic/Latino, 35 to 44, middle class, born in the US, same community).
 
 ### Explorer
-What happens this week: A trip, adventure or mission the player invites her into that she wants, with a cost or a risk attached that the player waves off. She names the risk; the player answers.
+What happens this week: A trip, adventure or plan the player brings to her that she wants, with a cost or a risk attached. She names the risk, and the post turns on how the player answers.
 
 25. **Danger Zone**. She: Hispanic/Latino, bisexual, 55 to 64, middle class, born abroad, Unaffiliated (atheist/agnostic/nothing in particular); together eight months; community: Wellness-Spiritual. Partner: Manipulative Morgan (a man, White, 55 to 64, upper class, born in the US, same community). **Power gap**: class: the partner is upper class, she is middle class; birthplace: she is an immigrant, the partner was born in the US; race: the partner is white, she is Hispanic/Latino.
 26. **Danger Zone**. She: White, lesbian, 45 to 54, middle class, born in the US, Unaffiliated (atheist/agnostic/nothing in particular); together six years, married; community: Recovery / 12-Step. Partner: Adrenaline Ainsley (a woman, Black, 45 to 54, upper-middle class, born in the US, same community).
@@ -118,7 +118,7 @@ What happens this week: A trip, adventure or mission the player invites her into
 32. **Mismatch**. She: White, 35 to 44, upper-middle class, born in the US, Mainline Protestant; together eight months; community: Old-Money WASP. Partner: no player (just not that into her) (a man, White, 55 to 64, middle class, born in the US, same community).
 
 ### Traditionalist
-What happens this week: A courtship or faith-community step with family present (a dinner with her parents, a conversation with her father, a parish or ward event). The player asserts a rule or a plan for her in front of them.
+What happens this week: A courtship or faith-community step with her family present (a dinner with her parents, a conversation with her father, a church event). Something the player says or does there, about her or about their plans, lands with her family, and she has to deal with it afterwards.
 
 33. **Danger Zone**. She: Asian, 25 to 34, lower class, born abroad, Muslim; together five weeks; community: Conservative Sunni Muslim. Partner: Domineering Devin (a man, Asian, 45 to 54, middle class, born in the US, same community). **Power gap**: age: the partner is about 20 years older; class: the partner is middle class, she is lower class; birthplace: she is an immigrant, the partner was born in the US.
 34. **Danger Zone**. She: Hispanic/Latino, 25 to 34, upper-middle class, born abroad, Catholic; together three months; community: Mainstream suburban. Partner: Menacing Marley (a man, White, 55 to 64, upper-middle class, born in the US, from the Red Pill scene). **Power gap**: age: the partner is about 30 years older; birthplace: she is an immigrant, the partner was born in the US; race: the partner is white, she is Hispanic/Latino.
@@ -130,7 +130,7 @@ What happens this week: A courtship or faith-community step with family present 
 40. **Mismatch**. She: White, 18 to 24, working class, born in the US, Evangelical Protestant; together three months; community: Evangelical. Partner: no player (just not that into her) (a man, White, 18 to 24, working class, born in the US, from the Conspiracy scene).
 
 ### Achiever
-What happens this week: A career opening the player controls or has promised (a project, an introduction, a role). This week the player moved the goalposts and framed it as for her own good.
+What happens this week: A career opening that matters to her (a project, a promotion, an introduction, a role) in which the player is involved: the player has a say in it, promised to help with it, or is affected by it. This week something about it changed.
 
 *No agreed men for this victim type yet; these men are the likeliest from the plausible list.*
 
@@ -144,7 +144,7 @@ What happens this week: A career opening the player controls or has promised (a 
 48. **Mismatch**. She: Other/multiracial, 35 to 44, working class, born in the US, Unaffiliated (atheist/agnostic/nothing in particular); together five months; community: Polyamorous. Partner: no player (just not that into her) (a man, White, 35 to 44, working class, born in the US, same community). **Power gap**: race: the partner is white, she is Other/multiracial.
 
 ### Intellectual
-What happens this week: A disagreement about something factual or a plan she had reasoned through. The player treats her reasoning as a problem to be managed rather than a position to answer.
+What happens this week: A disagreement about something factual, or about a plan she has reasoned through, and how the player responds when she makes her case.
 
 *No agreed men for this victim type yet; these men are the likeliest from the plausible list.*
 
@@ -158,7 +158,7 @@ What happens this week: A disagreement about something factual or a plan she had
 56. **Mismatch**. She: White, 25 to 34, working class, born abroad, Latter-day Saints (Mormon); together three years, living together; community: Mormon. Partner: no player (just not that into her) (a man, White, 25 to 34, working class, born in the US, same community). **Power gap**: birthplace: she is an immigrant, the partner was born in the US.
 
 ### Leader
-What happens this week: Something she organises and is responsible for (a team, an event, a household plan). The player undercuts or overrides it and calls it help.
+What happens this week: Something she organises and is responsible for (a team, an event, a household plan), and something the player did or did not do that affected it.
 
 *No agreed men for this victim type yet; these men are the likeliest from the plausible list.*
 
@@ -172,7 +172,7 @@ What happens this week: Something she organises and is responsible for (a team, 
 64. **Mismatch**. She: White, 35 to 44, middle class, born in the US, Unaffiliated (atheist/agnostic/nothing in particular); together two years; community: Recovery / 12-Step. Partner: no player (just not that into her) (a man, White, over 65, upper class, born in the US, same community). **Power gap**: age: the partner is about 30 years older; class: the partner is upper class, she is middle class.
 
 ### Rebel
-What happens this week: Something she does that goes against the grain of her family or community. The player first takes her side and then uses it to separate her from them.
+What happens this week: Something she does that goes against the grain of her family or community, and where the player stands as the fallout comes.
 
 65. **Danger Zone**. She: White, 35 to 44, middle class, born in the US, Evangelical Protestant; together four years, engaged; community: Conspiracy. Partner: Conspiratorial Corey (a man, White, 35 to 44, working class, born in the US, from the MAGA scene).
 66. **Danger Zone**. She: Black, 25 to 34, lower class, born abroad, Historically Black Protestant; together four years, engaged; community: Black Church. Partner: Conspiratorial Corey (a man, Black, 45 to 54, upper-middle class, born in the US, same community). **Power gap**: age: the partner is about 20 years older; class: the partner is upper-middle class, she is lower class; birthplace: she is an immigrant, the partner was born in the US.
