@@ -197,3 +197,8 @@ Lauren: players play games; a Mismatch is a man who is simply not that into her,
 
 
 Lauren, on Avoidant Alex: he belongs in the Danger Zone too, because the hot-and-cold cycle does a lot of damage and builds strong trauma bonds. `allowed_zones` for Alex is now Danger Zone, Snare (and Mismatch, used only internally, since a Mismatch post names no player). His trauma pattern gains Obsessive Attachment / Enmeshment (the trauma bond). The current list is unchanged; new lists can cast Alex in the Danger Zone.
+
+
+## 4q. Every player type can be in the Danger Zone (6 Dec)
+
+Lauren: most player types can be in the Danger Zone, each in its own way. All 15 player types now allow the Danger Zone (Dependent Drew and Charming Charlie were the last ones out). The Danger Zone rule says the harm must come through the type's own mechanism, not a generic controlling man. Tornado Toby and Blunt Bailey stay non-predatory by definition: if an autistic or ADHD man is predatory, he is cast as the type whose game he plays, with the presentation field set to autistic or ADHD (`presentation_rule` in `tools/type_rules.json`). The current list is unchanged.

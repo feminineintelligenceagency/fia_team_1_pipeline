@@ -228,6 +228,7 @@
    "plain_description": "They want a parent, not a partner. They are charming and boyish or girlish at first, with flattery, gifts and attention, but expect to be looked after, forgiven and reassured, and avoid responsibility. They use helplessness to hand burdens over, and can become jealous and possessive. The partner ends up doing the adult work for both of them and resenting it.",
    "tell_apart": "Noel is driven by fear of abandonment; Drew by a sense that they are owed care. Parker also uses pity, but to escape blame; Drew uses it to escape work.",
    "allowed_zones": [
+    "Danger Zone",
     "Snare",
     "High consequence, low predation"
    ]
@@ -359,6 +360,7 @@
    "plain_description": "Seductive, intense and dramatic. They flood the partner with attention and passion, then disappear once the chase is over. They want novelty and conquest, not a relationship. The partner is left hooked on the highs and missing the person. The difference from Manipulative Morgan: Charlie's goal is the pursuit itself, Morgan's is long-term use of the partner.",
    "tell_apart": "Morgan also charms, but to use the partner over the long term; Charlie's goal is the chase itself. Alex gives small doses; Charlie gives everything and then nothing.",
    "allowed_zones": [
+    "Danger Zone",
     "Snare",
     "Mismatch"
    ]
@@ -391,7 +393,7 @@
  "zones": {
   "Danger Zone": {
    "meaning": "Something is already being used against her. A neg, a logical fallacy, a punishment, a rule, money or a friend taken: even one small move counts, because the move is what tells abuse from a setup. He gains from it, she pays.",
-   "post_must": "At least one move from the abuse side of the list (not a snare move), inside a pattern she has seen before; at least one power gap that cuts against her; the cost or the fear is visible in what she does, not named.",
+   "post_must": "At least one move from the abuse side of the list (not a snare move), inside a pattern she has seen before; at least one power gap that cuts against her; the cost or the fear is visible in what she does, not named. Each type is dangerous in its own way: the harm comes through this type's own mechanism (Drew through his dependence, Charlie through the love bombing and the discard, Noel through his need), never as a generic controlling man.",
    "post_must_not": "Make him cartoonish; she still has a reason to stay that a reader can see.",
    "vocab_phase": [
     "relational",
@@ -462,5 +464,6 @@
   "Snare",
   "High consequence, low predation",
   "Mismatch"
- ]
+ ],
+ "presentation_rule": "Lauren, 6 Dec: Tornado Toby and Blunt Bailey are non-predatory by definition. If an autistic or ADHD man is predatory, he is cast as the player type whose game he plays (Devin, Morgan, Corey...) with presentation set to autistic or ADHD; he is not Toby or Bailey."
 }
