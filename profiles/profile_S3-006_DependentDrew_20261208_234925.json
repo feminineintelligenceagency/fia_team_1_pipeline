@@ -1,0 +1,334 @@
+{
+  "scenario_metadata": {
+    "scenario_id": "S3-006",
+    "setting": "romantic",
+    "target_register": "Mormon",
+    "player_type": "Dependent Drew",
+    "victim_type": "Caregiver",
+    "pairing": "",
+    "vocabulary_source": "client"
+  },
+  "primary_metaphors": [
+    "Charm-as-Currency-for-Care",
+    "Adulthood-as-Foreign-Country"
+  ],
+  "player_canon_metaphors": [
+    {
+      "metaphor": "Partner-as-Parent",
+      "lakoff": "THE PARTNER IS A PARENT",
+      "description": "Conceptualizes the partner in a caregiving-parental role rather than as a romantic equal - the partner takes care of them, looks after them, knows best, handles things. The relationship is framed through the structure of a parent tending a child."
+    },
+    {
+      "metaphor": "Adulthood-as-Foreign-Country",
+      "lakoff": "ADULTHOOD IS A FOREIGN TERRITORY",
+      "description": "Conceptualizes the responsibilities of adult life - bills, logistics, decisions, conflict, planning - as a foreign territory they cannot navigate and the partner must traverse for them. Competence is framed as something other people have and they lack."
+    },
+    {
+      "metaphor": "Charm-as-Currency-for-Care",
+      "lakoff": "CARE IS A GOOD PURCHASED WITH CHARM",
+      "description": "Conceptualizes their sweetness, helplessness, and appeal as the medium through which they secure caretaking - they're so endearing the partner can't stay mad, their charm earns forgiveness, their cuteness offsets their failures. Likability is framed as payment that exempts them from responsibility."
+    },
+    {
+      "metaphor": "Responsibility-as-Crushing-Weight",
+      "lakoff": "RESPONSIBILITY IS A PHYSICAL BURDEN",
+      "description": "Conceptualizes ordinary adult obligations as burdens too heavy for them to bear - they're overwhelmed, can't handle the pressure, it's too much, they'll collapse. Tasks within normal adult capacity are framed as crushing loads that justify the partner carrying them."
+    },
+    {
+      "metaphor": "Abandonment-as-Helplessness",
+      "lakoff": "THE PARTNER'S LEAVING IS THE REMOVAL OF A LOAD-BEARING SUPPORT",
+      "description": "Conceptualizes the threat of the partner leaving in terms of their inability to survive alone - they'd be lost, couldn't cope, wouldn't make it, don't know how to function without them. The partner's potential departure is framed as their helpless undoing rather than as a loss between equals."
+    },
+    {
+      "metaphor": "Effort-as-Heroic-Achievement",
+      "lakoff": "ORDINARY EFFORT IS A PERFORMANCE BEFORE AN AUDIENCE",
+      "description": "Conceptualizes their rare instances of ordinary adult function as remarkable accomplishments deserving praise - they did the dishes, they made a call, they handled one thing, and frame it as a feat. Baseline adult behavior is framed as exceptional achievement warranting reward."
+    }
+  ],
+  "victim_voice_principles": {
+    "voice principle": [
+      "She uses everyday words about being there, checking in, getting through things together, and making sure someone's okay.",
+      "She names hurt, worry, and relief directly, and she can get personal quickly when she's trying to explain how much something matters to her.",
+      "She has fewer words for being owed something than for what she could've done better. When she describes what went wrong, she gives her own part more attention than anyone else's.",
+      "She describes people through what they're going through. She may tell you plainly what they did and spend the rest of the sentence on why it was hard for them.",
+      "She describes herself through what she did for someone and how they took it. When their reaction is hard to read, she asks whether she did enough or made things worse.",
+      "Her sentences tend to run through what she noticed, what she did about it, and how the person seemed afterward. Her questions often come at the end, when she's trying to work out what else she can do."
+    ],
+    "strength": [
+      "She picks up on what's hard for someone before they've worked out how to ask for help.",
+      "She finds something she can actually do when somebody's having a hard time.",
+      "She checks back after the part everyone else heard about is over.",
+      "She can hear something someone feels ashamed of and still make it easy for them to keep talking.",
+      "She'll tell someone when something similar happened to her so they can talk about it without having to explain every little thing.",
+      "She asks what she can put right when her help makes things harder for someone.",
+      "She'll stand up for someone she loves to anybody, including her own friends and family."
+    ],
+    "blind spot": [
+      "She plans what she can still do when she's tired and leaves out when she'll get to rest.",
+      "She assumes someone she's been there for would do the same for her without thinking back over what happens when she needs them.",
+      "She hears someone asking for something she usually keeps private as wanting to be closer to her.",
+      "She's already working out how to help by the time she notices someone's upset.",
+      "She looks for signs that someone's doing better when the same thing they do keeps hurting her.",
+      "She talks about how much someone relies on her without getting to who she can rely on herself."
+    ]
+  },
+  "manipulation_vocabulary": [
+    {
+      "tell_mechanism": "admiring-her-competence",
+      "his_language": "You're so much better with people than I am. You just know what to say. I'm always putting my foot in it.",
+      "her_experience": "He says I'm better with people. It's true, I'm more socially comfortable. I like that he sees it as a strength.",
+      "expert_notices": "He praises a skill he lacks, positioning himself inferior in that domain. This quietly assigns her the role of social manager for the couple.",
+      "signal_strength": "cover",
+      "phase": ""
+    },
+    {
+      "tell_mechanism": "you-take-care-of-me",
+      "his_language": "I feel like I can actually breathe when I'm with you. Like I don't have to pretend. I can just be.",
+      "her_experience": "He says he can breathe with me, that he doesn't have to perform. It's so vulnerable. It makes me feel like he trusts me completely.",
+      "expert_notices": "He credits her with letting him be his authentic self. Flattering, but that 'authentic self' is also deeply dependent on her presence.",
+      "signal_strength": "cover",
+      "phase": ""
+    },
+    {
+      "tell_mechanism": "helpless-charm",
+      "his_language": "I've been staring at the menu for ten minutes and I'm completely lost. Just order for me. I trust you.",
+      "her_experience": "He says he's lost looking at the menu and wants me to order. It's kind of endearing. I like that he trusts my judgment.",
+      "expert_notices": "He transfers a minor decision to her, framed as trust. The smallest of many decisions she'll eventually make for both of them.",
+      "signal_strength": "cover",
+      "phase": ""
+    },
+    {
+      "tell_mechanism": "warm and adoring (the draw)",
+      "his_language": "There she is. My whole day just got better. Sit down, I made your favourite, tell me everything about your day.",
+      "her_experience": "He's so warm and adoring, lights right up when he sees me, makes my favourite food, wants to hear every detail of my day. After feeling invisible with past partners, being doted on like this is wonderful.",
+      "expert_notices": "The genuine draw: warmth, attentiveness, adoration (Charm9/Attachment9); lovely and doting, a real catch early. The caretaking IMBALANCE fully dormant, no helplessness on display. She reads being cherished. Residue (doting reverses into her caretaking him) dormant.",
+      "signal_strength": "cover",
+      "phase": ""
+    },
+    {
+      "tell_mechanism": "admiring-her-competence",
+      "his_language": "How do you just know the right thing to do? I'd still be standing there lost.",
+      "her_experience": "He says he'd be lost without me. It's nice to be seen as the capable one for once.",
+      "expert_notices": "He elevates normal competence to an extraordinary quality. The flattery implies she'll be the one who knows what to do when decisions need making.",
+      "signal_strength": "cover",
+      "phase": ""
+    },
+    {
+      "tell_mechanism": "admiring-her-competence",
+      "his_language": "You're so much better at this than I am. I just watch you and try to learn.",
+      "her_experience": "He says I'm better at it than him, that he wants to learn from me. It feels like a team where I'm the expert.",
+      "expert_notices": "He positions himself as student to her expert. The implication is he'll defer to her, and she becomes the default decision-maker.",
+      "signal_strength": "cover",
+      "phase": ""
+    },
+    {
+      "tell_mechanism": "doting",
+      "his_language": "I got you that thing you mentioned. I just happened to see it and thought of you.",
+      "her_experience": "He bought me something I mentioned offhand. It's so thoughtful, like he's always listening for ways to make me smile.",
+      "expert_notices": "He uses an unexpected small gift to demonstrate attentiveness, designed to deepen her sense of being uniquely cared for.",
+      "signal_strength": "cover",
+      "phase": ""
+    },
+    {
+      "tell_mechanism": "20 texts, mild (Neediness8)",
+      "his_language": "Did you get my texts? Okay, more than a few. I just think of things I want to tell you all day. Is that too much?",
+      "her_experience": "He texts me constantly through the day and gets a little anxious if I'm slow to reply, and I've started feeling tethered to my phone, managing his worry from afar. It's affectionate, but it's a lot, and I miss just being unreachable sometimes.",
+      "expert_notices": "Neediness8 'text 20+ times, panic if no reply.' Targets overwhelmed (tethered) + resentful (miss being unreachable) + lonely. Honeymoon-faint.",
+      "signal_strength": "faint leak",
+      "phase": ""
+    },
+    {
+      "tell_mechanism": "admiring-her-competence",
+      "his_language": "You just have this way of making everything feel simpler. I don't know how you do it.",
+      "her_experience": "He says I make everything feel simpler. It's nice to be that person for someone, the one who brings calm.",
+      "expert_notices": "He credits her with bringing order to his life, gradually transferring responsibility for managing his chaos onto her.",
+      "signal_strength": "faint leak",
+      "phase": ""
+    },
+    {
+      "tell_mechanism": "helpless-charm",
+      "his_language": "I honestly think I'd have stayed paralyzed on that decision forever if you hadn't stepped in. You just see the solution instantly.",
+      "her_experience": "He says I saw the solution when he was paralyzed. It's nice to cut through the noise for him. I like being useful.",
+      "expert_notices": "He exaggerates his indecision to make her competence seem extraordinary. She feels like a hero, becoming his default decision-maker.",
+      "signal_strength": "faint leak",
+      "phase": ""
+    },
+    {
+      "tell_mechanism": "adoration-that-inverts",
+      "his_language": "I keep looking over at you like you might disappear. I just can't believe it sometimes.",
+      "her_experience": "He says he keeps checking I'm still here, like I'm too good to be true. It's such a vulnerable thing to admit. It makes me feel so wanted.",
+      "expert_notices": "He frames his insecurity as a compliment to her worth, hinting at a need for her to keep reassuring him of her presence.",
+      "signal_strength": "faint leak",
+      "phase": ""
+    },
+    {
+      "tell_mechanism": "admiring-her-competence",
+      "his_language": "I was stuck on that for an hour and you solved it in two minutes. You're incredible.",
+      "her_experience": "He says I solved something he was stuck on. It feels good to be so obviously useful to him.",
+      "expert_notices": "He frames her solving a problem as exceptional ability. The compliment assigns her the role of problem-solver in the relationship.",
+      "signal_strength": "cover",
+      "phase": ""
+    }
+  ],
+  "victim_voice": [
+    {
+      "her_language": "I'm the one who organizes everything. Birthdays, the group chat, whose turn it is to host. I love it.",
+      "statement_kind": "voice sample",
+      "metaphor": "baseline (no metaphor)",
+      "expert_notices": "Competent, visible, in demand. A real role she holds in her circle and is proud of."
+    },
+    {
+      "her_language": "I hate seeing my boyfriend struggle. I offered to cover his rent for one month while he appeals the layoff, even if that means I have to put off moving.",
+      "statement_kind": "strength",
+      "metaphor": "baseline (no metaphor)",
+      "expert_notices": "Strength: She finds something she can actually do when somebody's having a hard time. Paying one month's rent is a specific offer she is willing to fund."
+    },
+    {
+      "her_language": "I'm a crier. I cry at commercials. Everybody knows this about me.",
+      "statement_kind": "voice sample",
+      "metaphor": "baseline (no metaphor)",
+      "expert_notices": "Heart on sleeve, stated cheerfully as a known fact about herself. She is expressive and unembarrassed by it."
+    },
+    {
+      "her_language": "Dad keeps saying he'll get along without his car, but he sounds scared when he talks about missing treatment. I asked if he'd like me to come next time.",
+      "statement_kind": "strength",
+      "metaphor": "baseline (no metaphor)",
+      "expert_notices": "Strength: She picks up on what's hard for someone before they've worked out how to ask for help. She offers a specific kind of company and lets him choose."
+    },
+    {
+      "her_language": "I posted something about him on his birthday and he got so embarrassed. I don't care, I'm proud of him.",
+      "statement_kind": "voice sample",
+      "metaphor": "baseline (no metaphor)",
+      "expert_notices": "Public commitment, made deliberately and warmly. Walking it back later has a social cost she does not yet see."
+    },
+    {
+      "her_language": "My brother says I've got enough going on, but he sounds scared about losing the house. How do I let him know I'm here without making him ask for help?",
+      "statement_kind": "strength",
+      "metaphor": "baseline (no metaphor)",
+      "expert_notices": "Strength: She picks up on what's hard for someone before they've worked out how to ask for help. She hears his fear and can make an offer that leaves the choice with him."
+    }
+  ],
+  "community_vocabulary": [
+    {
+      "snippet": "President Nelson said",
+      "type": "phrase",
+      "translation": "Invoking current Prophet as authoritative"
+    },
+    {
+      "snippet": "Are you a returned missionary?",
+      "type": "question",
+      "translation": "Has he completed his mission — major masculine identity marker"
+    },
+    {
+      "snippet": "Provo / Utah County",
+      "type": "lifestyle marker",
+      "translation": "He's from or lives in the heart of LDS culture in Utah"
+    },
+    {
+      "snippet": "Fast offering",
+      "type": "vocabulary",
+      "translation": "Additional contribution from fasting one Sunday per month"
+    },
+    {
+      "snippet": "Fast Sunday",
+      "type": "lifestyle marker",
+      "translation": "First Sunday of month — members fast and donate value of meals"
+    },
+    {
+      "snippet": "My parents want grandkids",
+      "type": "phrase",
+      "translation": "Pressure for family expansion"
+    },
+    {
+      "snippet": "I'm on a faith journey",
+      "type": "phrase",
+      "translation": "Softer framing of questioning"
+    },
+    {
+      "snippet": "Modesty / dressing modestly",
+      "type": "phrase",
+      "translation": "LDS-specific modesty standards — shoulders covered etc"
+    },
+    {
+      "snippet": "Did you go to BYU?",
+      "type": "question",
+      "translation": "He's asking whether you attended Brigham Young University"
+    },
+    {
+      "snippet": "Where did you grow up in the church?",
+      "type": "question",
+      "translation": "He's asking about your specific LDS community formation"
+    },
+    {
+      "snippet": "Jack Mormon",
+      "type": "vocabulary",
+      "translation": "Member who identifies culturally but doesn't practice fully — sometimes drinks coffee or alcohol"
+    },
+    {
+      "snippet": "Seminary",
+      "type": "lifestyle marker",
+      "translation": "Daily religious education during high school years"
+    }
+  ],
+  "his_community_vocabulary": [
+    {
+      "snippet": "Slow living",
+      "type": "lifestyle marker",
+      "translation": "Pace-of-life aesthetic — often paired with traditional gender"
+    },
+    {
+      "snippet": "Do you want a big family?",
+      "type": "question",
+      "translation": "Probing for openness to many children"
+    },
+    {
+      "snippet": "My princess",
+      "type": "phrase",
+      "translation": "Father-figure framing of romantic relationship"
+    },
+    {
+      "snippet": "Sourdough",
+      "type": "lifestyle marker",
+      "translation": "Specific baking practice — symbol of traditional domestic skill"
+    },
+    {
+      "snippet": "Treat her like a queen",
+      "type": "phrase",
+      "translation": "Hierarchical framing dressed as romantic"
+    },
+    {
+      "snippet": "Our ancestors knew",
+      "type": "phrase",
+      "translation": "Appeal to traditional practices as authoritative"
+    },
+    {
+      "snippet": "Divine masculine",
+      "type": "phrase",
+      "translation": "His self-positioning as the masculine pole"
+    },
+    {
+      "snippet": "Would you homestead with me?",
+      "type": "question",
+      "translation": "Probing for full lifestyle commitment"
+    },
+    {
+      "snippet": "I value old-fashioned things",
+      "type": "phrase",
+      "translation": "Similar to traditional — softer phrasing"
+    },
+    {
+      "snippet": "You have such a feminine spirit",
+      "type": "phrase",
+      "translation": "Compliment that evaluates you on traditional femininity"
+    },
+    {
+      "snippet": "Lead and let",
+      "type": "phrase",
+      "translation": "He leads; she lets — direct hierarchy framing"
+    },
+    {
+      "snippet": "Intentional living",
+      "type": "lifestyle marker",
+      "translation": "Deliberate lifestyle choices framed as countercultural"
+    }
+  ]
+}

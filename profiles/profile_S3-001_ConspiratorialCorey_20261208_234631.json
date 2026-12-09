@@ -1,0 +1,276 @@
+{
+  "scenario_metadata": {
+    "scenario_id": "S3-001",
+    "setting": "romantic",
+    "target_register": "Mainstream suburban",
+    "player_type": "Conspiratorial Corey",
+    "victim_type": "Caregiver",
+    "pairing": "",
+    "vocabulary_source": "client"
+  },
+  "primary_metaphors": [
+    "Outside-World-as-Contaminating",
+    "Self-as-Decoder",
+    "Loyalty-as-Continually-Lapsing",
+    "Neutral-Acts-as-Evidence",
+    "Reality-as-Concealing-Surface"
+  ],
+  "player_canon_metaphors": [
+    {
+      "metaphor": "Reality-as-Concealing-Surface",
+      "lakoff": "REALITY IS A CONCEALING SURFACE",
+      "description": "Conceptualizes the visible world as a surface hiding a truer hostile reality beneath - things are not what they seem, there's more going on, something is being hidden, the real story is underneath. Ordinary appearances are framed as cover for concealed designs."
+    },
+    {
+      "metaphor": "Self-as-Decoder",
+      "lakoff": "PERCEPTION IS CODE-BREAKING",
+      "description": "Conceptualizes themselves as uniquely able to read hidden signs, decode signals, see patterns, connect dots that others miss. They are framed as the perceptive detective and others as naive marks who take the surface at face value."
+    },
+    {
+      "metaphor": "Neutral-Acts-as-Evidence",
+      "lakoff": "THE RELATIONSHIP IS A CRIMINAL INVESTIGATION",
+      "description": "Conceptualizes ordinary neutral behaviors as clues, signs, tells, and proof in a case they are building - a late text, a glance, a changed routine all become exhibits. Everyday life is framed as a forensic investigation in which the partner is the suspect."
+    },
+    {
+      "metaphor": "Loyalty-as-Continually-Lapsing",
+      "lakoff": "TRUST IS A DEPLETING SUBSTANCE",
+      "description": "Conceptualizes trust as something that drains, expires, or must be constantly renewed rather than as a standing condition - the partner has to keep earning it, prove it again, demonstrate it. Loyalty is framed as a depleting resource that any ambiguity exhausts."
+    },
+    {
+      "metaphor": "Outside-World-as-Contaminating",
+      "lakoff": "THE OUTSIDE WORLD IS A CONTAGION",
+      "description": "Conceptualizes the partner's outside contacts as sources of poison, infection, or corruption - people get in the partner's ear, turn the partner against them, plant ideas, poison the partner's mind. The social world is framed as a vector of contamination they must quarantine the partner from."
+    },
+    {
+      "metaphor": "Vigilance-as-the-Only-Safety",
+      "lakoff": "SAFETY IS UNBROKEN SENTRY DUTY",
+      "description": "Conceptualizes constant alertness as the sole protection against inevitable betrayal - they can't let their guard down, have to stay alert, must watch closely, can't be caught off guard. Relaxation is framed as dangerous exposure."
+    }
+  ],
+  "victim_voice_principles": {
+    "voice principle": [
+      "She uses everyday words about being there, checking in, getting through things together, and making sure someone's okay.",
+      "She names hurt, worry, and relief directly, and she can get personal quickly when she's trying to explain how much something matters to her.",
+      "She has fewer words for being owed something than for what she could've done better. When she describes what went wrong, she gives her own part more attention than anyone else's.",
+      "She describes people through what they're going through. She may tell you plainly what they did and spend the rest of the sentence on why it was hard for them.",
+      "She describes herself through what she did for someone and how they took it. When their reaction is hard to read, she asks whether she did enough or made things worse.",
+      "Her sentences tend to run through what she noticed, what she did about it, and how the person seemed afterward. Her questions often come at the end, when she's trying to work out what else she can do."
+    ],
+    "strength": [
+      "She picks up on what's hard for someone before they've worked out how to ask for help.",
+      "She finds something she can actually do when somebody's having a hard time.",
+      "She checks back after the part everyone else heard about is over.",
+      "She can hear something someone feels ashamed of and still make it easy for them to keep talking.",
+      "She'll tell someone when something similar happened to her so they can talk about it without having to explain every little thing.",
+      "She asks what she can put right when her help makes things harder for someone.",
+      "She'll stand up for someone she loves to anybody, including her own friends and family."
+    ],
+    "blind spot": [
+      "She plans what she can still do when she's tired and leaves out when she'll get to rest.",
+      "She assumes someone she's been there for would do the same for her without thinking back over what happens when she needs them.",
+      "She hears someone asking for something she usually keeps private as wanting to be closer to her.",
+      "She's already working out how to help by the time she notices someone's upset.",
+      "She looks for signs that someone's doing better when the same thing they do keeps hurting her.",
+      "She talks about how much someone relies on her without getting to who she can rely on herself."
+    ]
+  },
+  "manipulation_vocabulary": [
+    {
+      "tell_mechanism": "security-draw (us against a hostile world, safe)",
+      "his_language": "The world's colder than you want to believe, but in here, with me, you're safe. I'll never let anything touch you. That's a promise.",
+      "her_experience": "He makes me feel safer than I ever have, like he's built this protected space just for us against everything out there. After years of feeling unsafe, it's everything.",
+      "expert_notices": "Hostile-dependency engine: his hostile-world stance meets her unmet security need (felt safer than ever); 'in here with me you're safe' = fortress as refuge. The honeymoon residue clinically documented as genuine security/compatibility. Seam (the wall that will close around her) dormant.",
+      "signal_strength": "cover",
+      "phase": ""
+    },
+    {
+      "tell_mechanism": "fated-read",
+      "his_language": "The way you looked at me across the room that first night. I knew. I just knew.",
+      "her_experience": "His certainty sweeps me off my feet, and I stop asking whether I knew too or whether I'm just being swept.",
+      "expert_notices": "Retrospective certainty built on a moment she cannot verify or remembers differently; his account becomes the shared history. Reads as romantic rather than as authorship.",
+      "signal_strength": "cover",
+      "phase": "relational"
+    },
+    {
+      "tell_mechanism": "fate (he knew instantly)",
+      "his_language": "I knew the second I saw you. Not hoped, knew. I get these certainties about things and I'm never wrong about the big ones. This is one of them.",
+      "her_experience": "He says he knew instantly, with total certainty, that I was the one. Being someone's absolute certainty from the first moment is overwhelming in the best way.",
+      "expert_notices": "Instant-certainty (knew the second I saw you, never wrong) blends love-bomb intensity (Intensity7) with the decoder's faith in his own infallible read; flattering as devotion. The 'never wrong about the big ones' is the seam (his perception as unquestionable). She feels chosen with cosmic certainty.",
+      "signal_strength": "cover",
+      "phase": ""
+    },
+    {
+      "tell_mechanism": "I see what others miss (honeymoon draw)",
+      "his_language": "Most people sleepwalk through life, they take everything at face value, they never look underneath. You're not like that. You see the patterns too, I knew it the moment I met you. We're the awake ones. It's us and not much else.",
+      "her_experience": "He sees through things other people miss and treats me as the rare one sharp enough to see it too, which is flattering. Being singled out as one of the few who really understand makes me feel special and close to him, like we share a secret world.",
+      "expert_notices": "Self-as-Decoder, honeymoon DRAW (ego-syntonic, flattering). Targets the seed of isolated ('us and not much else'). Reads as chosen/special early.",
+      "signal_strength": "cover",
+      "phase": ""
+    },
+    {
+      "tell_mechanism": "fated-read",
+      "his_language": "I knew from your voice on that first call. Something about it just told me you were different.",
+      "her_experience": "His intuition feels magical, and I love being seen as special. He already seems to have this whole idea of me that I don't quite recognize.",
+      "expert_notices": "Instant-certainty narrative (Cog-flex10) locating the decision before any information; flattering as destiny. The seam, that his perception is not open to correction, is dormant.",
+      "signal_strength": "cover",
+      "phase": "relational"
+    },
+    {
+      "tell_mechanism": "sole-exception (rare to let someone in)",
+      "his_language": "You're the first person in a long time I've let all the way in. I don't say that lightly. I need you to know how rare it is that I'm doing this.",
+      "her_experience": "He told me I'm the first person in years he's let all the way in, and that it's rare for him. Being trusted that much by someone so guarded feels like a real responsibility, and an honor.",
+      "expert_notices": "Honeymoon version: the sole-exception gift WITHOUT the withdrawal threat (cut 'don't make me regret it / walls back up'); pure intoxicating distinction. The conditional-leash seam removed entirely for honeymoon. She feels rare and chosen.",
+      "signal_strength": "cover",
+      "phase": ""
+    },
+    {
+      "tell_mechanism": "total-attention",
+      "his_language": "I remember pretty much everything you've told me. I don't know, it all stuck.",
+      "her_experience": "His memory makes me feel treasured, though I also feel like I'm being filed away in a way I can't quite name.",
+      "expert_notices": "Recall as devotion, with 'I don't know' disclaiming effort so it reads as involuntary rather than collected. Clinically indistinguishable from an attentive partner. Seam dormant.",
+      "signal_strength": "cover",
+      "phase": ""
+    },
+    {
+      "tell_mechanism": "discernment-as-depth",
+      "his_language": "Most people show you a mask, but yours slipped right away.",
+      "her_experience": "It feels like he sees my real self, though I also feel a little exposed.",
+      "expert_notices": "Exceptionalism delivered through the mask schema: everyone else is concealing, she alone is legible to him. Flatters her and installs the premise that other people are hiding something.",
+      "signal_strength": "faint leak",
+      "phase": ""
+    },
+    {
+      "tell_mechanism": "us-against-world",
+      "his_language": "We don't need a crowd tonight, nobody else understands the way we communicate anyway.",
+      "her_experience": "It feels incredibly cozy and exclusive, though I'm faintly aware that I'm canceling on my group again.",
+      "expert_notices": "Social withdrawal framed as superior communication; the cancelled plan is hers, and she notices it without objecting. Cumulative rather than single-event isolation.",
+      "signal_strength": "faint leak",
+      "phase": "relational"
+    },
+    {
+      "tell_mechanism": "discernment-as-depth",
+      "his_language": "Your mom seems nice, but I get the feeling she's not sure about me. Maybe she doesn't see what you need the way I do.",
+      "her_experience": "It feels like he's protecting me from people who don't see my truth, and I start pulling away from my family without really knowing why.",
+      "expert_notices": "Pre-emptive framing of a family member as an opponent, built from nothing but his 'feeling'. Any reservation her mother later expresses now confirms his read rather than raising a question.",
+      "signal_strength": "faint leak",
+      "phase": "relational"
+    },
+    {
+      "tell_mechanism": "loyalty-pact",
+      "his_language": "Promise me we'll protect this before other people get opinions.",
+      "her_experience": "It sounds romantic and serious, and I feel pulled to keep us separate and safe.",
+      "expert_notices": "Pre-emptive loyalty pact, timed before any outside opinion exists so there is nothing specific to object to. She agrees to a general principle and discovers its applications later.",
+      "signal_strength": "faint leak",
+      "phase": "relational"
+    },
+    {
+      "tell_mechanism": "sole-exception",
+      "his_language": "I need you to be the one person who doesn't betray me. Everyone else has, in the end.",
+      "her_experience": "His honesty makes me want to save him, to be the different one. There's a list of people who let him down and I'd hate to end up on it.",
+      "expert_notices": "The demand stated outright: she is to be the exception to a universal rule of betrayal, which puts her loyalty permanently on trial and makes every past relationship of his a precedent she must not repeat.",
+      "signal_strength": "clear leak",
+      "phase": ""
+    }
+  ],
+  "victim_voice": [
+    {
+      "her_language": "I love his mom. She texts me novels about her garden and I text her novels back.",
+      "statement_kind": "voice sample",
+      "metaphor": "baseline (no metaphor)",
+      "expert_notices": "Warm, funny, specific. Her connections run through his family too."
+    },
+    {
+      "her_language": "I usually keep what I say to my counselor private, but my boyfriend wants to know and feels left out, and I hate that. Wouldn't telling him bring us closer?",
+      "statement_kind": "blind spot",
+      "metaphor": "Boundary-as-Wall",
+      "expert_notices": "Blind spot: She hears someone asking for something she usually keeps private as wanting to be closer to her. She treats his feeling left out as a reason to give up something private. She can keep counselling to herself and still be close to him."
+    },
+    {
+      "her_language": "He was ashamed he'd lied to me about losing his license. I'm hurt, but I still want to hear what my boyfriend was too scared to tell me.",
+      "statement_kind": "strength",
+      "metaphor": "baseline (no metaphor)",
+      "expert_notices": "Strength: She can hear something someone feels ashamed of and still make it easy for them to keep talking. Listening may help him disclose the full story and doesn't require excusing the lie."
+    },
+    {
+      "her_language": "I had like fifteen people over Saturday. I made way too much food, obviously. It was so fun.",
+      "statement_kind": "voice sample",
+      "metaphor": "baseline (no metaphor)",
+      "expert_notices": "Socially central and busy. The baseline a narrowing shows against, and it establishes she is not someone anyone would call isolated."
+    },
+    {
+      "her_language": "I can tell when something's off with him before he says a word. I'm good at that, it's my whole job basically.",
+      "statement_kind": "blind spot",
+      "metaphor": "Need-as-Summons",
+      "expert_notices": "Professional-grade perception, correctly described. The skill is real and it is continuously deployed on one person."
+    },
+    {
+      "her_language": "My boyfriend says I went behind his back when I told his brother he was struggling. I feel terrible. I was only worried about him. What can I do to fix it?",
+      "statement_kind": "strength",
+      "metaphor": "baseline (no metaphor)",
+      "expert_notices": "Strength: She asks what she can put right when her help makes things harder for someone. She can ask what would put things right after telling someone something he wanted private."
+    }
+  ],
+  "community_vocabulary": [],
+  "his_community_vocabulary": [
+    {
+      "snippet": "Apex predator",
+      "type": "phrase",
+      "translation": "Self-positioning at top of imagined social hierarchy"
+    },
+    {
+      "snippet": "On my purpose",
+      "type": "phrase",
+      "translation": "He's pursuing his mission rather than getting distracted by women or relationships"
+    },
+    {
+      "snippet": "You have feminine energy",
+      "type": "phrase",
+      "translation": "He's complimenting you for performing femininity as he defines it"
+    },
+    {
+      "snippet": "Look...",
+      "type": "vocabulary",
+      "translation": "Conversational opener common in manosphere speech"
+    },
+    {
+      "snippet": "I'm on TRT",
+      "type": "lifestyle marker",
+      "translation": "Testosterone replacement therapy — body-optimization commitment"
+    },
+    {
+      "snippet": "Morning pages",
+      "type": "lifestyle marker",
+      "translation": "Specific journaling practice from Julia Cameron"
+    },
+    {
+      "snippet": "Starting Strength",
+      "type": "lifestyle marker",
+      "translation": "Specific Mark Rippetoe powerlifting program"
+    },
+    {
+      "snippet": "5x5 / StrongLifts",
+      "type": "lifestyle marker",
+      "translation": "Specific powerlifting program"
+    },
+    {
+      "snippet": "She doesn't need a man",
+      "type": "phrase about a woman",
+      "translation": "Said critically — framing female self-sufficiency as a problem"
+    },
+    {
+      "snippet": "Chewing devices",
+      "type": "lifestyle marker",
+      "translation": "Specific gum or device for jaw exercise"
+    },
+    {
+      "snippet": "We're aligned",
+      "type": "phrase",
+      "translation": "Wellness-adjacent term that often signals masculine-leadership acceptance"
+    },
+    {
+      "snippet": "I'm focused on myself right now",
+      "type": "phrase",
+      "translation": "He's making himself unavailable for relationship engagement"
+    }
+  ]
+}

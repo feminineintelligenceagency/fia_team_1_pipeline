@@ -1,0 +1,147 @@
+{
+  "scenario_metadata": {
+    "scenario_id": "S3-015",
+    "setting": "romantic",
+    "target_register": "Bay Area Rationalist / EA",
+    "player_type": "No player (Mismatch)",
+    "victim_type": "Peacemaker",
+    "pairing": "",
+    "vocabulary_source": "client"
+  },
+  "primary_metaphors": [
+    "Self-as-Rational-Standard",
+    "Their-Needs-as-Imposition",
+    "Emotion-as-Irrationality",
+    "Feeling-as-Weakness",
+    "Their-Reaction-as-Overreaction"
+  ],
+  "player_canon_metaphors": [],
+  "victim_voice_principles": {
+    "voice principle": [
+      "She uses ordinary words for getting along and getting things settled: fair, okay, talk, hear, mean, work out.",
+      "She rarely calls someone selfish or mean. She spends more time on what they might have meant and what else was going on for them.",
+      "When something really upsets her, it often comes out in how long she's been thinking about it or what she keeps doing to sort it out. She gives the feeling less space than the problem she's trying to fix.",
+      "She names other people's wants plainly and softens her own. She speaks more firmly about what she can do for everyone than about what she'd like for herself.",
+      "She qualifies her account as she goes. She gives her version, remembers what the other person was dealing with, and adds that before she gets to her question.",
+      "She can be plain about what happened. The hesitation comes when she has to say what she thinks it meant or what she wants the other person to do about it."
+    ],
+    "strength": [
+      "She can hear why someone took it badly even when she sees it differently.",
+      "She gives people room to explain themselves before she makes up her mind about them.",
+      "She'll try someone else's way of doing things if she can see why it might work better for both of them.",
+      "She notices when everyone has agreed to something that still leaves the same person doing most of the work.",
+      "She keeps talking through a disagreement long enough to find what both people can agree on.",
+      "She looks for something she can take off someone's hands when she sees they're having a hard time."
+    ],
+    "blind spot": [
+      "She pays more attention to what got someone so worked up than to what people do differently after they yell.",
+      "She feels like she's taking care of the relationship when she keeps a disagreement to herself.",
+      "She keeps looking for a clearer way to say something the other person has already understood and chosen to leave unanswered.",
+      "She counts a deal as fair once both people can live with it, even if she's the one who gave up more to get there.",
+      "She waits for things to get better even when the same person keeps doing the thing that made them worse.",
+      "She can tell you what everyone needs to stay on speaking terms and leave out what she wants from them herself."
+    ]
+  },
+  "manipulation_vocabulary": [],
+  "victim_voice": [
+    {
+      "her_language": "He wasn't being mean, he's just— he says things really directly. He's always been like that.",
+      "statement_kind": "voice sample",
+      "metaphor": "baseline (no metaphor)",
+      "expert_notices": "Characterization declined mid-clause and swapped for a neutral trait. The behavior is unchanged; only the label moved."
+    },
+    {
+      "her_language": "I thought I was sticking up for my boyfriend when his dad grilled him about the job, but I can see why it felt like I cut him off. He'd barely started answering.",
+      "statement_kind": "strength",
+      "metaphor": "baseline (no metaphor)",
+      "expert_notices": "Strength: She can hear why someone took it badly even when she sees it differently. He was in the middle of giving his own answer when she spoke for him."
+    },
+    {
+      "her_language": "He hums when he's cooking and he doesn't even know he does it. I love that, it's so— I don't know. I love it.",
+      "statement_kind": "voice sample",
+      "metaphor": "baseline (no metaphor)",
+      "expert_notices": "Tender, and she can't land the adjective so she gives up and repeats herself. That is what fondness sounds like out loud."
+    },
+    {
+      "her_language": "He thinks my friend shouldn't come over after what she said about him, and I don't want to lose her. My boyfriend and I kept talking until we agreed we'll each speak to her ourselves.",
+      "statement_kind": "strength",
+      "metaphor": "baseline (no metaphor)",
+      "expert_notices": "Strength: She keeps talking through a disagreement long enough to find what both people can agree on. Speaking separately lets both people explain what happened in their own words."
+    },
+    {
+      "her_language": "I had dinner at Mara's Thursday, just the two of us. It was nice, it was good to, you know.",
+      "statement_kind": "voice sample",
+      "metaphor": "baseline (no metaphor)",
+      "expert_notices": "Small and quiet, trailing into nothing. Baseline a later narrowing would show against."
+    },
+    {
+      "her_language": "I want to move in, but I see where he's coming from about the lease. Trying a month together first feels fair to both of us, even if it delays things.",
+      "statement_kind": "strength",
+      "metaphor": "baseline (no metaphor)",
+      "expert_notices": "Strength: She'll try someone else's way of doing things if she can see why it might work better for both of them. A trial gives each of them a chance to see how living together works before signing."
+    }
+  ],
+  "community_vocabulary": [
+    {
+      "snippet": "Backpack instead of briefcase",
+      "type": "status signal",
+      "translation": "Standard community-aesthetic"
+    },
+    {
+      "snippet": "My priors are...",
+      "type": "phrase",
+      "translation": "Direct deployment of priors-framing in conversation"
+    },
+    {
+      "snippet": "Calibrated / well-calibrated",
+      "type": "vocabulary",
+      "translation": "Whether your probability estimates match outcomes — major rationalist virtue"
+    },
+    {
+      "snippet": "She was kind of a normie",
+      "type": "phrase about ex",
+      "translation": "Out-group framing of ex"
+    },
+    {
+      "snippet": "Sleep optimization",
+      "type": "phrase",
+      "translation": "Standard rationalist-optimization framing"
+    },
+    {
+      "snippet": "Polyamorous / poly",
+      "type": "vocabulary",
+      "translation": "Common relationship structure within community"
+    },
+    {
+      "snippet": "That's just motivated reasoning",
+      "type": "phrase",
+      "translation": "Same pattern — dismissing her view as self-serving"
+    },
+    {
+      "snippet": "Berkeley",
+      "type": "lifestyle marker",
+      "translation": "Central rationalist community location"
+    },
+    {
+      "snippet": "If you took the project seriously you'd...",
+      "type": "phrase",
+      "translation": "Cause-importance framing used to demand specific behavior"
+    },
+    {
+      "snippet": "Can we discuss this at object level instead of meta?",
+      "type": "phrase",
+      "translation": "Technique-framing used to redirect her concern"
+    },
+    {
+      "snippet": "Crypto / specific crypto positions",
+      "type": "lifestyle marker",
+      "translation": "EA-crypto crossover historically significant"
+    },
+    {
+      "snippet": "We're trying to save the world",
+      "type": "phrase",
+      "translation": "Cause-importance framing used to deflect interpersonal concerns"
+    }
+  ],
+  "his_community_vocabulary": []
+}

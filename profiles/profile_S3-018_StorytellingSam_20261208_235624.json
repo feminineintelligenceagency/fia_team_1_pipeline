@@ -1,0 +1,212 @@
+{
+  "scenario_metadata": {
+    "scenario_id": "S3-018",
+    "setting": "romantic",
+    "target_register": "Latino Catholic / Mexican American",
+    "player_type": "Storytelling Sam",
+    "victim_type": "Dreamer",
+    "pairing": "",
+    "vocabulary_source": "client"
+  },
+  "primary_metaphors": [
+    "Promise-as-Story-Told",
+    "Future-as-Vivid-Place",
+    "Investment-as-the-Hook"
+  ],
+  "player_canon_metaphors": [
+    {
+      "metaphor": "Future-as-Vivid-Place",
+      "lakoff": "THE PROMISED FUTURE IS A PLACE ALREADY IN SIGHT",
+      "description": "Conceptualizes the imagined future as a real, detailed destination they and the partner are heading toward - the house they'll have, the trip they'll take, the life they'll build. The future is framed as a place already half-real, painted in specifics, that draws the partner forward."
+    },
+    {
+      "metaphor": "Promise-as-Story-Told",
+      "lakoff": "A PROMISE IS A STORY TOLD",
+      "description": "Conceptualizes a promise as something said and enjoyed in the saying rather than as a commitment that binds future action - the promise lives fully in the moment of telling, like a story, and does not extend into obligation. Speaking the future is framed as an end in itself."
+    },
+    {
+      "metaphor": "Obstacles-as-Plot-Devices",
+      "lakoff": "NON-DELIVERY IS A PLOT COMPLICATION",
+      "description": "Conceptualizes the reasons their promises don't materialize as external complications in an unfolding story - timing wasn't right, something came up, the universe got in the way, just need to get past one more thing. Non-delivery is framed as narrative obstacle rather than as their choice not to act"
+    },
+    {
+      "metaphor": "Investment-as-the-Hook",
+      "lakoff": "HOPE IS SUNK CAPITAL",
+      "description": "Conceptualizes the partner's growing investment in the promised future as the thing that keeps the partner invested - the more they're bought in, the more committed they are, the harder it is for them to walk away from the shared dream. The partner's hope is framed as the line that holds the partner"
+    },
+    {
+      "metaphor": "Present-as-Mere-Prologue",
+      "lakoff": "THE PRESENT IS A PROLOGUE",
+      "description": "Conceptualizes the current state of the relationship as a temporary preamble before the real thing begins - this is just the rough start, the real life hasn't started yet, the good part is coming. The present is framed as a waiting room rather than as the relationship itself."
+    },
+    {
+      "metaphor": "Describing-It-as-Having-Done-It",
+      "lakoff": "THE PLAN IS A FINISHED BUILDING",
+      "description": "Conceptualizes the act of articulating a plan as equivalent to executing it - once it is described, worked out, or pictured in detail, it is spoken of as essentially handled, basically done, all set, as though conception itself discharges the work. The vivid telling collapses into the having-built, "
+    }
+  ],
+  "victim_voice_principles": {
+    "voice principle": [
+      "She uses words like could, still, and maybe when she can picture something turning out differently. She often talks about what would make the outcome worth caring about.",
+      "She rarely appeals to what people normally do or what would look sensible to everyone else. She explains what makes a choice matter to her.",
+      "She names strong feelings plainly and can get personal before she's given much background. She spends time on why something moved her as much as on what happened.",
+      "She describes herself through what she believes in and what she hopes will change. When something gets to her, she asks herself why it mattered so much in the first place.",
+      "She's often exact about what someone did and generous about what it might mean. She can state the hurtful part in a short sentence and spend longer on what she thinks was going on with them.",
+      "She asks more questions about what an experience meant to her than about what she should ask of the other person. Her sentences get longer when she's trying to work out why she's still thinking about it."
+    ],
+    "strength": [
+      "She can picture what would make life better for people who've gotten used to how things are.",
+      "She takes an idea seriously long enough to see what could work about it.",
+      "She can put into words why something mattered to her long after it was over.",
+      "She can hear someone talk about what they wanted to be and take that part of them seriously.",
+      "She's willing to care about something even if the people around her think it's silly.",
+      "She's willing to say when something moved her and tell someone what it brought up for her."
+    ],
+    "blind spot": [
+      "She stays to see how a relationship she believes was meant to happen will turn out when she already knows what it's like to be in it.",
+      "She takes the best she's seen in someone as who they really are and puts the rest down to what they've been through.",
+      "She takes how strongly she feels about someone as a sign that they feel just as strongly about her.",
+      "She takes hearing something private as proof that someone trusted her enough to say something hard.",
+      "She takes the trouble they're still having as a reason to give more of herself to the relationship.",
+      "She takes a coincidence as another reason to trust what she already feels, even when the person gives her reason to doubt it."
+    ]
+  },
+  "manipulation_vocabulary": [
+    {
+      "tell_mechanism": "promise-as-told (he says it so it's real)",
+      "his_language": "I'm going to take you to Italy next year. I mean it. Amalfi, the lemon groves, the whole thing. I've got it all planned out in my head.",
+      "her_experience": "He promises these wonderful trips and plans, describes them so vividly and confidently that they feel real and certain. The way he talks about our future makes me feel secure about where we're headed.",
+      "expert_notices": "Promise-as-Story-Told: vivid promising substitutes for doing (Deception9); the confident telling feels like commitment. Future tense. The not-yet invisible. She reads security. Residue (promises that don't arrive) dormant.",
+      "signal_strength": "cover",
+      "phase": ""
+    },
+    {
+      "tell_mechanism": "vivid-future (paints the dream)",
+      "his_language": "I can picture the whole thing. The little place by the water, your studio out back full of light, me making coffee. We're going to build that.",
+      "her_experience": "He paints our future in such vivid detail, the house, my studio, all of it, like he can already see it. No one's ever dreamed up a whole life with me. It feels like being chosen.",
+      "expert_notices": "Future-as-Vivid-Place: a richly imagined future (creativity/dreams, future tense) substituting for present commitment. The vividness IS the hook. CONTRAST: Sam floods the IMAGINATION with a future; Charlie floods the SENSES with the now. She reads devotion. Residue (waiting) dormant.",
+      "signal_strength": "cover",
+      "phase": ""
+    },
+    {
+      "tell_mechanism": "future-painting",
+      "his_language": "I've already picked out the spot where I'm going to propose. Not telling you when, just that I've seen it.",
+      "her_experience": "My chest feels full knowing he's that sure, that he's pictured the actual spot. It feels like he's already chosen me.",
+      "expert_notices": "He offers a vivid future event (proposal) as a promise with no timeline. The certainty feels like commitment, but he's asking for investment now in exchange for an unspecified someday.",
+      "signal_strength": "cover",
+      "phase": ""
+    },
+    {
+      "tell_mechanism": "folding-her-into-the-plan",
+      "his_language": "I want you to help me pick out the couch. It's for us, so it has to be something you actually want to sit on.",
+      "her_experience": "He's furniture shopping for us. It's such a normal, domestic thing. It makes all the big promises feel real.",
+      "expert_notices": "He uses a mundane practical detail to anchor the larger fantasy, making the future feel tangible though nothing's been bought.",
+      "signal_strength": "cover",
+      "phase": ""
+    },
+    {
+      "tell_mechanism": "vision-as-commitment",
+      "his_language": "I've thought about what I'm going to say to your dad when I ask for his blessing. I want him to know how serious I am.",
+      "her_experience": "He's thought about asking my dad. He's thought about the words. That's not casual. That's a man who's already decided.",
+      "expert_notices": "He narrates a social script that signals serious intent without any action. The story of the future does the work of a plan.",
+      "signal_strength": "cover",
+      "phase": ""
+    },
+    {
+      "tell_mechanism": "premature-we",
+      "his_language": "Our kids are going to have your eyes. I just feel it. That's the first thing I pictured when I saw you.",
+      "her_experience": "He's already seeing our family. It's so fast, but the way he says it with such certainty, it doesn't feel like a line. It feels like he just knows.",
+      "expert_notices": "He introduces long-term family imagery to accelerate bonding. The speed and certainty are the hook.",
+      "signal_strength": "cover",
+      "phase": ""
+    },
+    {
+      "tell_mechanism": "future-painting",
+      "his_language": "I already know where your wedding ring is going to sit on your finger. I've pictured it a hundred times.",
+      "her_experience": "He's pictured my hand with a ring on it. It's so intimate, so specific. He's visualized the actual moment.",
+      "expert_notices": "He uses a hyper-specific physical detail to make the proposal fantasy feel real, substituting for any concrete plan.",
+      "signal_strength": "cover",
+      "phase": ""
+    },
+    {
+      "tell_mechanism": "superficial charm (dazzles, little underneath)",
+      "his_language": "I'm a big dreamer, always have been. Most people are too scared to imagine big. Not us. We're going to have the kind of life people write about.",
+      "her_experience": "He's such a charming dreamer, full of big visions for a remarkable life together. His optimism is infectious and makes me believe we're destined for something extraordinary.",
+      "expert_notices": "Superficiality9/Charm8: dazzling big-dreamer charm with little follow-through substrate (Goal-Persistence2). The grand vision is the product. She reads infectious optimism/destiny. Residue (the dreams stay dreams) dormant.",
+      "signal_strength": "faint leak",
+      "phase": ""
+    },
+    {
+      "tell_mechanism": "premature-we",
+      "his_language": "We're going to have a dog. I already know what breed. I just need you to pick the name.",
+      "her_experience": "He's already picked our future dog's breed. It's such a small thing, but it makes me feel like he's already planning our whole life.",
+      "expert_notices": "He uses a pet to create a future household, a low-stakes high-warmth symbol of a shared home that costs nothing to imagine.",
+      "signal_strength": "faint leak",
+      "phase": ""
+    },
+    {
+      "tell_mechanism": "sliding-timeline",
+      "his_language": "The wedding won't be this year. But that's because I want it to be exactly what you deserve, and that takes time.",
+      "her_experience": "He's not canceling it, he's just being careful. He wants it to be perfect. I'd rather wait for something amazing than rush into something small.",
+      "expert_notices": "He transforms his inability to commit to a date into a virtue, causing her to feel grateful for his high standards.",
+      "signal_strength": "faint leak",
+      "phase": ""
+    },
+    {
+      "tell_mechanism": "draws her planning (investment hook)",
+      "his_language": "Send me that list of names you like. No reason. Okay, maybe a reason. I like that you think about that stuff too. Our family.",
+      "her_experience": "He asked me to start thinking about baby names and planning, said he loves that I picture a family with him. Being invited that deeply into his vision of the future makes me feel like a true partner in building something.",
+      "expert_notices": "Investment-as-the-Hook: inviting her to invest in the fantasy (names, planning) deepens her commitment to a future that won't arrive. She invests emotionally. Residue (over-invested, waiting) dormant.",
+      "signal_strength": "faint leak",
+      "phase": ""
+    },
+    {
+      "tell_mechanism": "sliding-timeline",
+      "his_language": "I know I said things would be different by now. They're going to be. I just need a little more time to get it right for you.",
+      "her_experience": "He's asking for more time, and he says it's because he wants it to be right for me. It's hard to be mad at someone who's trying to make you happy.",
+      "expert_notices": "He uses the more time request repeatedly, always framed as a kindness. The pattern of delay is obscured by each sincere request.",
+      "signal_strength": "clear leak",
+      "phase": ""
+    }
+  ],
+  "victim_voice": [
+    {
+      "her_language": "My sister says our mom will always expect her to drop everything. I keep thinking she could have a life of her own if we took turns being the one Mom calls.",
+      "statement_kind": "strength",
+      "metaphor": "baseline (no metaphor)",
+      "expert_notices": "Strength: She can picture what would make life better for people who've gotten used to how things are. A rotation could give her sister time she can count on."
+    },
+    {
+      "her_language": "He told me why he stopped seeing his daughter. He wouldn't have let me in like that unless he trusted me.",
+      "statement_kind": "blind spot",
+      "metaphor": "Disclosure-as-Gift",
+      "expert_notices": "Blind spot: She takes hearing something private as proof that someone trusted her enough to say something hard. Telling the story could be easier for him than she imagines."
+    },
+    {
+      "her_language": "My boss says thanking the laid-off staff by name is sentimental. Maybe it is. I still think they should hear that their years here mattered to somebody.",
+      "statement_kind": "strength",
+      "metaphor": "baseline (no metaphor)",
+      "expert_notices": "Strength: She's willing to care about something even if the people around her think it's silly. They contributed to the work regardless of the decision to lay them off."
+    },
+    {
+      "her_language": "He keeps saying he might leave, but I still believe in us. Is it naive to think we're meant to find our way back?",
+      "statement_kind": "blind spot",
+      "metaphor": "Love-as-Destiny",
+      "expert_notices": "Blind spot: She stays to see how a relationship she believes was meant to happen will turn out when she already knows what it's like to be in it. His repeated talk of leaving matters to the decision she faces now."
+    },
+    {
+      "her_language": "My coworker says missing every bedtime is just part of night shifts. Our boss rolled his eyes, but I keep picturing what one early night from each of us could mean to her kid.",
+      "statement_kind": "strength",
+      "metaphor": "baseline (no metaphor)",
+      "expert_notices": "Strength: She can picture what would make life better for people who've gotten used to how things are. Sharing even a few earlier nights could create real time with her child."
+    },
+    {
+      "her_language": "He forgot my birthday, then I saw his name in the dedication of the book I'd just bought. Of all days, doesn't the timing mean something?",
+      "statement_kind": "blind spot",
+      "metaphor": "Coincidence-as-Omen",
+      "expert_notices": "Blind spot: She takes a coincidence as another reason to trust what she already feels, even when the person gives her reason to doubt it. The dedication happened independently of his behavior."
+    }
+  ],
+  "community_vocabulary": [],
+  "his_community_vocabulary": []
+}

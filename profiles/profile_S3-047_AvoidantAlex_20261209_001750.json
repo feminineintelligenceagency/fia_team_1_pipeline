@@ -1,0 +1,149 @@
+{
+  "scenario_metadata": {
+    "scenario_id": "S3-047",
+    "setting": "romantic",
+    "target_register": "Mainstream liberal professional",
+    "player_type": "No player (Mismatch)",
+    "victim_type": "Achiever",
+    "pairing": "",
+    "vocabulary_source": "client"
+  },
+  "primary_metaphors": [
+    "Intimacy-as-Engulfment",
+    "Distance-as-the-Cure-for-Closeness",
+    "Independence-as-Survival",
+    "Warmth-as-Rationed-Resource",
+    "Self-Work-as-Indefinite-Deferral",
+    "Commitment-as-Trap"
+  ],
+  "player_canon_metaphors": [],
+  "victim_voice_principles": {
+    "voice principle": [
+      "She uses everyday words about goals, results, effort and deadlines: earn, work for, put in the hours, on track, next step, prove.",
+      "She gives numbers and dates. She'll tell you how many hours, which month, and what exactly was agreed.",
+      "She has few words for being hurt or needing comfort. A strong feeling comes out as what she'll do differently next time or how much harder she's going to work.",
+      "She talks about herself through what she's accomplished and what she's working toward. When something falls short, she takes the blame quickly.",
+      "She describes other people by what they've achieved, who they know, and what they think of her work. She repeats praise and criticism she got almost word for word.",
+      "She often talks about the important person as a mentor: someone further along who promised to help her career or her dreams.",
+      "Her account goes in order: what was agreed, what she did, what happened. It often ends on her plan for next time."
+    ],
+    "strength": [
+      "She does what she said she'd do by the day she said she'd do it.",
+      "She keeps working at something hard long after most people would've quit.",
+      "She owns a mistake fast and fixes it before anyone asks.",
+      "She asks for honest feedback and then actually uses it.",
+      "She says out loud what she wants and isn't embarrassed to want a lot.",
+      "She notices who actually did the work and makes sure they get the credit."
+    ],
+    "blind spot": [
+      "She treats a relationship that isn't working as something she hasn't worked hard enough on yet.",
+      "She assumes anyone who's gotten somewhere must have earned it.",
+      "She thinks she got the agreement wrong when someone quietly changes it.",
+      "She blames herself for falling short when the bar keeps getting raised.",
+      "She's so pleased to be picked that she doesn't ask whether she wants what she won.",
+      "She takes harsh criticism as proof that somebody believes in her."
+    ]
+  },
+  "manipulation_vocabulary": [],
+  "victim_voice": [
+    {
+      "her_language": "I got the promotion in March, which was like two years ahead of when they told me it would happen.",
+      "statement_kind": "voice sample",
+      "metaphor": "baseline (no metaphor)",
+      "expert_notices": "Baseline competence, stated as a margin against a timetable rather than as pride. Establishes she is high-functioning and measures herself on schedule, which is what the later goalpost rows erode. No tell."
+    },
+    {
+      "her_language": "He says the fellowship's out of reach. It's my goal, and I've put in the hours. How do I tell him I'm applying without making it sound like a negotiation?",
+      "statement_kind": "strength",
+      "metaphor": "baseline (no metaphor)",
+      "expert_notices": "Strength: She says out loud what she wants and isn't embarrassed to want a lot. She has prepared and needn't lower her goal before she tries."
+    },
+    {
+      "her_language": "My boss said my interview was fine and to leave it alone. I asked which answer cost me the job and practiced giving that answer without the three-minute detour.",
+      "statement_kind": "strength",
+      "metaphor": "baseline (no metaphor)",
+      "expert_notices": "Strength: She asks for honest feedback and then actually uses it. She took the supervisor’s answer and turned it into a concrete revision."
+    },
+    {
+      "her_language": "I've failed the nursing boards twice and my mom says to take the office job my uncle offered. I cut back to part-time and I'm doing forty practice questions a night until February.",
+      "statement_kind": "strength",
+      "metaphor": "baseline (no metaphor)",
+      "expert_notices": "Strength: She keeps working at something hard long after most people would've quit. Two failures and family pressure to take an easier job. She changes her method and keeps going, with a concrete plan and deadline."
+    },
+    {
+      "her_language": "My boss tried to give me sole credit for the grant. My coworker wrote thirty of the forty pages. I added her name to the announcement after he told me to leave it.",
+      "statement_kind": "strength",
+      "metaphor": "baseline (no metaphor)",
+      "expert_notices": "Strength: She notices who actually did the work and makes sure they get the credit. Being offered extra credit doesn't entitle her to take her coworker's share."
+    },
+    {
+      "her_language": "I miscalculated my sister's buyout by $800 because I rushed the math. She'd already said she'd never do business with me again. I sent her the $800 and the corrected spreadsheet before she'd noticed.",
+      "statement_kind": "strength",
+      "metaphor": "baseline (no metaphor)",
+      "expert_notices": "Strength: She owns a mistake fast and fixes it before anyone asks. She was responsible for the figures and can make her sister whole without waiting to be asked."
+    }
+  ],
+  "community_vocabulary": [],
+  "his_community_vocabulary": [
+    {
+      "snippet": "Raw milk",
+      "type": "lifestyle marker",
+      "translation": "Unpasteurized milk — illegal in many states; accessing it signals worldview commitment"
+    },
+    {
+      "snippet": "5 AM club / 4 AM club",
+      "type": "lifestyle marker",
+      "translation": "Waking extremely early as discipline marker"
+    },
+    {
+      "snippet": "I just got back from Dubai",
+      "type": "lifestyle marker",
+      "translation": "Tate-adjacency — Andrew Tate's base"
+    },
+    {
+      "snippet": "Leading the pride",
+      "type": "phrase",
+      "translation": "Lion imagery applied to leading partner/family"
+    },
+    {
+      "snippet": "Grounding / earthing",
+      "type": "lifestyle marker",
+      "translation": "Walking barefoot on grass for body electrical balance"
+    },
+    {
+      "snippet": "Bucharest / Romania",
+      "type": "lifestyle marker",
+      "translation": "Tate's earlier base — signals Tate-adjacency for older red-pill"
+    },
+    {
+      "snippet": "She's high-mileage",
+      "type": "phrase about a woman",
+      "translation": "Coded reference to her sexual history — body-count concept dressed up"
+    },
+    {
+      "snippet": "Starting Strength",
+      "type": "lifestyle marker",
+      "translation": "Specific Mark Rippetoe powerlifting program"
+    },
+    {
+      "snippet": "I value traditional things",
+      "type": "phrase",
+      "translation": "Coded for traditional gender role expectations"
+    },
+    {
+      "snippet": "Carnivore diet",
+      "type": "lifestyle marker",
+      "translation": "Eats only meat and animal products — strong manosphere signal"
+    },
+    {
+      "snippet": "Apex predator",
+      "type": "phrase",
+      "translation": "Self-positioning at top of imagined social hierarchy"
+    },
+    {
+      "snippet": "I have goals",
+      "type": "phrase",
+      "translation": "Standard self-positioning suggesting he's pre-occupied with goals"
+    }
+  ]
+}

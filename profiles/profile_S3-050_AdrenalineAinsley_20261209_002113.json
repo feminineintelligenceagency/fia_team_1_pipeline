@@ -1,0 +1,274 @@
+{
+  "scenario_metadata": {
+    "scenario_id": "S3-050",
+    "setting": "romantic",
+    "target_register": "Black Professional",
+    "player_type": "Adrenaline Ainsley",
+    "victim_type": "Intellectual",
+    "pairing": "",
+    "vocabulary_source": "client"
+  },
+  "primary_metaphors": [
+    "The-High-as-a-Place-to-Get-To",
+    "Intensity-as-the-Only-Real"
+  ],
+  "player_canon_metaphors": [
+    {
+      "metaphor": "Ordinary-Life-as-Deadness",
+      "lakoff": "ORDINARY LIFE IS DEATH",
+      "description": "Conceptualizes calm, routine, and stability as a form of death or sleep - things are flat, dead, numb, gray, suffocating, not really living. The steady periods of a relationship are framed as deadness to be escaped rather than as peace."
+    },
+    {
+      "metaphor": "Intensity-as-the-Only-Real",
+      "lakoff": "REALITY IS A HEIGHT ON A SCALE",
+      "description": "Conceptualizes peak experiences as the only authentic reality and everything else as lesser or fake - the edge is where truth is, the high is real life, ordinary moments don't count. Intense states are framed as the real and calm states as the unreal."
+    },
+    {
+      "metaphor": "Craving-as-External-Force",
+      "lakoff": "CRAVING IS AN EXTERNAL FORCE",
+      "description": "Conceptualizes the pull toward the high - whether substance, risk, gambling, a new infatuation, or crisis - as a force that acts upon them rather than a choice they make. It pulls, grabs, drives, takes over, calls to them, positioning their will as the passive object."
+    },
+    {
+      "metaphor": "Steady-Love-as-Cage",
+      "lakoff": "STEADY LOVE IS A CAGE",
+      "description": "Conceptualizes the partner's reliability and the relationship's stability as a confinement that deadens them - they feel trapped, tied down, fenced in, domesticated, like they're losing themselves. The partner's steadiness is framed as the bars rather than the foundation."
+    },
+    {
+      "metaphor": "Relapse-as-Slip",
+      "lakoff": "RELAPSE IS AN ACCIDENTAL FALL",
+      "description": "Conceptualizes returning to the high - using, betting, the dangerous behavior, the affair, the crisis - as an accidental loss of footing rather than a series of decisions. They slipped, stumbled, fell back, slid, removing intention from the return."
+    },
+    {
+      "metaphor": "The-High-as-a-Place-to-Get-To",
+      "lakoff": "THE HIGH IS A PLACE",
+      "description": "Conceptualizes intensity as a destination one travels toward and ordinary life as the dull ground one has to leave to reach it - the rush is out there, one goes after it, chases it down, gets back out, has to find it. Aliveness is located somewhere other than here, so the present is structured as a "
+    }
+  ],
+  "victim_voice_principles": {
+    "voice principle": [
+      "She uses everyday words about what fits, what follows, what changed, and how somebody knows. She separates what she saw from what she worked out afterward.",
+      "She uses few words for wanting comfort or feeling exposed. When she's badly rattled, she's more likely to tell you which detail she keeps coming back to than how much it hurt.",
+      "She talks about herself through what she checked and why her conclusion made sense to her. When she second-guesses herself, she tends to go back over her reasoning.",
+      "She describes people by what they said, what they did, and how well the two line up. Broad judgments about someone interest her less than the reasoning behind them.",
+      "Her longer sentences tend to separate questions that got tangled together. She'll pin down when something happened, qualify what she can say for sure, or go back and correct a detail that changes the conclusion.",
+      "Her questions usually ask for the missing step. She wants to know how someone got from what they observed to what they're sure it means.",
+      "She sounds deliberate. She tends to say what she checked before acting and what she's waiting to find out before deciding."
+    ],
+    "strength": [
+      "She can separate questions people keep trying to answer all at once.",
+      "She asks how people know something even when everyone in the room already agrees on it.",
+      "She can find the detail that would tell her which of two explanations makes sense.",
+      "She'll give an answer she dislikes the same careful hearing she gives the one she hoped for.",
+      "She sticks with a hard question long enough to find the part nobody has explained yet.",
+      "She goes back over her own thinking until she can say which part she's sure of and which part she's guessing at.",
+      "She answers a feeling with a fact."
+    ],
+    "blind spot": [
+      "She treats what people do after she starts asking questions as more evidence of what they were doing all along.",
+      "She goes back over her reasoning when a conclusion feels off and gives less thought to whether the information she started with was any good.",
+      "She sets aside how uneasy she feels while she waits for a reason she can explain.",
+      "She takes a story whose details fit together as a story whose details are true.",
+      "She feels like she's gotten somewhere with a problem once she can explain it, even when nothing about it has changed.",
+      "She trusts what she made of something she saw for herself and gives less thought to how she came to see that particular part."
+    ]
+  },
+  "manipulation_vocabulary": [
+    {
+      "tell_mechanism": "us-vs-the-sleepwalkers",
+      "his_language": "We're not going to be those people who look back and regret not doing the thing. We're going to do the thing.",
+      "her_experience": "He said 'we' like it was already decided. It made me feel like I had a partner in crime who would pull me out of my comfort zone.",
+      "expert_notices": "He uses inclusive language to bond her to a future of perpetual action. She feels supported, not yet aware that 'doing the thing' is a relentless standard.",
+      "signal_strength": "cover",
+      "phase": ""
+    },
+    {
+      "tell_mechanism": "intensity-as-aliveness",
+      "his_language": "I wasn't sure about tonight, honestly. And then I saw you, and now I'm not tired at all. Funny how that works.",
+      "her_experience": "He said he was tired until he saw me. It's flattering, like I have an energy he needs. It makes me feel important to him.",
+      "expert_notices": "He attributes his energy directly to her presence. She feels powerful, not yet aware this puts her in charge of keeping him stimulated.",
+      "signal_strength": "cover",
+      "phase": ""
+    },
+    {
+      "tell_mechanism": "intensity-as-aliveness",
+      "his_language": "Let's not overthink it. The best nights come from the decisions you don't plan. You just have to jump.",
+      "her_experience": "He's always telling me to stop thinking and just do it. It's freeing. It makes me feel like I'm finally letting go of my anxiety.",
+      "expert_notices": "He frames hesitation as overthinking and impulsivity as courage. She feels liberated, not yet aware her own judgment is being systematically overridden in favor of his impulse.",
+      "signal_strength": "cover",
+      "phase": ""
+    },
+    {
+      "tell_mechanism": "intensity-as-aliveness",
+      "his_language": "I don't remember the last time I felt this awake. It's like I've been sleepwalking for years and you just shook me.",
+      "her_experience": "He said I woke him up. It's the most incredible compliment. It makes me feel essential to him.",
+      "expert_notices": "He positions her as the antidote to his prior numbness. She feels special and powerful, not yet aware this puts her in charge of keeping him awake.",
+      "signal_strength": "cover",
+      "phase": ""
+    },
+    {
+      "tell_mechanism": "intensity-as-aliveness",
+      "his_language": "Get up, we're leaving. There's a place I want to take you. Don't ask, just trust me.",
+      "her_experience": "I just grabbed my jacket and followed. He was so sure and in such a hurry that it felt like being let in on a secret, like I was the one chosen for whatever this was.",
+      "expert_notices": "He uses urgency and confident leading to create a rush of intimacy. She feels chosen and trusting, not yet aware that her ability to pause and ask is being bypassed.",
+      "signal_strength": "cover",
+      "phase": ""
+    },
+    {
+      "tell_mechanism": "risk-as-romance",
+      "his_language": "I'm not worried. I've got you. And you've got me. We'll figure it out.",
+      "her_experience": "He said it so casually, like we were a team who could handle anything. It made me feel safe, even though the plan was a little crazy.",
+      "expert_notices": "He uses inclusive language to create shared resilience in the face of risk. She feels safe in the partnership, not yet aware she may be the one doing the figuring out.",
+      "signal_strength": "cover",
+      "phase": ""
+    },
+    {
+      "tell_mechanism": "intensity-as-aliveness",
+      "his_language": "I was having a completely average day. And then I saw you, and everything just sharpened.",
+      "her_experience": "He says I make his day sharper. It makes me feel like I'm his focus, the thing that brings his world into clarity.",
+      "expert_notices": "He credits her with altering his perception of reality. She feels uniquely powerful, not yet aware she'll be expected to keep providing this effect.",
+      "signal_strength": "cover",
+      "phase": ""
+    },
+    {
+      "tell_mechanism": "us-vs-the-sleepwalkers",
+      "his_language": "I'd go crazy if I had to live their life. The same thing every day, forever. I need to feel like I'm moving.",
+      "her_experience": "He said it with such conviction. It's attractive. I don't want to be the one who holds him back.",
+      "expert_notices": "He expresses contempt for routine and stability. She feels pressure to be his partner in motion, not yet aware her desire for stillness will be interpreted as holding him back.",
+      "signal_strength": "faint leak",
+      "phase": ""
+    },
+    {
+      "tell_mechanism": "needs-the-reckless (Sensation seed)",
+      "his_language": "I don't feel properly alive unless there's a bit of risk in it. Safe and steady just feels like being asleep. Come do this with me, you'll feel more alive than you have all year.",
+      "her_experience": "He genuinely doesn't seem to feel alive without something risky on, and he makes it sound so thrilling that I keep saying yes. It's exhilarating, though a small part of me wonders how far it'll go.",
+      "expert_notices": "Seeded from Sensation-seeking10 ('don't feel alive unless doing something reckless', 'addicted to chaos'): early-stage, the recklessness still reads as thrilling invitation, her 'where's the ceiling' is the faint seam. Residue (escalation, chaos-management) dormant.",
+      "signal_strength": "faint leak",
+      "phase": ""
+    },
+    {
+      "tell_mechanism": "us-vs-the-sleepwalkers",
+      "his_language": "I feel sorry for people who never get to experience this. Sitting at home on a Friday, thinking they're happy.",
+      "her_experience": "He looked around and said that. It made me feel like we knew the secret to life, the ones who were actually living it.",
+      "expert_notices": "He creates an us-vs-them narrative around lifestyle. She feels chosen, not yet aware that normal contentment is being framed as failure.",
+      "signal_strength": "faint leak",
+      "phase": ""
+    },
+    {
+      "tell_mechanism": "the-next-high",
+      "his_language": "That was so good. I'm already chasing that feeling again. Don't you want to feel it again?",
+      "her_experience": "He's so hungry for repetition. It's also kind of sexy how much he wants me.",
+      "expert_notices": "He asks a leading question to manufacture consensus for escalation. She feels complicit and excited, not yet aware she's being trained to chase his highs.",
+      "signal_strength": "faint leak",
+      "phase": ""
+    },
+    {
+      "tell_mechanism": "escalation",
+      "his_language": "I know we said we'd stop after this one. But one more? I'm not tired. Are you tired?",
+      "her_experience": "I was exhausted, but saying yes to going home would have meant being the boring one. So I laughed and ordered another.",
+      "expert_notices": "He uses subtle social pressure to frame his desire to continue as the normal choice and her limit as a weakness. She agrees to avoid seeming boring.",
+      "signal_strength": "faint leak",
+      "phase": ""
+    }
+  ],
+  "victim_voice": [
+    {
+      "her_language": "He says my sister never invited him. She says he turned her down. I asked to see the reply because that would tell me more than asking either of them again.",
+      "statement_kind": "strength",
+      "metaphor": "baseline (no metaphor)",
+      "expert_notices": "Strength: She can find the detail that would tell her which of two explanations makes sense. A reply declining an invitation fits one account and directly contradicts the other."
+    },
+    {
+      "her_language": "I went back over the dates he gave me for the work trip three times. They still don't line up with the hotel charge on our card. Where is my reasoning off?",
+      "statement_kind": "blind spot",
+      "metaphor": "Mind-as-Machine",
+      "expert_notices": "Blind spot: She goes back over her reasoning when a conclusion feels off and gives less thought to whether the information she started with was any good. The dates and the hotel charge do not match. She looks for the error in her own reasoning and does not consider that the dates he gave are wrong."
+    },
+    {
+      "her_language": "I'd assumed my ex told our friends why I left him. What I actually know is that he told them the date I moved out, nothing else.",
+      "statement_kind": "strength",
+      "metaphor": "baseline (no metaphor)",
+      "expert_notices": "Strength: She goes back over her own thinking until she can say which part she's sure of and which part she's guessing at. Hearing someone knew the date doesn't establish that they heard the reason."
+    },
+    {
+      "her_language": "He still makes fun of my job, but I finally worked out he only does it when his friends are around to laugh. At least we're getting somewhere.",
+      "statement_kind": "blind spot",
+      "metaphor": "Understanding-as-Grip",
+      "expert_notices": "Blind spot: She feels like she's gotten somewhere with a problem once she can explain it, even when nothing about it has changed. She has found when he mocks her job. He still does it, and knowing the pattern has not changed anything."
+    },
+    {
+      "her_language": "My boyfriend says the landlord raised our rent. The landlord says he agreed to pay extra for parking. I asked for his copy of the lease, since that would show which it was.",
+      "statement_kind": "strength",
+      "metaphor": "baseline (no metaphor)",
+      "expert_notices": "Strength: She can find the detail that would tell her which of two explanations makes sense. The lease or addendum ought to show whether the charge is rent or a separate expense."
+    },
+    {
+      "her_language": "I worked it out twice using the price he said he paid. We should still have money left, but the account's empty. Where's the mistake in my math?",
+      "statement_kind": "blind spot",
+      "metaphor": "Mind-as-Machine",
+      "expert_notices": "Blind spot: She goes back over her reasoning when a conclusion feels off and gives less thought to whether the information she started with was any good. The price he gave her may be wrong."
+    }
+  ],
+  "community_vocabulary": [
+    {
+      "snippet": "Martha's Vineyard",
+      "type": "lifestyle marker",
+      "translation": "Historic Black professional summer destination"
+    },
+    {
+      "snippet": "The Boulé / Sigma Pi Phi",
+      "type": "lifestyle marker",
+      "translation": "Invitation-only top Black professional fraternity"
+    },
+    {
+      "snippet": "American Beach Florida",
+      "type": "lifestyle marker",
+      "translation": "Historic Black beach community in Florida"
+    },
+    {
+      "snippet": "Are you Greek?",
+      "type": "question",
+      "translation": "He's asking whether you joined a Divine Nine sorority or fraternity"
+    },
+    {
+      "snippet": "Top Ladies of Distinction",
+      "type": "lifestyle marker",
+      "translation": "Specific Black women's professional service organization"
+    },
+    {
+      "snippet": "Do you have a place up top?",
+      "type": "question",
+      "translation": "Up top' means Martha's Vineyard — he's asking if you own property there"
+    },
+    {
+      "snippet": "Are you in the Links?",
+      "type": "question",
+      "translation": "Asked of women — he's checking invitation-only Black women's service organization"
+    },
+    {
+      "snippet": "The calls",
+      "type": "lifestyle marker",
+      "translation": "Specific Greek-life vocal signals"
+    },
+    {
+      "snippet": "Tuskegee",
+      "type": "lifestyle marker",
+      "translation": "Specific HBCU with engineering and aviation legacy"
+    },
+    {
+      "snippet": "I had to code-switch all day",
+      "type": "phrase",
+      "translation": "Performed cultural labor of shifting linguistic registers"
+    },
+    {
+      "snippet": "She's Sidwell",
+      "type": "phrase about a woman",
+      "translation": "She went to or her kids go to Sidwell Friends"
+    },
+    {
+      "snippet": "Brookland (DC)",
+      "type": "lifestyle marker",
+      "translation": "Historic Black DC neighborhood"
+    }
+  ],
+  "his_community_vocabulary": []
+}

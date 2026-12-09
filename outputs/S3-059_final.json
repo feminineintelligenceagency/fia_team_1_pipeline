@@ -1,0 +1,664 @@
+{
+  "scenario_id": "S3-059",
+  "player_type": "Avoidant Alex",
+  "cast_type_internal": "Avoidant Alex",
+  "victim_type": "Leader",
+  "setting": "romantic",
+  "pairing": "",
+  "scenario": {
+    "scenario_id": "S3-059",
+    "architecture_name": "He is making himself necessary through help, money, and special language while keeping the terms of closeness vague.",
+    "culture": "Recovery / 12-Step",
+    "demographics": "45-54, Black, Working class, US-born, Heterosexual/straight, Cisgender, Unaffiliated (atheist/agnostic/nothing in particular), Monogamous",
+    "cultural_context": "Recovery / 12-Step",
+    "geographic_setting": "Phoenix, Arizona, urban recovery community",
+    "core_behaviors": [
+      "offers to take over meeting logistics she already had handled",
+      "pays for supplies and delays repayment",
+      "keeps contact running through him while she is at work",
+      "uses protector language and fast couple language after only three weeks"
+    ],
+    "satellite_signals": "He has more time and social standing in the recovery room, has the truck, and creates a small financial debt around a meeting budget she signed for.",
+    "dismissible_red_flags": "Everything he does looks helpful in the moment: he buys supplies, gives rides, fixes a car problem, and talks like he admires her competence. A general reader could see it as early romance and recovery people helping each other.",
+    "scenario_text": "I (50F, Black) am a bus dispatcher, and Darren (52M, white) is a maintenance mechanic. We’ve been dating three weeks after meeting at a 12-step meeting, which is a recovery support meeting. Last Saturday I chaired our monthly speaker night at the Alano club, a clubhouse where meetings rent rooms, so I was responsible for the speaker, coffee, chairs, and locking up.\n\nDarren has more years in the program than I do and knows almost everybody there. On Wednesday he offered to handle the coffee and rides so I could focus on the speaker. I had a checklist, but I figured he knew the routine. I told him I still needed names and times by Friday because the meeting starts whether my week is smooth or not. He said, \"When I show up, I show up all the way.\"\n\nHe bought the coffee, picked up the speaker in his truck, set up the chairs, and paid for the extra cups when we ran short. He also kept texting me at work on Friday asking what else he could take off my plate. I answered between dispatch calls because I didn’t want two people making different plans. By the time I got there Saturday, he had changed the chair layout and put out his own printed readings.\n\nAfter cleanup, I tried to hand him cash from the meeting envelope for the supplies. He waved it off and said we could settle up next time. Then he said, \"We could be the couple that keeps Saturday night solid.\" That landed good, because I don’t ask for help unless it moves the plan forward.\n\nEarlier this week my car battery died, and he came over with jumper cables before I called roadside assistance. He texted afterward that I didn’t have to carry everything by myself, which I took as a good sign.\n\nMy sponsor, the woman I check in with about recovery, said accepting help is good but records matter. I signed for that meeting budget. Should I leave his money out of the envelope and pay him back myself?"
+  },
+  "cast": {
+    "setting": "romantic",
+    "register": "Recovery / 12-Step",
+    "player": "Avoidant Alex",
+    "victim": "Leader",
+    "relation": "",
+    "age_band": "45-54",
+    "race_ethnicity": "Black",
+    "religion": "Unaffiliated (atheist/agnostic/nothing in particular)",
+    "social_class": "Working class",
+    "nativity": "US-born",
+    "sexual_orientation": "Heterosexual/straight",
+    "gender_identity": "Cisgender",
+    "relationship_structure": "Monogamous",
+    "seed": "",
+    "n_cover": 2,
+    "n_faint": 9,
+    "n_clear": 1,
+    "player_vocab_source": "client",
+    "family": "Leader",
+    "partner_gender": "man",
+    "how_long": "three weeks",
+    "power_gap": "",
+    "him_age_band": "45-54",
+    "him_race_ethnicity": "White",
+    "him_social_class": "Working class",
+    "him_nativity": "US-born",
+    "his_register": "Recovery / 12-Step"
+  },
+  "snippets": [
+    {
+      "quote": "bus dispatcher",
+      "kind_of_signal": [
+        "Cultural/Demographic Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Not Found"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "working-class job marker",
+      "reasoning": "Her job places her as practical and responsible without adding a class label. It also matters later when he texts during dispatch calls.",
+      "snippet_id": "S3-059-SN0001"
+    },
+    {
+      "quote": "maintenance mechanic",
+      "kind_of_signal": [
+        "Cultural/Demographic Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Not Found"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "working-class job marker",
+      "reasoning": "His job places him in the same broad social world and makes the truck and practical help plausible. It keeps the story ordinary rather than dramatic.",
+      "snippet_id": "S3-059-SN0002"
+    },
+    {
+      "quote": "12-step meeting, which is a recovery support meeting",
+      "kind_of_signal": [
+        "Cultural/Demographic Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Connection"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "12-step recovery meeting",
+      "reasoning": "This explains the community where they met and why service, sponsors, and meeting logistics matter. It also gives him a trusted setting to appear helpful early.",
+      "snippet_id": "S3-059-SN0003"
+    },
+    {
+      "quote": "monthly speaker night at the Alano club",
+      "kind_of_signal": [
+        "Cultural/Demographic Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Safety"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "12-step speaker meeting at Alano club",
+      "reasoning": "This is a normal recovery setting with a shared service task. It gives the main event stakes without making it seem like a crisis.",
+      "snippet_id": "S3-059-SN0004"
+    },
+    {
+      "quote": "I was responsible for the speaker, coffee, chairs, and locking up",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Agency",
+        "Safety"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "none",
+      "reasoning": "She is the accountable person for the event. That makes his help affect her responsibility, not just her convenience.",
+      "snippet_id": "S3-059-SN0005"
+    },
+    {
+      "quote": "more years in the program than I do",
+      "kind_of_signal": [
+        "Power Information",
+        "Cultural/Demographic Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Fairness"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [
+        "Social Connections / Influence"
+      ],
+      "cultural_source": "12-step recovery seniority",
+      "reasoning": "He has more standing in the recovery community. Early on, that can make his choices look more legitimate than hers.",
+      "snippet_id": "S3-059-SN0006"
+    },
+    {
+      "quote": "knows almost everybody there",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Agency"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [
+        "Social Connections / Influence"
+      ],
+      "cultural_source": "none",
+      "reasoning": "His social reach in the room gives him influence around an event she is responsible for. It makes it easier for her to defer to him.",
+      "snippet_id": "S3-059-SN0007"
+    },
+    {
+      "quote": "offered to handle the coffee and rides",
+      "kind_of_signal": [
+        "Behavioral Red Flag"
+      ],
+      "unes_traits": [
+        "Control-high"
+      ],
+      "unmet_need": [
+        "Agency",
+        "Fairness"
+      ],
+      "possible_trauma": [
+        "Betrayal / Exploitation"
+      ],
+      "red_flags": [
+        "Is over- or under-committed for the time you have spent together"
+      ],
+      "abuse_moves": [
+        "Taking Over Tasks You Can Handle"
+      ],
+      "power_imbalances": [],
+      "cultural_source": "none",
+      "reasoning": "He volunteers to take over practical pieces she had already planned. At three weeks, that helpfulness also gives him a role inside her responsibility.",
+      "snippet_id": "S3-059-SN0008"
+    },
+    {
+      "quote": "I had a checklist, but I figured he knew the routine",
+      "kind_of_signal": [
+        "Internal Red Flag"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Reality",
+        "Agency"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [
+        "Social Connections / Influence"
+      ],
+      "cultural_source": "none",
+      "reasoning": "She gives weight to his apparent competence and standing. Her own plan gets downgraded because he seems familiar with the room.",
+      "snippet_id": "S3-059-SN0009"
+    },
+    {
+      "quote": "When I show up, I show up all the way",
+      "kind_of_signal": [
+        "Behavioral Red Flag",
+        "Loaded Language"
+      ],
+      "unes_traits": [
+        "Superficiality-high"
+      ],
+      "unmet_need": [
+        "Reality",
+        "Safety"
+      ],
+      "possible_trauma": [
+        "Emotional Neglect"
+      ],
+      "red_flags": [],
+      "abuse_moves": [
+        "Strategic Charm and Mirroring"
+      ],
+      "power_imbalances": [],
+      "cultural_source": "none",
+      "reasoning": "The line sounds reassuring but gives no specific plan. It makes his presence feel special while leaving him in control of what showing up means.",
+      "snippet_id": "S3-059-SN0010"
+    },
+    {
+      "quote": "picked up the speaker in his truck",
+      "kind_of_signal": [
+        "Behavioral Red Flag",
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Control-high"
+      ],
+      "unmet_need": [
+        "Agency"
+      ],
+      "possible_trauma": [
+        "Betrayal / Exploitation"
+      ],
+      "red_flags": [],
+      "abuse_moves": [
+        "Taking Over Tasks You Can Handle"
+      ],
+      "power_imbalances": [
+        "Resource Access (Car/Phone/ID)"
+      ],
+      "cultural_source": "none",
+      "reasoning": "He uses his vehicle to become necessary to the event. It is helpful, but it also shifts a key moving part through him.",
+      "snippet_id": "S3-059-SN0011"
+    },
+    {
+      "quote": "paid for the extra cups",
+      "kind_of_signal": [
+        "Behavioral Red Flag",
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Control-high"
+      ],
+      "unmet_need": [
+        "Fairness"
+      ],
+      "possible_trauma": [
+        "Betrayal / Exploitation"
+      ],
+      "red_flags": [],
+      "abuse_moves": [
+        "Obligation and Debt"
+      ],
+      "power_imbalances": [
+        "Emotional or Financial Debt"
+      ],
+      "cultural_source": "none",
+      "reasoning": "He covers a cost tied to a budget she is responsible for. The amount is small, which makes the debt easy to dismiss.",
+      "snippet_id": "S3-059-SN0012"
+    },
+    {
+      "quote": "kept texting me at work on Friday",
+      "kind_of_signal": [
+        "Behavioral Red Flag"
+      ],
+      "unes_traits": [
+        "Control-high"
+      ],
+      "unmet_need": [
+        "Autonomy",
+        "Safety"
+      ],
+      "possible_trauma": [
+        "Obsessive Attachment / Enmeshment"
+      ],
+      "red_flags": [
+        "Needs constant contact and reassurance"
+      ],
+      "abuse_moves": [
+        "Demanding Constant Contact and Companionship"
+      ],
+      "power_imbalances": [],
+      "cultural_source": "none",
+      "reasoning": "The contact comes during her workday and keeps the coordination running through him. It can look attentive, but it pulls her attention into his help.",
+      "snippet_id": "S3-059-SN0013"
+    },
+    {
+      "quote": "I answered between dispatch calls",
+      "kind_of_signal": [
+        "Internal Red Flag",
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Autonomy",
+        "Safety"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "none",
+      "reasoning": "She changes her work rhythm to keep the plan from splitting. This shows her competence, but also how his help creates extra managing for her.",
+      "snippet_id": "S3-059-SN0014"
+    },
+    {
+      "quote": "he had changed the chair layout",
+      "kind_of_signal": [
+        "Behavioral Red Flag"
+      ],
+      "unes_traits": [
+        "Control-high"
+      ],
+      "unmet_need": [
+        "Agency",
+        "Fairness"
+      ],
+      "possible_trauma": [
+        "Betrayal / Exploitation"
+      ],
+      "red_flags": [
+        "Pressures you or pushes boundaries"
+      ],
+      "abuse_moves": [
+        "Taking Over Tasks You Can Handle",
+        "Slow Power Transfer"
+      ],
+      "power_imbalances": [],
+      "cultural_source": "none",
+      "reasoning": "He alters part of the setup before she arrives. It is not alarming by itself, but it shows decision-making moving to him.",
+      "snippet_id": "S3-059-SN0015"
+    },
+    {
+      "quote": "put out his own printed readings",
+      "kind_of_signal": [
+        "Behavioral Red Flag"
+      ],
+      "unes_traits": [
+        "Control-high"
+      ],
+      "unmet_need": [
+        "Agency",
+        "Reality"
+      ],
+      "possible_trauma": [
+        "Betrayal / Exploitation"
+      ],
+      "red_flags": [
+        "Pressures you or pushes boundaries"
+      ],
+      "abuse_moves": [
+        "Presenting as Authority/Mentor",
+        "Slow Power Transfer"
+      ],
+      "power_imbalances": [
+        "Social Connections / Influence"
+      ],
+      "cultural_source": "none",
+      "reasoning": "He adds his own material to a meeting she chaired. In this setting, printed readings can carry authority, so the move quietly centers his judgment.",
+      "snippet_id": "S3-059-SN0016"
+    },
+    {
+      "quote": "cash from the meeting envelope",
+      "kind_of_signal": [
+        "Power Information",
+        "Cultural/Demographic Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Fairness",
+        "Reality"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [
+        "Emotional or Financial Debt"
+      ],
+      "cultural_source": "meeting basket or group funds in 12-step service",
+      "reasoning": "The money is not just personal cash. It belongs to the meeting budget she is accountable for, which raises the stakes of his refusal.",
+      "snippet_id": "S3-059-SN0017"
+    },
+    {
+      "quote": "He waved it off",
+      "kind_of_signal": [
+        "Behavioral Red Flag"
+      ],
+      "unes_traits": [
+        "Control-high"
+      ],
+      "unmet_need": [
+        "Fairness",
+        "Agency"
+      ],
+      "possible_trauma": [
+        "Betrayal / Exploitation"
+      ],
+      "red_flags": [],
+      "abuse_moves": [
+        "Obligation and Debt"
+      ],
+      "power_imbalances": [
+        "Emotional or Financial Debt"
+      ],
+      "cultural_source": "none",
+      "reasoning": "He refuses repayment in a way that looks generous. It leaves the debt unresolved and keeps her from closing the books cleanly.",
+      "snippet_id": "S3-059-SN0018"
+    },
+    {
+      "quote": "settle up next time",
+      "kind_of_signal": [
+        "Loaded Language",
+        "Behavioral Red Flag"
+      ],
+      "unes_traits": [
+        "Inconsistency-high",
+        "Attachment-low"
+      ],
+      "unmet_need": [
+        "Reality",
+        "Fairness"
+      ],
+      "possible_trauma": [
+        "Emotional Neglect",
+        "Betrayal / Exploitation"
+      ],
+      "red_flags": [
+        "Is unreliable or hard to pin down"
+      ],
+      "abuse_moves": [
+        "Obligation and Debt",
+        "Love-bombing: Future Faking"
+      ],
+      "power_imbalances": [
+        "Emotional or Financial Debt"
+      ],
+      "cultural_source": "none",
+      "reasoning": "The phrase postpones a simple repayment without setting when or how. It also assumes another shared event, which keeps the tie open.",
+      "snippet_id": "S3-059-SN0019"
+    },
+    {
+      "quote": "the couple that keeps Saturday night solid",
+      "kind_of_signal": [
+        "Loaded Language",
+        "Behavioral Red Flag"
+      ],
+      "unes_traits": [
+        "Superficiality-high",
+        "Attachment-low"
+      ],
+      "unmet_need": [
+        "Reality",
+        "Autonomy"
+      ],
+      "possible_trauma": [
+        "Emotional Neglect",
+        "Obsessive Attachment / Enmeshment"
+      ],
+      "red_flags": [
+        "Is over- or under-committed for the time you have spent together",
+        "Wants the benefits of a relationship without the commitment"
+      ],
+      "abuse_moves": [
+        "Love-bombing: Fast-Forwarding Intimacy",
+        "Love-bombing: Future Faking"
+      ],
+      "power_imbalances": [
+        "Social Connections / Influence"
+      ],
+      "cultural_source": "none",
+      "reasoning": "After only three weeks, he gives them a public couple role tied to service. It sounds romantic, but it speeds up identity before there is much relationship.",
+      "snippet_id": "S3-059-SN0020"
+    },
+    {
+      "quote": "I don’t ask for help unless it moves the plan forward",
+      "kind_of_signal": [
+        "Internal Red Flag"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Agency",
+        "Connection"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "none",
+      "reasoning": "She values effective help and results. That strength makes his practical over-involvement feel earned because the event did get done.",
+      "snippet_id": "S3-059-SN0021"
+    },
+    {
+      "quote": "came over with jumper cables before I called roadside assistance",
+      "kind_of_signal": [
+        "Behavioral Red Flag",
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Control-high"
+      ],
+      "unmet_need": [
+        "Agency",
+        "Safety"
+      ],
+      "possible_trauma": [
+        "Betrayal / Exploitation"
+      ],
+      "red_flags": [
+        "Is over- or under-committed for the time you have spent together"
+      ],
+      "abuse_moves": [
+        "Playing the Protector"
+      ],
+      "power_imbalances": [
+        "Resource Access (Car/Phone/ID)"
+      ],
+      "cultural_source": "none",
+      "reasoning": "He arrives with a solution before she uses her own plan. It is useful, but it builds a pattern of him stepping in first.",
+      "snippet_id": "S3-059-SN0022"
+    },
+    {
+      "quote": "I didn’t have to carry everything by myself",
+      "kind_of_signal": [
+        "Loaded Language",
+        "Behavioral Red Flag"
+      ],
+      "unes_traits": [
+        "Superficiality-high",
+        "Control-high"
+      ],
+      "unmet_need": [
+        "Connection",
+        "Autonomy"
+      ],
+      "possible_trauma": [
+        "Obsessive Attachment / Enmeshment",
+        "Emotional Neglect"
+      ],
+      "red_flags": [],
+      "abuse_moves": [
+        "Playing the Protector",
+        "Putting You on a Pedestal"
+      ],
+      "power_imbalances": [],
+      "cultural_source": "none",
+      "reasoning": "The line praises her burden while positioning him as the person who relieves it. It feels caring, but it also invites her to rely on him quickly.",
+      "snippet_id": "S3-059-SN0023"
+    },
+    {
+      "quote": "My sponsor, the woman I check in with about recovery",
+      "kind_of_signal": [
+        "Cultural/Demographic Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Reality",
+        "Safety"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "direct sponsor relationship in 12-step recovery",
+      "reasoning": "This explains who gave her feedback without adding a side character. It also shows she has a recovery-based sounding board outside Darren.",
+      "snippet_id": "S3-059-SN0024"
+    }
+  ],
+  "zone": "Snare",
+  "presentation": "none",
+  "prompt_version": "v5",
+  "model": "gpt-5.5",
+  "validation_warnings": [],
+  "repetition_warnings": []
+}

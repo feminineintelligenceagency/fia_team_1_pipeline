@@ -1,0 +1,633 @@
+{
+  "scenario_id": "S3-012",
+  "player_type": "Neglectful Nico",
+  "cast_type_internal": "Neglectful Nico",
+  "victim_type": "Peacemaker",
+  "setting": "romantic",
+  "pairing": "",
+  "scenario": {
+    "scenario_id": "S3-012",
+    "architecture_name": "He is making the relationship feel calm and chosen while quietly moving decisions, money, and public expectations onto his terms.",
+    "culture": "Old-Money WASP",
+    "demographics": "55-64, White, Upper class, US-born, Heterosexual/straight, Cisgender, Mainline Protestant, Monogamous",
+    "cultural_context": "Old-Money WASP",
+    "geographic_setting": "Greenwich, Connecticut, affluent suburban club and church community",
+    "core_behaviors": [
+      "Publicly floated a monthlong Cape rental as a shared plan after five weeks",
+      "Praised her for keeping an awkward moment easy",
+      "Had his assistant send clothing options as a gift after she planned to wear her own dress",
+      "Created daily contact and offered to handle the rental deposit if she agreed"
+    ],
+    "satellite_signals": "The post shows Episcopal parish life, Round Hill, Chatham, Tripp’s wealth-adviser job, his assistant, and his access to the club and deposit money.",
+    "dismissible_red_flags": "Each move can pass as generosity or steadiness: introducing her to donors, planning a vacation, offering a dress, texting reliably, and covering a deposit. Her own habit of smoothing tension makes his speed feel workable rather than pushy.",
+    "scenario_text": "I (59F, white) am an Episcopalian and run fundraising for a small museum. I’ve been dating Tripp (61M, white), a wealth adviser, for five weeks. Last night he brought me to a committee dinner at Round Hill, a club in Greenwich where he plays squash, because he said several people there cared about the same museum.\n\nI thought it was a nice thing to do. He drove, introduced me around, and told the table he had been looking at a little rental in Chatham, the Cape Cod town, for “our quiet August.” I hadn’t heard about it before. A woman from my parish looked surprised and asked if I was taking the whole month off. I said we were just seeing what dates might work, and then I changed the subject to the museum’s spring mailing because I didn’t want the table to sit in it.\n\nAfterward, in the car, I told him I liked that he was thinking ahead, but I needed him to check with me before saying plans like that in front of people. He said he understood, and that he only mentioned it because it felt natural. Then he said, “You have such a good way of keeping things easy.” I took that as him appreciating that I didn’t embarrass him, which matters to me. I also don’t want easy to mean I never get to say what would work for me.\n\nThere have been a couple of other quick-forward things. Last week he had his assistant send me three dress options for the dinner after I said I might wear something I already owned. He said it would be his treat and he wanted me not to worry. I chose the simplest one because refusing felt like making a point when he had meant to be thoughtful.\n\nHe also texts good morning and good night every day. I like it, honestly. My last relationship was a lot of guessing, and Tripp is calmer. He says he doesn’t need drama, just peace and someone sensible. I can understand wanting that at our age. Still, the Chatham deposit is due Friday and he says he’ll handle it if I just say yes.\n\nShould I let Tripp pay the Chatham deposit?"
+  },
+  "cast": {
+    "setting": "romantic",
+    "register": "Old-Money WASP",
+    "player": "Neglectful Nico",
+    "victim": "Peacemaker",
+    "relation": "",
+    "age_band": "55-64",
+    "race_ethnicity": "White",
+    "religion": "Mainline Protestant",
+    "social_class": "Upper class",
+    "nativity": "US-born",
+    "sexual_orientation": "Heterosexual/straight",
+    "gender_identity": "Cisgender",
+    "relationship_structure": "Monogamous",
+    "seed": "",
+    "n_cover": 7,
+    "n_faint": 5,
+    "n_clear": 0,
+    "player_vocab_source": "client",
+    "family": "Peacemaker",
+    "partner_gender": "man",
+    "how_long": "five weeks",
+    "power_gap": "",
+    "him_age_band": "55-64",
+    "him_race_ethnicity": "White",
+    "him_social_class": "Upper-middle class",
+    "him_nativity": "US-born",
+    "his_register": "Old-Money WASP"
+  },
+  "snippets": [
+    {
+      "quote": "I (59F, white) am an Episcopalian",
+      "kind_of_signal": [
+        "Cultural/Demographic Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Not Found"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "Mainline Protestant identity",
+      "reasoning": "This places her in the church world that shapes the dinner and the parish witness. It also explains why smoothing over public awkwardness matters to her.",
+      "snippet_id": "S3-012-SN0001"
+    },
+    {
+      "quote": "run fundraising for a small museum",
+      "kind_of_signal": [
+        "Cultural/Demographic Information",
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Not Found"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [
+        "Social Connections / Influence"
+      ],
+      "cultural_source": "museum philanthropy and committee culture",
+      "reasoning": "Her work depends on social trust and donors. That makes a public misunderstanding at a committee dinner more consequential.",
+      "snippet_id": "S3-012-SN0002"
+    },
+    {
+      "quote": "dating Tripp (61M, white), a wealth adviser, for five weeks",
+      "kind_of_signal": [
+        "Cultural/Demographic Information",
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Not Found"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [
+        "Class / Wealth Status"
+      ],
+      "cultural_source": "Tripp / Trey / Tres",
+      "reasoning": "The name, job, and five-week timeline set the social register and the speed of the relationship. His financial role also gives him easier access to money and status settings.",
+      "snippet_id": "S3-012-SN0003"
+    },
+    {
+      "quote": "brought me to a committee dinner at Round Hill",
+      "kind_of_signal": [
+        "Behavioral Red Flag",
+        "Cultural/Demographic Information",
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Dominance-high"
+      ],
+      "unmet_need": [
+        "Agency"
+      ],
+      "possible_trauma": [
+        "Emotional Neglect"
+      ],
+      "red_flags": [
+        "Is over- or under-committed for the time you have spent together"
+      ],
+      "abuse_moves": [
+        "Love-bombing: Fast-Forwarding Intimacy"
+      ],
+      "power_imbalances": [
+        "Social Connections / Influence"
+      ],
+      "cultural_source": "Round Hill",
+      "reasoning": "He brings her into his club network very early and ties it to her museum work. It can look helpful, but it also moves the relationship into public expectations quickly.",
+      "snippet_id": "S3-012-SN0004"
+    },
+    {
+      "quote": "several people there cared about the same museum",
+      "kind_of_signal": [
+        "Behavioral Red Flag",
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Grandiosity-high"
+      ],
+      "unmet_need": [
+        "Agency",
+        "Fairness"
+      ],
+      "possible_trauma": [
+        "Emotional Neglect"
+      ],
+      "red_flags": [],
+      "abuse_moves": [
+        "Strategic Charm and Mirroring"
+      ],
+      "power_imbalances": [
+        "Social Connections / Influence"
+      ],
+      "cultural_source": "none",
+      "reasoning": "He frames the dinner as a favor to her professional cause. That makes it harder for her to object when his personal plan lands badly there.",
+      "snippet_id": "S3-012-SN0005"
+    },
+    {
+      "quote": "looking at a little rental in Chatham",
+      "kind_of_signal": [
+        "Behavioral Red Flag",
+        "Cultural/Demographic Information",
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Dominance-high"
+      ],
+      "unmet_need": [
+        "Agency",
+        "Reality"
+      ],
+      "possible_trauma": [
+        "Emotional Neglect",
+        "Humiliation"
+      ],
+      "red_flags": [
+        "Is over- or under-committed for the time you have spent together"
+      ],
+      "abuse_moves": [
+        "Love-bombing: Future Faking"
+      ],
+      "power_imbalances": [
+        "Class / Wealth Status"
+      ],
+      "cultural_source": "Chatham",
+      "reasoning": "He presents a shared summer plan before she has agreed to it. Chatham makes the gesture socially familiar enough to sound romantic rather than presumptuous.",
+      "snippet_id": "S3-012-SN0006"
+    },
+    {
+      "quote": "“our quiet August.”",
+      "kind_of_signal": [
+        "Loaded Language",
+        "Behavioral Red Flag"
+      ],
+      "unes_traits": [
+        "Dominance-high",
+        "Attachment-low"
+      ],
+      "unmet_need": [
+        "Agency",
+        "Autonomy"
+      ],
+      "possible_trauma": [
+        "Emotional Neglect"
+      ],
+      "red_flags": [
+        "Is over- or under-committed for the time you have spent together"
+      ],
+      "abuse_moves": [
+        "Love-bombing: Fast-Forwarding Intimacy",
+        "Love-bombing: Future Faking"
+      ],
+      "power_imbalances": [],
+      "cultural_source": "none",
+      "reasoning": "The word “our” makes a month together sound already settled. The quietness also fits his preference for a low-demand version of closeness.",
+      "snippet_id": "S3-012-SN0007"
+    },
+    {
+      "quote": "I hadn’t heard about it before",
+      "kind_of_signal": [
+        "Internal Red Flag"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Reality",
+        "Agency"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "none",
+      "reasoning": "Her surprise shows the gap between his public statement and what they had actually discussed. She notices the mismatch but keeps the room steady first.",
+      "snippet_id": "S3-012-SN0008"
+    },
+    {
+      "quote": "A woman from my parish looked surprised",
+      "kind_of_signal": [
+        "Cultural/Demographic Information",
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Worth",
+        "Safety"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [
+        "Social Connections / Influence"
+      ],
+      "cultural_source": "Mainline Protestant parish community",
+      "reasoning": "The awkwardness happens in front of someone from her church community. That raises the social stakes without making the moment dramatic.",
+      "snippet_id": "S3-012-SN0009"
+    },
+    {
+      "quote": "I said we were just seeing what dates might work",
+      "kind_of_signal": [
+        "Internal Red Flag"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Autonomy",
+        "Reality"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "none",
+      "reasoning": "She softens the public version so no one has to feel awkward. It protects the table, but it also covers a plan she had not made.",
+      "snippet_id": "S3-012-SN0010"
+    },
+    {
+      "quote": "changed the subject to the museum’s spring mailing",
+      "kind_of_signal": [
+        "Internal Red Flag",
+        "Cultural/Demographic Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Worth",
+        "Agency"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "museum philanthropy and committee culture",
+      "reasoning": "She uses her professional topic to smooth over the room. That is a real social skill, and it also keeps her own discomfort out of view.",
+      "snippet_id": "S3-012-SN0011"
+    },
+    {
+      "quote": "because it felt natural",
+      "kind_of_signal": [
+        "Behavioral Red Flag"
+      ],
+      "unes_traits": [
+        "Empathy-low",
+        "Dominance-high"
+      ],
+      "unmet_need": [
+        "Reality",
+        "Agency"
+      ],
+      "possible_trauma": [
+        "Emotional Neglect"
+      ],
+      "red_flags": [
+        "Avoids accountability"
+      ],
+      "abuse_moves": [
+        "Love-bombing: Fast-Forwarding Intimacy"
+      ],
+      "power_imbalances": [],
+      "cultural_source": "none",
+      "reasoning": "His explanation treats his comfort as enough reason for making the plan public. He does not show much curiosity about how it landed for her.",
+      "snippet_id": "S3-012-SN0012"
+    },
+    {
+      "quote": "“You have such a good way of keeping things easy.”",
+      "kind_of_signal": [
+        "Loaded Language",
+        "Behavioral Red Flag"
+      ],
+      "unes_traits": [
+        "Empathy-low",
+        "Grandiosity-high"
+      ],
+      "unmet_need": [
+        "Connection",
+        "Autonomy"
+      ],
+      "possible_trauma": [
+        "Emotional Neglect"
+      ],
+      "red_flags": [
+        "Rarely gives compliments, if at all"
+      ],
+      "abuse_moves": [
+        "Putting You on a Pedestal",
+        "Strategic Charm and Mirroring"
+      ],
+      "power_imbalances": [],
+      "cultural_source": "none",
+      "reasoning": "The compliment rewards her for smoothing discomfort instead of naming it. It sounds gracious, but it makes ease into something she provides for him.",
+      "snippet_id": "S3-012-SN0013"
+    },
+    {
+      "quote": "I took that as him appreciating that I didn’t embarrass him",
+      "kind_of_signal": [
+        "Internal Red Flag"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Worth",
+        "Connection"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "none",
+      "reasoning": "She interprets the praise in the kindest workable way. Her focus goes to protecting him from embarrassment rather than staying with what embarrassed her.",
+      "snippet_id": "S3-012-SN0014"
+    },
+    {
+      "quote": "his assistant send me three dress options",
+      "kind_of_signal": [
+        "Behavioral Red Flag",
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Dominance-high",
+        "Grandiosity-high"
+      ],
+      "unmet_need": [
+        "Autonomy",
+        "Agency"
+      ],
+      "possible_trauma": [
+        "Emotional Neglect",
+        "Humiliation"
+      ],
+      "red_flags": [
+        "Pressures you or pushes boundaries"
+      ],
+      "abuse_moves": [
+        "Taking Over Tasks You Can Handle"
+      ],
+      "power_imbalances": [
+        "Class / Wealth Status"
+      ],
+      "cultural_source": "none",
+      "reasoning": "He uses an assistant to solve a clothing decision she had already handled. It can read as polished generosity, but it also inserts his resources into her presentation.",
+      "snippet_id": "S3-012-SN0015"
+    },
+    {
+      "quote": "after I said I might wear something I already owned",
+      "kind_of_signal": [
+        "Internal Red Flag"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Autonomy",
+        "Worth"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "none",
+      "reasoning": "She had made a reasonable choice before his help arrived. The phrase shows the offer came after she had already indicated she did not need it.",
+      "snippet_id": "S3-012-SN0016"
+    },
+    {
+      "quote": "it would be his treat",
+      "kind_of_signal": [
+        "Behavioral Red Flag",
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Grandiosity-high",
+        "Dominance-high"
+      ],
+      "unmet_need": [
+        "Fairness",
+        "Agency"
+      ],
+      "possible_trauma": [
+        "Emotional Neglect"
+      ],
+      "red_flags": [
+        "Is over- or under-committed for the time you have spent together"
+      ],
+      "abuse_moves": [
+        "Obligation and Debt",
+        "Love-bombing: Intense Experiences or Grand Gestures"
+      ],
+      "power_imbalances": [
+        "Emotional or Financial Debt",
+        "Class / Wealth Status"
+      ],
+      "cultural_source": "none",
+      "reasoning": "Paying makes the overstep easier to accept. Early gifts can create a feeling that refusing is ungracious.",
+      "snippet_id": "S3-012-SN0017"
+    },
+    {
+      "quote": "refusing felt like making a point",
+      "kind_of_signal": [
+        "Internal Red Flag"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Autonomy",
+        "Agency"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "none",
+      "reasoning": "She gives way because she does not want to create unnecessary friction. That is understandable, but it means his preference becomes the practical outcome.",
+      "snippet_id": "S3-012-SN0018"
+    },
+    {
+      "quote": "texts good morning and good night every day",
+      "kind_of_signal": [
+        "Behavioral Red Flag"
+      ],
+      "unes_traits": [
+        "Dominance-high"
+      ],
+      "unmet_need": [
+        "Safety",
+        "Autonomy"
+      ],
+      "possible_trauma": [
+        "Emotional Neglect"
+      ],
+      "red_flags": [
+        "Needs constant contact and reassurance"
+      ],
+      "abuse_moves": [
+        "Love-bombing: Too Much Too Fast",
+        "Demanding Constant Contact and Companionship"
+      ],
+      "power_imbalances": [],
+      "cultural_source": "none",
+      "reasoning": "The routine feels reassuring after uncertainty, especially this early. It also builds a daily expectation of contact before they know each other well.",
+      "snippet_id": "S3-012-SN0019"
+    },
+    {
+      "quote": "Tripp is calmer",
+      "kind_of_signal": [
+        "Internal Red Flag"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Safety"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "none",
+      "reasoning": "She explains his appeal through relief and steadiness. That makes his low-emotion style easy to read as safety.",
+      "snippet_id": "S3-012-SN0020"
+    },
+    {
+      "quote": "he doesn’t need drama, just peace and someone sensible",
+      "kind_of_signal": [
+        "Loaded Language",
+        "Behavioral Red Flag"
+      ],
+      "unes_traits": [
+        "Empathy-low",
+        "Attachment-low",
+        "Grandiosity-high"
+      ],
+      "unmet_need": [
+        "Connection",
+        "Autonomy"
+      ],
+      "possible_trauma": [
+        "Emotional Neglect"
+      ],
+      "red_flags": [
+        "Treats fear and sadness as weakness, in themselves and others"
+      ],
+      "abuse_moves": [
+        "Strategic Charm and Mirroring"
+      ],
+      "power_imbalances": [],
+      "cultural_source": "none",
+      "reasoning": "He defines the desirable partner as calm and undemanding. That can flatter her, but it also makes future emotional needs sound like a failure of sense.",
+      "snippet_id": "S3-012-SN0021"
+    },
+    {
+      "quote": "he says he’ll handle it if I just say yes",
+      "kind_of_signal": [
+        "Behavioral Red Flag",
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Dominance-high",
+        "Grandiosity-high"
+      ],
+      "unmet_need": [
+        "Agency",
+        "Fairness"
+      ],
+      "possible_trauma": [
+        "Emotional Neglect"
+      ],
+      "red_flags": [
+        "Pressures you or pushes boundaries"
+      ],
+      "abuse_moves": [
+        "Slow Power Transfer",
+        "Obligation and Debt"
+      ],
+      "power_imbalances": [
+        "Emotional or Financial Debt",
+        "Financial Dependence"
+      ],
+      "cultural_source": "none",
+      "reasoning": "He reduces her role to agreeing while he takes on the money and logistics. It sounds easy, but it moves control and obligation toward him.",
+      "snippet_id": "S3-012-SN0022"
+    }
+  ],
+  "zone": "Snare",
+  "presentation": "none",
+  "prompt_version": "v5",
+  "model": "gpt-5.5",
+  "validation_warnings": [],
+  "repetition_warnings": []
+}

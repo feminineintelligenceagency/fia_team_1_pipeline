@@ -1,0 +1,601 @@
+{
+  "scenario_id": "S3-032",
+  "player_type": "No player (Mismatch)",
+  "cast_type_internal": "Adrenaline Ainsley",
+  "victim_type": "Explorer",
+  "setting": "romantic",
+  "pairing": "",
+  "scenario": {
+    "scenario_id": "S3-032",
+    "architecture_name": "He offers interesting plans but stays tentative enough that she has to decide whether to go without him.",
+    "culture": "Old-Money WASP",
+    "demographics": "35-44, White, Upper-middle class, US-born, Heterosexual/straight, Cisgender, Mainline Protestant, Monogamous",
+    "cultural_context": "Old-Money WASP",
+    "geographic_setting": "Greenwich, Connecticut, with coastal weekend plans in an affluent church-and-club environment",
+    "core_behaviors": [
+      "suggests an appealing weekend plan but keeps his commitment tentative",
+      "tells her not to make nonrefundable plans around him",
+      "previously canceled a small adventure because of work",
+      "stays warm in person but vague about future occasions"
+    ],
+    "satellite_signals": "Their age gap, different class markers, Episcopal parish connection, Greenwich setting and her mother’s after-church question create quiet pressure without anyone pushing her.",
+    "dismissible_red_flags": "His work conflict is plausible, and he is honest about uncertainty instead of raising her hopes. The disappointment is easy to explain as bad timing rather than anyone doing something wrong.",
+    "scenario_text": "I (39F, white) have been dating Peter (58M, white) for eight months. I’m an advancement director at a small museum in Greenwich, and he’s a self-employed electrician who mostly works on marinas. We’re both Episcopalian, and we first talked at parish coffee hour, which is the after-service coffee table at church.\n\nOn Tuesday he sent me a link to a birding weekend in Cape May and said he might be able to drive down Friday after a boat wiring job. I got excited because I’ve been taking beginner walks at the Audubon center, and Cape May keeps coming up. The risk was the room. The inn had free cancellation until Thursday night, but after that I’d be paying for Saturday whether he came or not.\n\nI told him I wanted to go, but I needed to know if this was a real plan or just an idea, because I didn’t want to spend Friday waiting for him and miss the evening walk. He said, “Please don’t build it around me. I’d like to come, but work has been slipping all month, and I may not know until that afternoon.”\n\nThat was a fair answer, and it still hurt. I liked that he didn’t sell it as definite. I also liked the actual plan because it’s exactly the kind of slightly nerdy weekend I can get into. I didn’t book right away. I checked the schedule, watched a video about shorebirds, and kept thinking he might text with a firmer yes.\n\nIn June he mentioned a dawn kayak trip from the club. The night before, he said a client’s boat pump had failed and he was sorry, but he couldn’t leave it. I went anyway and was bad at steering, then got interested in tide charts.\n\nPeter is kind when we’re together. He asks real questions, and he remembered the guidebook I wanted. But he hasn’t asked about Thanksgiving, and my mother asked whether I’m bringing anyone after church. I don’t need a declaration. I do need to decide whether this weekend is mine or ours before the cancellation window closes.\n\nDo I book the Cape May room for myself tonight?"
+  },
+  "cast": {
+    "setting": "romantic",
+    "register": "Old-Money WASP",
+    "player": "Adrenaline Ainsley",
+    "victim": "Explorer",
+    "relation": "",
+    "age_band": "35-44",
+    "race_ethnicity": "White",
+    "religion": "Mainline Protestant",
+    "social_class": "Upper-middle class",
+    "nativity": "US-born",
+    "sexual_orientation": "Heterosexual/straight",
+    "gender_identity": "Cisgender",
+    "relationship_structure": "Monogamous",
+    "seed": "",
+    "n_cover": 7,
+    "n_faint": 5,
+    "n_clear": 0,
+    "player_vocab_source": "client",
+    "family": "Explorer",
+    "partner_gender": "man",
+    "how_long": "eight months",
+    "power_gap": "",
+    "him_age_band": "55-64",
+    "him_race_ethnicity": "White",
+    "him_social_class": "Middle class",
+    "him_nativity": "US-born",
+    "his_register": "Old-Money WASP"
+  },
+  "snippets": [
+    {
+      "quote": "I (39F, white)",
+      "kind_of_signal": [
+        "Cultural/Demographic Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Not Found"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "sampled person demographics",
+      "reasoning": "This places her age and race plainly at the start. It also sets up the age comparison with Peter.",
+      "snippet_id": "S3-032-SN0001"
+    },
+    {
+      "quote": "Peter (58M, white)",
+      "kind_of_signal": [
+        "Cultural/Demographic Information",
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Not Found"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [
+        "Age/Seniority Gap"
+      ],
+      "cultural_source": "sampled person demographics",
+      "reasoning": "His age creates a real seniority gap without making him threatening. In a mismatch, that gap can make her read his distance as maturity or caution.",
+      "snippet_id": "S3-032-SN0002"
+    },
+    {
+      "quote": "advancement director at a small museum in Greenwich",
+      "kind_of_signal": [
+        "Cultural/Demographic Information",
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Not Found"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [
+        "Class / Wealth Status",
+        "Social Connections / Influence"
+      ],
+      "cultural_source": "Greenwich, Old-Money WASP setting",
+      "reasoning": "Her job and place locate her in a polished nonprofit world with social ties. It also contrasts with his work and standing.",
+      "snippet_id": "S3-032-SN0003"
+    },
+    {
+      "quote": "self-employed electrician who mostly works on marinas",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Not Found"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [
+        "Class / Wealth Status"
+      ],
+      "cultural_source": "none",
+      "reasoning": "His work is respectable but different from her museum and Greenwich social world. That difference helps explain why they may move through the relationship at different speeds.",
+      "snippet_id": "S3-032-SN0004"
+    },
+    {
+      "quote": "We’re both Episcopalian",
+      "kind_of_signal": [
+        "Cultural/Demographic Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Not Found"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "We're Episcopalian",
+      "reasoning": "Their shared church background explains how they met and why church-adjacent family questions matter later. It is a community marker, not a claim about anyone’s character.",
+      "snippet_id": "S3-032-SN0005"
+    },
+    {
+      "quote": "parish coffee hour",
+      "kind_of_signal": [
+        "Cultural/Demographic Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Not Found"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "Episcopal church practice",
+      "reasoning": "This is an ordinary Episcopal social setting where people meet after services. It gives the relationship a familiar, respectable frame.",
+      "snippet_id": "S3-032-SN0006"
+    },
+    {
+      "quote": "might be able to drive down Friday",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Safety"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [
+        "Resource Access (Car/Phone/ID)"
+      ],
+      "cultural_source": "none",
+      "reasoning": "The plan depends partly on his availability and driving. The uncertainty is not coercive, but it makes the trip harder for her to plan.",
+      "snippet_id": "S3-032-SN0007"
+    },
+    {
+      "quote": "beginner walks at the Audubon center",
+      "kind_of_signal": [
+        "Cultural/Demographic Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Not Found"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "Audubon/nature leisure practice",
+      "reasoning": "This shows the kind of low-key, educational activity she is drawn to. It also makes her excitement about Cape May specific and credible.",
+      "snippet_id": "S3-032-SN0008"
+    },
+    {
+      "quote": "The risk was the room",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Safety"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [
+        "Emotional or Financial Debt"
+      ],
+      "cultural_source": "none",
+      "reasoning": "She identifies the concrete cost before committing. The risk is modest but real enough to make his vagueness matter.",
+      "snippet_id": "S3-032-SN0009"
+    },
+    {
+      "quote": "I’d be paying for Saturday whether he came or not",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Fairness",
+        "Safety"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [
+        "Emotional or Financial Debt"
+      ],
+      "cultural_source": "none",
+      "reasoning": "The possible loss falls on her if she books around him. In this zone, the cost is disappointment and wasted money, not exploitation.",
+      "snippet_id": "S3-032-SN0010"
+    },
+    {
+      "quote": "I needed to know if this was a real plan",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Reality",
+        "Safety"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "none",
+      "reasoning": "She asks a clear, practical question before making the reservation. This shows competence rather than passivity.",
+      "snippet_id": "S3-032-SN0011"
+    },
+    {
+      "quote": "Please don’t build it around me",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Connection",
+        "Safety"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "none",
+      "reasoning": "Counter-signal: he lowers her expectations instead of encouraging her to spend money or wait on him. It still leaves her without the shared plan she wants.",
+      "snippet_id": "S3-032-SN0012"
+    },
+    {
+      "quote": "I may not know until that afternoon",
+      "kind_of_signal": [
+        "Behavioral Red Flag"
+      ],
+      "unes_traits": [
+        "Inconsistency-high"
+      ],
+      "unmet_need": [
+        "Safety",
+        "Connection"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [
+        "Is unreliable or hard to pin down"
+      ],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "none",
+      "reasoning": "He is honest, but his availability changes too late for her to plan comfortably. Early on, that kind of uncertainty can still hurt.",
+      "snippet_id": "S3-032-SN0013"
+    },
+    {
+      "quote": "he didn’t sell it as definite",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Reality"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "none",
+      "reasoning": "Counter-signal: she notices that he is not promising more than he can give. This is why the situation reads as mismatch rather than grooming.",
+      "snippet_id": "S3-032-SN0014"
+    },
+    {
+      "quote": "I didn’t book right away",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Agency",
+        "Safety"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "none",
+      "reasoning": "She protects herself from the immediate financial risk. She is disappointed, but she is still making her own decision.",
+      "snippet_id": "S3-032-SN0015"
+    },
+    {
+      "quote": "a dawn kayak trip from the club",
+      "kind_of_signal": [
+        "Cultural/Demographic Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Not Found"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "private club reference in Old-Money WASP register",
+      "reasoning": "The club reference fits her social world without needing to explain it as status. It also shows that the pattern has appeared around small adventures before.",
+      "snippet_id": "S3-032-SN0016"
+    },
+    {
+      "quote": "he was sorry, but he couldn’t leave it",
+      "kind_of_signal": [
+        "Behavioral Red Flag"
+      ],
+      "unes_traits": [
+        "Inconsistency-high"
+      ],
+      "unmet_need": [
+        "Connection",
+        "Safety"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [
+        "Puts work or hobbies ahead of a relationship, for example is a workaholic",
+        "Is unreliable or hard to pin down"
+      ],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "none",
+      "reasoning": "The apology matters, but the result is another plan falling through. His work taking precedence is plausible and not predatory, but it affects her.",
+      "snippet_id": "S3-032-SN0017"
+    },
+    {
+      "quote": "I went anyway",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Agency"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "none",
+      "reasoning": "She does not make the whole activity depend on him. This shows her ability to keep exploring even when the shared plan collapses.",
+      "snippet_id": "S3-032-SN0018"
+    },
+    {
+      "quote": "Peter is kind when we’re together",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Connection"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "none",
+      "reasoning": "Counter-signal: she is not describing cruelty or contempt. The problem is the gap between his in-person warmth and his limited commitment.",
+      "snippet_id": "S3-032-SN0019"
+    },
+    {
+      "quote": "He asks real questions",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Connection"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "none",
+      "reasoning": "Counter-signal: he shows genuine interest when present. That makes her hope understandable while not changing the mismatch.",
+      "snippet_id": "S3-032-SN0020"
+    },
+    {
+      "quote": "remembered the guidebook I wanted",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Worth"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "none",
+      "reasoning": "Counter-signal: remembering a specific interest shows care in a small way. It is also not the same as making plans or moving toward commitment.",
+      "snippet_id": "S3-032-SN0021"
+    },
+    {
+      "quote": "hasn’t asked about Thanksgiving",
+      "kind_of_signal": [
+        "Behavioral Red Flag"
+      ],
+      "unes_traits": [
+        "Attachment-low"
+      ],
+      "unmet_need": [
+        "Connection",
+        "Safety"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [
+        "Seems uninterested in you",
+        "Wants the benefits of a relationship without the commitment"
+      ],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "none",
+      "reasoning": "After eight months, avoiding a near-future holiday suggests he is not moving at her pace. In this post it points to low investment, not manipulation.",
+      "snippet_id": "S3-032-SN0022"
+    },
+    {
+      "quote": "my mother asked whether I’m bringing anyone after church",
+      "kind_of_signal": [
+        "Cultural/Demographic Information",
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Connection"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [
+        "Extended Family Pressure",
+        "Social Connections / Influence"
+      ],
+      "cultural_source": "Episcopal church and family holiday practice",
+      "reasoning": "Her mother’s question adds ordinary family pressure around church and holidays. It makes Peter’s vagueness more painful without anyone forcing her.",
+      "snippet_id": "S3-032-SN0023"
+    },
+    {
+      "quote": "whether this weekend is mine or ours",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Agency",
+        "Connection"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "none",
+      "reasoning": "This phrase captures the practical decision created by the mismatch. She is deciding how much of her life to keep separate when he will not clearly join her.",
+      "snippet_id": "S3-032-SN0024"
+    }
+  ],
+  "zone": "Mismatch",
+  "presentation": "none",
+  "prompt_version": "v5",
+  "model": "gpt-5.5",
+  "validation_warnings": [],
+  "repetition_warnings": []
+}

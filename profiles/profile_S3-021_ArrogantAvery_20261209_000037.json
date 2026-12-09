@@ -1,0 +1,275 @@
+{
+  "scenario_metadata": {
+    "scenario_id": "S3-021",
+    "setting": "romantic",
+    "target_register": "Recovery / 12-Step",
+    "player_type": "Arrogant Avery",
+    "victim_type": "Dreamer",
+    "pairing": "",
+    "vocabulary_source": "client"
+  },
+  "primary_metaphors": [
+    "Correction-as-Generosity",
+    "Concession-as-Repositioning",
+    "Argument-as-War",
+    "Their-View-as-Objective-Reality",
+    "Disagreement-as-Cognitive-Defect"
+  ],
+  "player_canon_metaphors": [
+    {
+      "metaphor": "Argument-as-War",
+      "lakoff": "ARGUMENT IS WAR",
+      "description": "Conceptualizes disagreement as combat to be won - positions are attacked and defended, points are scored, the other party is demolished, destroyed, or forced to surrender. Conversation is framed as a battle with a victor rather than an exchange between two views."
+    },
+    {
+      "metaphor": "Disagreement-as-Cognitive-Defect",
+      "lakoff": "THE PARTNER'S REASONING IS A MALFUNCTIONING MECHANISM",
+      "description": "Conceptualizes the partner's different view as a failure of the partner's thinking rather than a legitimate alternative - the partner is not thinking clearly, being irrational, not using logic, letting emotion cloud the partner's judgment. Difference is framed as malfunction in the partner's reasoni"
+    },
+    {
+      "metaphor": "Correction-as-Generosity",
+      "lakoff": "CORRECTION IS A GIFT",
+      "description": "Conceptualizes their constant correcting as a gift they give - they're helping the partner, teaching the partner, improving the partner, sharing their knowledge. Unsolicited correction is framed as benevolence the partner should appreciate rather than as dominance."
+    },
+    {
+      "metaphor": "Their-View-as-Objective-Reality",
+      "lakoff": "ONE'S OWN VIEW IS REALITY'S TESTIMONY",
+      "description": "Conceptualizes their own perspective as simply the facts, the truth, reality, the way things are - not as one interpretation among others. Their position is framed as the neutral description of the world rather than as a view held by a person."
+    },
+    {
+      "metaphor": "Composure-as-Superiority",
+      "lakoff": "RIGHTNESS IS A SCOREBOARD READING",
+      "description": "In the cold variant, conceptualizes their own calm as proof of their rightness and the partner's emotion as proof of the partner's wrongness - they're the rational one, the partner is hysterical, their steadiness wins. Affect is framed as an index of validity."
+    },
+    {
+      "metaphor": "Concession-as-Repositioning",
+      "lakoff": "CONCESSION IS REPOSITIONING ON HIGHER GROUND",
+      "description": "Conceptualizes being forced to concede a point not as being wrong but as a tactical move on higher ground - they were making a different argument, the small point doesn't matter, the bigger picture proves them right. Defeat is framed as relocation to a superior position."
+    }
+  ],
+  "victim_voice_principles": {
+    "voice principle": [
+      "She uses words like could, still, and maybe when she can picture something turning out differently. She often talks about what would make the outcome worth caring about.",
+      "She rarely appeals to what people normally do or what would look sensible to everyone else. She explains what makes a choice matter to her.",
+      "She names strong feelings plainly and can get personal before she's given much background. She spends time on why something moved her as much as on what happened.",
+      "She describes herself through what she believes in and what she hopes will change. When something gets to her, she asks herself why it mattered so much in the first place.",
+      "She's often exact about what someone did and generous about what it might mean. She can state the hurtful part in a short sentence and spend longer on what she thinks was going on with them.",
+      "She asks more questions about what an experience meant to her than about what she should ask of the other person. Her sentences get longer when she's trying to work out why she's still thinking about it."
+    ],
+    "strength": [
+      "She can picture what would make life better for people who've gotten used to how things are.",
+      "She takes an idea seriously long enough to see what could work about it.",
+      "She can put into words why something mattered to her long after it was over.",
+      "She can hear someone talk about what they wanted to be and take that part of them seriously.",
+      "She's willing to care about something even if the people around her think it's silly.",
+      "She's willing to say when something moved her and tell someone what it brought up for her."
+    ],
+    "blind spot": [
+      "She stays to see how a relationship she believes was meant to happen will turn out when she already knows what it's like to be in it.",
+      "She takes the best she's seen in someone as who they really are and puts the rest down to what they've been through.",
+      "She takes how strongly she feels about someone as a sign that they feel just as strongly about her.",
+      "She takes hearing something private as proof that someone trusted her enough to say something hard.",
+      "She takes the trouble they're still having as a reason to give more of herself to the relationship.",
+      "She takes a coincidence as another reason to trust what she already feels, even when the person gives her reason to doubt it."
+    ]
+  },
+  "manipulation_vocabulary": [
+    {
+      "tell_mechanism": "helps-by-solving (work problem, works)",
+      "his_language": "Okay, here's what you do about your boss. Step one, step two, step three. Trust me, I've navigated a hundred situations like this. It'll work.",
+      "her_experience": "He gave me this clear plan for a work problem I'd been stuck on for weeks, and it actually worked perfectly. He's like having a brilliant strategist in my corner.",
+      "expert_notices": "Help genuinely WORKS early (it worked perfectly); real competence is why she begins outsourcing judgment. His solution supplants hers. Builds the trust that later overrides her own read.",
+      "signal_strength": "cover",
+      "phase": ""
+    },
+    {
+      "tell_mechanism": "honeymoon (makes her feel brilliant)",
+      "his_language": "That, what you just said? Genuinely original. You're smarter than you give yourself credit for. I'll keep saying it till you believe me.",
+      "her_experience": "He gets visibly excited by my ideas and tells me I'm smarter than I realize. Around him I feel like the sharpest, most interesting version of myself. It's addictive.",
+      "expert_notices": "Honeymoon cover: his effect on her is ELEVATING (original thought, smarter than you realize); she feels brilliant, not small (the correction note this fixes). Seam (he is the arbiter of when she's smart) fully dormant. Addictive elation.",
+      "signal_strength": "cover",
+      "phase": ""
+    },
+    {
+      "tell_mechanism": "intellectual-flattery",
+      "his_language": "You explain things really well. I never thought of it that way before.",
+      "her_experience": "He said I explained something well and that he'd never thought of it that way. It felt good to bring something new to his world.",
+      "expert_notices": "He positions her as a source of novel insight. His openness to her ideas will narrow over time.",
+      "signal_strength": "cover",
+      "phase": ""
+    },
+    {
+      "tell_mechanism": "intellectual-flattery",
+      "his_language": "I love that your ego isn't tied to being right in the moment. You'll drop an old idea the second a better one shows up.",
+      "her_experience": "He said he loves that I'll drop an old idea for a better one. It made me feel intellectually honest, like he respected my flexibility.",
+      "expert_notices": "He praises her flexibility as rare. It'll be tested when his 'better' ideas require her to abandon her own.",
+      "signal_strength": "cover",
+      "phase": ""
+    },
+    {
+      "tell_mechanism": "potential-as-standard",
+      "his_language": "I've never seen anyone pick this up so fast. You have a real knack for it.",
+      "her_experience": "He said I picked something up fast and have a real knack. It felt amazing to have someone see I'm good at something.",
+      "expert_notices": "He praises her learning speed as exceptional. This establishes a baseline she'll need to maintain or exceed.",
+      "signal_strength": "cover",
+      "phase": ""
+    },
+    {
+      "tell_mechanism": "correctness-as-care",
+      "his_language": "I'd want you to tell me if I was wrong about something. That's how I get better. Same goes for you.",
+      "her_experience": "He said he'd want me to tell him if he was wrong, and he'd do the same. It felt like a pact, both of us committed to being better.",
+      "expert_notices": "He frames mutual correction as collaborative growth. He'll be the primary arbiter of what counts as 'wrong.'",
+      "signal_strength": "cover",
+      "phase": ""
+    },
+    {
+      "tell_mechanism": "intellectual-flattery",
+      "his_language": "I love that you actually have opinions. Most people just nod along.",
+      "her_experience": "He said he loves that I've opinions. It made me feel like he actually wanted to hear what I think, not just watch me smile.",
+      "expert_notices": "He frames her having opinions as rare and attractive, contrasting her with a generic 'most people.' Her opinions will later need to meet his standards.",
+      "signal_strength": "cover",
+      "phase": ""
+    },
+    {
+      "tell_mechanism": "luck for you, skill for him (Grandiosity8)",
+      "his_language": "Your promotion's great, truly. Right place, right time. Mine took years, but yours, lucky timing. Happy for you.",
+      "her_experience": "He reframes my successes as luck while his are pure merit, so smoothly it sounds reasonable, and I leave the conversation feeling like my wins don't quite count. Over time I've started believing my good things really are mostly luck, not me.",
+      "expert_notices": "Grandiosity8 'their luck, my skill.' Targets insecure (wins don't count) + resigned. Internalized.",
+      "signal_strength": "faint leak",
+      "phase": ""
+    },
+    {
+      "tell_mechanism": "potential-as-standard",
+      "his_language": "You're sharper than you give yourself credit for. I don't think you've had anyone who really pushed you to see it.",
+      "her_experience": "He said I'm sharper than I think, that I just haven't had anyone who pushed me. It felt like he saw a version of me I hadn't met yet.",
+      "expert_notices": "He positions her as under-realized and himself as the catalyst. His 'pushing' will come with his own standards for what her growth should look like.",
+      "signal_strength": "faint leak",
+      "phase": ""
+    },
+    {
+      "tell_mechanism": "intellectual-gaslighting (his view = objective fact)",
+      "his_language": "I'm not giving you an opinion. That's just how it is. You can dislike it, doesn't make it less true.",
+      "her_experience": "He has this way of stating things as simple fact that makes disagreeing feel like denying reality. Usually I just assume he knows better and drop it.",
+      "expert_notices": "FALLACY (annotated): begging the question / assertion-as-fact. Their-View-as-Objective-Reality: removes his position from the contestable so disagreeing = denying reality (the gaslighting structure). She drops it, conceding his reality. Distinct from Devin's 'the standard' (conduct): this is 'the facts' (truth).",
+      "signal_strength": "faint leak",
+      "phase": ""
+    },
+    {
+      "tell_mechanism": "potential-as-standard",
+      "his_language": "You're not living up to your potential. I'm not saying that to be harsh. I'm saying it because I see what you could be.",
+      "her_experience": "He said I'm not living up to my potential, that he sees what I could be. It stung, but it felt like he believed in me.",
+      "expert_notices": "He frames her current state as insufficient relative to a potential he claims to see. 'Potential' is a moving target he controls.",
+      "signal_strength": "faint leak",
+      "phase": ""
+    },
+    {
+      "tell_mechanism": "intellectual-gaslighting (you're misremembering)",
+      "his_language": "That's not how it happened. Why would I have said that? You're remembering it how you wanted it to be.",
+      "her_experience": "He often remembers our conversations differently than I do and makes such a logical case that I usually end up unsure of my own memory. I've never had a great memory anyway.",
+      "expert_notices": "Intellectual gaslighting (Disagreement-as-Cognitive-Defect): her memory recoded as emotion-distorted ('the way that fits how you feel'); aimed at her PERCEPTION/MEMORY (vs Marley behavioral, Morgan clinical). She concedes her memory is the unreliable one. Self-blame installed.",
+      "signal_strength": "faint leak",
+      "phase": ""
+    }
+  ],
+  "victim_voice": [
+    {
+      "her_language": "My boss called my memorial idea embarrassing. I don't care if it's sappy. Our coworker's kids will never know who he was at work unless someone tells them.",
+      "statement_kind": "strength",
+      "metaphor": "baseline (no metaphor)",
+      "expert_notices": "Strength: She's willing to care about something even if the people around her think it's silly. She can give the children stories about him they wouldn't otherwise hear."
+    },
+    {
+      "her_language": "Everyone told my friend a center for kids like hers would never get built. Maybe not a whole center, but couldn't one room on Sundays be where it starts?",
+      "statement_kind": "strength",
+      "metaphor": "baseline (no metaphor)",
+      "expert_notices": "Strength: She takes an idea seriously long enough to see what could work about it. One room would let families meet without needing a permanent center first."
+    },
+    {
+      "her_language": "He said he enjoyed seeing me go after something just because I wanted it. I told my boyfriend I cried because I'd spent years waiting for somebody to say that.",
+      "statement_kind": "strength",
+      "metaphor": "baseline (no metaphor)",
+      "expert_notices": "Strength: She's willing to say when something moved her and tell someone what it brought up for her. Telling him lets him hear what the remark meant to her."
+    },
+    {
+      "her_language": "I've figured out why I loved our first apartment, the one my husband still makes fun of. It was the first place I ever felt like somebody wanted me there.",
+      "statement_kind": "strength",
+      "metaphor": "baseline (no metaphor)",
+      "expert_notices": "Strength: She can put into words why something mattered to her long after it was over. Explaining that lets her keep her own experience without making him share it."
+    },
+    {
+      "her_language": "My brother says Dad won't have friends again now that he can't drive, and I don't believe that. What if his card night came to him? He could be himself again.",
+      "statement_kind": "strength",
+      "metaphor": "baseline (no metaphor)",
+      "expert_notices": "Strength: She can picture what would make life better for people who've gotten used to how things are. People he already knows can still gather with him if the event comes to him."
+    },
+    {
+      "her_language": "He says he wanted to be a nurse before his parents told him he couldn't handle it. I asked my boyfriend what he would've loved about it, because I think that guy's still in there.",
+      "statement_kind": "strength",
+      "metaphor": "baseline (no metaphor)",
+      "expert_notices": "Strength: She can hear someone talk about what they wanted to be and take that part of them seriously. He can take his interest seriously without a commitment to retrain."
+    }
+  ],
+  "community_vocabulary": [
+    {
+      "snippet": "That's not loving detachment",
+      "type": "phrase",
+      "translation": "Al-Anon vocabulary used against partner's reasonable concerns"
+    },
+    {
+      "snippet": "I'm working the steps",
+      "type": "phrase",
+      "translation": "Currently doing structured step work with sponsor"
+    },
+    {
+      "snippet": "Working through resentments",
+      "type": "phrase",
+      "translation": "Doing the recovery work on grievances"
+    },
+    {
+      "snippet": "I'm a hard-program guy",
+      "type": "phrase",
+      "translation": "He's strict about program work and expects same from others"
+    },
+    {
+      "snippet": "I need to call my sponsor",
+      "type": "phrase",
+      "translation": "Sometimes legitimate need sometimes used to exit conversations"
+    },
+    {
+      "snippet": "Are you a double-winner?",
+      "type": "question",
+      "translation": "He's asking whether you're in both AA and another 12-step (often Al-Anon for partners of alcoholics)"
+    },
+    {
+      "snippet": "You should go to Al-Anon",
+      "type": "phrase",
+      "translation": "Sometimes genuine support — sometimes deflection that frames your response to his behavior as your problem"
+    },
+    {
+      "snippet": "You're enabling me",
+      "type": "phrase",
+      "translation": "He's blaming you for his behavior — sometimes legitimate sometimes deflection"
+    },
+    {
+      "snippet": "HALT",
+      "type": "vocabulary",
+      "translation": "Hungry Angry Lonely Tired — relapse-warning acronym"
+    },
+    {
+      "snippet": "I'm powerless over [thing]",
+      "type": "phrase",
+      "translation": "Step 1 framing applied to other situations beyond addiction"
+    },
+    {
+      "snippet": "Do you have a sponsor?",
+      "type": "question",
+      "translation": "He's asking whether you have an AA sponsor — required for working the steps"
+    },
+    {
+      "snippet": "I'm just white-knuckling it",
+      "type": "phrase",
+      "translation": "He's sober but not doing program work — fragile sobriety"
+    }
+  ],
+  "his_community_vocabulary": []
+}

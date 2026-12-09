@@ -1,0 +1,144 @@
+{
+  "scenario_metadata": {
+    "scenario_id": "S3-032",
+    "setting": "romantic",
+    "target_register": "Old-Money WASP",
+    "player_type": "No player (Mismatch)",
+    "victim_type": "Explorer",
+    "pairing": "",
+    "vocabulary_source": "client"
+  },
+  "primary_metaphors": [
+    "The-High-as-a-Place-to-Get-To",
+    "Ordinary-Life-as-Deadness"
+  ],
+  "player_canon_metaphors": [],
+  "victim_voice_principles": {
+    "voice principle": [
+      "She uses everyday words about trying things, finding out, getting into something, and seeing what happens. She's as likely to talk about what she learned as what she enjoyed.",
+      "She rarely appeals to what people are supposed to do. When she's weighing a choice, she's more likely to ask what else she could try than what people usually do.",
+      "She names strong feelings readily and remembers how quickly they changed. Her account can go from excitement to hurt and back to excitement in the space of a few sentences.",
+      "She talks about herself through what she's trying, learning, or getting interested in. She's comfortable saying she changed her mind and often tells you what got her interested in the new direction.",
+      "She talks about other people through what surprised her about them. If a detail doesn't fit her first impression, she'll often give it room and say what else it might mean.",
+      "She puts questions and revisions right into the account. She can start with what she meant to do, break off to explain what she found out, and finish with the different thing she wound up doing."
+    ],
+    "strength": [
+      "She keeps asking how something works after she knows enough to use it.",
+      "She'll try something she's bad at because she wants to know what it feels like to get better.",
+      "She can get interested in the day she's actually having when the one she planned falls apart.",
+      "She borrows an idea from something else she's tried when the usual fix keeps failing.",
+      "She changes her mind when somebody shows her something her first explanation missed.",
+      "She's willing to be the only one interested in something and go try it on her own."
+    ],
+    "blind spot": [
+      "She keeps putting off deciding whether she likes how things are because she wants to see what happens next.",
+      "She notices how much duller things get when someone stops making plans with her and gives little thought to how much she now depends on them for something to do.",
+      "She takes how good it feels to be close again as a sign of how much they have together.",
+      "She takes how much is changing as a sign that things are getting better, even when the changes make her life harder.",
+      "She gets more interested in someone when what they do is hard to square with what she already knows about them.",
+      "She gives someone more time to change each time they do the same thing she thought they were growing out of."
+    ]
+  },
+  "manipulation_vocabulary": [],
+  "victim_voice": [
+    {
+      "her_language": "I was sure my boyfriend quit answering because he was done with me. Then his sister showed me his messages from the hospital. I did not see that coming. I'm calling him tonight.",
+      "statement_kind": "strength",
+      "metaphor": "baseline (no metaphor)",
+      "expert_notices": "Strength: She changes her mind when somebody shows her something her first explanation missed. The messages directly bear on why he was unavailable."
+    },
+    {
+      "her_language": "My boyfriend and I keep getting stuck at the same point in every argument. In improv class we had to repeat the last thing we heard, so I tried that on him.",
+      "statement_kind": "strength",
+      "metaphor": "baseline (no metaphor)",
+      "expert_notices": "Strength: She borrows an idea from something else she's tried when the usual fix keeps failing. Repeating what she heard lets him tell her whether she got his point before they continue."
+    },
+    {
+      "her_language": "My boyfriend's great at salsa and I'm still counting out loud. He says I don't have to keep coming. I'm going back next week to see if I can get through a whole song.",
+      "statement_kind": "strength",
+      "metaphor": "baseline (no metaphor)",
+      "expert_notices": "Strength: She'll try something she's bad at because she wants to know what it feels like to get better. One more class gives her a chance to see what practice changes without needing to be good already."
+    },
+    {
+      "her_language": "My brother says I'll only embarrass myself representing us at the hearing. I've never done that before. Let me try a practice run before I decide he's right.",
+      "statement_kind": "strength",
+      "metaphor": "baseline (no metaphor)",
+      "expert_notices": "Strength: She'll try something she's bad at because she wants to know what it feels like to get better. A trial run tests her ability without committing the family to having her speak."
+    },
+    {
+      "her_language": "I was all set to be mad at my brother for skipping my show on purpose. Then he pulled up my text and I'd sent him last year's date. Well, that's a different story.",
+      "statement_kind": "strength",
+      "metaphor": "baseline (no metaphor)",
+      "expert_notices": "Strength: She changes her mind when somebody shows her something her first explanation missed. He had the wrong date because of the text she sent him."
+    },
+    {
+      "her_language": "My friend and I kept going in circles over who said what at the party. I tried something from my old debate class: we each wrote our version down before we looked at the texts.",
+      "statement_kind": "strength",
+      "metaphor": "baseline (no metaphor)",
+      "expert_notices": "Strength: She borrows an idea from something else she's tried when the usual fix keeps failing. They can compare specific memories with the written messages."
+    }
+  ],
+  "community_vocabulary": [
+    {
+      "snippet": "Tennis (specifically grass-court / specific clubs)",
+      "type": "lifestyle marker",
+      "translation": "Tennis at establishment clubs especially grass courts"
+    },
+    {
+      "snippet": "My family is a bit traditional",
+      "type": "phrase",
+      "translation": "Coded framing of class expectations"
+    },
+    {
+      "snippet": "Middlebury",
+      "type": "lifestyle marker",
+      "translation": "Middlebury College Vermont — establishment"
+    },
+    {
+      "snippet": "Granny's pearls",
+      "type": "phrase",
+      "translation": "Inherited jewelry from grandmother"
+    },
+    {
+      "snippet": "Brearley",
+      "type": "lifestyle marker",
+      "translation": "Brearley School Manhattan girls' day school"
+    },
+    {
+      "snippet": "Colgate",
+      "type": "lifestyle marker",
+      "translation": "Colgate University"
+    },
+    {
+      "snippet": "Choate / Choate Rosemary Hall",
+      "type": "lifestyle marker",
+      "translation": "Choate Rosemary Hall Connecticut — JFK's school"
+    },
+    {
+      "snippet": "The Union Club",
+      "type": "lifestyle marker",
+      "translation": "Specific Manhattan men's club"
+    },
+    {
+      "snippet": "National Cathedral School / NCS",
+      "type": "lifestyle marker",
+      "translation": "National Cathedral School DC girls' day school"
+    },
+    {
+      "snippet": "Middlesex",
+      "type": "lifestyle marker",
+      "translation": "Middlesex School Massachusetts"
+    },
+    {
+      "snippet": "Harvard / Yale / Princeton / HYP",
+      "type": "lifestyle marker",
+      "translation": "The three most establishment Ivy League institutions"
+    },
+    {
+      "snippet": "We're Episcopalian",
+      "type": "phrase",
+      "translation": "Religious affiliation that is foundational WASP signal"
+    }
+  ],
+  "his_community_vocabulary": []
+}

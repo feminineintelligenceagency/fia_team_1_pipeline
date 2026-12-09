@@ -1,0 +1,614 @@
+{
+  "scenario_id": "S3-018",
+  "player_type": "Storytelling Sam",
+  "cast_type_internal": "Storytelling Sam",
+  "victim_type": "Dreamer",
+  "setting": "romantic",
+  "pairing": "",
+  "scenario": {
+    "scenario_id": "S3-018",
+    "architecture_name": "Rafael keeps her invested in a described future, then delays it and turns her request for proof into a cost.",
+    "culture": "Latino Catholic / Mexican American",
+    "demographics": "25-34, Hispanic/Latino, Working class, Foreign-born, Heterosexual/straight, Cisgender, Catholic, Monogamous; partner is 55-64, Hispanic/Latino, Upper-middle class, Foreign-born.",
+    "cultural_context": "Latino Catholic / Mexican American",
+    "geographic_setting": "San Antonio, Texas, urban Latino Catholic community",
+    "core_behaviors": [
+      "Describes a shared duplex and small business plan in vivid practical detail",
+      "Lets her change work plans before the promised closing falls apart",
+      "Blames an outside banking problem when the meeting is cancelled",
+      "Turns her request for proof into a loyalty accusation and housing threat"
+    ],
+    "satellite_signals": "The age gap, his condo, his business ownership, her changed clinic hours, Catholic parish life, and her crowded family housing make his promises harder for her to step away from.",
+    "dismissible_red_flags": "The duplex plan could sound like a serious partner trying to build a home with her, and the realtor cancellation has a plausible business excuse. His hurt reaction can read as pride about money, and the folder makes it look like he is still handling things.",
+    "scenario_text": "I (29F, Mexican) am a dental assistant, and Rafael (59M, Mexican) owns a small insurance office. We have been together three years and live in his condo in San Antonio. We're both Catholic, and we go to Mass at our parish, which is our local church.\n\nSince summer, Rafael has been talking about buying a duplex where my mom could live on one side and I could take pan dulce orders, which are sweet breads, on my days off. He described the kitchen and the little yard like it was close. I changed my clinic schedule to four days starting next month because he said we'd close in January, and I priced supplies.\n\nThis week we were supposed to meet the realtor to put down earnest money. Rafael cancelled after I had already left the clinic. He said a man he knew had caused a banking problem and the seller would wait. I told him I needed something in writing before I changed more hours. He said, \"After all I do for you, you make me sound like a liar.\" Then he said I heard what I wanted about the timing and that if I wanted everything separate, I could start paying what a room costs around here.\n\nI stopped asking that night. The condo is his, and my aunt already has people sleeping in her living room. Also, Rafael helped when my car needed work last year.\n\nIn March, he had me make a guest list for a small church wedding, then later said paperwork from his first marriage was taking longer than people understood. I believed him because he told me about being alone when he first came here, and I thought he would not say something that personal unless he wanted me in his real life.\n\nYesterday he brought home a folder and said he was fixing the duplex issue. I wanted that to mean the plan could still be something good. I typed a message to my manager asking if my Friday hours were still open, then erased it.\n\nShould I ask my manager for my Friday hours back before Rafael fixes the duplex deal?"
+  },
+  "cast": {
+    "setting": "romantic",
+    "register": "Latino Catholic / Mexican American",
+    "player": "Storytelling Sam",
+    "victim": "Dreamer",
+    "relation": "",
+    "age_band": "25-34",
+    "race_ethnicity": "Hispanic/Latino",
+    "religion": "Catholic",
+    "social_class": "Working class",
+    "nativity": "Foreign-born",
+    "sexual_orientation": "Heterosexual/straight",
+    "gender_identity": "Cisgender",
+    "relationship_structure": "Monogamous",
+    "seed": "",
+    "n_cover": 7,
+    "n_faint": 4,
+    "n_clear": 1,
+    "player_vocab_source": "client",
+    "family": "Dreamer",
+    "partner_gender": "man",
+    "how_long": "three years, living together",
+    "power_gap": "age: the partner is about 30 years older; class: the partner is upper-middle class, she is working class",
+    "him_age_band": "55-64",
+    "him_race_ethnicity": "Hispanic/Latino",
+    "him_social_class": "Upper-middle class",
+    "him_nativity": "Foreign-born",
+    "his_register": "Latino Catholic / Mexican American"
+  },
+  "snippets": [
+    {
+      "quote": "Rafael (59M, Mexican) owns a small insurance office",
+      "kind_of_signal": [
+        "Cultural/Demographic Information",
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Not Found"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [
+        "Age/Seniority Gap",
+        "Class / Wealth Status"
+      ],
+      "cultural_source": "own knowledge: Mexican immigrant small business owner in San Antonio",
+      "reasoning": "This establishes that he is about thirty years older and has more money and standing. Those facts matter because he later uses housing and money when she asks for proof.",
+      "snippet_id": "S3-018-SN0001"
+    },
+    {
+      "quote": "live in his condo in San Antonio",
+      "kind_of_signal": [
+        "Cultural/Demographic Information",
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Safety",
+        "Agency"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [
+        "Financial Dependence",
+        "Landlord–Tenant"
+      ],
+      "cultural_source": "own knowledge: San Antonio Mexican American community",
+      "reasoning": "She lives in a home he owns, so a disagreement can affect where she sleeps. The San Antonio setting also places the relationship in the register without making the story about demographics.",
+      "snippet_id": "S3-018-SN0002"
+    },
+    {
+      "quote": "Mass at our parish",
+      "kind_of_signal": [
+        "Cultural/Demographic Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Not Found"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "own knowledge: Catholic parish life",
+      "reasoning": "This shows the Catholic community that shapes the wedding and family expectations in the post. It is ordinary background, not a warning by itself.",
+      "snippet_id": "S3-018-SN0003"
+    },
+    {
+      "quote": "buying a duplex where my mom could live on one side",
+      "kind_of_signal": [
+        "Behavioral Red Flag",
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Deception-high",
+        "Superficiality-high"
+      ],
+      "unmet_need": [
+        "Reality",
+        "Safety"
+      ],
+      "possible_trauma": [
+        "Betrayal / Exploitation"
+      ],
+      "red_flags": [
+        "Speaks with absolute certainty"
+      ],
+      "abuse_moves": [
+        "Love-bombing: Future Faking"
+      ],
+      "power_imbalances": [
+        "Class / Wealth Status",
+        "Financial Dependence"
+      ],
+      "cultural_source": "none",
+      "reasoning": "He offers a future that includes her mother and housing, which makes the promise emotionally and practically valuable. This is a large promise from the person with more money.",
+      "snippet_id": "S3-018-SN0004"
+    },
+    {
+      "quote": "He described the kitchen and the little yard like it was close",
+      "kind_of_signal": [
+        "Behavioral Red Flag"
+      ],
+      "unes_traits": [
+        "Deception-high",
+        "Superficiality-high"
+      ],
+      "unmet_need": [
+        "Reality"
+      ],
+      "possible_trauma": [
+        "Betrayal / Exploitation"
+      ],
+      "red_flags": [
+        "Speaks with absolute certainty"
+      ],
+      "abuse_moves": [
+        "Escaping into Fantasy to Avoid Real Life"
+      ],
+      "power_imbalances": [],
+      "cultural_source": "none",
+      "reasoning": "The detailed description makes the plan feel more real than it is. For this type, the vivid telling substitutes for follow-through.",
+      "snippet_id": "S3-018-SN0005"
+    },
+    {
+      "quote": "I changed my clinic schedule to four days",
+      "kind_of_signal": [
+        "Internal Red Flag",
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Safety",
+        "Agency"
+      ],
+      "possible_trauma": [
+        "Betrayal / Exploitation"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [
+        "Financial Dependence"
+      ],
+      "cultural_source": "none",
+      "reasoning": "She has already acted on his plan in a way that can affect her income. Her investment is concrete while his promise is still only a promise.",
+      "snippet_id": "S3-018-SN0006"
+    },
+    {
+      "quote": "he said we'd close in January",
+      "kind_of_signal": [
+        "Behavioral Red Flag",
+        "Loaded Language"
+      ],
+      "unes_traits": [
+        "Deception-high",
+        "Inconsistency-high"
+      ],
+      "unmet_need": [
+        "Reality",
+        "Safety"
+      ],
+      "possible_trauma": [
+        "Betrayal / Exploitation"
+      ],
+      "red_flags": [
+        "Tells stories that don’t add up"
+      ],
+      "abuse_moves": [
+        "Love-bombing: Future Faking",
+        "Lying to You"
+      ],
+      "power_imbalances": [],
+      "cultural_source": "none",
+      "reasoning": "He gives a specific timeline that leads her to change her work life. The later cancellation makes this date look less like a plan and more like a hook.",
+      "snippet_id": "S3-018-SN0007"
+    },
+    {
+      "quote": "Rafael cancelled after I had already left the clinic",
+      "kind_of_signal": [
+        "Behavioral Red Flag"
+      ],
+      "unes_traits": [
+        "Inconsistency-high",
+        "Goal Persistence-low",
+        "Empathy-low"
+      ],
+      "unmet_need": [
+        "Fairness",
+        "Safety"
+      ],
+      "possible_trauma": [
+        "Betrayal / Exploitation"
+      ],
+      "red_flags": [
+        "Is unreliable or hard to pin down",
+        "Often fails to handle basic responsibilities like work, bills or commitments"
+      ],
+      "abuse_moves": [
+        "Disrespecting Your Time",
+        "Saying One Thing and Doing Another"
+      ],
+      "power_imbalances": [],
+      "cultural_source": "none",
+      "reasoning": "He fails at the practical step after she has already made the trip. The timing leaves her paying the immediate cost of his non-delivery.",
+      "snippet_id": "S3-018-SN0008"
+    },
+    {
+      "quote": "a man he knew had caused a banking problem",
+      "kind_of_signal": [
+        "Behavioral Red Flag",
+        "Loaded Language"
+      ],
+      "unes_traits": [
+        "Deception-high",
+        "Inconsistency-high"
+      ],
+      "unmet_need": [
+        "Reality"
+      ],
+      "possible_trauma": [
+        "Gaslighting (DARVO)",
+        "Betrayal / Exploitation"
+      ],
+      "red_flags": [
+        "Avoids accountability",
+        "Tells stories that don’t add up"
+      ],
+      "abuse_moves": [
+        "Deflecting Blame",
+        "Diversion Tactics"
+      ],
+      "power_imbalances": [],
+      "cultural_source": "none",
+      "reasoning": "The excuse moves responsibility to an unnamed third person. It gives her a reason to wait without giving her anything she can verify.",
+      "snippet_id": "S3-018-SN0009"
+    },
+    {
+      "quote": "I needed something in writing before I changed more hours",
+      "kind_of_signal": [
+        "Internal Red Flag"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Reality",
+        "Agency"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "none",
+      "reasoning": "She makes a reasonable request tied to her work schedule. This shows she is not passive and that the issue is his response to a practical ask.",
+      "snippet_id": "S3-018-SN0010"
+    },
+    {
+      "quote": "After all I do for you, you make me sound like a liar.",
+      "kind_of_signal": [
+        "Behavioral Red Flag",
+        "Loaded Language"
+      ],
+      "unes_traits": [
+        "Deception-high",
+        "Empathy-low"
+      ],
+      "unmet_need": [
+        "Reality",
+        "Fairness",
+        "Worth"
+      ],
+      "possible_trauma": [
+        "Gaslighting (DARVO)"
+      ],
+      "red_flags": [
+        "Gets defensive easily",
+        "Hates it when you ask for things"
+      ],
+      "abuse_moves": [
+        "DARVO-like blame reversal / guilt-tripping",
+        "Attacking Your Tone Instead of the Issue"
+      ],
+      "power_imbalances": [
+        "Emotional or Financial Debt"
+      ],
+      "cultural_source": "none",
+      "reasoning": "He answers a request for documentation by making himself the injured person. The phrase also calls up what he has done for her, so the proof request becomes disloyalty.",
+      "snippet_id": "S3-018-SN0011"
+    },
+    {
+      "quote": "I heard what I wanted about the timing",
+      "kind_of_signal": [
+        "Behavioral Red Flag",
+        "Loaded Language"
+      ],
+      "unes_traits": [
+        "Deception-high",
+        "Empathy-low"
+      ],
+      "unmet_need": [
+        "Reality",
+        "Autonomy"
+      ],
+      "possible_trauma": [
+        "Gaslighting (DARVO)"
+      ],
+      "red_flags": [
+        "Avoids accountability"
+      ],
+      "abuse_moves": [
+        "Gaslighting: Twisting the Truth",
+        "Blame shifting"
+      ],
+      "power_imbalances": [],
+      "cultural_source": "none",
+      "reasoning": "He recasts his timeline as her misunderstanding. That makes her perception the problem instead of the missed plan.",
+      "snippet_id": "S3-018-SN0012"
+    },
+    {
+      "quote": "I could start paying what a room costs around here",
+      "kind_of_signal": [
+        "Behavioral Red Flag",
+        "Loaded Language",
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Empathy-low",
+        "Attachment-low"
+      ],
+      "unmet_need": [
+        "Safety",
+        "Agency",
+        "Fairness"
+      ],
+      "possible_trauma": [
+        "Betrayal / Exploitation"
+      ],
+      "red_flags": [
+        "You depend on them for money and housing",
+        "Makes demands out of proportion to their contributions"
+      ],
+      "abuse_moves": [
+        "Economic Abuse",
+        "Restricting Your Choices"
+      ],
+      "power_imbalances": [
+        "Financial Dependence",
+        "Landlord–Tenant"
+      ],
+      "cultural_source": "none",
+      "reasoning": "He connects her request for separate proof to the cost of living in his home. This uses the housing gap to make her back off.",
+      "snippet_id": "S3-018-SN0013"
+    },
+    {
+      "quote": "I stopped asking that night",
+      "kind_of_signal": [
+        "Internal Red Flag"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Agency",
+        "Reality",
+        "Safety"
+      ],
+      "possible_trauma": [
+        "Gaslighting (DARVO)"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "none",
+      "reasoning": "Her reaction shows the threat worked in the moment. The cost is visible because a practical question gets dropped.",
+      "snippet_id": "S3-018-SN0014"
+    },
+    {
+      "quote": "The condo is his",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Safety",
+        "Agency"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [
+        "Financial Dependence",
+        "Landlord–Tenant"
+      ],
+      "cultural_source": "none",
+      "reasoning": "This is the practical reason his rent comment lands. She is living in his property, so the relationship and housing are tied together.",
+      "snippet_id": "S3-018-SN0015"
+    },
+    {
+      "quote": "my aunt already has people sleeping in her living room",
+      "kind_of_signal": [
+        "Cultural/Demographic Information",
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Safety"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [
+        "Financial Dependence",
+        "Extended Family Pressure"
+      ],
+      "cultural_source": "own knowledge: extended family housing support",
+      "reasoning": "Her fallback housing is not really available. That makes leaving or pushing the issue harder without her saying she is trapped.",
+      "snippet_id": "S3-018-SN0016"
+    },
+    {
+      "quote": "he had me make a guest list for a small church wedding",
+      "kind_of_signal": [
+        "Behavioral Red Flag",
+        "Cultural/Demographic Information"
+      ],
+      "unes_traits": [
+        "Deception-high",
+        "Superficiality-high",
+        "Attachment-low"
+      ],
+      "unmet_need": [
+        "Reality",
+        "Connection"
+      ],
+      "possible_trauma": [
+        "Betrayal / Exploitation"
+      ],
+      "red_flags": [
+        "Wants the benefits of a relationship without the commitment"
+      ],
+      "abuse_moves": [
+        "Love-bombing: Future Faking"
+      ],
+      "power_imbalances": [],
+      "cultural_source": "own knowledge: Catholic church wedding planning",
+      "reasoning": "He had her do a real planning task for a future ceremony. In this pattern, her labor and hope make the promise feel more solid than his commitment.",
+      "snippet_id": "S3-018-SN0017"
+    },
+    {
+      "quote": "paperwork from his first marriage was taking longer than people understood",
+      "kind_of_signal": [
+        "Behavioral Red Flag",
+        "Loaded Language"
+      ],
+      "unes_traits": [
+        "Deception-high",
+        "Inconsistency-high",
+        "Goal Persistence-low"
+      ],
+      "unmet_need": [
+        "Reality",
+        "Fairness"
+      ],
+      "possible_trauma": [
+        "Betrayal / Exploitation",
+        "Gaslighting (DARVO)"
+      ],
+      "red_flags": [
+        "Tells stories that don’t add up",
+        "Avoids accountability"
+      ],
+      "abuse_moves": [
+        "Moving the Goalposts",
+        "Deflecting Blame"
+      ],
+      "power_imbalances": [],
+      "cultural_source": "none",
+      "reasoning": "The earlier wedding plan also slid into an external delay. It shows the duplex issue is part of a familiar way his promises fail.",
+      "snippet_id": "S3-018-SN0018"
+    },
+    {
+      "quote": "he brought home a folder and said he was fixing the duplex issue",
+      "kind_of_signal": [
+        "Behavioral Red Flag",
+        "Loaded Language"
+      ],
+      "unes_traits": [
+        "Deception-high",
+        "Superficiality-high"
+      ],
+      "unmet_need": [
+        "Reality",
+        "Safety"
+      ],
+      "possible_trauma": [
+        "Betrayal / Exploitation"
+      ],
+      "red_flags": [
+        "Inflates or misrepresents themselves",
+        "Waits for problems to fix themselves instead of dealing with them"
+      ],
+      "abuse_moves": [
+        "Minimizing",
+        "Escaping into Fantasy to Avoid Real Life"
+      ],
+      "power_imbalances": [],
+      "cultural_source": "none",
+      "reasoning": "The folder gives the appearance of action without showing what has actually changed. It keeps the future alive after the failed appointment.",
+      "snippet_id": "S3-018-SN0019"
+    },
+    {
+      "quote": "I typed a message to my manager asking if my Friday hours were still open, then erased it",
+      "kind_of_signal": [
+        "Internal Red Flag",
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Agency",
+        "Safety",
+        "Fairness"
+      ],
+      "possible_trauma": [
+        "Betrayal / Exploitation"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [
+        "Financial Dependence"
+      ],
+      "cultural_source": "none",
+      "reasoning": "She almost protects her work hours and then pulls back because the promise might still come through. The relationship is now affecting her income decisions.",
+      "snippet_id": "S3-018-SN0020"
+    }
+  ],
+  "zone": "Danger Zone",
+  "presentation": "none",
+  "prompt_version": "v5",
+  "model": "gpt-5.5",
+  "validation_warnings": [],
+  "repetition_warnings": []
+}

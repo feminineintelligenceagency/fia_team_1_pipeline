@@ -1,0 +1,723 @@
+{
+  "scenario_id": "S3-001",
+  "player_type": "Conspiratorial Corey",
+  "cast_type_internal": "Conspiratorial Corey",
+  "victim_type": "Caregiver",
+  "setting": "romantic",
+  "pairing": "",
+  "scenario": {
+    "scenario_id": "S3-001",
+    "architecture_name": "Ron turns ordinary contact with other people into evidence of disloyalty so she pays to prove herself and cover his responsibilities.",
+    "culture": "Mainstream suburban",
+    "demographics": "35-44, White, Lower class, Foreign-born, Heterosexual/straight, Cisgender, Catholic, Monogamous",
+    "cultural_context": "Mainstream suburban",
+    "geographic_setting": "Columbus suburb, suburban parish and family setting",
+    "core_behaviors": [
+      "monitors a coworker message and demands proof",
+      "withholds the family-event errand after accusing her",
+      "frames her sister as an outside threat to the marriage",
+      "reverses blame and demands an apology"
+    ],
+    "satellite_signals": "The age gap, house and minivan in his name, her immigrant background, his office ownership, and her Catholic family event all shape what she can risk and what she covers.",
+    "dismissible_red_flags": "A general reader could see his suspicion as stress from his business problems, the phone screenshot as a one-time marital insecurity, and the missed cake as an argument that got out of hand. His language about work and health gives her a reason to keep trying to calm the situation.",
+    "scenario_text": "I (41F, white, from Poland) have been married to Ron (70M, white) for eleven years. I’m a home health aide and he owns a small tax-prep office in our Columbus suburb. We’re Catholic. The house and minivan are in his name.\n\nOn Saturday my sister had her son’s First Communion lunch, a meal after a Catholic church service for kids, at our parish hall. I worked night shift Friday and went straight there to set up. Ron had the minivan and agreed to pick up the sheet cake at 11:30.\n\nAt 10:45 he called. He had seen a message on our shared tablet from Daniel, a coworker, asking if I got home okay. Ron wanted a screenshot of the whole conversation. I said Daniel covers patients with me and the cake mattered right then. Ron said, “Look, a wife with nothing to hide doesn’t guard her phone.” I sent the last few messages to settle him enough to drive. Then he said the missing older texts proved I was cleaning it up. He did not get the cake. I paid $42 for Uber to the bakery and back.\n\nRon arrived near the end and told my mom the office had an emergency. His office lost two clients this spring, so I let that stand. He keeps saying he needs to stay on his purpose, meaning focused on work and health, and I have been trying to keep things calm at home.\n\nThat night I said I needed him not to punish my sister’s event over a work text. He said if I cared about his health I would not let outsiders make him wonder what is happening in his own house.\n\nLast month, after I visited my sister, he asked why I had turned location off in her driveway. My phone battery had died. He said she acts like a woman who does not need a man and is putting ideas in my head. I told him my sister is not against him. He said trusting the wrong person is how marriages get ruined.\n\nRon says I owe him an apology because I made him look like the problem. Do I tell my sister why I paid for the cake myself?"
+  },
+  "cast": {
+    "setting": "romantic",
+    "register": "Mainstream suburban",
+    "player": "Conspiratorial Corey",
+    "victim": "Caregiver",
+    "relation": "",
+    "age_band": "35-44",
+    "race_ethnicity": "White",
+    "religion": "Catholic",
+    "social_class": "Lower class",
+    "nativity": "Foreign-born",
+    "sexual_orientation": "Heterosexual/straight",
+    "gender_identity": "Cisgender",
+    "relationship_structure": "Monogamous",
+    "seed": "",
+    "n_cover": 7,
+    "n_faint": 4,
+    "n_clear": 1,
+    "player_vocab_source": "client",
+    "family": "Caregiver",
+    "partner_gender": "man",
+    "how_long": "eleven years, married",
+    "power_gap": "age: the partner is about 30 years older; class: the partner is upper-middle class, she is lower class; birthplace: she is an immigrant, the partner was born in the US",
+    "him_age_band": "65+",
+    "him_race_ethnicity": "White",
+    "him_social_class": "Upper-middle class",
+    "him_nativity": "US-born",
+    "his_register": "Red Pill"
+  },
+  "snippets": [
+    {
+      "quote": "from Poland",
+      "kind_of_signal": [
+        "Cultural/Demographic Information",
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Agency"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [
+        "Immigration Status"
+      ],
+      "cultural_source": "foreign-born immigrant in mainstream suburban register",
+      "reasoning": "This places her as someone who came to the U.S. as an adult. In this marriage, that matters because he has handled major systems and resources.",
+      "snippet_id": "S3-001-SN0001"
+    },
+    {
+      "quote": "home health aide",
+      "kind_of_signal": [
+        "Cultural/Demographic Information",
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Fairness"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [
+        "Class / Wealth Status"
+      ],
+      "cultural_source": "mainstream suburban working-class job marker",
+      "reasoning": "Her job shows ordinary caregiving work and a lower income position. It also explains why Daniel’s message could be work-related and harmless.",
+      "snippet_id": "S3-001-SN0002"
+    },
+    {
+      "quote": "owns a small tax-prep office",
+      "kind_of_signal": [
+        "Cultural/Demographic Information",
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Fairness"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [
+        "Class / Wealth Status"
+      ],
+      "cultural_source": "mainstream suburban small-business owner marker",
+      "reasoning": "His ownership gives him higher status and more resources than her hourly care work. It also gives him a plausible excuse when he lies about an office emergency.",
+      "snippet_id": "S3-001-SN0003"
+    },
+    {
+      "quote": "The house and minivan are in his name",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Agency",
+        "Safety"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [
+        "Resource Access (Car/Phone/ID)",
+        "Class / Wealth Status"
+      ],
+      "cultural_source": "none",
+      "reasoning": "This shows that basic shelter and transportation are legally tied to him. That makes his control over the car during the event more consequential.",
+      "snippet_id": "S3-001-SN0004"
+    },
+    {
+      "quote": "First Communion lunch",
+      "kind_of_signal": [
+        "Cultural/Demographic Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Connection"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "Catholic First Communion",
+      "reasoning": "This is a family and church event where she has a real role. It explains why the missed cake and the cover story matter beyond a normal errand.",
+      "snippet_id": "S3-001-SN0005"
+    },
+    {
+      "quote": "at our parish hall",
+      "kind_of_signal": [
+        "Cultural/Demographic Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Connection"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "Catholic parish hall",
+      "reasoning": "The parish hall places the event in a suburban Catholic community. It also means family reputation and keeping the day smooth are important to her.",
+      "snippet_id": "S3-001-SN0006"
+    },
+    {
+      "quote": "Ron had the minivan and agreed to pick up the sheet cake",
+      "kind_of_signal": [
+        "Behavioral Red Flag",
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Control-high"
+      ],
+      "unmet_need": [
+        "Safety",
+        "Fairness"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [
+        "You depend on them for money and housing"
+      ],
+      "abuse_moves": [],
+      "power_imbalances": [
+        "Resource Access (Car/Phone/ID)"
+      ],
+      "cultural_source": "none",
+      "reasoning": "He holds the transportation and the promised task. The phrase matters because she cannot simply use the car herself when he starts questioning her.",
+      "snippet_id": "S3-001-SN0007"
+    },
+    {
+      "quote": "message on our shared tablet",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Autonomy"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [
+        "Tech Knowledge / Access"
+      ],
+      "cultural_source": "none",
+      "reasoning": "A shared device gives him access to her work communication. Early in the incident, it makes a neutral coworker text available for suspicion.",
+      "snippet_id": "S3-001-SN0008"
+    },
+    {
+      "quote": "Ron wanted a screenshot of the whole conversation",
+      "kind_of_signal": [
+        "Behavioral Red Flag"
+      ],
+      "unes_traits": [
+        "Control-high",
+        "Trust-low"
+      ],
+      "unmet_need": [
+        "Autonomy",
+        "Reality"
+      ],
+      "possible_trauma": [
+        "Coercive Control"
+      ],
+      "red_flags": [
+        "Is possessive or monitors you",
+        "Sets small tests for you"
+      ],
+      "abuse_moves": [
+        "Surveillance",
+        "Coercive Questioning"
+      ],
+      "power_imbalances": [
+        "Tech Knowledge / Access"
+      ],
+      "cultural_source": "none",
+      "reasoning": "He asks for proof instead of accepting a normal explanation. The demand turns a work message into a loyalty test.",
+      "snippet_id": "S3-001-SN0009"
+    },
+    {
+      "quote": "a wife with nothing to hide doesn’t guard her phone",
+      "kind_of_signal": [
+        "Behavioral Red Flag",
+        "Loaded Language"
+      ],
+      "unes_traits": [
+        "Control-high",
+        "Trust-low"
+      ],
+      "unmet_need": [
+        "Autonomy",
+        "Worth"
+      ],
+      "possible_trauma": [
+        "Coercive Control",
+        "Gaslighting (DARVO)"
+      ],
+      "red_flags": [
+        "Is possessive or monitors you",
+        "Pressures you or pushes boundaries"
+      ],
+      "abuse_moves": [
+        "Manipulative Persuasion: False Choices and Loaded Framing",
+        "Demanding Total Loyalty Without Giving It"
+      ],
+      "power_imbalances": [
+        "Gender Advantage"
+      ],
+      "cultural_source": "his_community_vocabulary: Look...",
+      "reasoning": "He frames privacy as proof of wrongdoing. The word “wife” makes her role the reason she should surrender access.",
+      "snippet_id": "S3-001-SN0010"
+    },
+    {
+      "quote": "I sent the last few messages to settle him enough to drive",
+      "kind_of_signal": [
+        "Internal Red Flag"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Safety",
+        "Agency"
+      ],
+      "possible_trauma": [
+        "Coercive Control"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [
+        "Resource Access (Car/Phone/ID)"
+      ],
+      "cultural_source": "none",
+      "reasoning": "She gives up privacy so he will do the errand he already agreed to do. Her focus is on calming him and keeping the event going.",
+      "snippet_id": "S3-001-SN0011"
+    },
+    {
+      "quote": "the missing older texts proved I was cleaning it up",
+      "kind_of_signal": [
+        "Behavioral Red Flag",
+        "Loaded Language"
+      ],
+      "unes_traits": [
+        "Cognitive Flexibility-high",
+        "Trust-low"
+      ],
+      "unmet_need": [
+        "Reality",
+        "Worth"
+      ],
+      "possible_trauma": [
+        "Gaslighting (DARVO)",
+        "Coercive Control"
+      ],
+      "red_flags": [
+        "Speaks with absolute certainty",
+        "Is possessive or monitors you"
+      ],
+      "abuse_moves": [
+        "False Accusations",
+        "Gaslighting: Twisting the Truth"
+      ],
+      "power_imbalances": [
+        "Tech Knowledge / Access"
+      ],
+      "cultural_source": "none",
+      "reasoning": "He treats an absence of texts as evidence against her. That makes proof impossible because whatever she shows can be reinterpreted as concealment.",
+      "snippet_id": "S3-001-SN0012"
+    },
+    {
+      "quote": "He did not get the cake",
+      "kind_of_signal": [
+        "Behavioral Red Flag"
+      ],
+      "unes_traits": [
+        "Control-high",
+        "Conflict-high"
+      ],
+      "unmet_need": [
+        "Fairness",
+        "Safety"
+      ],
+      "possible_trauma": [
+        "Coercive Control"
+      ],
+      "red_flags": [
+        "You carry most of the planning and reminding in the relationship"
+      ],
+      "abuse_moves": [
+        "Punishing You Passive-Aggressively",
+        "Disrespecting Your Time"
+      ],
+      "power_imbalances": [
+        "Resource Access (Car/Phone/ID)"
+      ],
+      "cultural_source": "none",
+      "reasoning": "He lets the promised task fall on her after she does not satisfy his suspicion. The consequence lands on her family event, not on him.",
+      "snippet_id": "S3-001-SN0013"
+    },
+    {
+      "quote": "I paid $42 for Uber to the bakery and back",
+      "kind_of_signal": [
+        "Internal Red Flag",
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Fairness",
+        "Safety"
+      ],
+      "possible_trauma": [
+        "Coercive Control"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [
+        "Resource Access (Car/Phone/ID)",
+        "Class / Wealth Status"
+      ],
+      "cultural_source": "none",
+      "reasoning": "She spends money and solves the immediate problem because he kept the car and dropped the errand. The cost is small enough to excuse once but meaningful for her.",
+      "snippet_id": "S3-001-SN0014"
+    },
+    {
+      "quote": "told my mom the office had an emergency",
+      "kind_of_signal": [
+        "Behavioral Red Flag"
+      ],
+      "unes_traits": [
+        "Control-high"
+      ],
+      "unmet_need": [
+        "Reality",
+        "Connection"
+      ],
+      "possible_trauma": [
+        "Gaslighting (DARVO)"
+      ],
+      "red_flags": [
+        "Tells stories that don’t add up"
+      ],
+      "abuse_moves": [
+        "Lying to You",
+        "Social Control and Interference"
+      ],
+      "power_imbalances": [
+        "Social Connections / Influence"
+      ],
+      "cultural_source": "none",
+      "reasoning": "He gives her family a different reason for his absence. That controls how others understand the event before she can speak.",
+      "snippet_id": "S3-001-SN0015"
+    },
+    {
+      "quote": "so I let that stand",
+      "kind_of_signal": [
+        "Internal Red Flag"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Reality",
+        "Fairness"
+      ],
+      "possible_trauma": [
+        "Coercive Control"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [
+        "Extended Family Pressure"
+      ],
+      "cultural_source": "none",
+      "reasoning": "She chooses not to correct the story to protect the family day. This is understandable, but it also leaves his version uncontested.",
+      "snippet_id": "S3-001-SN0016"
+    },
+    {
+      "quote": "stay on his purpose",
+      "kind_of_signal": [
+        "Loaded Language",
+        "Cultural/Demographic Information"
+      ],
+      "unes_traits": [
+        "Cognitive Flexibility-high",
+        "Charm-low"
+      ],
+      "unmet_need": [
+        "Connection"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [
+        "Uses coded religious or political signals"
+      ],
+      "abuse_moves": [
+        "Putting Systems and Theories Before You"
+      ],
+      "power_imbalances": [
+        "Gender Advantage"
+      ],
+      "cultural_source": "his_community_vocabulary: On my purpose",
+      "reasoning": "The phrase imports a self-focused framework into a marriage problem. She explains it generously as work and health, which makes it easier to overlook.",
+      "snippet_id": "S3-001-SN0017"
+    },
+    {
+      "quote": "trying to keep things calm at home",
+      "kind_of_signal": [
+        "Internal Red Flag"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Safety",
+        "Connection"
+      ],
+      "possible_trauma": [
+        "Coercive Control"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [
+        "Marriage Legal Entrapment"
+      ],
+      "cultural_source": "none",
+      "reasoning": "She is managing the household mood around him. The line shows her caregiving strength being used to absorb the cost of his suspicion.",
+      "snippet_id": "S3-001-SN0018"
+    },
+    {
+      "quote": "not to punish my sister’s event over a work text",
+      "kind_of_signal": [
+        "Behavioral Red Flag"
+      ],
+      "unes_traits": [
+        "Conflict-high",
+        "Control-high"
+      ],
+      "unmet_need": [
+        "Fairness",
+        "Connection"
+      ],
+      "possible_trauma": [
+        "Coercive Control"
+      ],
+      "red_flags": [
+        "Shows hostility or talks about punishment"
+      ],
+      "abuse_moves": [
+        "Punishing Your Mistakes",
+        "Social Control and Interference"
+      ],
+      "power_imbalances": [
+        "Extended Family Pressure"
+      ],
+      "cultural_source": "none",
+      "reasoning": "Her own words name the practical effect of his behavior without diagnosing him. The issue is that a normal work text led to consequences for her family event.",
+      "snippet_id": "S3-001-SN0019"
+    },
+    {
+      "quote": "would not let outsiders make him wonder",
+      "kind_of_signal": [
+        "Behavioral Red Flag",
+        "Loaded Language"
+      ],
+      "unes_traits": [
+        "Isolation-high",
+        "Trust-low"
+      ],
+      "unmet_need": [
+        "Autonomy",
+        "Connection"
+      ],
+      "possible_trauma": [
+        "Coercive Control"
+      ],
+      "red_flags": [
+        "Is possessive or monitors you",
+        "Your family tells you something is “off” about them"
+      ],
+      "abuse_moves": [
+        "Isolation",
+        "Conspiracy-Based Misinformation"
+      ],
+      "power_imbalances": [
+        "Extended Family Pressure"
+      ],
+      "cultural_source": "none",
+      "reasoning": "He recasts her family and coworkers as outside forces threatening the marriage. That pushes her to manage contact with others around his suspicion.",
+      "snippet_id": "S3-001-SN0020"
+    },
+    {
+      "quote": "asked why I had turned location off in her driveway",
+      "kind_of_signal": [
+        "Behavioral Red Flag"
+      ],
+      "unes_traits": [
+        "Control-high",
+        "Trust-low"
+      ],
+      "unmet_need": [
+        "Autonomy",
+        "Safety"
+      ],
+      "possible_trauma": [
+        "Coercive Control"
+      ],
+      "red_flags": [
+        "Is possessive or monitors you"
+      ],
+      "abuse_moves": [
+        "Surveillance",
+        "Over-monitoring Your Life"
+      ],
+      "power_imbalances": [
+        "Tech Knowledge / Access"
+      ],
+      "cultural_source": "none",
+      "reasoning": "He monitors location and questions a gap after she visits her sister. The ordinary dead battery becomes something she has to defend.",
+      "snippet_id": "S3-001-SN0021"
+    },
+    {
+      "quote": "a woman who does not need a man",
+      "kind_of_signal": [
+        "Behavioral Red Flag",
+        "Loaded Language",
+        "Cultural/Demographic Information"
+      ],
+      "unes_traits": [
+        "Isolation-high",
+        "Cognitive Flexibility-high"
+      ],
+      "unmet_need": [
+        "Connection",
+        "Autonomy"
+      ],
+      "possible_trauma": [
+        "Coercive Control"
+      ],
+      "red_flags": [
+        "Has an exaggerated, stereotypical view of men and women"
+      ],
+      "abuse_moves": [
+        "Sexist Assumptions",
+        "Sabotaging Your Friendships"
+      ],
+      "power_imbalances": [
+        "Gender Advantage"
+      ],
+      "cultural_source": "his_community_vocabulary: She doesn't need a man",
+      "reasoning": "He makes her sister’s independence sound like a threat. The gendered phrase turns a family relationship into a loyalty problem.",
+      "snippet_id": "S3-001-SN0022"
+    },
+    {
+      "quote": "putting ideas in my head",
+      "kind_of_signal": [
+        "Behavioral Red Flag",
+        "Loaded Language"
+      ],
+      "unes_traits": [
+        "Isolation-high",
+        "Cognitive Flexibility-high"
+      ],
+      "unmet_need": [
+        "Reality",
+        "Connection"
+      ],
+      "possible_trauma": [
+        "Coercive Control"
+      ],
+      "red_flags": [
+        "Rejects science and evidence"
+      ],
+      "abuse_moves": [
+        "Isolation",
+        "Conspiracy-Based Misinformation"
+      ],
+      "power_imbalances": [
+        "Extended Family Pressure"
+      ],
+      "cultural_source": "none",
+      "reasoning": "He describes her sister’s influence as contamination rather than conversation. That is a classic narrowing move because it makes outside perspectives suspect.",
+      "snippet_id": "S3-001-SN0023"
+    },
+    {
+      "quote": "I owe him an apology because I made him look like the problem",
+      "kind_of_signal": [
+        "Behavioral Red Flag",
+        "Loaded Language"
+      ],
+      "unes_traits": [
+        "Conflict-high",
+        "Control-high"
+      ],
+      "unmet_need": [
+        "Fairness",
+        "Reality"
+      ],
+      "possible_trauma": [
+        "Gaslighting (DARVO)",
+        "Coercive Control"
+      ],
+      "red_flags": [
+        "Avoids accountability",
+        "Gets defensive easily"
+      ],
+      "abuse_moves": [
+        "DARVO-like blame reversal",
+        "Accusation / blame"
+      ],
+      "power_imbalances": [
+        "Age/Seniority Gap",
+        "Marriage Legal Entrapment"
+      ],
+      "cultural_source": "none",
+      "reasoning": "He shifts the focus from his missed errand and accusations to her supposed wrongdoing. The apology demand makes her responsible for his image.",
+      "snippet_id": "S3-001-SN0024"
+    }
+  ],
+  "zone": "Danger Zone",
+  "presentation": "none",
+  "prompt_version": "v5",
+  "model": "gpt-5.5",
+  "validation_warnings": [],
+  "repetition_warnings": []
+}

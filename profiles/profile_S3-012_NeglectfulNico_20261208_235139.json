@@ -1,0 +1,274 @@
+{
+  "scenario_metadata": {
+    "scenario_id": "S3-012",
+    "setting": "romantic",
+    "target_register": "Old-Money WASP",
+    "player_type": "Neglectful Nico",
+    "victim_type": "Peacemaker",
+    "pairing": "",
+    "vocabulary_source": "client"
+  },
+  "primary_metaphors": [
+    "Self-as-Rational-Standard",
+    "Their-Needs-as-Imposition",
+    "Feeling-as-Weakness",
+    "Their-Reaction-as-Overreaction"
+  ],
+  "player_canon_metaphors": [
+    {
+      "metaphor": "Emotion-as-Irrationality",
+      "lakoff": "THE PARTNER'S FEELINGS ARE A CONTAMINANT",
+      "description": "Conceptualizes feelings as the opposite of clear thinking - the partner is being emotional, not rational, letting feelings cloud the facts, not thinking straight. Emotion is framed as a contaminant of reason rather than as legitimate information."
+    },
+    {
+      "metaphor": "Their-Reaction-as-Overreaction",
+      "lakoff": "THE PARTNER'S EMOTIONAL RESPONSE IS AN INFLATED OBJECT",
+      "description": "Conceptualizes the partner's emotional responses as excessive relative to a correct baseline they hold - the partner is overreacting, blowing it up, making a big deal, too sensitive. The partner's response is framed as disproportionate against a standard of appropriate reaction they get to set."
+    },
+    {
+      "metaphor": "Self-as-Rational-Standard",
+      "lakoff": "ONE'S OWN JUDGMENT IS THE MEASURING STANDARD",
+      "description": "Conceptualizes themselves as the calm, reasonable, objective party whose perspective is the neutral measure - they're the rational one, the levelheaded one, the one who stays calm. Their own emotional detachment is framed as the correct human baseline rather than as one temperament."
+    },
+    {
+      "metaphor": "Feeling-as-Weakness",
+      "lakoff": "THE PARTNER'S VULNERABILITY IS STRUCTURAL FAILURE",
+      "description": "Conceptualizes emotional expression as softness, fragility, or failure of self-control - being emotional is weak, needing support is needy, crying is falling apart. Vulnerability is framed as a character deficiency rather than as part of intimacy."
+    },
+    {
+      "metaphor": "Contempt-as-Honesty",
+      "lakoff": "CONTEMPT IS A BITTER REMEDY",
+      "description": "Conceptualizes their dismissive and contemptuous reactions as simply telling the truth about the partner's excessive emotionality - they're just being real, not coddling the partner, saying what needs to be said. Contempt is framed as honest feedback the partner needs rather than as disdain."
+    },
+    {
+      "metaphor": "Their-Needs-as-Imposition",
+      "lakoff": "EMOTIONAL SUPPORT IS CONTRACTED LABOR",
+      "description": "Conceptualizes the partner's emotional needs as demands placed on them that they are not obligated to meet - they're not the partner's therapist, it's not their job, the partner should handle their own feelings. The partner's bids for emotional support are framed as unreasonable impositions rather t"
+    }
+  ],
+  "victim_voice_principles": {
+    "voice principle": [
+      "She uses ordinary words for getting along and getting things settled: fair, okay, talk, hear, mean, work out.",
+      "She rarely calls someone selfish or mean. She spends more time on what they might have meant and what else was going on for them.",
+      "When something really upsets her, it often comes out in how long she's been thinking about it or what she keeps doing to sort it out. She gives the feeling less space than the problem she's trying to fix.",
+      "She names other people's wants plainly and softens her own. She speaks more firmly about what she can do for everyone than about what she'd like for herself.",
+      "She qualifies her account as she goes. She gives her version, remembers what the other person was dealing with, and adds that before she gets to her question.",
+      "She can be plain about what happened. The hesitation comes when she has to say what she thinks it meant or what she wants the other person to do about it."
+    ],
+    "strength": [
+      "She can hear why someone took it badly even when she sees it differently.",
+      "She gives people room to explain themselves before she makes up her mind about them.",
+      "She'll try someone else's way of doing things if she can see why it might work better for both of them.",
+      "She notices when everyone has agreed to something that still leaves the same person doing most of the work.",
+      "She keeps talking through a disagreement long enough to find what both people can agree on.",
+      "She looks for something she can take off someone's hands when she sees they're having a hard time."
+    ],
+    "blind spot": [
+      "She pays more attention to what got someone so worked up than to what people do differently after they yell.",
+      "She feels like she's taking care of the relationship when she keeps a disagreement to herself.",
+      "She keeps looking for a clearer way to say something the other person has already understood and chosen to leave unanswered.",
+      "She counts a deal as fair once both people can live with it, even if she's the one who gave up more to get there.",
+      "She waits for things to get better even when the same person keeps doing the thing that made them worse.",
+      "She can tell you what everyone needs to stay on speaking terms and leave out what she wants from them herself."
+    ]
+  },
+  "manipulation_vocabulary": [
+    {
+      "tell_mechanism": "relief-after-chaos",
+      "his_language": "I'm not going to text you all day and start drama, that's not me.",
+      "her_experience": "After chaos before him, his calm feels like oxygen, and I feel relieved by how easy he is.",
+      "expert_notices": "'Text you all day' and 'start drama' are joined as if frequent contact and conflict were one thing. 'That's not me' offers low engagement as good character, which lands as relief if her last partner was volatile.",
+      "signal_strength": "cover",
+      "phase": "honeymoon-wooing"
+    },
+    {
+      "tell_mechanism": "self-contained",
+      "his_language": "I don't really need much to be happy, just my own space and some peace.",
+      "her_experience": "It sounds healthy and self-aware, but I'm wondering if there's actually room for me in a happiness that requires so little.",
+      "expert_notices": "His list of what he needs has two items, 'my own space' and 'some peace', and no person in it. It reads as modest; it also describes a contentment that another person's needs can only disturb.",
+      "signal_strength": "cover",
+      "phase": "honeymoon-wooing"
+    },
+    {
+      "tell_mechanism": "relief-after-chaos",
+      "his_language": "No games with me. I don't play that.",
+      "her_experience": "He sounds mature and steady, and I feel safe because nothing about him seems chaotic.",
+      "expert_notices": "Two short flat sentences that promise the absence of something, not the presence of anything. 'I don't play that' sets him above people who do, and she fills in steadiness and care from what he says he lacks.",
+      "signal_strength": "cover",
+      "phase": "honeymoon-wooing"
+    },
+    {
+      "tell_mechanism": "relief-after-chaos",
+      "his_language": "I'm steady, I don't have big ups and downs, what you see is what you get.",
+      "her_experience": "The predictability is so comforting, and I feel like I can finally rest.",
+      "expert_notices": "'No big ups and downs' is the comfort on offer. It describes a narrow emotional range as reliability, and she has no way yet to know that the same flatness will meet her own highs and lows.",
+      "signal_strength": "cover",
+      "phase": "honeymoon-wooing"
+    },
+    {
+      "tell_mechanism": "relief-after-chaos",
+      "his_language": "I don't get jealous like that, people either choose you or they don't.",
+      "her_experience": "He sounds secure and refreshingly calm, and I feel relieved not to be monitored.",
+      "expert_notices": "'People either choose you or they don't' turns attachment into a yes-or-no fact with nothing to feel about it. The lack of jealousy is welcome, and the shrug in the second clause shows how little is at stake for him.",
+      "signal_strength": "cover",
+      "phase": "honeymoon-wooing"
+    },
+    {
+      "tell_mechanism": "relief-after-chaos",
+      "his_language": "I don't do jealousy, I don't do possessiveness, none of that.",
+      "her_experience": "The absence of controlling behavior feels like freedom, and I relax completely.",
+      "expert_notices": "The list is all negatives: 'I don't do' twice, then 'none of that'. Emotional reactions are things he opts out of as a category. Freedom from his jealousy is real; so is the hint that strong feeling about her is not on offer.",
+      "signal_strength": "cover",
+      "phase": "honeymoon-wooing"
+    },
+    {
+      "tell_mechanism": "relief-after-chaos",
+      "his_language": "I'm never going to be the guy who spirals because you didn't text back fast enough.",
+      "her_experience": "The steadiness is so attractive, and I feel like I can breathe without being watched.",
+      "expert_notices": "He picks an extreme ('spirals because you didn't text back') to contrast himself with. Next to that, not minding at all looks like security, and she cannot yet tell it from not being much affected by her.",
+      "signal_strength": "cover",
+      "phase": "honeymoon-wooing"
+    },
+    {
+      "tell_mechanism": "ease-as-compliment",
+      "his_language": "It's so nice to be with someone who doesn't need constant reassurance.",
+      "her_experience": "I beam at being seen as secure, and I monitor myself to make sure I never ask for reassurance and ruin his nice feeling.",
+      "expert_notices": "'It's so nice' makes her not asking a pleasure of his that she could spoil. The praise is for an absence, so the first time she does want reassurance she takes something away from him.",
+      "signal_strength": "faint leak",
+      "phase": "honeymoon-wooing"
+    },
+    {
+      "tell_mechanism": "ease-as-compliment",
+      "his_language": "I like that you don't need a whole performance from me.",
+      "her_experience": "His low-key style feels refreshing, and I feel silly for wanting more warmth.",
+      "expert_notices": "'A whole performance' is his description of expressed affection. Calling warmth a performance makes it fake by definition, and praising her for not needing it closes the door on asking.",
+      "signal_strength": "faint leak",
+      "phase": "honeymoon-wooing"
+    },
+    {
+      "tell_mechanism": "relief-after-chaos",
+      "his_language": "With me, things can just be easy. No endless conversations.",
+      "her_experience": "It feels peaceful, and I want so badly to be the kind of woman who keeps it easy.",
+      "expert_notices": "'Endless conversations' is how he describes talking things through, and it is the one thing the line rules out. 'Easy' is the offer, and the price is named in the second sentence.",
+      "signal_strength": "faint leak",
+      "phase": "honeymoon-wooing"
+    },
+    {
+      "tell_mechanism": "her needs become an imposition (faint)",
+      "his_language": "Another talk about us? We're fine. I don't get why it all has to be examined constantly. It used to be easy.",
+      "her_experience": "When I want to talk about us or ask for more emotionally, he gets quietly weary, like my needs are making things complicated that used to be simple. 'Can't things just be easy' lands like a small accusation, so I've started asking for less.",
+      "expert_notices": "Their-Needs-as-Imposition: her emotional needs recoded as the thing ruining the 'easy' (Emotional-Overexposure1/Empathy1). 'Can't things just be easy' weaponizes the original DRAW against her, the easiness was contingent on her having no needs. Behavior-steer: she asks for less. The trap closing: easy meant 'as long as you require nothing.'",
+      "signal_strength": "faint leak",
+      "phase": ""
+    },
+    {
+      "tell_mechanism": "cool-non-response",
+      "his_language": "I mean, it's probably not as bad as you're making it in your head.",
+      "her_experience": "He's so calm that I doubt my own perception, wondering if I've catastrophized something small, even though it hurts.",
+      "expert_notices": "'In your head' moves the problem from the world to her mind, and 'as you're making it' makes her the author of its size. He has not asked what happened; he has assessed her.",
+      "signal_strength": "faint leak",
+      "phase": "honeymoon-wooing"
+    }
+  ],
+  "victim_voice": [
+    {
+      "her_language": "I said he could keep the car and I'd pay to get to work. It's the first idea he hasn't refused, which makes it feel like we've met in the middle.",
+      "statement_kind": "blind spot",
+      "metaphor": "Fairness-as-Scales",
+      "expert_notices": "Blind spot: She counts a deal as fair once both people can live with it, even if she's the one who gave up more to get there. He keeps the car while she takes on the cost of replacing her share of its use."
+    },
+    {
+      "her_language": "Me and my brother are close. We're both kind of like that, we don't really do the drama thing.",
+      "statement_kind": "voice sample",
+      "metaphor": "baseline (no metaphor)",
+      "expert_notices": "One close relationship rather than a wide circle. Conflict-avoidance framed as shared and normal."
+    },
+    {
+      "her_language": "Her mom and his mom aren't speaking, and my friend's stretched thin trying to plan the wedding. I offered to be the one who calls them both, even if I end up getting blamed.",
+      "statement_kind": "strength",
+      "metaphor": "baseline (no metaphor)",
+      "expert_notices": "Strength: She looks for something she can take off someone's hands when she sees they're having a hard time. Her friend is overloaded by a conflict that is not hers. Taking the calls removes a specific burden, and she accepts the risk to herself knowingly."
+    },
+    {
+      "her_language": "I don't want to make it a thing that he read my messages. We've finally been getting along.",
+      "statement_kind": "blind spot",
+      "metaphor": "Relationship-as-Glassware",
+      "expert_notices": "Blind spot: She feels like she's taking care of the relationship when she keeps a disagreement to herself. The apparent calm leaves her objection to him reading her messages unspoken."
+    },
+    {
+      "her_language": "He's had a really hard time and he's still so gentle with me. People don't always get to see that part.",
+      "statement_kind": "voice sample",
+      "metaphor": "baseline (no metaphor)",
+      "expert_notices": "Warmth with a defense attached. The second sentence pre-empts anyone who might disagree."
+    },
+    {
+      "her_language": "I see why my boyfriend took it badly when I said I needed space. I meant one evening. I told him I could hear that it sounded like goodbye.",
+      "statement_kind": "strength",
+      "metaphor": "baseline (no metaphor)",
+      "expert_notices": "Strength: She can hear why someone took it badly even when she sees it differently. The wording could reasonably have sounded like a breakup, and she stays in the uncomfortable conversation to clarify."
+    }
+  ],
+  "community_vocabulary": [
+    {
+      "snippet": "Round Hill",
+      "type": "lifestyle marker",
+      "translation": "Specific Connecticut establishment club"
+    },
+    {
+      "snippet": "Chatham",
+      "type": "lifestyle marker",
+      "translation": "Specific Cape Cod town"
+    },
+    {
+      "snippet": "We're in the country this weekend",
+      "type": "phrase",
+      "translation": "The country' as singular destination signals weekend country property"
+    },
+    {
+      "snippet": "Choate / Choate Rosemary Hall",
+      "type": "lifestyle marker",
+      "translation": "Choate Rosemary Hall Connecticut — JFK's school"
+    },
+    {
+      "snippet": "National Cathedral School / NCS",
+      "type": "lifestyle marker",
+      "translation": "National Cathedral School DC girls' day school"
+    },
+    {
+      "snippet": "Tripp / Trey / Tres",
+      "type": "vocabulary",
+      "translation": "Specifically a third-generation Junior naming"
+    },
+    {
+      "snippet": "Mt. Desert Island / MDI",
+      "type": "lifestyle marker",
+      "translation": "Maine — same area covering Acadia summer colonies"
+    },
+    {
+      "snippet": "Shabby chic",
+      "type": "phrase",
+      "translation": "Specific aesthetic of deliberately aged or worn appearance"
+    },
+    {
+      "snippet": "Where did you go to college?",
+      "type": "question",
+      "translation": "He's asking which college — answer narrows to specific institutional tier"
+    },
+    {
+      "snippet": "Do you have a place in [Maine / the Cape / the Vineyard]?",
+      "type": "question",
+      "translation": "He's checking specific multi-generational summer property"
+    },
+    {
+      "snippet": "Mummy and Daddy",
+      "type": "phrase",
+      "translation": "Specific old-money parental address — even by adults"
+    },
+    {
+      "snippet": "The Cosmopolitan Club",
+      "type": "lifestyle marker",
+      "translation": "Specific Manhattan women's club"
+    }
+  ],
+  "his_community_vocabulary": []
+}

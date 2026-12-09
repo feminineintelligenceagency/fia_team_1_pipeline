@@ -1,0 +1,625 @@
+{
+  "scenario_id": "S3-038",
+  "player_type": "Blunt Bailey",
+  "cast_type_internal": "Blunt Bailey",
+  "victim_type": "Traditionalist",
+  "setting": "romantic",
+  "pairing": "",
+  "scenario": {
+    "scenario_id": "S3-038",
+    "architecture_name": "Caleb answers family expectations literally, misses the privacy cost, and then tries to repair the factual harm without gaining anything.",
+    "culture": "Mormon",
+    "demographics": "25-34, Hispanic/Latino, Lower class, US-born, Heterosexual/straight, Cisgender, Latter-day Saints (Mormon), Monogamous",
+    "cultural_context": "Mormon",
+    "geographic_setting": "Mesa, Arizona, suburban LDS community",
+    "core_behaviors": [
+      "answers her father’s marriage question with blunt literal detail",
+      "shares her reduced work hours as if it were a neutral planning fact",
+      "apologizes directly without arguing or blaming her",
+      "offers a practical budget when she needs family repair"
+    ],
+    "satellite_signals": "Her parents’ approval matters, the temple-marriage path raises the stakes, and her reduced hours make the family judgment more costly.",
+    "dismissible_red_flags": "His blunt answer can pass as honesty in a serious family conversation, and he apologizes without pushing back. The budget looks like practical care, even though it misses the emotional and family cost.",
+    "scenario_text": "I (29F, Mexican American) have been dating Caleb (31M, white) for eight months. I’m a dental assistant, he repairs forklifts, and we’re both Mormon. Sunday my parents had him over after sacrament meeting, our church service, because Dad wanted to ask if this was moving toward a temple marriage, an LDS wedding ceremony.\n\nI told Caleb beforehand that my parents ask direct questions and I needed him to answer respectfully. Dad asked if he could see himself marrying me in the next year. Caleb said, \"Not yet. Eight months is not enough information, and her hours just got cut so I don’t know if the money plan is stable.\"\n\nMy mom went quiet. Dad said a man who talks about my paycheck at the table is not ready to sit with our family about marriage. My mom had told my aunts we were doing dinner with Caleb’s parents next month, and now she is canceling it until he learns what should stay private.\n\nI told Caleb my hours were not his to bring up, even if Dad asked practical things. He didn’t argue. He said he thought Dad was asking for actual obstacles, and then he called Dad and said the money detail was mine to share and he was wrong to say it. Dad thanked him but still asked me to come to Sunday dinner alone this week.\n\nA woman in our ward, which is our local congregation, teased him last month about taking his time. He said he does not make forever decisions without enough facts. I let it pass then because he shows up when he says he will, and he spent a Saturday fixing my mom’s porch light after work.\n\nOn Monday he brought over a written budget for how he would cover dates if my hours stay low. I said I did not need a spreadsheet first. I needed him to understand my parents now think I told him things I didn’t tell them. He said he can apologize again but cannot make them believe it faster.\n\nMy dad needs my answer tonight. Do I go to Sunday dinner without Caleb?"
+  },
+  "cast": {
+    "setting": "romantic",
+    "register": "Mormon",
+    "player": "Blunt Bailey",
+    "victim": "Traditionalist",
+    "relation": "",
+    "age_band": "25-34",
+    "race_ethnicity": "Hispanic/Latino",
+    "religion": "Latter-day Saints (Mormon)",
+    "social_class": "Lower class",
+    "nativity": "US-born",
+    "sexual_orientation": "Heterosexual/straight",
+    "gender_identity": "Cisgender",
+    "relationship_structure": "Monogamous",
+    "seed": "",
+    "n_cover": 0,
+    "n_faint": 0,
+    "n_clear": 0,
+    "player_vocab_source": "client",
+    "family": "Traditionalist",
+    "partner_gender": "man",
+    "how_long": "eight months",
+    "power_gap": "",
+    "him_age_band": "25-34",
+    "him_race_ethnicity": "White",
+    "him_social_class": "Lower class",
+    "him_nativity": "US-born",
+    "his_register": "Mormon"
+  },
+  "snippets": [
+    {
+      "quote": "I’m a dental assistant",
+      "kind_of_signal": [
+        "Cultural/Demographic Information",
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Not Found"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [
+        "Class / Wealth Status"
+      ],
+      "cultural_source": "lower-class work background",
+      "reasoning": "Her job places her in a practical working-class setting. It also makes the later comment about reduced hours matter financially.",
+      "snippet_id": "S3-038-SN0001"
+    },
+    {
+      "quote": "he repairs forklifts",
+      "kind_of_signal": [
+        "Cultural/Demographic Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Not Found"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "lower-class work background",
+      "reasoning": "His ordinary trade job fits the same social world as hers. It keeps the conflict grounded in normal courtship, not status chasing.",
+      "snippet_id": "S3-038-SN0002"
+    },
+    {
+      "quote": "we’re both Mormon",
+      "kind_of_signal": [
+        "Cultural/Demographic Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Not Found"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "Latter-day Saints (Mormon)",
+      "reasoning": "This explains why family discussion of marriage has religious weight. It also tells the reader how the courtship step is being judged.",
+      "snippet_id": "S3-038-SN0003"
+    },
+    {
+      "quote": "after sacrament meeting, our church service",
+      "kind_of_signal": [
+        "Cultural/Demographic Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Not Found"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "LDS Sunday worship service",
+      "reasoning": "The timing places the dinner inside an ordinary LDS Sunday. The explanation lets a stranger follow it without needing church knowledge.",
+      "snippet_id": "S3-038-SN0004"
+    },
+    {
+      "quote": "Dad wanted to ask",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Agency"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [
+        "Extended Family Pressure"
+      ],
+      "cultural_source": "none",
+      "reasoning": "Her father has enough standing to formally question the relationship. That makes Caleb’s answer affect more than one dinner.",
+      "snippet_id": "S3-038-SN0005"
+    },
+    {
+      "quote": "temple marriage, an LDS wedding ceremony",
+      "kind_of_signal": [
+        "Cultural/Demographic Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Not Found"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "LDS temple marriage practice",
+      "reasoning": "The phrase names the religious goal under discussion. It raises the stakes because the question is not just casual dating.",
+      "snippet_id": "S3-038-SN0006"
+    },
+    {
+      "quote": "I needed him to answer respectfully",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Worth",
+        "Fairness"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [
+        "Extended Family Pressure"
+      ],
+      "cultural_source": "none",
+      "reasoning": "She sets a clear expectation before the family conversation. This shows she is not silent or unable to ask for what matters.",
+      "snippet_id": "S3-038-SN0007"
+    },
+    {
+      "quote": "Eight months is not enough information",
+      "kind_of_signal": [
+        "Behavioral Red Flag",
+        "Loaded Language"
+      ],
+      "unes_traits": [
+        "Cognitive Flexibility-low",
+        "Charm-low"
+      ],
+      "unmet_need": [
+        "Connection",
+        "Worth"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [
+        "Communicates in ways that don't fit the situation",
+        "Speaks with absolute certainty"
+      ],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "none",
+      "reasoning": "He answers a relationship question as if it is a data problem. In front of her father, that bluntness lands as cold rather than careful.",
+      "snippet_id": "S3-038-SN0008"
+    },
+    {
+      "quote": "her hours just got cut",
+      "kind_of_signal": [
+        "Behavioral Red Flag",
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Cognitive Flexibility-low",
+        "Charm-low"
+      ],
+      "unmet_need": [
+        "Autonomy",
+        "Safety"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [
+        "Communicates in ways that don't fit the situation"
+      ],
+      "abuse_moves": [],
+      "power_imbalances": [
+        "Class / Wealth Status"
+      ],
+      "cultural_source": "none",
+      "reasoning": "He brings up her reduced income as a planning fact without noticing it is private. The detail creates a real family and financial cost for her.",
+      "snippet_id": "S3-038-SN0009"
+    },
+    {
+      "quote": "money plan is stable",
+      "kind_of_signal": [
+        "Loaded Language"
+      ],
+      "unes_traits": [
+        "Cognitive Flexibility-low"
+      ],
+      "unmet_need": [
+        "Connection",
+        "Reality"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [
+        "Speaks with absolute certainty"
+      ],
+      "abuse_moves": [],
+      "power_imbalances": [
+        "Class / Wealth Status"
+      ],
+      "cultural_source": "none",
+      "reasoning": "His wording treats courtship as a solvable logistics issue. That is consistent with literal problem-solving rather than an attempt to shame her.",
+      "snippet_id": "S3-038-SN0010"
+    },
+    {
+      "quote": "talks about my paycheck at the table",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Autonomy",
+        "Worth"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [
+        "Extended Family Pressure",
+        "Class / Wealth Status"
+      ],
+      "cultural_source": "none",
+      "reasoning": "Her father names the privacy breach in family terms. The family setting turns Caleb’s mistake into something she has to answer for.",
+      "snippet_id": "S3-038-SN0011"
+    },
+    {
+      "quote": "she is canceling it",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Connection",
+        "Agency"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [
+        "Extended Family Pressure",
+        "Social Connections / Influence"
+      ],
+      "cultural_source": "none",
+      "reasoning": "Her mother can stop the planned parent-to-parent step. That shows the family has real influence over the pace of the relationship.",
+      "snippet_id": "S3-038-SN0012"
+    },
+    {
+      "quote": "my hours were not his to bring up",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Autonomy",
+        "Fairness"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [
+        "Class / Wealth Status"
+      ],
+      "cultural_source": "none",
+      "reasoning": "She tells him the specific line he crossed. This is a clear request, not a hint or a failure to speak up.",
+      "snippet_id": "S3-038-SN0013"
+    },
+    {
+      "quote": "He didn’t argue",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Not Found"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "none",
+      "reasoning": "Counter-signal: he does not turn the correction back on her. In a low-predation case, his response matters because the harm is not being used for leverage.",
+      "snippet_id": "S3-038-SN0014"
+    },
+    {
+      "quote": "asking for actual obstacles",
+      "kind_of_signal": [
+        "Loaded Language"
+      ],
+      "unes_traits": [
+        "Cognitive Flexibility-low"
+      ],
+      "unmet_need": [
+        "Connection",
+        "Reality"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [
+        "Communicates in ways that don't fit the situation"
+      ],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "none",
+      "reasoning": "He explains the conversation through literal problem criteria. The phrase shows why he missed the social meaning of the dinner.",
+      "snippet_id": "S3-038-SN0015"
+    },
+    {
+      "quote": "the money detail was mine to share",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Autonomy",
+        "Fairness"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "none",
+      "reasoning": "Counter-signal: he repairs the privacy issue by naming her ownership of the information. He does not excuse himself or make her defend the correction.",
+      "snippet_id": "S3-038-SN0016"
+    },
+    {
+      "quote": "Sunday dinner alone this week",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Connection",
+        "Agency"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [
+        "Extended Family Pressure"
+      ],
+      "cultural_source": "none",
+      "reasoning": "Her father’s request separates her from Caleb at the next family step. The cost continues even after Caleb apologizes.",
+      "snippet_id": "S3-038-SN0017"
+    },
+    {
+      "quote": "our ward, which is our local congregation",
+      "kind_of_signal": [
+        "Cultural/Demographic Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Not Found"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "LDS ward/local congregation",
+      "reasoning": "This explains the community setting where people notice courtship progress. It keeps the earlier incident inside the same faith-community world.",
+      "snippet_id": "S3-038-SN0018"
+    },
+    {
+      "quote": "does not make forever decisions without enough facts",
+      "kind_of_signal": [
+        "Behavioral Red Flag",
+        "Loaded Language"
+      ],
+      "unes_traits": [
+        "Cognitive Flexibility-low",
+        "Sense of Self-high"
+      ],
+      "unmet_need": [
+        "Connection",
+        "Worth"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [
+        "Speaks with absolute certainty",
+        "Is awkward and inept in relationships"
+      ],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "none",
+      "reasoning": "He states commitment as a rule about facts, even when teased socially. It is not predatory, but it can feel humiliating in a public courtship context.",
+      "snippet_id": "S3-038-SN0019"
+    },
+    {
+      "quote": "he shows up when he says he will",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Not Found"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "none",
+      "reasoning": "Counter-signal: she has evidence of reliability over time. This helps distinguish his bluntness from someone who is using her or making empty promises.",
+      "snippet_id": "S3-038-SN0020"
+    },
+    {
+      "quote": "fixing my mom’s porch light after work",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Not Found"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "none",
+      "reasoning": "Counter-signal: his care shows up as practical help for her family. The action makes it plausible that the problem is social misreading, not contempt.",
+      "snippet_id": "S3-038-SN0021"
+    },
+    {
+      "quote": "a written budget for how he would cover dates",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Connection",
+        "Worth"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [
+        "Class / Wealth Status"
+      ],
+      "cultural_source": "none",
+      "reasoning": "Counter-signal: he tries to solve the concrete money concern at his own expense. It still misses what she needed emotionally from him that week.",
+      "snippet_id": "S3-038-SN0022"
+    },
+    {
+      "quote": "cannot make them believe it faster",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Safety",
+        "Connection"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [
+        "Extended Family Pressure"
+      ],
+      "cultural_source": "none",
+      "reasoning": "Counter-signal: he admits the repair has limits instead of pressuring her to force her parents around. The remaining pressure comes from the family situation.",
+      "snippet_id": "S3-038-SN0023"
+    },
+    {
+      "quote": "My dad needs my answer tonight",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Agency",
+        "Connection"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [
+        "Extended Family Pressure"
+      ],
+      "cultural_source": "none",
+      "reasoning": "The decision is immediate and concrete. Her father’s deadline shows why this week has a real cost even without predation.",
+      "snippet_id": "S3-038-SN0024"
+    }
+  ],
+  "zone": "High consequence, low predation",
+  "presentation": "none",
+  "prompt_version": "v5",
+  "model": "gpt-5.5",
+  "validation_warnings": [],
+  "repetition_warnings": []
+}

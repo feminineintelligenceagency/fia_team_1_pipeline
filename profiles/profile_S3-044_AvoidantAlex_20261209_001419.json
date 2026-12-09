@@ -1,0 +1,275 @@
+{
+  "scenario_metadata": {
+    "scenario_id": "S3-044",
+    "setting": "romantic",
+    "target_register": "Wellness-Spiritual",
+    "player_type": "Avoidant Alex",
+    "victim_type": "Achiever",
+    "pairing": "",
+    "vocabulary_source": "client"
+  },
+  "primary_metaphors": [
+    "Commitment-as-Trap",
+    "Independence-as-Survival",
+    "Intimacy-as-Engulfment",
+    "Distance-as-the-Cure-for-Closeness"
+  ],
+  "player_canon_metaphors": [
+    {
+      "metaphor": "Intimacy-as-Engulfment",
+      "lakoff": "INTIMACY IS ENGULFMENT",
+      "description": "Conceptualizes closeness as something that swallows, smothers, traps, or drowns them - getting too close feels like being consumed or losing themselves. Intimacy is framed as a threat to their boundaries rather than as connection."
+    },
+    {
+      "metaphor": "Independence-as-Survival",
+      "lakoff": "AUTONOMY IS A TERRITORY ONE MUST HOLD",
+      "description": "Conceptualizes self-sufficiency and distance as essential to their wellbeing - they need their freedom, can't be tied down, have to maintain independence, are a lone wolf. Autonomy is framed as a survival requirement rather than as one value to be balanced with connection."
+    },
+    {
+      "metaphor": "Commitment-as-Trap",
+      "lakoff": "COMMITMENT IS A TRAP",
+      "description": "Conceptualizes definition, labels, and future plans as a snare closing around them - putting a label on it feels like being caught, commitment feels like a cage, planning ahead feels like being locked in. Relational definition is framed as entrapment."
+    },
+    {
+      "metaphor": "Warmth-as-Rationed-Resource",
+      "lakoff": "AFFECTION IS A RATIONED SUPPLY",
+      "description": "Conceptualizes their affection and availability as a limited supply they dispense on their own terms - they give what they can, show up when they're able, have only so much to give. Warmth is framed as something they meter out rather than as the natural flow of connection."
+    },
+    {
+      "metaphor": "Distance-as-the-Cure-for-Closeness",
+      "lakoff": "WITHDRAWAL IS CONVALESCENCE",
+      "description": "Conceptualizes withdrawal as the necessary correction after intimacy - after closeness they need to pull back, recover, get space to recalibrate. Retreat is framed as the natural and needed response to having been close rather than as abandonment."
+    },
+    {
+      "metaphor": "Self-Work-as-Indefinite-Deferral",
+      "lakoff": "READINESS IS A RECEDING DESTINATION",
+      "description": "Conceptualizes their unavailability as a temporary state pending personal growth that never completes - they need to work on themselves first, aren't ready yet, have healing to do before they can commit. Growth language is framed as the reason for ongoing unavailability rather than as a real path to"
+    }
+  ],
+  "victim_voice_principles": {
+    "voice principle": [
+      "She uses everyday words about goals, results, effort and deadlines: earn, work for, put in the hours, on track, next step, prove.",
+      "She gives numbers and dates. She'll tell you how many hours, which month, and what exactly was agreed.",
+      "She has few words for being hurt or needing comfort. A strong feeling comes out as what she'll do differently next time or how much harder she's going to work.",
+      "She talks about herself through what she's accomplished and what she's working toward. When something falls short, she takes the blame quickly.",
+      "She describes other people by what they've achieved, who they know, and what they think of her work. She repeats praise and criticism she got almost word for word.",
+      "She often talks about the important person as a mentor: someone further along who promised to help her career or her dreams.",
+      "Her account goes in order: what was agreed, what she did, what happened. It often ends on her plan for next time."
+    ],
+    "strength": [
+      "She does what she said she'd do by the day she said she'd do it.",
+      "She keeps working at something hard long after most people would've quit.",
+      "She owns a mistake fast and fixes it before anyone asks.",
+      "She asks for honest feedback and then actually uses it.",
+      "She says out loud what she wants and isn't embarrassed to want a lot.",
+      "She notices who actually did the work and makes sure they get the credit."
+    ],
+    "blind spot": [
+      "She treats a relationship that isn't working as something she hasn't worked hard enough on yet.",
+      "She assumes anyone who's gotten somewhere must have earned it.",
+      "She thinks she got the agreement wrong when someone quietly changes it.",
+      "She blames herself for falling short when the bar keeps getting raised.",
+      "She's so pleased to be picked that she doesn't ask whether she wants what she won.",
+      "She takes harsh criticism as proof that somebody believes in her."
+    ]
+  },
+  "manipulation_vocabulary": [
+    {
+      "tell_mechanism": "slowness-as-seriousness",
+      "his_language": "I'm slow to commit, I don't rush things.",
+      "her_experience": "It sounds mature, like he takes commitment seriously.",
+      "expert_notices": "Slow commitment may become indefinite deferral while she waits for readiness.",
+      "signal_strength": "cover",
+      "phase": "self-advertisement"
+    },
+    {
+      "tell_mechanism": "secure-redefined-as-undemanding",
+      "his_language": "I want someone secure who gives me space.",
+      "her_experience": "He values independence and personal boundaries, which is healthy and mature.",
+      "expert_notices": "He is selecting for a target who will tolerate his chronic emotional withdrawal without demanding closeness.",
+      "signal_strength": "cover",
+      "phase": "target-search"
+    },
+    {
+      "tell_mechanism": "anti-label charm",
+      "his_language": "Let's not put pressure on this, I like how easy it feels with you.",
+      "her_experience": "He makes pressure sound like the enemy of what we have, so I try to stay easy even when I want clarity.",
+      "expert_notices": "'Pressure' is left undefined, so it can cover any request for clarity. 'How easy it feels with you' credits her for the ease, which makes it hers to keep up by not asking.",
+      "signal_strength": "cover",
+      "phase": "honeymoon-wooing"
+    },
+    {
+      "tell_mechanism": "slow-approach-as-depth",
+      "his_language": "I'm someone who comes close slowly.",
+      "her_experience": "It feels meaningful, like patience will make closeness real.",
+      "expert_notices": "Slow closeness may keep moving away whenever she reaches for it.",
+      "signal_strength": "cover",
+      "phase": "self-advertisement"
+    },
+    {
+      "tell_mechanism": "freedom-as-survival",
+      "his_language": "I'm the kind of person who needs room to breathe.",
+      "her_experience": "He sounds sensitive and self-aware.",
+      "expert_notices": "Breathing room becomes a standing excuse for withdrawal.",
+      "signal_strength": "cover",
+      "phase": "self-advertisement"
+    },
+    {
+      "tell_mechanism": "pre-pathologizes normal needs",
+      "his_language": "You're easy to be around because you don't crowd me.",
+      "her_experience": "He compliments me for needing little, so I try to stay that way.",
+      "expert_notices": "'Easy to be around' is the praise and 'because you don't crowd me' is its price. The compliment tells her exactly which behaviour would end it: coming nearer or asking more often.",
+      "signal_strength": "cover",
+      "phase": "honeymoon-wooing"
+    },
+    {
+      "tell_mechanism": "independence reframed as ideal",
+      "his_language": "I need a partner who's independent and understanding.",
+      "her_experience": "He respects my personal life and career, wanting a balanced equal relationship.",
+      "expert_notices": "He is securing an upfront agreement that he is not responsible for her emotional well-being.",
+      "signal_strength": "cover",
+      "phase": "target-search"
+    },
+    {
+      "tell_mechanism": "withdrawal normalized as recharge",
+      "his_language": "When I pull back it's not about you, I just have to recharge alone.",
+      "her_experience": "He says his withdrawal is just how he refuels, so when he disappears I blame myself for draining him.",
+      "expert_notices": "'It's not about you' closes the question before she can ask it, and 'recharge' frames time with her as what runs him down. His pulling back becomes maintenance she should not interrupt.",
+      "signal_strength": "faint leak",
+      "phase": "honeymoon-wooing"
+    },
+    {
+      "tell_mechanism": "present-only intimacy",
+      "his_language": "Let's not get ahead of ourselves, I'm just enjoying the now with you.",
+      "her_experience": "He says living in the moment is beautiful, so I've stopped asking about the future",
+      "expert_notices": "'Get ahead of ourselves' treats any talk of the future as premature, and 'enjoying the now with you' rewards her for staying inside the present. A question about next month becomes a failure to enjoy tonight.",
+      "signal_strength": "faint leak",
+      "phase": "honeymoon-wooing"
+    },
+    {
+      "tell_mechanism": "control through access",
+      "his_language": "I like that you let me come to you instead of chasing me down.",
+      "her_experience": "He praises me when I don't ask, so I learn to wait quietly for him.",
+      "expert_notices": "'Let me come to you' gives him sole control of when contact happens, and 'chasing me down' recasts her initiating as pursuit of someone trying to get away. She is praised for not doing it.",
+      "signal_strength": "faint leak",
+      "phase": "honeymoon-wooing"
+    },
+    {
+      "tell_mechanism": "pre-pathologizes normal needs",
+      "his_language": "I don't chase, and people who chase put me off.",
+      "her_experience": "He makes me feel like wanting him is wrong, so I stop reaching for him and just wait in silence instead.",
+      "expert_notices": "'I don't chase' tells her he will not come after her, and 'people who chase put me off' tells her not to come after him. 'Chase' covers any reaching out, so the only approved behaviour left is waiting.",
+      "signal_strength": "faint leak",
+      "phase": "honeymoon-wooing"
+    },
+    {
+      "tell_mechanism": "complaint-as-misreading",
+      "his_language": "I need a partner who doesn't mistake independence for a lack of love.",
+      "her_experience": "He loves deeply but expresses it through freedom and trust rather than constant texts.",
+      "expert_notices": "He is reframing his total emotional detachment as a higher form of love to keep her from objecting.",
+      "signal_strength": "clear leak",
+      "phase": "target-search"
+    }
+  ],
+  "victim_voice": [
+    {
+      "her_language": "I kept every Friday free this month. I'd said I'd make more time for us so I moved my other stuff around.",
+      "statement_kind": "voice sample",
+      "metaphor": "baseline (no metaphor)",
+      "expert_notices": "Baseline for her operating style: a vague intention converted into something schedulable and countable. Ordinary at this stage; the same move is what makes the contract rows bind her later."
+    },
+    {
+      "her_language": "He asked me to take over his branch on nights and weekends. There were six people in the running and he came to me first, so I took it.",
+      "statement_kind": "blind spot",
+      "metaphor": "Being-Chosen-as-Winning",
+      "expert_notices": "Blind spot: She's so pleased to be picked that she doesn't ask whether she wants what she won. She hasn't considered whether that job or those hours suit her."
+    },
+    {
+      "her_language": "He said I'm the most driven person he's worked with, and I still have the text, I mean I save stuff like that from people I've worked with anyway, especially if I'm going into a review and I need to remember what people actually said.",
+      "statement_kind": "voice sample",
+      "metaphor": "no metaphor (trait line)",
+      "expert_notices": "Validation-seeking 9 shown through retention rather than stated. The professional justification for keeping it is the deflection -- Emotional Overexposure 3 means she will not say how much it mattered, so she explains the filing system instead."
+    },
+    {
+      "her_language": "I told my sister I'd pay back her half of Mom's loan by March 1. My boyfriend wanted that money for our trip and called me rigid. I paid her February 28.",
+      "statement_kind": "strength",
+      "metaphor": "baseline (no metaphor)",
+      "expert_notices": "Strength: She does what she said she'd do by the day she said she'd do it. She gave a date and met it although her boyfriend wanted the money for something else. Her sister was relying on the date."
+    },
+    {
+      "her_language": "I do this thing on Sunday nights where I go through the whole week and put everything in the calendar, groceries and gym and when I'm seeing people. My roommate thinks it's insane but I can't really function without it.",
+      "statement_kind": "voice sample",
+      "metaphor": "baseline (no metaphor)",
+      "expert_notices": "Baseline. A named roommate and an ordinary routine, so the narrowing in later rows shows against a real life. The self-deprecating aside is hers, not a tell."
+    },
+    {
+      "her_language": "My boyfriend read my business plan and said a ten-year-old could've done better. He wouldn't bother if he didn't think I could pull it off. How do I show him I'm serious?",
+      "statement_kind": "blind spot",
+      "metaphor": "Criticism-as-Coaching",
+      "expert_notices": "Blind spot: She takes harsh criticism as proof that somebody believes in her. She takes an insult about her work as a sign that he believes in her. Contempt and investment can sound the same, and she has only considered one."
+    }
+  ],
+  "community_vocabulary": [
+    {
+      "snippet": "That's your trauma response",
+      "type": "phrase",
+      "translation": "Your reaction is framed as symptom rather than substance"
+    },
+    {
+      "snippet": "Alignment",
+      "type": "vocabulary",
+      "translation": "Life-rightness as spatial orientation"
+    },
+    {
+      "snippet": "Shadow work",
+      "type": "phrase",
+      "translation": "Specific psychological-spiritual practice — Jungian-derived"
+    },
+    {
+      "snippet": "Have you done plant medicine?",
+      "type": "question",
+      "translation": "Probing for psychedelic ceremony experience"
+    },
+    {
+      "snippet": "The Mankind Project",
+      "type": "lifestyle marker",
+      "translation": "Specific men's-work organization with weekend retreats"
+    },
+    {
+      "snippet": "Joshua Tree",
+      "type": "lifestyle marker",
+      "translation": "Specific Southern California area for spiritual retreats"
+    },
+    {
+      "snippet": "Outdoor Voices",
+      "type": "status signal",
+      "translation": "Specific athleisure brand"
+    },
+    {
+      "snippet": "My therapist",
+      "type": "lifestyle marker",
+      "translation": "Specifically IFS or somatic or trauma-informed therapist"
+    },
+    {
+      "snippet": "Intuitive eating",
+      "type": "lifestyle marker",
+      "translation": "Eating based on body signals — anti-diet wellness framing"
+    },
+    {
+      "snippet": "Sedona",
+      "type": "lifestyle marker",
+      "translation": "Arizona spiritual-tourism destination — vortex energy mythology"
+    },
+    {
+      "snippet": "Raise your vibration",
+      "type": "phrase",
+      "translation": "Specific framing of emotional/spiritual state as frequency"
+    },
+    {
+      "snippet": "Tracksmith",
+      "type": "status signal",
+      "translation": "Specific athletic brand for runners"
+    }
+  ],
+  "his_community_vocabulary": []
+}

@@ -1,0 +1,601 @@
+{
+  "scenario_id": "S3-033",
+  "player_type": "Domineering Devin",
+  "cast_type_internal": "Domineering Devin",
+  "victim_type": "Traditionalist",
+  "setting": "romantic",
+  "pairing": "",
+  "scenario": {
+    "scenario_id": "S3-033",
+    "architecture_name": "Yusuf is using religious courtship and family approval to establish himself as the final authority over her work, phone, dress, and father’s opinion.",
+    "culture": "Conservative Sunni Muslim",
+    "demographics": "25-34, Asian, Lower class, Foreign-born, Heterosexual/straight, Cisgender, Muslim, Monogamous",
+    "cultural_context": "Conservative Sunni Muslim",
+    "geographic_setting": "Northern NJ suburbs, conservative Sunni Muslim community",
+    "core_behaviors": [
+      "announces her future work schedule to her family without asking her",
+      "sets a rule for her phone and evening availability",
+      "uses her wali and father’s opinion to shame her after she objects",
+      "orders her to change clothes for a community fundraiser"
+    ],
+    "satellite_signals": "The age gap, his stable city job, her bus dependence, her immigrant status, and family approval all make his version of events carry more weight than hers.",
+    "dismissible_red_flags": "A general reader might read Yusuf as serious, religious, and old-fashioned because he pays, drives, asks about nikah, and respects her father. His rules can be mistaken for planning a stable marriage because they are framed through family, routine, and community expectations.",
+    "scenario_text": "I (29F, Asian) have been seeing Yusuf (49M, Asian) for five weeks. I’m a daycare aide and weekend cashier, he’s a city building inspector, and we’re both Sunni Muslim talking for marriage. I moved from Bangladesh eight years ago and live in northern NJ with my parents. Last Friday he came for dinner with my father, who would be my wali, the male guardian who approves the marriage process.\n\nYusuf was respectful to my dad. My parents liked that he asked about a nikah, the Islamic marriage contract. During dinner, he said after nikah he would have me stop the Saturday cashier shift and put my phone in the kitchen after 10, because a wife’s schedule should be steady and open to her husband. He had not asked me that before. I need that shift for car insurance and to send money to my aunt each month.\n\nI stayed quiet because my dad had guests. After Yusuf left, my dad asked why I had not told him I planned to quit. My mom said an older man with a stable job knows how to run a home.\n\nI called Yusuf the next day and said I can discuss hours after we are engaged, but I can’t have him announcing my work plans for me. He said, “If you make your wali question your future husband, you are showing me you still need structure.” I said I corrected it because it involved my job. He said he would speak to my father again when I had calmed down.\n\nSomething similar happened two weeks ago before a fundraiser at the masjid, our mosque. He asked what I was wearing, then told me to change into a plainer long dress because people notice a man’s household before it is official. I changed because the fundraiser mattered and I did not want my parents embarrassed.\n\nHe has paid for every meal and drives because I take the bus, so I know he is doing more than most men would. My manager needs Saturday schedules by tomorrow. Do I tell my manager I can keep my Saturday shift, even if Yusuf already told my father otherwise?"
+  },
+  "cast": {
+    "setting": "romantic",
+    "register": "Conservative Sunni Muslim",
+    "player": "Domineering Devin",
+    "victim": "Traditionalist",
+    "relation": "",
+    "age_band": "25-34",
+    "race_ethnicity": "Asian",
+    "religion": "Muslim",
+    "social_class": "Lower class",
+    "nativity": "Foreign-born",
+    "sexual_orientation": "Heterosexual/straight",
+    "gender_identity": "Cisgender",
+    "relationship_structure": "Monogamous",
+    "seed": "",
+    "n_cover": 7,
+    "n_faint": 4,
+    "n_clear": 1,
+    "player_vocab_source": "client",
+    "family": "Traditionalist",
+    "partner_gender": "man",
+    "how_long": "five weeks",
+    "power_gap": "age: the partner is about 20 years older; class: the partner is middle class, she is lower class; birthplace: she is an immigrant, the partner was born in the US",
+    "him_age_band": "45-54",
+    "him_race_ethnicity": "Asian",
+    "him_social_class": "Middle class",
+    "him_nativity": "US-born",
+    "his_register": "Conservative Sunni Muslim"
+  },
+  "snippets": [
+    {
+      "quote": "daycare aide and weekend cashier",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Safety"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [
+        "Class / Wealth Status"
+      ],
+      "cultural_source": "none",
+      "reasoning": "Her jobs place her with less money and less schedule flexibility. That matters because the shift he discusses is not optional spending for her.",
+      "snippet_id": "S3-033-SN0001"
+    },
+    {
+      "quote": "city building inspector",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Fairness"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [
+        "Class / Wealth Status",
+        "Social Connections / Influence"
+      ],
+      "cultural_source": "none",
+      "reasoning": "His city job gives him stability and standing with her parents. It helps his plan sound responsible before she has agreed to it.",
+      "snippet_id": "S3-033-SN0002"
+    },
+    {
+      "quote": "both Sunni Muslim talking for marriage",
+      "kind_of_signal": [
+        "Cultural/Demographic Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Connection"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [
+        "Extended Family Pressure"
+      ],
+      "cultural_source": "Conservative Sunni Muslim marriage courtship",
+      "reasoning": "This explains why family and marriage steps are involved after only five weeks. It also makes his conduct easier to read as seriousness rather than pressure.",
+      "snippet_id": "S3-033-SN0003"
+    },
+    {
+      "quote": "moved from Bangladesh eight years ago",
+      "kind_of_signal": [
+        "Cultural/Demographic Information",
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Agency"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [
+        "Immigration Status"
+      ],
+      "cultural_source": "foreign-born Bangladeshi Muslim community in northern NJ",
+      "reasoning": "She is foreign-born while he is US-born, which affects who is treated as knowing how things work here. It also makes family and community approval more important for her security.",
+      "snippet_id": "S3-033-SN0004"
+    },
+    {
+      "quote": "wali, the male guardian who approves the marriage process",
+      "kind_of_signal": [
+        "Cultural/Demographic Information",
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Agency"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [
+        "Gender Advantage",
+        "Extended Family Pressure"
+      ],
+      "cultural_source": "Wali",
+      "reasoning": "The phrase explains her father’s formal role in the marriage process. Yusuf later uses that role as leverage instead of speaking only to her.",
+      "snippet_id": "S3-033-SN0005"
+    },
+    {
+      "quote": "he asked about a nikah, the Islamic marriage contract",
+      "kind_of_signal": [
+        "Cultural/Demographic Information",
+        "Behavioral Red Flag"
+      ],
+      "unes_traits": [
+        "Unorthodoxy-low"
+      ],
+      "unmet_need": [
+        "Connection"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [
+        "Extended Family Pressure"
+      ],
+      "cultural_source": "Nikah",
+      "reasoning": "Asking about nikah looks proper and serious in this setting. Early on, it also brings formal family expectations into a relationship where he has not yet asked her about basic life changes.",
+      "snippet_id": "S3-033-SN0006"
+    },
+    {
+      "quote": "after nikah he would have me stop the Saturday cashier shift",
+      "kind_of_signal": [
+        "Behavioral Red Flag"
+      ],
+      "unes_traits": [
+        "Control-high",
+        "Dominance-high"
+      ],
+      "unmet_need": [
+        "Agency",
+        "Safety"
+      ],
+      "possible_trauma": [
+        "Coercive Control"
+      ],
+      "red_flags": [
+        "Pressures you or pushes boundaries",
+        "Makes demands out of proportion to their contributions"
+      ],
+      "abuse_moves": [
+        "Making Major Decisions Without Your Input",
+        "Restricting Your Choices"
+      ],
+      "power_imbalances": [
+        "Class / Wealth Status",
+        "Financial Dependence"
+      ],
+      "cultural_source": "none",
+      "reasoning": "He announces a decision about her paid work in front of her family. The timing makes it harder for her to refuse without causing a scene.",
+      "snippet_id": "S3-033-SN0007"
+    },
+    {
+      "quote": "put my phone in the kitchen after 10",
+      "kind_of_signal": [
+        "Behavioral Red Flag"
+      ],
+      "unes_traits": [
+        "Control-high"
+      ],
+      "unmet_need": [
+        "Autonomy",
+        "Safety"
+      ],
+      "possible_trauma": [
+        "Coercive Control"
+      ],
+      "red_flags": [
+        "Is possessive or monitors you",
+        "Pressures you or pushes boundaries"
+      ],
+      "abuse_moves": [
+        "Controls Your Access to Transportation and Communication",
+        "Imposing Rigid Rules and Routines"
+      ],
+      "power_imbalances": [
+        "Resource Access (Car/Phone/ID)"
+      ],
+      "cultural_source": "none",
+      "reasoning": "He sets a rule for her phone before they are engaged or living together. It is presented as routine, but it limits her access to communication.",
+      "snippet_id": "S3-033-SN0008"
+    },
+    {
+      "quote": "a wife’s schedule should be steady and open to her husband",
+      "kind_of_signal": [
+        "Loaded Language",
+        "Behavioral Red Flag"
+      ],
+      "unes_traits": [
+        "Dominance-high",
+        "Unorthodoxy-low"
+      ],
+      "unmet_need": [
+        "Autonomy",
+        "Worth"
+      ],
+      "possible_trauma": [
+        "Coercive Control"
+      ],
+      "red_flags": [
+        "Has an exaggerated, stereotypical view of men and women",
+        "Speaks with absolute certainty"
+      ],
+      "abuse_moves": [
+        "Imposing Rigid Rules and Routines",
+        "Sexist Assumptions"
+      ],
+      "power_imbalances": [
+        "Gender Advantage"
+      ],
+      "cultural_source": "none",
+      "reasoning": "He turns his preference into a rule about what a wife owes. The wording makes her availability to him sound like the proper order.",
+      "snippet_id": "S3-033-SN0009"
+    },
+    {
+      "quote": "He had not asked me that before",
+      "kind_of_signal": [
+        "Internal Red Flag"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Reality",
+        "Agency"
+      ],
+      "possible_trauma": [
+        "Coercive Control"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "none",
+      "reasoning": "She notices the plan was not discussed with her first. That gap matters because he presented it as if it was already settled.",
+      "snippet_id": "S3-033-SN0010"
+    },
+    {
+      "quote": "I need that shift for car insurance",
+      "kind_of_signal": [
+        "Internal Red Flag",
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Safety",
+        "Agency"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [
+        "Class / Wealth Status",
+        "Resource Access (Car/Phone/ID)"
+      ],
+      "cultural_source": "none",
+      "reasoning": "The Saturday work is tied to basic transportation costs, not extra money. Losing it would reduce her independence.",
+      "snippet_id": "S3-033-SN0011"
+    },
+    {
+      "quote": "I stayed quiet because my dad had guests",
+      "kind_of_signal": [
+        "Internal Red Flag",
+        "Cultural/Demographic Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Autonomy",
+        "Agency"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [
+        "Extended Family Pressure"
+      ],
+      "cultural_source": "family hospitality norms",
+      "reasoning": "She gives way once because correcting him at the table would affect her father’s household. Her restraint is reasonable, but it lets his version land first.",
+      "snippet_id": "S3-033-SN0012"
+    },
+    {
+      "quote": "my dad asked why I had not told him I planned to quit",
+      "kind_of_signal": [
+        "Power Information",
+        "Internal Red Flag"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Reality",
+        "Worth"
+      ],
+      "possible_trauma": [
+        "Coercive Control"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [
+        "Extended Family Pressure"
+      ],
+      "cultural_source": "none",
+      "reasoning": "Her father believes Yusuf’s announcement enough to question her afterward. The cost shows up as a problem she now has to correct with her family.",
+      "snippet_id": "S3-033-SN0013"
+    },
+    {
+      "quote": "an older man with a stable job knows how to run a home",
+      "kind_of_signal": [
+        "Power Information",
+        "Cultural/Demographic Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Fairness",
+        "Agency"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [
+        "Age/Seniority Gap",
+        "Class / Wealth Status"
+      ],
+      "cultural_source": "respect for older established suitor",
+      "reasoning": "Her mother gives weight to his age and employment. This makes his control look like competence to the family.",
+      "snippet_id": "S3-033-SN0014"
+    },
+    {
+      "quote": "I can’t have him announcing my work plans for me",
+      "kind_of_signal": [
+        "Internal Red Flag"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Agency",
+        "Fairness"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "none",
+      "reasoning": "She clearly names the practical problem and asks for a normal level of respect. This shows she is not passively accepting the situation.",
+      "snippet_id": "S3-033-SN0015"
+    },
+    {
+      "quote": "If you make your wali question your future husband, you are showing me you still need structure.",
+      "kind_of_signal": [
+        "Behavioral Red Flag",
+        "Loaded Language"
+      ],
+      "unes_traits": [
+        "Dominance-high",
+        "Control-high"
+      ],
+      "unmet_need": [
+        "Autonomy",
+        "Worth",
+        "Agency"
+      ],
+      "possible_trauma": [
+        "Coercive Control"
+      ],
+      "red_flags": [
+        "Speaks with absolute certainty",
+        "Shows hostility or talks about punishment"
+      ],
+      "abuse_moves": [
+        "Shaming",
+        "Using Social Institutions"
+      ],
+      "power_imbalances": [
+        "Gender Advantage",
+        "Extended Family Pressure"
+      ],
+      "cultural_source": "none",
+      "reasoning": "He frames her correction as disloyalty and immaturity. He uses the wali role and future-husband role to make her objection seem improper.",
+      "snippet_id": "S3-033-SN0016"
+    },
+    {
+      "quote": "speak to my father again when I had calmed down",
+      "kind_of_signal": [
+        "Behavioral Red Flag"
+      ],
+      "unes_traits": [
+        "Control-high",
+        "Emotional Overexposure-low"
+      ],
+      "unmet_need": [
+        "Agency",
+        "Reality"
+      ],
+      "possible_trauma": [
+        "Coercive Control"
+      ],
+      "red_flags": [
+        "Hates it when you ask for things",
+        "Refuses to compromise or make any effort to meet you halfway"
+      ],
+      "abuse_moves": [
+        "Dismissing Your Feelings",
+        "Triangulation"
+      ],
+      "power_imbalances": [
+        "Extended Family Pressure",
+        "Gender Advantage"
+      ],
+      "cultural_source": "none",
+      "reasoning": "He bypasses her after she objects and treats her concern as an emotional state. Going back to her father keeps the decision in a channel where he has more authority.",
+      "snippet_id": "S3-033-SN0017"
+    },
+    {
+      "quote": "told me to change into a plainer long dress",
+      "kind_of_signal": [
+        "Behavioral Red Flag"
+      ],
+      "unes_traits": [
+        "Control-high",
+        "Unorthodoxy-low"
+      ],
+      "unmet_need": [
+        "Autonomy",
+        "Worth"
+      ],
+      "possible_trauma": [
+        "Coercive Control"
+      ],
+      "red_flags": [
+        "Pressures you or pushes boundaries",
+        "Values appearance and status over real connection"
+      ],
+      "abuse_moves": [
+        "Giving You Orders",
+        "Micromanaging You"
+      ],
+      "power_imbalances": [
+        "Gender Advantage"
+      ],
+      "cultural_source": "none",
+      "reasoning": "He directs her clothing for a community event. It is mild enough to pass as modesty advice, but it is another area where he sets the standard.",
+      "snippet_id": "S3-033-SN0018"
+    },
+    {
+      "quote": "people notice a man’s household before it is official",
+      "kind_of_signal": [
+        "Loaded Language",
+        "Behavioral Red Flag"
+      ],
+      "unes_traits": [
+        "Sense of Self-high",
+        "Dominance-high"
+      ],
+      "unmet_need": [
+        "Autonomy",
+        "Worth"
+      ],
+      "possible_trauma": [
+        "Coercive Control"
+      ],
+      "red_flags": [
+        "Has an exaggerated, stereotypical view of men and women",
+        "Values appearance and status over real connection"
+      ],
+      "abuse_moves": [
+        "Conditional Approval",
+        "Sexist Assumptions"
+      ],
+      "power_imbalances": [
+        "Gender Advantage",
+        "Social Connections / Influence"
+      ],
+      "cultural_source": "none",
+      "reasoning": "He speaks as if she is already part of his household and represents him. The phrase makes her dress a test of his public standing.",
+      "snippet_id": "S3-033-SN0019"
+    },
+    {
+      "quote": "paid for every meal and drives because I take the bus",
+      "kind_of_signal": [
+        "Power Information",
+        "Internal Red Flag"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Fairness",
+        "Agency"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [
+        "Financial Dependence",
+        "Resource Access (Car/Phone/ID)"
+      ],
+      "cultural_source": "none",
+      "reasoning": "His money and car make him seem generous and capable. They also make it harder for her to weigh his behavior without feeling indebted.",
+      "snippet_id": "S3-033-SN0020"
+    }
+  ],
+  "zone": "Danger Zone",
+  "presentation": "none",
+  "prompt_version": "v5",
+  "model": "gpt-5.5",
+  "validation_warnings": [],
+  "repetition_warnings": []
+}

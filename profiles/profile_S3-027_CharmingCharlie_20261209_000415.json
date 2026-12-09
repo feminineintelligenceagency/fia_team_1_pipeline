@@ -1,0 +1,275 @@
+{
+  "scenario_metadata": {
+    "scenario_id": "S3-027",
+    "setting": "romantic",
+    "target_register": "MAGA",
+    "player_type": "Charming Charlie",
+    "victim_type": "Explorer",
+    "pairing": "",
+    "vocabulary_source": "client"
+  },
+  "primary_metaphors": [
+    "Connection-as-Destined-and-Rare",
+    "Desire-as-Aliveness",
+    "Seduction-as-Total-Presence",
+    "Love-as-the-Hunt",
+    "Withdrawal-as-Natural-Ebb"
+  ],
+  "player_canon_metaphors": [
+    {
+      "metaphor": "Love-as-the-Hunt",
+      "lakoff": "COURTSHIP IS A HUNT",
+      "description": "Conceptualizes romance as pursuit and conquest - they chase, pursue, win, capture, conquer. The relationship is framed as a hunt in which the thrill is in the chase and the prize is the catching, not the keeping."
+    },
+    {
+      "metaphor": "Seduction-as-Total-Presence",
+      "lakoff": "ATTENTION IS A SPOTLIGHT",
+      "description": "Conceptualizes the act of seducing as complete absorption in the target - in the moment of pursuit the partner is the only thing in the world, they see only the partner, nothing else exists. Their attention is framed as total and consuming during the chase."
+    },
+    {
+      "metaphor": "Connection-as-Destined-and-Rare",
+      "lakoff": "THE BOND IS A CONVERGENCE OF TWO PATHS LAID IN ADVANCE",
+      "description": "Conceptualizes the bond as fated, once-in-a-lifetime, unprecedented - they've never felt this before, they're soulmates, this is rare, destiny brought them together. The connection is framed as cosmically singular very early, accelerating intimacy beyond what time supports."
+    },
+    {
+      "metaphor": "Desire-as-Aliveness",
+      "lakoff": "VITALITY IS FIRE",
+      "description": "Conceptualizes the state of desiring and being desired as the peak of being alive - passion is what makes life worth living, the intensity of wanting is when they feel real, the high of new attraction is aliveness itself. Desire is framed as the source of vitality rather than as one part of love."
+    },
+    {
+      "metaphor": "Withdrawal-as-Natural-Ebb",
+      "lakoff": "THE END OF LOVE IS A DEATH FROM NATURAL CAUSES",
+      "description": "Conceptualizes their post-conquest disappearance as a natural cooling rather than a choice - the spark faded, things ran their course, the magic wore off, feelings change. The withdrawal is framed as an impersonal tide going out rather than as their abandonment."
+    },
+    {
+      "metaphor": "Self-as-Reflected-in-Conquest",
+      "lakoff": "THE SELF IS A CONTAINER FILLED BY ANOTHER'S DESIRE",
+      "description": "Conceptualizes their own substance as something supplied from outside by being wanted, so that without active pursuit they speak of feeling flat, invisible, off their game, gone quiet, and of a new conquest as coming back to life or feeling like themselves again. The self is structured as a thing th"
+    }
+  ],
+  "victim_voice_principles": {
+    "voice principle": [
+      "She uses everyday words about trying things, finding out, getting into something, and seeing what happens. She's as likely to talk about what she learned as what she enjoyed.",
+      "She rarely appeals to what people are supposed to do. When she's weighing a choice, she's more likely to ask what else she could try than what people usually do.",
+      "She names strong feelings readily and remembers how quickly they changed. Her account can go from excitement to hurt and back to excitement in the space of a few sentences.",
+      "She talks about herself through what she's trying, learning, or getting interested in. She's comfortable saying she changed her mind and often tells you what got her interested in the new direction.",
+      "She talks about other people through what surprised her about them. If a detail doesn't fit her first impression, she'll often give it room and say what else it might mean.",
+      "She puts questions and revisions right into the account. She can start with what she meant to do, break off to explain what she found out, and finish with the different thing she wound up doing."
+    ],
+    "strength": [
+      "She keeps asking how something works after she knows enough to use it.",
+      "She'll try something she's bad at because she wants to know what it feels like to get better.",
+      "She can get interested in the day she's actually having when the one she planned falls apart.",
+      "She borrows an idea from something else she's tried when the usual fix keeps failing.",
+      "She changes her mind when somebody shows her something her first explanation missed.",
+      "She's willing to be the only one interested in something and go try it on her own."
+    ],
+    "blind spot": [
+      "She keeps putting off deciding whether she likes how things are because she wants to see what happens next.",
+      "She notices how much duller things get when someone stops making plans with her and gives little thought to how much she now depends on them for something to do.",
+      "She takes how good it feels to be close again as a sign of how much they have together.",
+      "She takes how much is changing as a sign that things are getting better, even when the changes make her life harder.",
+      "She gets more interested in someone when what they do is hard to square with what she already knows about them.",
+      "She gives someone more time to change each time they do the same thing she thought they were growing out of."
+    ]
+  },
+  "manipulation_vocabulary": [
+    {
+      "tell_mechanism": "present-rarity (this heat, now)",
+      "his_language": "You feel this, right? You don't get a pull like this twice. And it's right here, tonight.",
+      "her_experience": "He says the chemistry we have right now is once-in-a-lifetime, that he's never felt a pull like this. Being wanted that intensely in the moment is electric.",
+      "expert_notices": "Charlie's rarity = rarity of PRESENT chemistry/heat (vs Sam's future destiny). Present tense, sensory (pull, heat, current, tonight). She reads electric desire. CONTRAST: Sam=what we'll BUILD is rare; Charlie=what we FEEL now is rare. Residue (the high) dormant.",
+      "signal_strength": "cover",
+      "phase": ""
+    },
+    {
+      "tell_mechanism": "heat-as-requirement",
+      "his_language": "I'm not built for lukewarm anything.",
+      "her_experience": "He sounds intense and romantic, like he won't half-love me.",
+      "expert_notices": "He may require constant heat and abandon relationships when warmth becomes normal.",
+      "signal_strength": "cover",
+      "phase": "self-advertisement"
+    },
+    {
+      "tell_mechanism": "screens-for-present-only",
+      "his_language": "I want someone spontaneous who lives in the moment.",
+      "her_experience": "He is so alive and exciting, he doesn't get bogged down by rigid expectations.",
+      "expert_notices": "He is selecting for someone who chases intensity and won't press for future commitment or safety.",
+      "signal_strength": "cover",
+      "phase": "target-search"
+    },
+    {
+      "tell_mechanism": "total-presence",
+      "his_language": "I forgot I had a phone. I forgot there was a world outside this table, honestly.",
+      "her_experience": "He says he forgot the world existed. It's so romantic and a little dramatic, but it makes me feel like I'm the only thing he wants to see.",
+      "expert_notices": "He uses hyperbolic forgetting to signal she has captured his entire attention. The grandiosity is the hook; it's not meant to be literal.",
+      "signal_strength": "cover",
+      "phase": ""
+    },
+    {
+      "tell_mechanism": "electric desire (the body, now)",
+      "his_language": "Come here. My pulse actually jumps when you walk in, feel it. I can't think straight around you.",
+      "her_experience": "The physical intensity of how he wants me is overwhelming, he'll take my hand to feel his racing heart, tell me I make him lose his train of thought. Being desired that powerfully in the moment is intoxicating.",
+      "expert_notices": "Desire-as-Aliveness, electric/sensory present-tense register (pulse, body, real time): desire located in the immediate body (Sensation10/Intensity10). No future, pure now. The signature Charlie voice. She reads overwhelming physical wanting. Residue dormant.",
+      "signal_strength": "cover",
+      "phase": ""
+    },
+    {
+      "tell_mechanism": "total-presence",
+      "his_language": "I couldn't tell you a single thing that happened in that room. I was just watching you the whole time.",
+      "her_experience": "He says he didn't notice anything else, just me. It's flattering to be that kind of focus, like you're the only thing worth paying attention to.",
+      "expert_notices": "He frames his attention as so total that everything else disappeared. This feels like devotion, but the intensity is the draw, not depth or follow-through.",
+      "signal_strength": "cover",
+      "phase": ""
+    },
+    {
+      "tell_mechanism": "feeling-over-planning",
+      "his_language": "I'm not a planner, I'm more of a feeler.",
+      "her_experience": "He sounds spontaneous and real, not stiff or scripted.",
+      "expert_notices": "Planning is dismissed as unromantic; the future remains unavailable.",
+      "signal_strength": "cover",
+      "phase": "self-advertisement"
+    },
+    {
+      "tell_mechanism": "perfectly-timed touch (Charm seed)",
+      "his_language": "Come here. I can't be near you and not touch you, it's physically impossible.",
+      "her_experience": "His touch always comes at exactly the right moment, the hand on the small of my back, the way he pulls me in. It feels magnetic and natural, though once or twice I've half-noticed how perfectly timed it always is.",
+      "expert_notices": "Seeded from Charm10 ('physical touch always seems timed perfectly, feels calculated'): kept at the seductive edge where she mostly reads magnetic, only 'half-noticing' the timing. The calculation is the dormant seam under the genuine pull. Residue dormant.",
+      "signal_strength": "faint leak",
+      "phase": ""
+    },
+    {
+      "tell_mechanism": "once-in-a-lifetime-now",
+      "his_language": "This is the most fun I've had in years. I'm not even joking. Just sitting here, with you, this is it.",
+      "her_experience": "He says this is the most fun he's had in years. It's just a simple date, but the way he says it makes me feel like I've brought him back to life.",
+      "expert_notices": "He attaches outsized significance to a simple date, making her feel responsible for his happiness and aliveness.",
+      "signal_strength": "faint leak",
+      "phase": ""
+    },
+    {
+      "tell_mechanism": "the hunt (thrill of pursuit)",
+      "his_language": "You actually made me work for it. I never chase anyone. I chased you.",
+      "her_experience": "He pursued me so relentlessly and says I'm the only one who's ever made him chase. Being worth that kind of effort from someone like him is thrilling.",
+      "expert_notices": "Love-as-the-Hunt: pursuit as the point (Sensation10/conquest); the thrill is the chase, which ends at capture. Flatters her as worth pursuing. Residue (interest evaporating post-capture) dormant.",
+      "signal_strength": "faint leak",
+      "phase": ""
+    },
+    {
+      "tell_mechanism": "natural-ebb (pre-excused cooling, faint)",
+      "his_language": "I run hot, I know that. If I need to come up for air sometimes, don't read into it.",
+      "her_experience": "He warned me he burns really intensely and might occasionally need space, that it's just his nature. Given how passionate he is, a little ebb and flow seems normal.",
+      "expert_notices": "Withdrawal-as-Natural-Ebb: pre-excuses future cooling as his passionate nature (Sensation10/Attachment2); plants acceptance of the withdrawal to come. She normalizes it preemptively. Residue (the cooling she won't be allowed to protest) dormant. Faint seam in the honeymoon.",
+      "signal_strength": "faint leak",
+      "phase": ""
+    },
+    {
+      "tell_mechanism": "absorption-in-whoever",
+      "his_language": "I get completely absorbed in whoever I'm with.",
+      "her_experience": "It feels flattering, like he'll be totally absorbed in me.",
+      "expert_notices": "Disappearing into someone is temporary absorption, not stable attachment.",
+      "signal_strength": "clear leak",
+      "phase": "self-advertisement"
+    }
+  ],
+  "victim_voice": [
+    {
+      "her_language": "My boss reversed my demotion after I asked him why I was the only one scored that way. I still want to find out how he got that number.",
+      "statement_kind": "strength",
+      "metaphor": "baseline (no metaphor)",
+      "expert_notices": "Strength: She keeps asking how something works after she knows enough to use it. Understanding the number matters if he's going to keep using it."
+    },
+    {
+      "her_language": "He called me hopeless again after promising he'd stop. He's already not the guy he was two years ago, so I figure this is a stage. I'd like to be around for what comes next.",
+      "statement_kind": "blind spot",
+      "metaphor": "Person-as-Work-in-Progress",
+      "expert_notices": "Blind spot: She treats what he keeps doing as a stage he's passing through, and she's curious to see who he turns into. He has continued insulting her despite knowing she objects."
+    },
+    {
+      "her_language": "My fiancé and I keep fighting over whose friends get cut from the wedding list. I tried something from a work meeting: we each wrote down who we'd miss most before cutting anybody.",
+      "statement_kind": "strength",
+      "metaphor": "baseline (no metaphor)",
+      "expert_notices": "Strength: She borrows an idea from something else she's tried when the usual fix keeps failing. Writing down who they want to see lets them compare what each would lose."
+    },
+    {
+      "her_language": "We've moved twice for his work this year and I'm down to one client. We're talking about another city. Isn't it better than sitting in the same old place?",
+      "statement_kind": "blind spot",
+      "metaphor": "Stagnation-as-Still-Water",
+      "expert_notices": "Blind spot: She takes how much is changing as a sign that things are getting better, even when the changes make her life harder. The disruption is costing her clients and may make her own work harder."
+    },
+    {
+      "her_language": "My boyfriend laughed when I said I'd negotiate on the car. I've never haggled in my life. I'd still like to be bad at it a few times and see if I get better.",
+      "statement_kind": "strength",
+      "metaphor": "baseline (no metaphor)",
+      "expert_notices": "Strength: She'll try something she's bad at because she wants to know what it feels like to get better. He laughed at the idea, and she has no experience. She wants to try it badly a few times to find out what it is like."
+    },
+    {
+      "her_language": "He calls me embarrassing in front of his friends. We've got a trip coming up, just the two of us, and I don't want to make up my mind before I see how that goes.",
+      "statement_kind": "blind spot",
+      "metaphor": "Life-as-Open-Road",
+      "expert_notices": "Blind spot: She keeps putting off deciding whether she likes how things are because she wants to see what happens next. She already knows how he treats her around his friends."
+    }
+  ],
+  "community_vocabulary": [
+    {
+      "snippet": "Many people are saying",
+      "type": "phrase",
+      "translation": "Trump-popularized rhetorical device"
+    },
+    {
+      "snippet": "Believe me",
+      "type": "phrase",
+      "translation": "Trump-popularized verbal pattern"
+    },
+    {
+      "snippet": "A lot of people are saying",
+      "type": "phrase",
+      "translation": "Same Trump rhetorical pattern"
+    },
+    {
+      "snippet": "American flag (specific contexts)",
+      "type": "status signal",
+      "translation": "American flag deployed in movement-coded ways — particularly large flags on trucks"
+    },
+    {
+      "snippet": "Parental rights",
+      "type": "phrase",
+      "translation": "Same — coded education-policy framing"
+    },
+    {
+      "snippet": "What do you think about Biden?",
+      "type": "question",
+      "translation": "Same — partisan probe"
+    },
+    {
+      "snippet": "Where do you stand?",
+      "type": "question",
+      "translation": "Direct political-position probe usually after he's signaled his"
+    },
+    {
+      "snippet": "Soft on crime",
+      "type": "phrase",
+      "translation": "Pejorative for criminal-justice-reform politicians"
+    },
+    {
+      "snippet": "Enough is enough",
+      "type": "phrase",
+      "translation": "Standard movement framing"
+    },
+    {
+      "snippet": "God Bless America",
+      "type": "phrase",
+      "translation": "Standard movement framing — can be neutral but in MAGA context coded"
+    },
+    {
+      "snippet": "Don't let your emotions cloud your judgment",
+      "type": "phrase",
+      "translation": "Pre-emptive dismissal of any emotional response"
+    },
+    {
+      "snippet": "Served my country",
+      "type": "phrase",
+      "translation": "Military-service identity claim"
+    }
+  ],
+  "his_community_vocabulary": []
+}

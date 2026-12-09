@@ -1,0 +1,584 @@
+{
+  "scenario_id": "S3-050",
+  "player_type": "Adrenaline Ainsley",
+  "cast_type_internal": "Adrenaline Ainsley",
+  "victim_type": "Intellectual",
+  "setting": "romantic",
+  "pairing": "",
+  "scenario": {
+    "scenario_id": "S3-050",
+    "architecture_name": "He turns his betting-driven chaos into her problem to fund, explain, and smooth over.",
+    "culture": "Black Professional",
+    "demographics": "25-34, Black, Middle class, Foreign-born, Bisexual, Cisgender, Historically Black Protestant, Monogamous",
+    "cultural_context": "Black Professional",
+    "geographic_setting": "Washington, DC, urban Black professional and church community",
+    "core_behaviors": [
+      "used her ticket money for sports betting",
+      "shifted the issue from the missing money to her questioning style",
+      "used her immigrant status to undercut her understanding",
+      "withdrew and then offered a more exciting plan instead of repayment"
+    ],
+    "satellite_signals": "She is newer to the church and to the US system, while he has work access, local social ease, a car, and introductions in the room.",
+    "dismissible_red_flags": "A general reader could see the betting as one stupid early mistake, the joke about audit energy as embarrassment, and the silence as guilt. His church introductions and offer to make it up give her reasons to keep weighing the facts instead of ending it immediately.",
+    "scenario_text": "I (29F, Black) am a data analyst in DC and have been dating Darius (32M, Black), an event planner, for two months. I’m from Jamaica, here on an H-1B work visa, and we both attend a Baptist church in Brookland, a DC neighborhood.\n\nOn Saturday we were supposed to go to a church young professionals fundraiser. Darius said he could get tickets through his work account, so I sent him $180 for my ticket and part of his because he said payday was Monday. At the door, our names were not on the list. I asked him to check his email, since a confirmation would settle whether the system missed us or the purchase never happened.\n\nHe finally said he started checkout, then moved the money to a sports-betting app because a line changed and he was sure he could cover both tickets by the time we got there. I paid again with my card because people from church were around, and I am still new enough there that I do not want my business discussed after service.\n\nIn his car I said the two separate questions were the ticket mistake and the $180. I needed the money back by Friday because my immigration attorney payment is due. He said, \"All this audit energy is cute until it’s aimed at me.\" Then he said I treat ordinary problems like a case file because I did not grow up here and do not understand how people float money in the States.\n\nThe part I keep checking is that he did not deny using the money. He just made the issue my reaction. Later that night he stopped answering. The next morning he texted that he felt awful, that normal plans make him restless, and that he would make it up with a weekend that was actually fun.\n\nTwo weeks ago, he was supposed to reserve a table after church and did not, because he got caught watching a bet. I thought then that it was just bad planning because he paid for food afterward. I know the ticket facts this time. I also know he introduced me to half the room when someone asked if I was Greek, meaning in a Divine Nine sorority.\n\nDo I pay my attorney late instead of asking Darius for the $180 tonight?"
+  },
+  "cast": {
+    "setting": "romantic",
+    "register": "Black Professional",
+    "player": "Adrenaline Ainsley",
+    "victim": "Intellectual",
+    "relation": "",
+    "age_band": "25-34",
+    "race_ethnicity": "Black",
+    "religion": "Historically Black Protestant",
+    "social_class": "Middle class",
+    "nativity": "Foreign-born",
+    "sexual_orientation": "Bisexual",
+    "gender_identity": "Cisgender",
+    "relationship_structure": "Monogamous",
+    "seed": "",
+    "n_cover": 7,
+    "n_faint": 5,
+    "n_clear": 0,
+    "player_vocab_source": "client",
+    "family": "Intellectual",
+    "partner_gender": "man",
+    "how_long": "two months",
+    "power_gap": "birthplace: she is an immigrant, the partner was born in the US",
+    "him_age_band": "25-34",
+    "him_race_ethnicity": "Black",
+    "him_social_class": "Middle class",
+    "him_nativity": "US-born",
+    "his_register": "Black Professional"
+  },
+  "snippets": [
+    {
+      "quote": "data analyst in DC",
+      "kind_of_signal": [
+        "Cultural/Demographic Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Not Found"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "Black professional work in DC",
+      "reasoning": "Her job and location place her in a professional DC world. It helps explain why church and reputation matter in the rest of the post.",
+      "snippet_id": "S3-050-SN0001"
+    },
+    {
+      "quote": "Darius (32M, Black), an event planner",
+      "kind_of_signal": [
+        "Cultural/Demographic Information",
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Not Found"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [
+        "Social Connections / Influence"
+      ],
+      "cultural_source": "Black professional event networks",
+      "reasoning": "His work gives him access to events and makes his ticket promise plausible. It also gives him local social usefulness that she does not yet have.",
+      "snippet_id": "S3-050-SN0002"
+    },
+    {
+      "quote": "from Jamaica, here on an H-1B work visa",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Safety",
+        "Agency"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [
+        "Immigration Status"
+      ],
+      "cultural_source": "none",
+      "reasoning": "Her visa status makes delayed legal payments more serious. It is also the difference he later uses when he says she does not understand how things work here.",
+      "snippet_id": "S3-050-SN0003"
+    },
+    {
+      "quote": "Baptist church in Brookland",
+      "kind_of_signal": [
+        "Cultural/Demographic Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Not Found"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "Brookland (DC)",
+      "reasoning": "This locates them in a DC Black church setting. The shared church community makes public embarrassment and reputation part of the situation.",
+      "snippet_id": "S3-050-SN0004"
+    },
+    {
+      "quote": "church young professionals fundraiser",
+      "kind_of_signal": [
+        "Cultural/Demographic Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Not Found"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "Black church professional networking",
+      "reasoning": "The event is both social and community-facing. That raises the cost of a failed plan beyond just missing a date.",
+      "snippet_id": "S3-050-SN0005"
+    },
+    {
+      "quote": "get tickets through his work account",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Safety",
+        "Fairness"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [
+        "Resource Access (Car/Phone/ID)",
+        "Social Connections / Influence"
+      ],
+      "cultural_source": "none",
+      "reasoning": "He controls the channel for buying tickets, so she has to rely on his follow-through. The arrangement makes it easier for the missing money to become his story to explain.",
+      "snippet_id": "S3-050-SN0006"
+    },
+    {
+      "quote": "I sent him $180",
+      "kind_of_signal": [
+        "Internal Red Flag",
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Fairness",
+        "Safety"
+      ],
+      "possible_trauma": [
+        "Betrayal / Exploitation"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [
+        "Emotional or Financial Debt"
+      ],
+      "cultural_source": "none",
+      "reasoning": "She pays before there is proof the ticket exists. Early in a two-month relationship, that gives him access to money tied to a public plan.",
+      "snippet_id": "S3-050-SN0007"
+    },
+    {
+      "quote": "our names were not on the list",
+      "kind_of_signal": [
+        "Behavioral Red Flag"
+      ],
+      "unes_traits": [
+        "Inconsistency-high",
+        "Accountability-low"
+      ],
+      "unmet_need": [
+        "Reality",
+        "Safety"
+      ],
+      "possible_trauma": [
+        "Betrayal / Exploitation"
+      ],
+      "red_flags": [
+        "Is unreliable or hard to pin down",
+        "Often fails to handle basic responsibilities like work, bills or commitments"
+      ],
+      "abuse_moves": [
+        "Saying One Thing and Doing Another"
+      ],
+      "power_imbalances": [],
+      "cultural_source": "none",
+      "reasoning": "His promise does not match what happens at the door. The failure matters because she had already paid him and they are in front of a shared community.",
+      "snippet_id": "S3-050-SN0008"
+    },
+    {
+      "quote": "I asked him to check his email",
+      "kind_of_signal": [
+        "Internal Red Flag"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Reality"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "none",
+      "reasoning": "She looks for the single fact that would distinguish a system error from no purchase. Her strength is visible, but it also keeps her focused on proof while he changes the frame.",
+      "snippet_id": "S3-050-SN0009"
+    },
+    {
+      "quote": "moved the money to a sports-betting app",
+      "kind_of_signal": [
+        "Behavioral Red Flag"
+      ],
+      "unes_traits": [
+        "Impulsivity-high",
+        "Control-low",
+        "Accountability-low"
+      ],
+      "unmet_need": [
+        "Fairness",
+        "Safety"
+      ],
+      "possible_trauma": [
+        "Betrayal / Exploitation"
+      ],
+      "red_flags": [
+        "Constantly chases instant pleasure, like food, gambling or new partners",
+        "Has a history of addiction"
+      ],
+      "abuse_moves": [
+        "Using You for Labor, Money or Sex",
+        "financial manipulation"
+      ],
+      "power_imbalances": [
+        "Emotional or Financial Debt"
+      ],
+      "cultural_source": "none",
+      "reasoning": "He uses her ticket money for betting instead of the agreed purpose. The gain is his, while she is left to fix the public and financial result.",
+      "snippet_id": "S3-050-SN0010"
+    },
+    {
+      "quote": "he was sure he could cover both tickets",
+      "kind_of_signal": [
+        "Behavioral Red Flag"
+      ],
+      "unes_traits": [
+        "Impulsivity-high",
+        "Dysregulation-high"
+      ],
+      "unmet_need": [
+        "Reality",
+        "Safety"
+      ],
+      "possible_trauma": [
+        "Betrayal / Exploitation"
+      ],
+      "red_flags": [
+        "Romanticizes chaos and intensity",
+        "Is an adrenaline junkie"
+      ],
+      "abuse_moves": [
+        "Creating Chaos",
+        "Using Magical Thinking to Avoid Responsibility"
+      ],
+      "power_imbalances": [],
+      "cultural_source": "none",
+      "reasoning": "He treats a risky bet as if confidence could replace the money he already owed. That turns uncertainty into something she has to absorb.",
+      "snippet_id": "S3-050-SN0011"
+    },
+    {
+      "quote": "I paid again with my card",
+      "kind_of_signal": [
+        "Internal Red Flag",
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Fairness",
+        "Safety"
+      ],
+      "possible_trauma": [
+        "Betrayal / Exploitation"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [
+        "Financial Dependence"
+      ],
+      "cultural_source": "none",
+      "reasoning": "She covers the cost a second time to keep the evening from collapsing. The visible cost is on her, not him.",
+      "snippet_id": "S3-050-SN0012"
+    },
+    {
+      "quote": "people from church were around",
+      "kind_of_signal": [
+        "Cultural/Demographic Information",
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Worth",
+        "Safety"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [
+        "Social Connections / Influence"
+      ],
+      "cultural_source": "Historically Black Protestant church community",
+      "reasoning": "The presence of church people makes the failed tickets harder to handle privately. His local standing and her newer place in the community affect what she feels she can do.",
+      "snippet_id": "S3-050-SN0013"
+    },
+    {
+      "quote": "still new enough there",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Safety",
+        "Connection"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [
+        "Social Connections / Influence",
+        "Immigration Status"
+      ],
+      "cultural_source": "none",
+      "reasoning": "She does not have the same social cushion in the room. That makes her more likely to solve the problem quietly rather than risk being discussed.",
+      "snippet_id": "S3-050-SN0014"
+    },
+    {
+      "quote": "my immigration attorney payment is due",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Safety",
+        "Agency"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [
+        "Immigration Status",
+        "Financial Dependence"
+      ],
+      "cultural_source": "none",
+      "reasoning": "The missing money is tied to a legal deadline, not a casual expense. This makes his delay or refusal materially riskier for her.",
+      "snippet_id": "S3-050-SN0015"
+    },
+    {
+      "quote": "All this audit energy is cute until it’s aimed at me",
+      "kind_of_signal": [
+        "Behavioral Red Flag",
+        "Loaded Language"
+      ],
+      "unes_traits": [
+        "Accountability-low"
+      ],
+      "unmet_need": [
+        "Worth",
+        "Reality"
+      ],
+      "possible_trauma": [
+        "Emotional Neglect",
+        "Betrayal / Exploitation"
+      ],
+      "red_flags": [
+        "Uses “honesty” or banter as cover for put-downs",
+        "Hates it when you ask for things"
+      ],
+      "abuse_moves": [
+        "Backhanded Compliment",
+        "Attacking Your Tone Instead of the Issue"
+      ],
+      "power_imbalances": [],
+      "cultural_source": "none",
+      "reasoning": "He turns her reasonable question into a dig about her way of thinking. The wording makes the missing money less central than whether she is being too much.",
+      "snippet_id": "S3-050-SN0016"
+    },
+    {
+      "quote": "do not understand how people float money in the States",
+      "kind_of_signal": [
+        "Behavioral Red Flag",
+        "Loaded Language",
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Accountability-low"
+      ],
+      "unmet_need": [
+        "Reality",
+        "Worth",
+        "Agency"
+      ],
+      "possible_trauma": [
+        "Emotional Neglect",
+        "Betrayal / Exploitation"
+      ],
+      "red_flags": [
+        "Gets defensive easily",
+        "Hates it when you ask for things"
+      ],
+      "abuse_moves": [
+        "Manipulating by Exploiting Lack of Knowledge",
+        "Using Privilege to Dominate or Objectify"
+      ],
+      "power_imbalances": [
+        "Immigration Status"
+      ],
+      "cultural_source": "none",
+      "reasoning": "He uses being US-born to make her concern sound like ignorance. That exploits the exact gap that makes her attorney payment important.",
+      "snippet_id": "S3-050-SN0017"
+    },
+    {
+      "quote": "made the issue my reaction",
+      "kind_of_signal": [
+        "Behavioral Red Flag",
+        "Internal Red Flag"
+      ],
+      "unes_traits": [
+        "Accountability-low"
+      ],
+      "unmet_need": [
+        "Reality",
+        "Fairness"
+      ],
+      "possible_trauma": [
+        "Emotional Neglect"
+      ],
+      "red_flags": [
+        "Avoids accountability"
+      ],
+      "abuse_moves": [
+        "Blame shifting",
+        "DARVO-like blame reversal"
+      ],
+      "power_imbalances": [],
+      "cultural_source": "none",
+      "reasoning": "She can identify that he did not dispute the facts and instead focused on her response. This is the abuse-side move that makes her pay for asking a clear question.",
+      "snippet_id": "S3-050-SN0018"
+    },
+    {
+      "quote": "he stopped answering",
+      "kind_of_signal": [
+        "Behavioral Red Flag"
+      ],
+      "unes_traits": [
+        "Inconsistency-high",
+        "Accountability-low"
+      ],
+      "unmet_need": [
+        "Connection",
+        "Safety"
+      ],
+      "possible_trauma": [
+        "Emotional Neglect"
+      ],
+      "red_flags": [
+        "Is unreliable or hard to pin down",
+        "Is totally conflict avoidant"
+      ],
+      "abuse_moves": [
+        "Silent Treatment",
+        "Ghosting You Without Explanation"
+      ],
+      "power_imbalances": [],
+      "cultural_source": "none",
+      "reasoning": "After she asks about repayment, he disappears instead of resolving it. The silence leaves her with the deadline and the uncertainty.",
+      "snippet_id": "S3-050-SN0019"
+    },
+    {
+      "quote": "normal plans make him restless",
+      "kind_of_signal": [
+        "Behavioral Red Flag",
+        "Loaded Language"
+      ],
+      "unes_traits": [
+        "Dysregulation-high",
+        "Impulsivity-high"
+      ],
+      "unmet_need": [
+        "Safety",
+        "Connection"
+      ],
+      "possible_trauma": [
+        "Emotional Neglect"
+      ],
+      "red_flags": [
+        "Gets bored easily",
+        "Romanticizes chaos and intensity"
+      ],
+      "abuse_moves": [
+        "Spinning Their Flaws into Strengths",
+        "Escaping into Fantasy to Avoid Real Life"
+      ],
+      "power_imbalances": [],
+      "cultural_source": "none",
+      "reasoning": "He presents his discomfort with ordinary plans as an explanation for the ticket failure. It shifts attention from repayment to his need for stimulation.",
+      "snippet_id": "S3-050-SN0020"
+    }
+  ],
+  "zone": "Danger Zone",
+  "presentation": "none",
+  "prompt_version": "v5",
+  "model": "gpt-5.5",
+  "validation_warnings": [],
+  "repetition_warnings": []
+}

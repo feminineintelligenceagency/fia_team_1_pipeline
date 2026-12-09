@@ -1,0 +1,336 @@
+{
+  "scenario_metadata": {
+    "scenario_id": "S3-065",
+    "setting": "romantic",
+    "target_register": "Conspiracy",
+    "player_type": "Conspiratorial Corey",
+    "victim_type": "Rebel",
+    "pairing": "",
+    "vocabulary_source": "client"
+  },
+  "primary_metaphors": [
+    "Outside-World-as-Contaminating",
+    "Self-as-Decoder",
+    "Neutral-Acts-as-Evidence",
+    "Loyalty-as-Continually-Lapsing",
+    "Vigilance-as-the-Only-Safety"
+  ],
+  "player_canon_metaphors": [
+    {
+      "metaphor": "Reality-as-Concealing-Surface",
+      "lakoff": "REALITY IS A CONCEALING SURFACE",
+      "description": "Conceptualizes the visible world as a surface hiding a truer hostile reality beneath - things are not what they seem, there's more going on, something is being hidden, the real story is underneath. Ordinary appearances are framed as cover for concealed designs."
+    },
+    {
+      "metaphor": "Self-as-Decoder",
+      "lakoff": "PERCEPTION IS CODE-BREAKING",
+      "description": "Conceptualizes themselves as uniquely able to read hidden signs, decode signals, see patterns, connect dots that others miss. They are framed as the perceptive detective and others as naive marks who take the surface at face value."
+    },
+    {
+      "metaphor": "Neutral-Acts-as-Evidence",
+      "lakoff": "THE RELATIONSHIP IS A CRIMINAL INVESTIGATION",
+      "description": "Conceptualizes ordinary neutral behaviors as clues, signs, tells, and proof in a case they are building - a late text, a glance, a changed routine all become exhibits. Everyday life is framed as a forensic investigation in which the partner is the suspect."
+    },
+    {
+      "metaphor": "Loyalty-as-Continually-Lapsing",
+      "lakoff": "TRUST IS A DEPLETING SUBSTANCE",
+      "description": "Conceptualizes trust as something that drains, expires, or must be constantly renewed rather than as a standing condition - the partner has to keep earning it, prove it again, demonstrate it. Loyalty is framed as a depleting resource that any ambiguity exhausts."
+    },
+    {
+      "metaphor": "Outside-World-as-Contaminating",
+      "lakoff": "THE OUTSIDE WORLD IS A CONTAGION",
+      "description": "Conceptualizes the partner's outside contacts as sources of poison, infection, or corruption - people get in the partner's ear, turn the partner against them, plant ideas, poison the partner's mind. The social world is framed as a vector of contamination they must quarantine the partner from."
+    },
+    {
+      "metaphor": "Vigilance-as-the-Only-Safety",
+      "lakoff": "SAFETY IS UNBROKEN SENTRY DUTY",
+      "description": "Conceptualizes constant alertness as the sole protection against inevitable betrayal - they can't let their guard down, have to stay alert, must watch closely, can't be caught off guard. Relaxation is framed as dangerous exposure."
+    }
+  ],
+  "victim_voice_principles": {
+    "voice principle": [
+      "She uses challenging questions more than statements of feeling: who decided, why, and what it would have accomplished.",
+      "She has few warm or connective words. She rarely says she misses, needs or relies on anyone.",
+      "A strong feeling comes out as irritation, a dry remark, or an argument. She doesn't name hurt.",
+      "She reports what someone said to her and then what she said back or did next. The comeback or the action carries her opinion.",
+      "She talks about herself through what she decided and did on her own. She doesn't ask whether she was right.",
+      "Her attitude is in her wording. She is dry and pointed: \"apparently\", \"that's what they told me, anyway\", a question she already knows the answer to, or the exact thing she said back. She doesn't apologise or soften."
+    ],
+    "strength": [
+      "She wants to know who made the rule.",
+      "She notices who gets an exception.",
+      "She means it when she says people can do what they want.",
+      "She'll call someone out when everyone else lets it pass.",
+      "She'd rather solve a problem herself than be checked up on.",
+      "She'll keep arguing after she gets what she asked for."
+    ],
+    "blind spot": [
+      "She can hand over small decisions and still feel like each one was hers.",
+      "She questions everybody's version until it's his.",
+      "She hears concern as somebody deciding for her.",
+      "She gives someone extra credit for seeing things the way she does.",
+      "She trusts bluntness more than tact.",
+      "She admires a big risk and skips over who's taking it."
+    ]
+  },
+  "manipulation_vocabulary": [
+    {
+      "tell_mechanism": "us-against-world",
+      "his_language": "We don't really need anyone else, do we. It feels like its own little world. You feel that too, right?",
+      "her_experience": "It sounds like the most romantic thing anyone's ever said, and I agree, slowly shrinking my world to fit inside his.",
+      "expert_notices": "Sufficiency-of-two offered as the most romantic thing available, with the tag question doing the consent. Fortress framing, still indistinguishable from early-relationship absorption.",
+      "signal_strength": "cover",
+      "phase": "relational"
+    },
+    {
+      "tell_mechanism": "discernment-as-depth",
+      "his_language": "I can feel when someone's words don't match their eyes.",
+      "her_experience": "He seems perceptive and wise, and I find myself trusting his reads quickly.",
+      "expert_notices": "Detection faculty asserted in general terms with no target. Indistinguishable from ordinary intuition; its function is to be available later, when it is pointed at someone.",
+      "signal_strength": "cover",
+      "phase": "relational"
+    },
+    {
+      "tell_mechanism": "the safe inner circle (honeymoon draw)",
+      "his_language": "The world's a colder, more calculating place than you want to believe, trust me. But in here, with me, you're safe. I will always have your back, no matter what. As long as we've got each other, nothing out there can touch us.",
+      "her_experience": "He describes the outside world as cold and untrustworthy but makes our relationship feel like a fortress where I'm completely safe and protected. After feeling unsteady for so long, that fierce certainty that he'll always protect me is deeply reassuring.",
+      "expert_notices": "Fortress-of-Two, honeymoon DRAW. Targets the seed of isolated (fortress vs world). Reads as safe/protected/chosen early. The treadmill dormant.",
+      "signal_strength": "cover",
+      "phase": ""
+    },
+    {
+      "tell_mechanism": "fated-read",
+      "his_language": "I think we found each other at exactly the right time. Sooner and I don't think I'd have been ready for you.",
+      "her_experience": "The timing thing gets me. I've stopped asking the practical questions because it already feels decided.",
+      "expert_notices": "Fate framing (Cog-flex10, agency-over-detection) aimed at romance; timing read as design. Suppresses practical compatibility questions by making them beside the point. Sincere belief, which is what makes it work.",
+      "signal_strength": "cover",
+      "phase": ""
+    },
+    {
+      "tell_mechanism": "total-attention",
+      "his_language": "You do this hand thing when you're deciding what to say.",
+      "her_experience": "I feel seen in this detailed way that is flattering and a little disorienting.",
+      "expert_notices": "Micro-observation offered as intimacy. Indistinguishable from an attentive partner's noticing; the only tell is the degree of attention it implies. Seam dormant.",
+      "signal_strength": "cover",
+      "phase": ""
+    },
+    {
+      "tell_mechanism": "sole-exception (trusts no one but her)",
+      "his_language": "I don't trust people. Took me a long time to even let you in this far, and I don't do that. So when I tell you I trust you, that's not nothing.",
+      "her_experience": "He told me he trusts no one and that letting me in cost him a lot, that I'm the exception. Being the one person a man this guarded chose to trust feels extraordinary.",
+      "expert_notices": "Sole-exception intimacy (trusts no one, you're the exception); intoxicating distinction (the obverse of Trust0). Pre-loads Loyalty-as-Lapsing (the gift she'll later have to keep re-earning). She feels extraordinarily chosen.",
+      "signal_strength": "cover",
+      "phase": ""
+    },
+    {
+      "tell_mechanism": "security-draw (his intensity as devotion)",
+      "his_language": "I don't do this halfway. When I'm in, I'm all the way in, and I will fight for us harder than anyone's ever fought for you. Believe that.",
+      "her_experience": "His intensity is unlike anything, he's so completely devoted and protective. I've never had someone be this all-in on me. It feels like finally being someone's whole world.",
+      "expert_notices": "Attachment8/Intensity7 as overwhelming devotion (all the way in, fight for us); meets the security need with felt total commitment. Clinically: the strong early bond reflecting complementary security needs. She reads it as being someone's whole world. Seam (the intensity will become surveillance) dormant.",
+      "signal_strength": "cover",
+      "phase": ""
+    },
+    {
+      "tell_mechanism": "loyalty-pact",
+      "his_language": "I'm ride or die once I'm in. Are you that kind of person?",
+      "her_experience": "I want to be that loyal for him, and I feel quietly tested in a way I rush to pass.",
+      "expert_notices": "Loyalty framed as a binary trait and then asked as a question, so the only acceptable answer commits her in advance. Fealty-as-identity rather than fealty-as-conduct. She feels tested and wants to pass.",
+      "signal_strength": "faint leak",
+      "phase": ""
+    },
+    {
+      "tell_mechanism": "wound-as-loyalty-test",
+      "his_language": "People I trusted have let me down before. So it means a lot to me to know you're actually in this.",
+      "her_experience": "His vulnerability makes me want to prove myself. I'm not sure what would count as having proved it.",
+      "expert_notices": "Betrayal history converts her ordinary reliability into something she must continuously demonstrate; the bar is set by his past, not by anything she did. She wants to prove herself and cannot locate the finish line.",
+      "signal_strength": "faint leak",
+      "phase": ""
+    },
+    {
+      "tell_mechanism": "not-overthinking (trusting the good thing)",
+      "his_language": "I don't want to overthink this the way I've overthought everything else. Something about us just feels right, you know? Let's not poke holes in a good thing.",
+      "her_experience": "He says he doesn't want to overthink us, that it just feels right, and after years of analyzing every relationship to death, letting myself just trust it feels freeing.",
+      "expert_notices": "Honeymoon: 'let's not poke holes' is a gentle, human version; the faint seam (doubt discouraged) is barely present and reads as healthy not-overthinking. She experiences relief from her own anxiety. Cover-adjacent.",
+      "signal_strength": "faint leak",
+      "phase": ""
+    },
+    {
+      "tell_mechanism": "total-attention",
+      "his_language": "The way you laugh when you're actually relaxed, not the polite one. I caught that on our second date.",
+      "her_experience": "Being noticed this carefully feels like being loved, though I start monitoring my own behaviors, wondering what else he's tracking.",
+      "expert_notices": "Two versions of her distinguished, with him as the authority on which is real; her performed self is named so that he owns access to the genuine one. Reads as being deeply known.",
+      "signal_strength": "faint leak",
+      "phase": "relational"
+    },
+    {
+      "tell_mechanism": "total-attention",
+      "his_language": "I notice everything about you, even what you try to hide.",
+      "her_experience": "Being noticed that closely feels intimate, but I also feel a little exposed.",
+      "expert_notices": "The second clause converts attentiveness into pursuit: concealment is assumed and defeated. She feels both known and exposed, and names only the first.",
+      "signal_strength": "faint leak",
+      "phase": "relational"
+    }
+  ],
+  "victim_voice": [
+    {
+      "her_language": "My friend wants me to report back every time I talk to the union about my suspension. I filed the grievance. What does auditing my calls get her?",
+      "statement_kind": "strength",
+      "metaphor": "baseline (no metaphor)",
+      "expert_notices": "Strength: She'd rather solve a problem herself than be checked up on. She filed the grievance herself, and the friend doesn't need to supervise that."
+    },
+    {
+      "her_language": "He picks which nights we're free for my friends. I can always say no to the night he suggests. Nobody's making me say yes.",
+      "statement_kind": "blind spot",
+      "metaphor": "Autonomy-as-Territory",
+      "expert_notices": "Blind spot: She can hand over small decisions and still feel like each one was hers. He sets which nights are available and leaves her deciding only whether to accept each one."
+    },
+    {
+      "her_language": "My boyfriend wants to read every email I send the neighbor about the noise before it goes out. I already talked to her and we worked it out. What's left to check?",
+      "statement_kind": "strength",
+      "metaphor": "baseline (no metaphor)",
+      "expert_notices": "Strength: She'd rather solve a problem herself than be checked up on. She settled the issue directly without asking him to review what she said."
+    },
+    {
+      "her_language": "His roommates say he took money from them. I made both of them tell me what they actually saw. He says they wanted him out anyway. Why would he make that up?",
+      "statement_kind": "blind spot",
+      "metaphor": "Skepticism-as-Armour",
+      "expert_notices": "Blind spot: She questions everybody's version until it's his. She asked them for evidence and accepts his account of their motives without asking the same thing."
+    },
+    {
+      "her_language": "Dad says if I go to Mom's wedding I'm choosing sides. It's my call, and it's his call whether he comes to mine. I didn't ask him to pick.",
+      "statement_kind": "strength",
+      "metaphor": "baseline (no metaphor)",
+      "expert_notices": "Strength: She means it when she says people can do what they want. She accepts his freedom to decide even if it costs her his presence."
+    },
+    {
+      "her_language": "He's holding my bank card for now, and my mom's response is to offer me money and a plan. How do I tell her my life isn't hers to run?",
+      "statement_kind": "blind spot",
+      "metaphor": "Convention-as-Cage",
+      "expert_notices": "Blind spot: She hears concern as somebody deciding for her. He has her bank card, so her mother's offer of money may be a response to that. She hears it as her mother trying to run her life."
+    }
+  ],
+  "community_vocabulary": [
+    {
+      "snippet": "Reverse osmosis water",
+      "type": "lifestyle marker",
+      "translation": "Specific water filtration — often paired with fluoride concern"
+    },
+    {
+      "snippet": "Owl symbolism",
+      "type": "vocabulary",
+      "translation": "Owl as referenced elite/Illuminati symbol — Bohemian Grove imagery"
+    },
+    {
+      "snippet": "By design",
+      "type": "phrase",
+      "translation": "Used to claim events are intentional rather than coincidental"
+    },
+    {
+      "snippet": "The machine",
+      "type": "phrase",
+      "translation": "Same coded reference for system-as-enemy"
+    },
+    {
+      "snippet": "She hasn't woken up yet",
+      "type": "phrase about a person",
+      "translation": "Same — family member or friend not in the worldview"
+    },
+    {
+      "snippet": "I started doing my research",
+      "type": "phrase",
+      "translation": "Standard conversion-narrative framing"
+    },
+    {
+      "snippet": "I don't have a TV",
+      "type": "phrase",
+      "translation": "Refusing mainstream broadcast media"
+    },
+    {
+      "snippet": "Their system",
+      "type": "phrase",
+      "translation": "System belongs to them rather than us — us/them framing"
+    },
+    {
+      "snippet": "Cow share / quarter cow",
+      "type": "lifestyle marker",
+      "translation": "Buying beef directly from farmers"
+    },
+    {
+      "snippet": "I question everything",
+      "type": "phrase",
+      "translation": "He frames himself as a critical thinker who doesn't accept anything at face value"
+    },
+    {
+      "snippet": "What's in it?",
+      "type": "phrase",
+      "translation": "Direct ingredient-suspicion framing applied to vaccines food products"
+    },
+    {
+      "snippet": "They want us sick",
+      "type": "phrase",
+      "translation": "Direct depopulation-and-control framing"
+    }
+  ],
+  "his_community_vocabulary": [
+    {
+      "snippet": "Career politicians",
+      "type": "phrase",
+      "translation": "Anti-establishment framing"
+    },
+    {
+      "snippet": "Coastal elites",
+      "type": "phrase",
+      "translation": "Pejorative for political-cultural class on East and West coasts"
+    },
+    {
+      "snippet": "Don't let your emotions cloud your judgment",
+      "type": "phrase",
+      "translation": "Pre-emptive dismissal of any emotional response"
+    },
+    {
+      "snippet": "Meritocracy",
+      "type": "phrase",
+      "translation": "Framing of merit-only-hiring as opposing DEI"
+    },
+    {
+      "snippet": "Many people are saying",
+      "type": "phrase",
+      "translation": "Trump-popularized rhetorical device"
+    },
+    {
+      "snippet": "Sanctuary cities",
+      "type": "phrase",
+      "translation": "Pejorative framing of cities with immigration-protection policies"
+    },
+    {
+      "snippet": "The military industrial complex",
+      "type": "phrase",
+      "translation": "Crossover with conspiracy and populist-left vocabulary"
+    },
+    {
+      "snippet": "Working-class Americans",
+      "type": "phrase",
+      "translation": "Specific class-framing of movement"
+    },
+    {
+      "snippet": "The Bud Light boycott",
+      "type": "phrase",
+      "translation": "Specific 2023 culture-war reference"
+    },
+    {
+      "snippet": "We're not going to take it anymore",
+      "type": "phrase",
+      "translation": "Standard resistance framing"
+    },
+    {
+      "snippet": "Parental rights",
+      "type": "phrase",
+      "translation": "Same — coded education-policy framing"
+    },
+    {
+      "snippet": "Bleeding hearts",
+      "type": "phrase",
+      "translation": "Pejorative for liberal compassion politics"
+    }
+  ]
+}

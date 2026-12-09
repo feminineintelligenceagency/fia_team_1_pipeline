@@ -1,0 +1,619 @@
+{
+  "scenario_id": "S3-006",
+  "player_type": "Dependent Drew",
+  "cast_type_internal": "Dependent Drew",
+  "victim_type": "Caregiver",
+  "setting": "romantic",
+  "pairing": "",
+  "scenario": {
+    "scenario_id": "S3-006",
+    "architecture_name": "He is failing ordinary adult tasks during stress, leaving his wife to cover the cost without trying to dominate her.",
+    "culture": "Mormon",
+    "demographics": "45-54, White, Middle class, US-born, Heterosexual/straight, Cisgender, Latter-day Saints (Mormon), Monogamous",
+    "cultural_context": "Mormon",
+    "geographic_setting": "Provo, Utah suburban LDS community",
+    "core_behaviors": [
+      "promises to handle food and a slideshow for his mother's birthday",
+      "freezes and leaves the order and slideshow undone",
+      "owns the failure to his sister without blaming his wife",
+      "offers to help but gets stuck on decisions"
+    ],
+    "satellite_signals": "They are in a long LDS marriage in Provo, his hours have been cut, his extended family is relying on the party, and she has the steadier job and credit available this week.",
+    "dismissible_red_flags": "His job trouble, poor sleep, and immediate admission make the failures look like a rough week rather than a move. He calls his sister himself and does not blame her, so a general reader could see the problem as serious but not predatory.",
+    "scenario_text": "I (51F, white) am a second grade teacher and have been married for nineteen years to Daniel (58M, white), who is a parts manager at an auto shop. We’re both LDS and live in Provo.\n\nSaturday’s party for Daniel’s mom is at our ward building, which is our local church meetinghouse. Daniel’s hours were cut in January, and he has been discouraged and sleeping badly. Three weeks ago he told his sister he would order sandwich trays and make the photo slideshow.\n\nOn Wednesday night his sister texted me asking if the food order included gluten free bread. That is when I found out there was no order and the slideshow folder had two photos in it. Daniel said, “I kept thinking I could pull it together, and then I couldn’t make myself hit submit.”\n\nI was mad. I told him I needed him to call his sister himself before I spent money or time fixing it, because she had asked him, not me. He did call her and told her he had dropped it. He didn’t make me the reason. He also said he could not pay for the sandwiches until his next check, so I put $420 on my credit card and took Thursday afternoon unpaid because the store needed final numbers by noon.\n\nI’m trying to be fair because he really is going through a hard time. He made dinner for me after parent conferences last week and told me he likes “old-fashioned things” because families should take care of their people. I like taking care of people too. That is one of the things I value most in our marriage. But I also have report cards due, and I scanned pictures until midnight last night.\n\nSomething similar happened at Thanksgiving when he offered to bring rolls to his brother’s house and forgot until I asked on the way there. I stopped at a store because everyone was already waiting.\n\nNow he says he will sit with me tonight and choose the pictures, but he gets stuck on every decision. Do I take Friday afternoon off to finish the slideshow for his mom’s party?"
+  },
+  "cast": {
+    "setting": "romantic",
+    "register": "Mormon",
+    "player": "Dependent Drew",
+    "victim": "Caregiver",
+    "relation": "",
+    "age_band": "45-54",
+    "race_ethnicity": "White",
+    "religion": "Latter-day Saints (Mormon)",
+    "social_class": "Middle class",
+    "nativity": "US-born",
+    "sexual_orientation": "Heterosexual/straight",
+    "gender_identity": "Cisgender",
+    "relationship_structure": "Monogamous",
+    "seed": "",
+    "n_cover": 8,
+    "n_faint": 4,
+    "n_clear": 0,
+    "player_vocab_source": "client",
+    "family": "Caregiver",
+    "partner_gender": "man",
+    "how_long": "nineteen years, married",
+    "power_gap": "",
+    "him_age_band": "55-64",
+    "him_race_ethnicity": "White",
+    "him_social_class": "Middle class",
+    "him_nativity": "US-born",
+    "his_register": "Tradwife-Recruiting"
+  },
+  "snippets": [
+    {
+      "quote": "second grade teacher",
+      "kind_of_signal": [
+        "Cultural/Demographic Information",
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Not Found"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [
+        "Class / Wealth Status"
+      ],
+      "cultural_source": "middle-class LDS community job marker",
+      "reasoning": "Her job places her as a steady, responsible adult with fixed school obligations. It matters because the crisis costs her work time.",
+      "snippet_id": "S3-006-SN0001"
+    },
+    {
+      "quote": "married for nineteen years",
+      "kind_of_signal": [
+        "Cultural/Demographic Information",
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Not Found"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [
+        "Marriage Legal Entrapment"
+      ],
+      "cultural_source": "long-term monogamous LDS marriage",
+      "reasoning": "The long marriage makes this a high-commitment situation, not an early dating annoyance. It also explains why she is tied into his family event.",
+      "snippet_id": "S3-006-SN0002"
+    },
+    {
+      "quote": "parts manager at an auto shop",
+      "kind_of_signal": [
+        "Cultural/Demographic Information",
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Not Found"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [
+        "Class / Wealth Status"
+      ],
+      "cultural_source": "middle-class Utah job marker",
+      "reasoning": "His ordinary job fits the family’s middle-class life and shows his expected adult role. That makes the dropped planning feel consequential rather than unfamiliar.",
+      "snippet_id": "S3-006-SN0003"
+    },
+    {
+      "quote": "We’re both LDS",
+      "kind_of_signal": [
+        "Cultural/Demographic Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Not Found"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "Latter-day Saints (Mormon) community practice",
+      "reasoning": "This gives the religious community that shapes the setting and family expectations. It helps explain why a church building and extended family gathering matter.",
+      "snippet_id": "S3-006-SN0004"
+    },
+    {
+      "quote": "Provo",
+      "kind_of_signal": [
+        "Cultural/Demographic Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Not Found"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "Provo / Utah County",
+      "reasoning": "The place locates the story in a heavily LDS Utah setting. That makes the ward and family network easy to understand.",
+      "snippet_id": "S3-006-SN0005"
+    },
+    {
+      "quote": "ward building, which is our local church meetinghouse",
+      "kind_of_signal": [
+        "Cultural/Demographic Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Not Found"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [
+        "Social Connections / Influence"
+      ],
+      "cultural_source": "ward, local LDS congregation",
+      "reasoning": "This explains the church space without overexplaining the culture. It also shows the event is visible in their community, not just private at home.",
+      "snippet_id": "S3-006-SN0006"
+    },
+    {
+      "quote": "Daniel’s hours were cut in January",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Safety"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [
+        "Financial Dependence"
+      ],
+      "cultural_source": "none",
+      "reasoning": "His reduced work hours explain why he cannot easily fix the money part. It shifts the practical burden toward her this week.",
+      "snippet_id": "S3-006-SN0007"
+    },
+    {
+      "quote": "discouraged and sleeping badly",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Safety"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [
+        "Health/Disability"
+      ],
+      "cultural_source": "none",
+      "reasoning": "His state makes the failure believable without making it strategic. It also shows a real vulnerability that affects the household.",
+      "snippet_id": "S3-006-SN0008"
+    },
+    {
+      "quote": "he told his sister he would order sandwich trays",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Fairness"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [
+        "Extended Family Pressure"
+      ],
+      "cultural_source": "none",
+      "reasoning": "He accepted a specific family responsibility in front of someone else. When it falls apart, the pressure lands on his wife because the family event is close.",
+      "snippet_id": "S3-006-SN0009"
+    },
+    {
+      "quote": "there was no order and the slideshow folder had two photos in it",
+      "kind_of_signal": [
+        "Behavioral Red Flag"
+      ],
+      "unes_traits": [
+        "Accountability-low",
+        "Goal Persistence-low"
+      ],
+      "unmet_need": [
+        "Safety",
+        "Fairness"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [
+        "Often fails to handle basic responsibilities like work, bills or commitments"
+      ],
+      "abuse_moves": [],
+      "power_imbalances": [
+        "Caretaking Dependence"
+      ],
+      "cultural_source": "none",
+      "reasoning": "The concrete task was barely started when it needed to be done. This is costly because she has to cover both food and family presentation on short notice.",
+      "snippet_id": "S3-006-SN0010"
+    },
+    {
+      "quote": "I kept thinking I could pull it together, and then I couldn’t make myself hit submit",
+      "kind_of_signal": [
+        "Behavioral Red Flag"
+      ],
+      "unes_traits": [
+        "Goal Persistence-low",
+        "Accountability-low"
+      ],
+      "unmet_need": [
+        "Safety",
+        "Reality"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [
+        "Waits for problems to fix themselves instead of dealing with them",
+        "Shows signs of not being fully adult"
+      ],
+      "abuse_moves": [],
+      "power_imbalances": [
+        "Caretaking Dependence"
+      ],
+      "cultural_source": "none",
+      "reasoning": "His own explanation shows he let the problem sit until there was no time left. He is not blaming her, but the adult follow-through still disappears.",
+      "snippet_id": "S3-006-SN0011"
+    },
+    {
+      "quote": "call his sister himself before I spent money or time fixing it",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Agency",
+        "Fairness"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [
+        "Extended Family Pressure"
+      ],
+      "cultural_source": "none",
+      "reasoning": "Counter-signal: she asks him to own the issue before she steps in. This shows she is not silently accepting all responsibility.",
+      "snippet_id": "S3-006-SN0012"
+    },
+    {
+      "quote": "He did call her",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Reality"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [
+        "Extended Family Pressure"
+      ],
+      "cultural_source": "none",
+      "reasoning": "Counter-signal: he follows through on the accountability request. That matters because he is not using the situation to make her carry the social blame.",
+      "snippet_id": "S3-006-SN0013"
+    },
+    {
+      "quote": "He didn’t make me the reason",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Worth",
+        "Fairness"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [
+        "Social Connections / Influence"
+      ],
+      "cultural_source": "none",
+      "reasoning": "Counter-signal: he does not shift the family’s disappointment onto her. In a low-predation scenario, this separates real cost from a blame move.",
+      "snippet_id": "S3-006-SN0014"
+    },
+    {
+      "quote": "could not pay for the sandwiches until his next check",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Safety",
+        "Fairness"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [
+        "Financial Dependence",
+        "Emotional or Financial Debt"
+      ],
+      "cultural_source": "none",
+      "reasoning": "The money problem is immediate and practical. His reduced income means she becomes the one who can make the party happen.",
+      "snippet_id": "S3-006-SN0015"
+    },
+    {
+      "quote": "I put $420 on my credit card",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Safety",
+        "Fairness"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [
+        "Emotional or Financial Debt"
+      ],
+      "cultural_source": "none",
+      "reasoning": "This is the real financial cost to her this week. It is not just annoyance or extra planning.",
+      "snippet_id": "S3-006-SN0016"
+    },
+    {
+      "quote": "took Thursday afternoon unpaid",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Fairness",
+        "Safety"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [
+        "Emotional or Financial Debt"
+      ],
+      "cultural_source": "none",
+      "reasoning": "She loses wages and work time to cover the missed deadline. The cost is concrete and tied to his unfinished task.",
+      "snippet_id": "S3-006-SN0017"
+    },
+    {
+      "quote": "old-fashioned things",
+      "kind_of_signal": [
+        "Loaded Language",
+        "Cultural/Demographic Information"
+      ],
+      "unes_traits": [
+        "Charm-high",
+        "Attachment-high"
+      ],
+      "unmet_need": [
+        "Not Found"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [
+        "Uses coded religious or political signals"
+      ],
+      "abuse_moves": [],
+      "power_imbalances": [
+        "Gender Advantage"
+      ],
+      "cultural_source": "I value old-fashioned things",
+      "reasoning": "The phrase brings in his traditional-family language and makes caretaking sound warm and principled. Here it is not a coercive demand, but it colors how she understands the burden.",
+      "snippet_id": "S3-006-SN0018"
+    },
+    {
+      "quote": "families should take care of their people",
+      "kind_of_signal": [
+        "Loaded Language"
+      ],
+      "unes_traits": [
+        "Attachment-high",
+        "Charm-high"
+      ],
+      "unmet_need": [
+        "Fairness"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [
+        "Extended Family Pressure"
+      ],
+      "cultural_source": "none",
+      "reasoning": "This turns the practical rescue into a family value. It lands strongly on someone who also values care.",
+      "snippet_id": "S3-006-SN0019"
+    },
+    {
+      "quote": "report cards due",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Safety",
+        "Fairness"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [
+        "Emotional or Financial Debt"
+      ],
+      "cultural_source": "none",
+      "reasoning": "Her own deadline is real and cannot simply move. It shows the cost is competing with her professional responsibilities.",
+      "snippet_id": "S3-006-SN0020"
+    },
+    {
+      "quote": "scanned pictures until midnight last night",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Safety",
+        "Fairness"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [
+        "Caretaking Dependence"
+      ],
+      "cultural_source": "none",
+      "reasoning": "She is doing the late-night labor for the task he promised to do. The detail shows exhaustion without making him into a predator.",
+      "snippet_id": "S3-006-SN0021"
+    },
+    {
+      "quote": "offered to bring rolls to his brother’s house and forgot",
+      "kind_of_signal": [
+        "Behavioral Red Flag"
+      ],
+      "unes_traits": [
+        "Accountability-low",
+        "Goal Persistence-low"
+      ],
+      "unmet_need": [
+        "Safety",
+        "Fairness"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [
+        "Is often inattentive or forgetful",
+        "You carry most of the planning and reminding in the relationship"
+      ],
+      "abuse_moves": [],
+      "power_imbalances": [
+        "Caretaking Dependence",
+        "Extended Family Pressure"
+      ],
+      "cultural_source": "none",
+      "reasoning": "The earlier incident is the same kind of dropped family commitment, but smaller. It shows this is not the first costly lapse.",
+      "snippet_id": "S3-006-SN0022"
+    },
+    {
+      "quote": "he gets stuck on every decision",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Safety",
+        "Agency"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [
+        "Caretaking Dependence"
+      ],
+      "cultural_source": "none",
+      "reasoning": "Even when he offers to help, she may still have to carry the choosing and momentum. That points to dependence rather than control.",
+      "snippet_id": "S3-006-SN0023"
+    }
+  ],
+  "zone": "High consequence, low predation",
+  "presentation": "none",
+  "prompt_version": "v5",
+  "model": "gpt-5.5",
+  "validation_warnings": [],
+  "repetition_warnings": []
+}

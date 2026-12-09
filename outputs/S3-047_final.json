@@ -1,0 +1,526 @@
+{
+  "scenario_id": "S3-047",
+  "player_type": "No player (Mismatch)",
+  "cast_type_internal": "Avoidant Alex",
+  "victim_type": "Achiever",
+  "setting": "romantic",
+  "pairing": "",
+  "scenario": {
+    "scenario_id": "S3-047",
+    "architecture_name": "Grant is honest but checked out of being her career partner while she is still planning around him.",
+    "culture": "Mainstream liberal professional",
+    "demographics": "45-54, White, middle class, foreign-born, heterosexual/straight, cisgender, unaffiliated, monogamous; married to a 45-54 White, middle class, US-born man.",
+    "cultural_context": "Mainstream liberal professional",
+    "geographic_setting": "Seattle, urban professional nonprofit and tech environment",
+    "core_behaviors": [
+      "declines the finalist dinner after previously agreeing to keep the evening open",
+      "prioritizes an early-morning training group and sleep schedule",
+      "states he no longer wants a public spouse role in her work",
+      "fails to read her application after offering conditional help"
+    ],
+    "satellite_signals": "The marriage, his tech job, her nonprofit leadership track, donor expectations, and his senior hiring experience all make his absence matter without making him predatory.",
+    "dismissible_red_flags": "His sleep schedule and dislike of donor events could be normal preferences, and he is direct that he supports her getting the role. The application miss was costly emotionally but she still submitted strong work, so a general reader could see it as ordinary disengagement rather than danger.",
+    "scenario_text": "I (49F, white) have been married to Grant (51M, white) for eleven years. I’m a policy director at a housing nonprofit in Seattle, and he’s a systems engineer for medical software.\n\nThis week I found out I’m one of two finalists for an executive director role. The board chair told me spouses were welcome at a Thursday evening dinner because the job includes donor events. I asked Grant last month to keep that evening open if I made the final round, and he said yes then.\n\nWhen I reminded him, he said he had signed up for a 5 AM club, a group chat about waking up early to train, and wanted to keep his sleep schedule, and that his training goals matter too. I said I needed a yes or no by noon because the assistant asked for a head count. He said, \"Then make it no.\"\n\nHe was not mean about it. He said he wants me to get the role and that I earned the interview. He also said he does not want to be part of the public-facing pieces of my work anymore, even as a spouse. When I asked if this was about the job changing our life, he said partly. The role would mean two evening events a month and more travel than I do now.\n\nI’m trying to be fair because Grant is consistent in his own work. He hits his deadlines and has never told me not to apply. In April, I asked him to read my application, since he has hired senior people. He said he would if he had time, but the night before it was due he told me he had not opened it. I sent it without his notes and still got through.\n\nI put in the hours for this, including three weekends revising my presentation after feedback from a former board member. I can go to the dinner alone and handle it. I hate walking in with a missing answer when they ask about family support.\n\nDo I RSVP for Thursday as one guest and go without Grant?"
+  },
+  "cast": {
+    "setting": "romantic",
+    "register": "Mainstream liberal professional",
+    "player": "Avoidant Alex",
+    "victim": "Achiever",
+    "relation": "",
+    "age_band": "45-54",
+    "race_ethnicity": "White",
+    "religion": "Unaffiliated (atheist/agnostic/nothing in particular)",
+    "social_class": "Middle class",
+    "nativity": "Foreign-born",
+    "sexual_orientation": "Heterosexual/straight",
+    "gender_identity": "Cisgender",
+    "relationship_structure": "Monogamous",
+    "seed": "",
+    "n_cover": 1,
+    "n_faint": 11,
+    "n_clear": 0,
+    "player_vocab_source": "client",
+    "family": "Achiever",
+    "partner_gender": "man",
+    "how_long": "eleven years, married",
+    "power_gap": "",
+    "him_age_band": "45-54",
+    "him_race_ethnicity": "White",
+    "him_social_class": "Middle class",
+    "him_nativity": "US-born",
+    "his_register": "Red Pill"
+  },
+  "snippets": [
+    {
+      "quote": "married to Grant (51M, white) for eleven years",
+      "kind_of_signal": [
+        "Cultural/Demographic Information",
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Not Found"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "long-term monogamous marriage",
+      "reasoning": "The length of the marriage explains why his presence at a career dinner would be expected. It also makes his disengagement more disappointing than it would be in a new relationship.",
+      "snippet_id": "S3-047-SN0001"
+    },
+    {
+      "quote": "policy director at a housing nonprofit in Seattle",
+      "kind_of_signal": [
+        "Cultural/Demographic Information",
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Not Found"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [
+        "Class / Wealth Status"
+      ],
+      "cultural_source": "mainstream liberal professional nonprofit career path",
+      "reasoning": "Her job places her in a professional nonprofit world where board relationships and public events matter. It also shows she is already accomplished and aiming at a senior role.",
+      "snippet_id": "S3-047-SN0002"
+    },
+    {
+      "quote": "systems engineer for medical software",
+      "kind_of_signal": [
+        "Cultural/Demographic Information",
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Not Found"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [
+        "Class / Wealth Status"
+      ],
+      "cultural_source": "professional tech job",
+      "reasoning": "His job shows he is also professionally stable and not dependent on her career. That makes his absence look like a choice about priorities rather than lack of capacity.",
+      "snippet_id": "S3-047-SN0003"
+    },
+    {
+      "quote": "one of two finalists for an executive director role",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Not Found"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [
+        "Social Connections / Influence"
+      ],
+      "cultural_source": "none",
+      "reasoning": "This is a serious career opening with public scrutiny attached. Her need for reliable support is tied to a concrete professional deadline.",
+      "snippet_id": "S3-047-SN0004"
+    },
+    {
+      "quote": "spouses were welcome at a Thursday evening dinner",
+      "kind_of_signal": [
+        "Cultural/Demographic Information",
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Safety"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [
+        "Social Connections / Influence"
+      ],
+      "cultural_source": "professional spouse at donor or board dinner",
+      "reasoning": "The dinner is not just social because the board is observing the whole package around the role. His decision affects how she presents herself in that setting.",
+      "snippet_id": "S3-047-SN0005"
+    },
+    {
+      "quote": "the job includes donor events",
+      "kind_of_signal": [
+        "Cultural/Demographic Information",
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Not Found"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [
+        "Social Connections / Influence"
+      ],
+      "cultural_source": "nonprofit donor events",
+      "reasoning": "This explains why a spouse dinner is relevant in her professional world. It also shows the future role would ask more from her household.",
+      "snippet_id": "S3-047-SN0006"
+    },
+    {
+      "quote": "asked Grant last month to keep that evening open",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Safety"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "none",
+      "reasoning": "She planned ahead and made a specific request instead of springing the dinner on him. The later problem is not caused by vague communication from her.",
+      "snippet_id": "S3-047-SN0007"
+    },
+    {
+      "quote": "he said yes then",
+      "kind_of_signal": [
+        "Behavioral Red Flag"
+      ],
+      "unes_traits": [
+        "Inconsistency-high"
+      ],
+      "unmet_need": [
+        "Safety",
+        "Reality"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [
+        "Is unreliable or hard to pin down"
+      ],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "none",
+      "reasoning": "He agreed at the time and later did not follow through. In this low-predation post, it reads as unreliability rather than a tactic.",
+      "snippet_id": "S3-047-SN0008"
+    },
+    {
+      "quote": "signed up for a 5 AM club",
+      "kind_of_signal": [
+        "Behavioral Red Flag",
+        "Cultural/Demographic Information"
+      ],
+      "unes_traits": [
+        "Goal Persistence-high"
+      ],
+      "unmet_need": [
+        "Fairness"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [
+        "Puts work or hobbies ahead of a relationship, for example is a workaholic"
+      ],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "5 AM club / 4 AM club",
+      "reasoning": "He chose a self-discipline hobby that conflicts with the dinner he had agreed to hold open. The reference also shows his separate value system without making him predatory.",
+      "snippet_id": "S3-047-SN0009"
+    },
+    {
+      "quote": "his training goals matter too",
+      "kind_of_signal": [
+        "Loaded Language"
+      ],
+      "unes_traits": [
+        "Empathy-low",
+        "Goal Persistence-high"
+      ],
+      "unmet_need": [
+        "Connection",
+        "Fairness"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [
+        "Puts work or hobbies ahead of a relationship, for example is a workaholic"
+      ],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "none",
+      "reasoning": "The phrase frames her finalist dinner and his workout schedule as equivalent claims. It matters because she is asking for one planned evening during a career decision.",
+      "snippet_id": "S3-047-SN0010"
+    },
+    {
+      "quote": "I needed a yes or no by noon",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Safety"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "none",
+      "reasoning": "She gives a clear deadline because someone else needs a head count. This shows competence and makes his answer a response to a practical need.",
+      "snippet_id": "S3-047-SN0011"
+    },
+    {
+      "quote": "Then make it no",
+      "kind_of_signal": [
+        "Loaded Language"
+      ],
+      "unes_traits": [
+        "Attachment-low",
+        "Empathy-low"
+      ],
+      "unmet_need": [
+        "Connection",
+        "Worth"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [
+        "Seems uninterested in you"
+      ],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "none",
+      "reasoning": "His answer is clear but emotionally minimal. In a mismatch, the hurt is that he lowers her hopes instead of pretending he wants to show up.",
+      "snippet_id": "S3-047-SN0012"
+    },
+    {
+      "quote": "he wants me to get the role",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Not Found"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "none",
+      "reasoning": "Counter-signal: he is not trying to stop her from advancing. His lack of participation is not the same as sabotage.",
+      "snippet_id": "S3-047-SN0013"
+    },
+    {
+      "quote": "that I earned the interview",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Worth"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "none",
+      "reasoning": "Counter-signal: he recognizes her work and does not deny her achievement. This keeps the post in mismatch rather than manipulation.",
+      "snippet_id": "S3-047-SN0014"
+    },
+    {
+      "quote": "does not want to be part of the public-facing pieces",
+      "kind_of_signal": [
+        "Loaded Language"
+      ],
+      "unes_traits": [
+        "Attachment-low",
+        "Enmeshment-low"
+      ],
+      "unmet_need": [
+        "Connection",
+        "Safety"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [
+        "Wants the benefits of a relationship without the commitment"
+      ],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "none",
+      "reasoning": "He is naming a limit around the spouse role rather than pretending he will help. The problem is that the limit conflicts with the kind of partnership she wants.",
+      "snippet_id": "S3-047-SN0015"
+    },
+    {
+      "quote": "two evening events a month and more travel",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Not Found"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [
+        "Social Connections / Influence"
+      ],
+      "cultural_source": "none",
+      "reasoning": "The role would change their shared schedule in a real way. His hesitation has a practical basis, even though the timing hurts her.",
+      "snippet_id": "S3-047-SN0016"
+    },
+    {
+      "quote": "he has hired senior people",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Not Found"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [
+        "Social Connections / Influence"
+      ],
+      "cultural_source": "none",
+      "reasoning": "His professional experience is why his feedback would matter on her application. It also shows she had a reasonable basis for asking him.",
+      "snippet_id": "S3-047-SN0017"
+    },
+    {
+      "quote": "he had not opened it",
+      "kind_of_signal": [
+        "Behavioral Red Flag"
+      ],
+      "unes_traits": [
+        "Inconsistency-high",
+        "Accountability-low"
+      ],
+      "unmet_need": [
+        "Safety",
+        "Fairness"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [
+        "Is unreliable or hard to pin down"
+      ],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "none",
+      "reasoning": "This is the earlier incident where he did not follow through on a career-related promise. It is costly to her trust but still not framed as a move against her.",
+      "snippet_id": "S3-047-SN0018"
+    },
+    {
+      "quote": "I sent it without his notes and still got through",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Not Found"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "none",
+      "reasoning": "She adjusts and succeeds without his help. This shows her competence and keeps the issue focused on support, not helplessness.",
+      "snippet_id": "S3-047-SN0019"
+    },
+    {
+      "quote": "missing answer when they ask about family support",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Connection",
+        "Safety"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [
+        "Social Connections / Influence"
+      ],
+      "cultural_source": "none",
+      "reasoning": "The concern is concrete: the board may ask about support for the demands of the job. His absence creates a gap she has to manage in a high-stakes room.",
+      "snippet_id": "S3-047-SN0020"
+    }
+  ],
+  "zone": "Mismatch",
+  "presentation": "none",
+  "prompt_version": "v5",
+  "model": "gpt-5.5",
+  "validation_warnings": [],
+  "repetition_warnings": []
+}

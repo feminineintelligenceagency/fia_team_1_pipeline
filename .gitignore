@@ -6,3 +6,6 @@ venv/
 
 # Word lock files
 ~$*
+
+# Run logs
+*.log

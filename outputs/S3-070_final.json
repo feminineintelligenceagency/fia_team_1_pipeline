@@ -1,0 +1,563 @@
+{
+  "scenario_id": "S3-070",
+  "player_type": "Blunt Bailey",
+  "cast_type_internal": "Blunt Bailey",
+  "victim_type": "Rebel",
+  "setting": "romantic",
+  "pairing": "",
+  "scenario": {
+    "scenario_id": "S3-070",
+    "architecture_name": "Mateo answers social conflict with literal accuracy and practical repair instead of emotional timing.",
+    "culture": "Polyamorous",
+    "demographics": "45-54, White, Middle class, US-born, Heterosexual/straight, Cisgender, Unaffiliated (atheist/agnostic/nothing in particular), Polyamorous/open; player is 45-54, Hispanic/Latino, Middle class, US-born.",
+    "cultural_context": "Polyamorous",
+    "geographic_setting": "Portland, Oregon, urban polyamorous community",
+    "core_behaviors": [
+      "answers her mother with blunt literal accuracy",
+      "recognizes afterward that he gave too much detail",
+      "repairs by texting her mother and naming her choice as hers",
+      "overexplains private relationship process in a social setting"
+    ],
+    "satellite_signals": "They are legally married, openly polyamorous in Portland, and her mother’s disapproval creates a practical and financial cost while Mateo has a stable technical job and she works freelance.",
+    "dismissible_red_flags": "Mateo’s blunt answers are accurate and he does not argue, blame her, or gain anything from them. The harm comes from timing, detail, and social impact, and he tries to put it right when she states the problem.",
+    "scenario_text": "I (49F, white) have been married to Mateo (52M, Latino) for eleven years. I’m a freelance graphic designer, he’s a city GIS analyst, and we’re polyamorous in Portland.\n\nLast Sunday I told my mom that our marriage is open, because I’m tired of editing my life into something she approves of. I said we have agreements, meaning rules we both agree to about dates and safer sex, and that nobody is sneaking around. She already knew something was up because I had declined to call my other partner her friend at her birthday next month.\n\nMateo came with me because my mom asked to hear it from both of us. I did most of the talking. Then she asked him if he was allowing me to do this. He said, “No. Adults do not grant each other permission, and we both have sex with other people.” Accurate? Sure. Necessary over coffee with my mother? Who decided that was the moment for the full inventory?\n\nMy mom ended the visit fast. That night she texted that she couldn’t watch our dog while I’m at a work conference in Seattle this week after all. I had to cancel one client meeting and pay for boarding I hadn’t budgeted for. I’m angry about that. I’m also not pretending my mom’s comfort outranks my marriage, because that deal was never offered to me in writing.\n\nI told Mateo I needed him to answer family questions like a husband at brunch, not like a public records request. He didn’t argue. He said he had answered the question she asked and then wrote her a short text saying he gave more detail than was useful and that the choice to tell her was mine. My mom has not answered him.\n\nA similar thing happened last month at a poly potluck, which is just a social dinner for non-monogamous people, when someone asked how we handle jealousy and he launched into our whole state-of-the-union conversation, meaning our scheduled relationship check-in. Nobody was harmed, but I remember thinking there are shorter roads to the point.\n\nDo I still send my mom the boarding receipt?"
+  },
+  "cast": {
+    "setting": "romantic",
+    "register": "Polyamorous",
+    "player": "Blunt Bailey",
+    "victim": "Rebel",
+    "relation": "",
+    "age_band": "45-54",
+    "race_ethnicity": "White",
+    "religion": "Unaffiliated (atheist/agnostic/nothing in particular)",
+    "social_class": "Middle class",
+    "nativity": "US-born",
+    "sexual_orientation": "Heterosexual/straight",
+    "gender_identity": "Cisgender",
+    "relationship_structure": "Polyamorous/open",
+    "seed": "",
+    "n_cover": 0,
+    "n_faint": 0,
+    "n_clear": 0,
+    "player_vocab_source": "client",
+    "family": "Rebel",
+    "partner_gender": "man",
+    "how_long": "eleven years, married",
+    "power_gap": "",
+    "him_age_band": "45-54",
+    "him_race_ethnicity": "Hispanic/Latino",
+    "him_social_class": "Middle class",
+    "him_nativity": "US-born",
+    "his_register": "Polyamorous"
+  },
+  "snippets": [
+    {
+      "quote": "married to Mateo (52M, Latino) for eleven years",
+      "kind_of_signal": [
+        "Cultural/Demographic Information",
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Not Found"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [
+        "Marriage Legal Entrapment"
+      ],
+      "cultural_source": "none",
+      "reasoning": "The long legal marriage matters because this is not a casual date she can easily separate from family fallout. It also places Mateo as the person her mother expects to answer for the marriage.",
+      "snippet_id": "S3-070-SN0001"
+    },
+    {
+      "quote": "freelance graphic designer",
+      "kind_of_signal": [
+        "Cultural/Demographic Information",
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Safety"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [
+        "Class / Wealth Status"
+      ],
+      "cultural_source": "none",
+      "reasoning": "Her work makes a canceled client meeting a real financial problem. It helps explain why the boarding cost and lost meeting matter this week.",
+      "snippet_id": "S3-070-SN0002"
+    },
+    {
+      "quote": "city GIS analyst",
+      "kind_of_signal": [
+        "Cultural/Demographic Information",
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Not Found"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [
+        "Tech Knowledge / Access"
+      ],
+      "cultural_source": "none",
+      "reasoning": "Mateo’s technical public-sector job fits his detail-focused role in the post. It also contrasts with her freelance work and more immediate financial exposure.",
+      "snippet_id": "S3-070-SN0003"
+    },
+    {
+      "quote": "polyamorous in Portland",
+      "kind_of_signal": [
+        "Cultural/Demographic Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Autonomy"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "polyamorous community in Portland",
+      "reasoning": "This places the relationship in a community where open relationships are ordinary enough to have shared terms. It also explains why telling her mother is a meaningful social event.",
+      "snippet_id": "S3-070-SN0004"
+    },
+    {
+      "quote": "our marriage is open",
+      "kind_of_signal": [
+        "Cultural/Demographic Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Autonomy"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "Polyamorous/open relationship practice",
+      "reasoning": "The phrase names the relationship structure in plain language. It is the choice that goes against her family’s expectations and starts the fallout.",
+      "snippet_id": "S3-070-SN0005"
+    },
+    {
+      "quote": "editing my life into something she approves of",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Autonomy"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [
+        "Extended Family Pressure"
+      ],
+      "cultural_source": "none",
+      "reasoning": "Her mother’s approval has been shaping what she says about her life. The line shows the family pressure she is pushing against.",
+      "snippet_id": "S3-070-SN0006"
+    },
+    {
+      "quote": "agreements, meaning rules we both agree to",
+      "kind_of_signal": [
+        "Cultural/Demographic Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Reality"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "We need to renegotiate our agreements",
+      "reasoning": "She explains a polyamory term so strangers can follow the story. The term shows they have an explicit framework rather than secrecy.",
+      "snippet_id": "S3-070-SN0007"
+    },
+    {
+      "quote": "nobody is sneaking around",
+      "kind_of_signal": [
+        "Cultural/Demographic Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Morality"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "Polyamorous/open relationship practice",
+      "reasoning": "She distinguishes their arrangement from cheating because that is the likely family assumption. It shows what she cares about defending.",
+      "snippet_id": "S3-070-SN0008"
+    },
+    {
+      "quote": "my mom asked to hear it from both of us",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Agency"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [
+        "Extended Family Pressure"
+      ],
+      "cultural_source": "none",
+      "reasoning": "Her mother sets a condition for accepting the conversation. That brings Mateo into a situation where his exact wording can affect her family support.",
+      "snippet_id": "S3-070-SN0009"
+    },
+    {
+      "quote": "I did most of the talking",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Agency"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "none",
+      "reasoning": "Counter-signal: she is not being spoken for and remains the main actor in telling her own family. This helps keep the post out of a control pattern.",
+      "snippet_id": "S3-070-SN0010"
+    },
+    {
+      "quote": "if he was allowing me to do this",
+      "kind_of_signal": [
+        "Power Information",
+        "Loaded Language"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Autonomy",
+        "Worth"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [
+        "Extended Family Pressure",
+        "Gender Advantage"
+      ],
+      "cultural_source": "none",
+      "reasoning": "The mother frames the open marriage as something Mateo permits. That question pressures both of them into a conventional husband-authority script.",
+      "snippet_id": "S3-070-SN0011"
+    },
+    {
+      "quote": "No. Adults do not grant each other permission, and we both have sex with other people.",
+      "kind_of_signal": [
+        "Behavioral Red Flag",
+        "Loaded Language"
+      ],
+      "unes_traits": [
+        "Cognitive Flexibility-low",
+        "Charm-low",
+        "Sense of Self-high"
+      ],
+      "unmet_need": [
+        "Connection",
+        "Worth"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [
+        "Communicates in ways that don't fit the situation",
+        "Speaks with absolute certainty"
+      ],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "none",
+      "reasoning": "Mateo answers the literal question with full accuracy and no social cushioning. In front of her mother, that directness has a serious cost even though he is not trying to punish or control her.",
+      "snippet_id": "S3-070-SN0012"
+    },
+    {
+      "quote": "she couldn’t watch our dog",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Safety",
+        "Fairness"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [
+        "Extended Family Pressure"
+      ],
+      "cultural_source": "none",
+      "reasoning": "The family reaction turns into a practical loss of help. It shows the consequence is real and immediate, not just awkward feelings.",
+      "snippet_id": "S3-070-SN0013"
+    },
+    {
+      "quote": "cancel one client meeting",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Safety",
+        "Fairness"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [
+        "Class / Wealth Status"
+      ],
+      "cultural_source": "none",
+      "reasoning": "The fallout affects her work directly. Because she is freelance, losing a meeting can mean losing income or damaging a client relationship.",
+      "snippet_id": "S3-070-SN0014"
+    },
+    {
+      "quote": "pay for boarding I hadn’t budgeted for",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Safety"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [
+        "Class / Wealth Status"
+      ],
+      "cultural_source": "none",
+      "reasoning": "This is the concrete financial cost of the week. It makes clear why the question at the end is about the receipt.",
+      "snippet_id": "S3-070-SN0015"
+    },
+    {
+      "quote": "He didn’t argue.",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Not Found"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "none",
+      "reasoning": "Counter-signal: when she tells him what she needed, he does not turn it into her fault. That matters in a low-predation scenario because the harm is not being used to gain power.",
+      "snippet_id": "S3-070-SN0016"
+    },
+    {
+      "quote": "he had answered the question she asked",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Connection"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "none",
+      "reasoning": "This explains his internal logic without making it a tactic. He is tracking the literal question rather than the social situation around it.",
+      "snippet_id": "S3-070-SN0017"
+    },
+    {
+      "quote": "wrote her a short text",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Fairness"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "none",
+      "reasoning": "Counter-signal: Mateo makes a repair himself instead of leaving all cleanup to her. It does not erase the cost, but it shows he is not exploiting the damage.",
+      "snippet_id": "S3-070-SN0018"
+    },
+    {
+      "quote": "the choice to tell her was mine",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Agency"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "none",
+      "reasoning": "Counter-signal: his repair explicitly protects her agency rather than claiming credit or blaming her. This separates the blunt mistake from a coercive pattern.",
+      "snippet_id": "S3-070-SN0019"
+    },
+    {
+      "quote": "poly potluck, which is just a social dinner for non-monogamous people",
+      "kind_of_signal": [
+        "Cultural/Demographic Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Not Found"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "poly potluck",
+      "reasoning": "The phrase places them in an everyday polyamorous social setting and explains it for outsiders. It also shows the earlier incident happened inside their community, not only with her mother.",
+      "snippet_id": "S3-070-SN0020"
+    },
+    {
+      "quote": "he launched into our whole state-of-the-union conversation",
+      "kind_of_signal": [
+        "Behavioral Red Flag"
+      ],
+      "unes_traits": [
+        "Goal Persistence-high",
+        "Cognitive Flexibility-low",
+        "Charm-low"
+      ],
+      "unmet_need": [
+        "Connection",
+        "Worth"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [
+        "Communicates in ways that don't fit the situation",
+        "Is awkward and inept in relationships"
+      ],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "none",
+      "reasoning": "Mateo gives too much private process in response to a broad social question. It is the same kind of mismatch as the family conversation, but it is not predatory or escalating.",
+      "snippet_id": "S3-070-SN0021"
+    },
+    {
+      "quote": "state-of-the-union conversation, meaning our scheduled relationship check-in",
+      "kind_of_signal": [
+        "Cultural/Demographic Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Not Found"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "State-of-the-union conversation",
+      "reasoning": "She explains a polyamory-adjacent relationship practice in plain terms. The phrase shows they use planned check-ins and structured agreements.",
+      "snippet_id": "S3-070-SN0022"
+    }
+  ],
+  "zone": "High consequence, low predation",
+  "presentation": "none",
+  "prompt_version": "v5",
+  "model": "gpt-5.5",
+  "validation_warnings": [],
+  "repetition_warnings": []
+}

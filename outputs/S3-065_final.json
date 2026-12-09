@@ -1,0 +1,674 @@
+{
+  "scenario_id": "S3-065",
+  "player_type": "Conspiratorial Corey",
+  "cast_type_internal": "Conspiratorial Corey",
+  "victim_type": "Rebel",
+  "setting": "romantic",
+  "pairing": "",
+  "scenario": {
+    "scenario_id": "S3-065",
+    "architecture_name": "Grant treats ordinary family contact as evidence of betrayal and uses rides, phone access, and political certainty to separate her from them.",
+    "culture": "Conspiracy",
+    "demographics": "35-44, White, Middle class, US-born, Heterosexual/straight, Cisgender, Evangelical Protestant, Monogamous",
+    "cultural_context": "Conspiracy",
+    "geographic_setting": "Southwest Missouri, suburban evangelical community near Springfield",
+    "core_behaviors": [
+      "offers a ride and then uses the car situation to stop the family visit",
+      "asks to inspect her texts with her mother",
+      "reframes her refusal as making him the outsider",
+      "casts ordinary family contact as people getting in her ear"
+    ],
+    "satellite_signals": "Her car is in the shop, they are engaged, her church and family are tied into the conflict, and his political phrases give him a ready language for suspicion.",
+    "dismissible_red_flags": "A fiancé offering a ride, worrying about wedding pressure, and disliking family interference can all look ordinary. The phone request and speaker call are easy to excuse because her family is already pushing back on her church comment.",
+    "scenario_text": "I (39F, white) am a dental office manager and have been with my fiancé, Grant (42M, white), an HVAC tech, for four years. We're both evangelical in southwest Missouri.\n\nLast week at my small group, a Bible study at my church, people were passing around a letter for the school board about parental rights. A woman said the timing was by design. I asked who had read the pages and why a librarian was the enemy of the month. That got back to my mom, who asked me to come over Sunday before her birthday lunch next week.\n\nGrant said he would drive me because my car is in the shop. Before we left, he asked to read the texts between me and my mom. I said, \"What would looking at my phone accomplish?\" He said families split couples up before weddings, and many people are saying career politicians use schools because nobody watches.\n\nHe pulled over instead of heading to her house. He said if I went in alone after refusing to show messages, I was making him the outsider. He would take me if I called my mom on speaker first so he could hear what story they fed me. I told him if he thought I was lying, he should say that. He said, \"Don't let your emotions cloud your judgment,\" and that I was making him the bad guy for noticing a pattern. I called my mom and said I couldn't come.\n\nTwo weeks ago, my sister texted about whether I was bringing rolls to the church potluck, and Grant asked why she picked a night he was working. I said she didn't pick anything. He said that was how people get in your ear without looking like they are.\n\nI get why Grant is jumpy, and my family does get bossy. I am tired of needing committee approval to read a book and make a call. Grant says I can choose, even if he wants to know who is pushing. Still, I skipped the talk I agreed to, and now my mom wants an answer.\n\nDo I go to my mom's lunch without Grant Sunday?"
+  },
+  "cast": {
+    "setting": "romantic",
+    "register": "Conspiracy",
+    "player": "Conspiratorial Corey",
+    "victim": "Rebel",
+    "relation": "",
+    "age_band": "35-44",
+    "race_ethnicity": "White",
+    "religion": "Evangelical Protestant",
+    "social_class": "Middle class",
+    "nativity": "US-born",
+    "sexual_orientation": "Heterosexual/straight",
+    "gender_identity": "Cisgender",
+    "relationship_structure": "Monogamous",
+    "seed": "",
+    "n_cover": 7,
+    "n_faint": 5,
+    "n_clear": 0,
+    "player_vocab_source": "client",
+    "family": "Rebel",
+    "partner_gender": "man",
+    "how_long": "four years, engaged",
+    "power_gap": "",
+    "him_age_band": "35-44",
+    "him_race_ethnicity": "White",
+    "him_social_class": "Working class",
+    "him_nativity": "US-born",
+    "his_register": "MAGA"
+  },
+  "snippets": [
+    {
+      "quote": "dental office manager",
+      "kind_of_signal": [
+        "Cultural/Demographic Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Not Found"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [
+        "Class / Wealth Status"
+      ],
+      "cultural_source": "middle-class office work in an evangelical Missouri community",
+      "reasoning": "Her job places her as a competent adult with steady work. It also helps show the class difference with Grant without naming class.",
+      "snippet_id": "S3-065-SN0001"
+    },
+    {
+      "quote": "Grant (42M, white), an HVAC tech",
+      "kind_of_signal": [
+        "Cultural/Demographic Information",
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Not Found"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [
+        "Class / Wealth Status",
+        "Gender Advantage"
+      ],
+      "cultural_source": "working-class trades work in southwest Missouri",
+      "reasoning": "His trade job fits his local standing and gives a different class register from hers. The age and gender gap are small but present in the relationship.",
+      "snippet_id": "S3-065-SN0002"
+    },
+    {
+      "quote": "We're both evangelical in southwest Missouri",
+      "kind_of_signal": [
+        "Cultural/Demographic Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Not Found"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "Evangelical Protestant church community in southwest Missouri",
+      "reasoning": "This explains why church, family, and school-board issues are all close together. It gives the reader the social setting without making her beliefs the problem.",
+      "snippet_id": "S3-065-SN0003"
+    },
+    {
+      "quote": "small group, a Bible study at my church",
+      "kind_of_signal": [
+        "Cultural/Demographic Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Not Found"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [
+        "Social Connections / Influence"
+      ],
+      "cultural_source": "Evangelical small group Bible study",
+      "reasoning": "The small group is where the conflict starts and where community opinion can travel. It shows that her church circle has social reach into her family life.",
+      "snippet_id": "S3-065-SN0004"
+    },
+    {
+      "quote": "parental rights",
+      "kind_of_signal": [
+        "Cultural/Demographic Information",
+        "Loaded Language"
+      ],
+      "unes_traits": [
+        "Cognitive Flexibility-high"
+      ],
+      "unmet_need": [
+        "Reality"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [
+        "Uses coded religious or political signals"
+      ],
+      "abuse_moves": [
+        "Conspiracy-Based Misinformation"
+      ],
+      "power_imbalances": [],
+      "cultural_source": "Parental rights",
+      "reasoning": "The phrase brings in the local political frame around schools. In this post it is part of the atmosphere Grant later uses to make family disagreement sound coordinated.",
+      "snippet_id": "S3-065-SN0005"
+    },
+    {
+      "quote": "by design",
+      "kind_of_signal": [
+        "Cultural/Demographic Information",
+        "Loaded Language"
+      ],
+      "unes_traits": [
+        "Cognitive Flexibility-high"
+      ],
+      "unmet_need": [
+        "Reality"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [
+        "Speaks with absolute certainty"
+      ],
+      "abuse_moves": [
+        "Conspiracy-Based Misinformation"
+      ],
+      "power_imbalances": [],
+      "cultural_source": "By design",
+      "reasoning": "The phrase treats timing as intentional without evidence. It helps set up a world where ordinary events are read as planned moves.",
+      "snippet_id": "S3-065-SN0006"
+    },
+    {
+      "quote": "I asked who had read the pages",
+      "kind_of_signal": [
+        "Internal Red Flag"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Reality"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "none",
+      "reasoning": "This shows her strength: she wants the actual basis for the claim. It also explains why the fallout starts with her instead of with Grant.",
+      "snippet_id": "S3-065-SN0007"
+    },
+    {
+      "quote": "why a librarian was the enemy of the month",
+      "kind_of_signal": [
+        "Internal Red Flag"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Morality",
+        "Reality"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "none",
+      "reasoning": "Her wording is dry and challenging, which fits her way of pushing back. It shows she is not passive in her community conflict.",
+      "snippet_id": "S3-065-SN0008"
+    },
+    {
+      "quote": "my mom, who asked me to come over Sunday",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Autonomy"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [
+        "Extended Family Pressure"
+      ],
+      "cultural_source": "none",
+      "reasoning": "Her mother has enough standing in her life to call a private talk before the birthday lunch. That pressure becomes the opening Grant uses.",
+      "snippet_id": "S3-065-SN0009"
+    },
+    {
+      "quote": "Grant said he would drive me because my car is in the shop",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Agency",
+        "Safety"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [
+        "Resource Access (Car/Phone/ID)"
+      ],
+      "cultural_source": "none",
+      "reasoning": "The ride sounds helpful, but it gives him control over whether she gets there. The car problem is the practical gap that lets the later move work.",
+      "snippet_id": "S3-065-SN0010"
+    },
+    {
+      "quote": "he asked to read the texts",
+      "kind_of_signal": [
+        "Behavioral Red Flag"
+      ],
+      "unes_traits": [
+        "Control-high",
+        "Trust-low"
+      ],
+      "unmet_need": [
+        "Autonomy",
+        "Agency"
+      ],
+      "possible_trauma": [
+        "Coercive Control"
+      ],
+      "red_flags": [
+        "Is possessive or monitors you",
+        "Pressures you or pushes boundaries"
+      ],
+      "abuse_moves": [
+        "Surveillance",
+        "Coercive Questioning"
+      ],
+      "power_imbalances": [
+        "Resource Access (Car/Phone/ID)"
+      ],
+      "cultural_source": "none",
+      "reasoning": "He wants access to her private messages before she sees her mother. This is framed as concern, but it turns ordinary contact into something she must prove.",
+      "snippet_id": "S3-065-SN0011"
+    },
+    {
+      "quote": "many people are saying career politicians use schools",
+      "kind_of_signal": [
+        "Cultural/Demographic Information",
+        "Loaded Language"
+      ],
+      "unes_traits": [
+        "Cognitive Flexibility-high",
+        "Trust-low"
+      ],
+      "unmet_need": [
+        "Reality"
+      ],
+      "possible_trauma": [
+        "Gaslighting (DARVO)"
+      ],
+      "red_flags": [
+        "Uses coded religious or political signals",
+        "Rejects science and evidence"
+      ],
+      "abuse_moves": [
+        "Conspiracy-Based Misinformation",
+        "Fake experts / manufactured doubt"
+      ],
+      "power_imbalances": [],
+      "cultural_source": "Many people are saying; Career politicians",
+      "reasoning": "He borrows a political phrase to make his suspicion sound widely confirmed. It lets him avoid giving evidence about her actual mother or messages.",
+      "snippet_id": "S3-065-SN0012"
+    },
+    {
+      "quote": "He pulled over instead of heading to her house",
+      "kind_of_signal": [
+        "Behavioral Red Flag",
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Control-high"
+      ],
+      "unmet_need": [
+        "Agency",
+        "Safety"
+      ],
+      "possible_trauma": [
+        "Coercive Control"
+      ],
+      "red_flags": [
+        "Pressures you or pushes boundaries",
+        "Refuses to compromise or make any effort to meet you halfway"
+      ],
+      "abuse_moves": [
+        "Controls Your Access to Transportation and Communication",
+        "Restricting Your Choices"
+      ],
+      "power_imbalances": [
+        "Resource Access (Car/Phone/ID)"
+      ],
+      "cultural_source": "none",
+      "reasoning": "He changes the ride after she does not show him the phone. Because she depends on his car that day, the stop has immediate power.",
+      "snippet_id": "S3-065-SN0013"
+    },
+    {
+      "quote": "I was making him the outsider",
+      "kind_of_signal": [
+        "Behavioral Red Flag",
+        "Loaded Language"
+      ],
+      "unes_traits": [
+        "Conflict-high",
+        "Trust-low",
+        "Isolation-high"
+      ],
+      "unmet_need": [
+        "Fairness",
+        "Autonomy"
+      ],
+      "possible_trauma": [
+        "Gaslighting (DARVO)",
+        "Coercive Control"
+      ],
+      "red_flags": [
+        "Sets small tests for you",
+        "Is possessive or monitors you"
+      ],
+      "abuse_moves": [
+        "DARVO-like blame reversal",
+        "Demanding Total Loyalty Without Giving It"
+      ],
+      "power_imbalances": [],
+      "cultural_source": "none",
+      "reasoning": "He turns her privacy into an accusation that she is excluding him. The test becomes loyalty to him over a normal conversation with her mother.",
+      "snippet_id": "S3-065-SN0014"
+    },
+    {
+      "quote": "if I called my mom on speaker first",
+      "kind_of_signal": [
+        "Behavioral Red Flag"
+      ],
+      "unes_traits": [
+        "Control-high",
+        "Trust-low"
+      ],
+      "unmet_need": [
+        "Autonomy",
+        "Agency"
+      ],
+      "possible_trauma": [
+        "Coercive Control"
+      ],
+      "red_flags": [
+        "Is possessive or monitors you",
+        "Sets small tests for you"
+      ],
+      "abuse_moves": [
+        "Surveillance",
+        "Interrogations and Forced Confessions"
+      ],
+      "power_imbalances": [
+        "Resource Access (Car/Phone/ID)"
+      ],
+      "cultural_source": "none",
+      "reasoning": "He makes transportation conditional on monitoring her call. It is a small demand, but it moves him into the middle of her family contact.",
+      "snippet_id": "S3-065-SN0015"
+    },
+    {
+      "quote": "what story they fed me",
+      "kind_of_signal": [
+        "Loaded Language",
+        "Behavioral Red Flag"
+      ],
+      "unes_traits": [
+        "Isolation-high",
+        "Trust-low",
+        "Cognitive Flexibility-high"
+      ],
+      "unmet_need": [
+        "Connection",
+        "Reality"
+      ],
+      "possible_trauma": [
+        "Coercive Control"
+      ],
+      "red_flags": [
+        "Is possessive or monitors you",
+        "Speaks with absolute certainty"
+      ],
+      "abuse_moves": [
+        "Isolation",
+        "Instilling Phobias"
+      ],
+      "power_imbalances": [],
+      "cultural_source": "none",
+      "reasoning": "He describes her family as planting a version of events in her. That makes outside conversation sound contaminating before it even happens.",
+      "snippet_id": "S3-065-SN0016"
+    },
+    {
+      "quote": "if he thought I was lying, he should say that",
+      "kind_of_signal": [
+        "Internal Red Flag"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Reality",
+        "Fairness"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "none",
+      "reasoning": "She pushes him to name the accusation instead of circling it. Her directness works in the moment, but it also shows what she is having to answer for.",
+      "snippet_id": "S3-065-SN0017"
+    },
+    {
+      "quote": "Don't let your emotions cloud your judgment",
+      "kind_of_signal": [
+        "Cultural/Demographic Information",
+        "Loaded Language",
+        "Behavioral Red Flag"
+      ],
+      "unes_traits": [
+        "Conflict-high",
+        "Control-high",
+        "Charm-low"
+      ],
+      "unmet_need": [
+        "Worth",
+        "Autonomy"
+      ],
+      "possible_trauma": [
+        "Gaslighting (DARVO)"
+      ],
+      "red_flags": [
+        "Uses coded religious or political signals",
+        "Treats fear and sadness as weakness, in themselves and others"
+      ],
+      "abuse_moves": [
+        "Dismissing Your Feelings",
+        "Demanding \"Facts\" to Dismiss Your Feelings"
+      ],
+      "power_imbalances": [
+        "Gender Advantage"
+      ],
+      "cultural_source": "Don't let your emotions cloud your judgment",
+      "reasoning": "He answers her concrete challenge by attacking her judgment. The phrase sounds like advice, but here it closes down the issue she raised.",
+      "snippet_id": "S3-065-SN0018"
+    },
+    {
+      "quote": "making him the bad guy for noticing a pattern",
+      "kind_of_signal": [
+        "Loaded Language",
+        "Behavioral Red Flag"
+      ],
+      "unes_traits": [
+        "Conflict-high",
+        "Cognitive Flexibility-high",
+        "Trust-low"
+      ],
+      "unmet_need": [
+        "Reality",
+        "Fairness"
+      ],
+      "possible_trauma": [
+        "Gaslighting (DARVO)"
+      ],
+      "red_flags": [
+        "Speaks with absolute certainty",
+        "Gets defensive easily"
+      ],
+      "abuse_moves": [
+        "DARVO-like blame reversal",
+        "Gaslighting: Twisting the Truth"
+      ],
+      "power_imbalances": [],
+      "cultural_source": "none",
+      "reasoning": "He recasts her objection as an attack on him and presents suspicion as insight. This makes the problem her reaction instead of his demand.",
+      "snippet_id": "S3-065-SN0019"
+    },
+    {
+      "quote": "I called my mom and said I couldn't come",
+      "kind_of_signal": [
+        "Internal Red Flag"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Agency",
+        "Connection"
+      ],
+      "possible_trauma": [
+        "Coercive Control"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [
+        "Resource Access (Car/Phone/ID)"
+      ],
+      "cultural_source": "none",
+      "reasoning": "The cost shows in what she does: she cancels the talk she had agreed to. It is the point where his condition changes her family contact.",
+      "snippet_id": "S3-065-SN0020"
+    },
+    {
+      "quote": "church potluck",
+      "kind_of_signal": [
+        "Cultural/Demographic Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Not Found"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [
+        "Social Connections / Influence"
+      ],
+      "cultural_source": "Evangelical church potluck",
+      "reasoning": "The potluck is an ordinary church event that keeps family, faith, and social obligation connected. It also gives a second setting where Grant reads neutral contact as targeted.",
+      "snippet_id": "S3-065-SN0021"
+    },
+    {
+      "quote": "Grant asked why she picked a night he was working",
+      "kind_of_signal": [
+        "Behavioral Red Flag"
+      ],
+      "unes_traits": [
+        "Trust-low",
+        "Cognitive Flexibility-high"
+      ],
+      "unmet_need": [
+        "Reality",
+        "Autonomy"
+      ],
+      "possible_trauma": [
+        "Coercive Control"
+      ],
+      "red_flags": [
+        "Sets small tests for you",
+        "Is possessive or monitors you"
+      ],
+      "abuse_moves": [
+        "Making Broad Assumptions or Judgments",
+        "False Accusations"
+      ],
+      "power_imbalances": [],
+      "cultural_source": "none",
+      "reasoning": "He treats a normal text from her sister as if it was arranged around him. This shows the same pattern happened before the car incident.",
+      "snippet_id": "S3-065-SN0022"
+    },
+    {
+      "quote": "people get in your ear",
+      "kind_of_signal": [
+        "Loaded Language",
+        "Behavioral Red Flag"
+      ],
+      "unes_traits": [
+        "Isolation-high",
+        "Trust-low"
+      ],
+      "unmet_need": [
+        "Connection",
+        "Autonomy"
+      ],
+      "possible_trauma": [
+        "Coercive Control"
+      ],
+      "red_flags": [
+        "Uses coded religious or political signals",
+        "Your family tells you something is “off” about them"
+      ],
+      "abuse_moves": [
+        "Isolation",
+        "Sabotaging Your Friendships"
+      ],
+      "power_imbalances": [],
+      "cultural_source": "none",
+      "reasoning": "The phrase turns her sister's message into outside interference. It points toward cutting her off from people who might disagree with him.",
+      "snippet_id": "S3-065-SN0023"
+    }
+  ],
+  "zone": "Danger Zone",
+  "presentation": "none",
+  "prompt_version": "v5",
+  "model": "gpt-5.5",
+  "validation_warnings": [],
+  "repetition_warnings": []
+}

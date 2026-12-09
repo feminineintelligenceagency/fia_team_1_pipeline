@@ -1,0 +1,681 @@
+{
+  "scenario_id": "S3-027",
+  "player_type": "Charming Charlie",
+  "cast_type_internal": "Charming Charlie",
+  "victim_type": "Explorer",
+  "setting": "romantic",
+  "pairing": "",
+  "scenario": {
+    "scenario_id": "S3-027",
+    "architecture_name": "He is making the relationship feel rare and urgent while creating small debts and dependence.",
+    "culture": "MAGA",
+    "demographics": "45-54, White, Working class, US-born, Heterosexual/straight, Cisgender, Evangelical Protestant, Monogamous",
+    "cultural_context": "MAGA",
+    "geographic_setting": "Rural Ohio, small-town evangelical community",
+    "core_behaviors": [
+      "planned a weekend trip and put money down before she agreed",
+      "answered her practical concern with intense romantic language",
+      "keeps up constant contact throughout the day",
+      "steps in as protector and takes over tasks she can handle"
+    ],
+    "satellite_signals": "They share a church and political-cultural world, he is older, he has the truck for the trip, and his payment creates a small financial debt.",
+    "dismissible_red_flags": "The trip, texts, and help with her tire all look romantic and thoughtful. Her sister can read it as a man making an effort, while the early speed and small obligations are easy to miss.",
+    "scenario_text": "I (50F, white) have been dating Dale (59M, white) for four months. I’m an assistant manager at a grocery store, he drives a tow truck, and we met at our evangelical church in rural Ohio. We both help with coffee after service, which is how we started talking.\n\nOn Monday Dale told me he found tickets for a God and country concert in Pigeon Forge this weekend and wanted me to ride down with him in his truck. I do want to go. I have never been, and I like trying a thing before I decide whether it’s for me. The problem is he already put money on a cabin before asking me, and my share would be $180. I also had to trade my Saturday shift, which I did because the idea sounded fun and one of my cashiers wanted my Tuesday.\n\nI told him I needed the whole plan before I sent money because I’ve only known him four months and that’s a long drive with one person. He said he understood, then said, “Believe me, you don’t get many weekends that make you feel this alive at our age.” That hit me more than I expected. I’ve been divorced six years, and most men I’ve met want dinner at the same two places.\n\nDale has been very full-on in a good way. He texts me before work, on his breaks, and when he gets home. Last week my tire light came on and he drove over after a call, checked it, and set up an appointment with a guy he knows. I could have handled it, but it was nice not to have to figure it out between shifts. He also says I make him pay attention again.\n\nAn earlier version of this was when he bought two tickets to a county fair tractor pull because I mentioned I’d never been. I told him I couldn't that night, and he said he'd keep mine if I changed my mind.\n\nMy sister says the trip sounds romantic. I’m still interested, but I don’t like owing money on a plan I didn’t help make.\n\nShould I send Dale the $180 for the cabin tonight?"
+  },
+  "cast": {
+    "setting": "romantic",
+    "register": "MAGA",
+    "player": "Charming Charlie",
+    "victim": "Explorer",
+    "relation": "",
+    "age_band": "45-54",
+    "race_ethnicity": "White",
+    "religion": "Evangelical Protestant",
+    "social_class": "Working class",
+    "nativity": "US-born",
+    "sexual_orientation": "Heterosexual/straight",
+    "gender_identity": "Cisgender",
+    "relationship_structure": "Monogamous",
+    "seed": "",
+    "n_cover": 7,
+    "n_faint": 4,
+    "n_clear": 1,
+    "player_vocab_source": "client",
+    "family": "Explorer",
+    "partner_gender": "man",
+    "how_long": "four months",
+    "power_gap": "",
+    "him_age_band": "55-64",
+    "him_race_ethnicity": "White",
+    "him_social_class": "Lower class",
+    "him_nativity": "US-born",
+    "his_register": "MAGA"
+  },
+  "snippets": [
+    {
+      "quote": "I (50F, white)",
+      "kind_of_signal": [
+        "Cultural/Demographic Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Not Found"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "White working-class evangelical woman in rural Ohio",
+      "reasoning": "This places her age, sex, and race at the start. It helps show the social world the relationship is happening in.",
+      "snippet_id": "S3-027-SN0001"
+    },
+    {
+      "quote": "Dale (59M, white)",
+      "kind_of_signal": [
+        "Cultural/Demographic Information",
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Not Found"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [
+        "Age/Seniority Gap"
+      ],
+      "cultural_source": "White working-class evangelical man in rural Ohio",
+      "reasoning": "Dale is almost a decade older than her. This is not automatically a problem, but it matters when he is also steering plans.",
+      "snippet_id": "S3-027-SN0002"
+    },
+    {
+      "quote": "assistant manager at a grocery store",
+      "kind_of_signal": [
+        "Cultural/Demographic Information",
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Not Found"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [
+        "Class / Wealth Status"
+      ],
+      "cultural_source": "working-class retail job",
+      "reasoning": "Her job makes the $180 and a Saturday shift matter. It also shows why rearranging work is not effortless.",
+      "snippet_id": "S3-027-SN0003"
+    },
+    {
+      "quote": "he drives a tow truck",
+      "kind_of_signal": [
+        "Cultural/Demographic Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Not Found"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "working-class towing job",
+      "reasoning": "His job fits the local working-class setting. It also makes his later help with her tire sound natural and easy to excuse.",
+      "snippet_id": "S3-027-SN0004"
+    },
+    {
+      "quote": "met at our evangelical church in rural Ohio",
+      "kind_of_signal": [
+        "Cultural/Demographic Information",
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Not Found"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [
+        "Social Connections / Influence"
+      ],
+      "cultural_source": "evangelical church in rural Ohio",
+      "reasoning": "Their shared church gives Dale familiarity and a trusted setting. It makes early closeness feel less risky than it might with a stranger.",
+      "snippet_id": "S3-027-SN0005"
+    },
+    {
+      "quote": "God and country concert in Pigeon Forge",
+      "kind_of_signal": [
+        "Behavioral Red Flag",
+        "Cultural/Demographic Information"
+      ],
+      "unes_traits": [
+        "Sensation-seeking-high",
+        "Charm-high"
+      ],
+      "unmet_need": [
+        "Safety",
+        "Agency"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [
+        "Uses coded religious or political signals"
+      ],
+      "abuse_moves": [
+        "Strategic Charm and Mirroring",
+        "Love-bombing: Intense Experiences or Grand Gestures"
+      ],
+      "power_imbalances": [],
+      "cultural_source": "God and country concert",
+      "reasoning": "The event is exactly the kind of trip she would be drawn to in her community. Dale is using a shared identity to make the plan feel meaningful fast.",
+      "snippet_id": "S3-027-SN0006"
+    },
+    {
+      "quote": "ride down with him in his truck",
+      "kind_of_signal": [
+        "Behavioral Red Flag",
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Charm-high",
+        "Sensation-seeking-high"
+      ],
+      "unmet_need": [
+        "Safety",
+        "Agency"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [
+        "Love-bombing: Intense Experiences or Grand Gestures"
+      ],
+      "power_imbalances": [
+        "Resource Access (Car/Phone/ID)"
+      ],
+      "cultural_source": "none",
+      "reasoning": "The trip depends on his vehicle and his driving. That makes the adventure feel simple, but it also puts the logistics in his hands.",
+      "snippet_id": "S3-027-SN0007"
+    },
+    {
+      "quote": "already put money on a cabin before asking me",
+      "kind_of_signal": [
+        "Behavioral Red Flag",
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Intensity-high",
+        "Accountability-low"
+      ],
+      "unmet_need": [
+        "Agency",
+        "Fairness"
+      ],
+      "possible_trauma": [
+        "Betrayal / Exploitation"
+      ],
+      "red_flags": [
+        "Is over- or under-committed for the time you have spent together",
+        "Pressures you or pushes boundaries"
+      ],
+      "abuse_moves": [
+        "Obligation and Debt",
+        "Love-bombing: Fast-Forwarding Intimacy"
+      ],
+      "power_imbalances": [
+        "Emotional or Financial Debt"
+      ],
+      "cultural_source": "none",
+      "reasoning": "He creates a financial step before she has agreed to the plan. It can look generous, but it gives her something to answer for.",
+      "snippet_id": "S3-027-SN0008"
+    },
+    {
+      "quote": "my share would be $180",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Fairness",
+        "Safety"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [
+        "Emotional or Financial Debt",
+        "Class / Wealth Status"
+      ],
+      "cultural_source": "none",
+      "reasoning": "The amount is small enough to sound ordinary but large enough to matter for her. It turns the romantic plan into a money decision.",
+      "snippet_id": "S3-027-SN0009"
+    },
+    {
+      "quote": "had to trade my Saturday shift",
+      "kind_of_signal": [
+        "Internal Red Flag",
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Agency",
+        "Safety"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [
+        "Class / Wealth Status"
+      ],
+      "cultural_source": "none",
+      "reasoning": "She has already rearranged work for a plan that is not settled. Her willingness to try things is being pulled into his fast pace.",
+      "snippet_id": "S3-027-SN0010"
+    },
+    {
+      "quote": "the idea sounded fun",
+      "kind_of_signal": [
+        "Internal Red Flag"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Reality",
+        "Safety"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "none",
+      "reasoning": "She gives a reason based on curiosity and interest. That is likable, but it also shows why the speed can slip past her.",
+      "snippet_id": "S3-027-SN0011"
+    },
+    {
+      "quote": "needed the whole plan before I sent money",
+      "kind_of_signal": [
+        "Internal Red Flag"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Reality",
+        "Agency"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "none",
+      "reasoning": "This shows her competence and her attempt to slow the decision down. The signal is that the plan already moved ahead enough that she has to ask for the basics.",
+      "snippet_id": "S3-027-SN0012"
+    },
+    {
+      "quote": "only known him four months",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Safety",
+        "Reality"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [
+        "Age/Seniority Gap"
+      ],
+      "cultural_source": "none",
+      "reasoning": "The relationship is still new for an overnight trip with money attached. The short timeline is the risk she names plainly.",
+      "snippet_id": "S3-027-SN0013"
+    },
+    {
+      "quote": "Believe me, you don’t get many weekends that make you feel this alive at our age.",
+      "kind_of_signal": [
+        "Behavioral Red Flag",
+        "Loaded Language",
+        "Cultural/Demographic Information"
+      ],
+      "unes_traits": [
+        "Intensity-high",
+        "Sensation-seeking-high",
+        "Charm-high"
+      ],
+      "unmet_need": [
+        "Reality",
+        "Safety"
+      ],
+      "possible_trauma": [
+        "Emotional Neglect",
+        "Betrayal / Exploitation"
+      ],
+      "red_flags": [
+        "Romanticizes chaos and intensity",
+        "Uses coded religious or political signals"
+      ],
+      "abuse_moves": [
+        "Overwhelming You with Intense Emotions",
+        "Strategic Charm and Mirroring"
+      ],
+      "power_imbalances": [
+        "Age/Seniority Gap"
+      ],
+      "cultural_source": "Believe me",
+      "reasoning": "He answers a practical concern with urgency and aliveness instead of details. The phrase feels inspiring, but it shifts her from checking facts to chasing a feeling.",
+      "snippet_id": "S3-027-SN0014"
+    },
+    {
+      "quote": "very full-on in a good way",
+      "kind_of_signal": [
+        "Internal Red Flag"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Reality",
+        "Safety"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "none",
+      "reasoning": "She notices the intensity but frames it positively. That makes sense because it feels exciting, but it also softens a pattern that is moving quickly.",
+      "snippet_id": "S3-027-SN0015"
+    },
+    {
+      "quote": "texts me before work, on his breaks, and when he gets home",
+      "kind_of_signal": [
+        "Behavioral Red Flag"
+      ],
+      "unes_traits": [
+        "Intensity-high",
+        "Charm-high"
+      ],
+      "unmet_need": [
+        "Autonomy",
+        "Safety"
+      ],
+      "possible_trauma": [
+        "Emotional Neglect"
+      ],
+      "red_flags": [
+        "Needs constant contact and reassurance"
+      ],
+      "abuse_moves": [
+        "Demanding Constant Contact and Companionship",
+        "Love-bombing: Too Much Too Fast"
+      ],
+      "power_imbalances": [],
+      "cultural_source": "none",
+      "reasoning": "The frequent texting reads like attention at this stage. It is also a way to make his presence part of every part of her day.",
+      "snippet_id": "S3-027-SN0016"
+    },
+    {
+      "quote": "drove over after a call",
+      "kind_of_signal": [
+        "Behavioral Red Flag"
+      ],
+      "unes_traits": [
+        "Charm-high"
+      ],
+      "unmet_need": [
+        "Agency"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [
+        "Playing the Protector"
+      ],
+      "power_imbalances": [
+        "Resource Access (Car/Phone/ID)"
+      ],
+      "cultural_source": "none",
+      "reasoning": "Coming over to help is easy to see as kind. In this early context, it also puts him in the role of rescuer.",
+      "snippet_id": "S3-027-SN0017"
+    },
+    {
+      "quote": "set up an appointment with a guy he knows",
+      "kind_of_signal": [
+        "Behavioral Red Flag",
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Charm-high",
+        "Intensity-high"
+      ],
+      "unmet_need": [
+        "Agency",
+        "Autonomy"
+      ],
+      "possible_trauma": [
+        "Betrayal / Exploitation"
+      ],
+      "red_flags": [
+        "Pressures you or pushes boundaries"
+      ],
+      "abuse_moves": [
+        "Taking Over Tasks You Can Handle",
+        "Slow Power Transfer"
+      ],
+      "power_imbalances": [
+        "Social Connections / Influence",
+        "Resource Access (Car/Phone/ID)"
+      ],
+      "cultural_source": "none",
+      "reasoning": "He moves from helping to arranging the solution through his contact. It is useful, but it also shifts a normal task from her control to his network.",
+      "snippet_id": "S3-027-SN0018"
+    },
+    {
+      "quote": "I could have handled it",
+      "kind_of_signal": [
+        "Internal Red Flag"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Agency",
+        "Autonomy"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "none",
+      "reasoning": "She knows the tire issue was within her ability. That makes the help feel sweet, while also showing he is stepping into things she can manage.",
+      "snippet_id": "S3-027-SN0019"
+    },
+    {
+      "quote": "I make him pay attention again",
+      "kind_of_signal": [
+        "Behavioral Red Flag",
+        "Loaded Language"
+      ],
+      "unes_traits": [
+        "Sense of Self-low",
+        "Intensity-high"
+      ],
+      "unmet_need": [
+        "Connection",
+        "Reality"
+      ],
+      "possible_trauma": [
+        "Emotional Neglect"
+      ],
+      "red_flags": [
+        "Romanticizes chaos and intensity"
+      ],
+      "abuse_moves": [
+        "Putting You on a Pedestal",
+        "Overwhelming You with Intense Emotions"
+      ],
+      "power_imbalances": [],
+      "cultural_source": "none",
+      "reasoning": "He makes her feel like the reason he is awake to life again. That is flattering, but it ties his aliveness to the rush of pursuing her.",
+      "snippet_id": "S3-027-SN0020"
+    },
+    {
+      "quote": "bought two tickets to a county fair tractor pull",
+      "kind_of_signal": [
+        "Behavioral Red Flag",
+        "Cultural/Demographic Information"
+      ],
+      "unes_traits": [
+        "Sensation-seeking-high",
+        "Charm-high"
+      ],
+      "unmet_need": [
+        "Agency"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [
+        "Is over- or under-committed for the time you have spent together"
+      ],
+      "abuse_moves": [
+        "Love-bombing: Intense Experiences or Grand Gestures",
+        "Obligation and Debt"
+      ],
+      "power_imbalances": [
+        "Emotional or Financial Debt"
+      ],
+      "cultural_source": "county fair tractor pull",
+      "reasoning": "This is an earlier, smaller version of buying into an experience before she agrees. It sounds thoughtful because it comes from something she mentioned.",
+      "snippet_id": "S3-027-SN0021"
+    },
+    {
+      "quote": "I couldn't that night",
+      "kind_of_signal": [
+        "Internal Red Flag"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Agency"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "none",
+      "reasoning": "She does say no when the timing does not work. This keeps her from reading as passive, and it makes his response the thing to notice.",
+      "snippet_id": "S3-027-SN0022"
+    },
+    {
+      "quote": "he said he'd keep mine if I changed my mind",
+      "kind_of_signal": [
+        "Behavioral Red Flag"
+      ],
+      "unes_traits": [
+        "Charm-high",
+        "Accountability-low"
+      ],
+      "unmet_need": [
+        "Agency",
+        "Fairness"
+      ],
+      "possible_trauma": [
+        "Betrayal / Exploitation"
+      ],
+      "red_flags": [
+        "Pressures you or pushes boundaries"
+      ],
+      "abuse_moves": [
+        "Obligation and Debt"
+      ],
+      "power_imbalances": [
+        "Emotional or Financial Debt"
+      ],
+      "cultural_source": "none",
+      "reasoning": "He does not argue with her no, but he leaves a purchased ticket attached to her decision. It keeps the door open in a way that can feel generous while adding pressure.",
+      "snippet_id": "S3-027-SN0023"
+    },
+    {
+      "quote": "owing money on a plan I didn’t help make",
+      "kind_of_signal": [
+        "Internal Red Flag",
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Agency",
+        "Fairness"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [
+        "Emotional or Financial Debt"
+      ],
+      "cultural_source": "none",
+      "reasoning": "She names the part that bothers her without diagnosing him. The concern is concrete: money and a plan that moved ahead without her input.",
+      "snippet_id": "S3-027-SN0024"
+    }
+  ],
+  "zone": "Snare",
+  "presentation": "none",
+  "prompt_version": "v5",
+  "model": "gpt-5.5",
+  "validation_warnings": [],
+  "repetition_warnings": []
+}

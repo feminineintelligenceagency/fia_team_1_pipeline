@@ -1,0 +1,273 @@
+{
+  "scenario_metadata": {
+    "scenario_id": "S3-033",
+    "setting": "romantic",
+    "target_register": "Conservative Sunni Muslim",
+    "player_type": "Domineering Devin",
+    "victim_type": "Traditionalist",
+    "pairing": "",
+    "vocabulary_source": "client"
+  },
+  "primary_metaphors": [
+    "Correctness-as-Morality",
+    "Roles-as-Fixed-Architecture",
+    "Partner-as-Unit-to-Be-Trained"
+  ],
+  "player_canon_metaphors": [
+    {
+      "metaphor": "Household-as-Operation",
+      "lakoff": "THE HOUSEHOLD IS A MILITARY OPERATION",
+      "description": "Conceptualizes shared domestic life as a unit to be run, managed, and kept in order - there are protocols, standards, a right way, things must be run tight. The home is framed as an operation under their command rather than a shared life."
+    },
+    {
+      "metaphor": "Partner-as-Unit-to-Be-Trained",
+      "lakoff": "THE PARTNER IS A RECRUIT UNDER TRAINING",
+      "description": "Conceptualizes the partner as something to be drilled, trained, corrected, and brought up to standard. The partner's behavior is framed as performance to be improved through discipline rather than as the conduct of an autonomous adult."
+    },
+    {
+      "metaphor": "Deviation-as-Disorder",
+      "lakoff": "THE PARTNER'S DEVIATION IS ENTROPY",
+      "description": "Conceptualizes any departure from their system as disorder, mess, or chaos requiring restoration - things being out of order, slipping, falling apart, descending into chaos. The partner's difference is framed as entropy threatening the order they maintain."
+    },
+    {
+      "metaphor": "Roles-as-Fixed-Architecture",
+      "lakoff": "RELATIONSHIP ROLES ARE FIXED ARCHITECTURE",
+      "description": "Conceptualizes relationship roles as a fixed structure with assigned positions - they are the head, the partner has a place, there is a natural order, a chain of command. Role flexibility is framed as structural instability."
+    },
+    {
+      "metaphor": "Correctness-as-Morality",
+      "lakoff": "HOUSEHOLD PROCEDURE IS MORAL LAW",
+      "description": "Conceptualizes doing things their way as not merely preferable but right, proper, and good - and doing them otherwise as wrong, improper, irresponsible. Procedural preference is framed as moral law."
+    },
+    {
+      "metaphor": "Autonomy-as-Malfunction",
+      "lakoff": "THE PARTNER'S AUTONOMY IS A MACHINE FAULT",
+      "description": "Conceptualizes the partner's independent decisions as something going wrong with the system - they're acting up, not working right, off the rails, malfunctioning. Self-direction is framed as the unit failing to perform as designed."
+    }
+  ],
+  "victim_voice_principles": {
+    "voice principle": [
+      "She uses everyday words about keeping your word, doing your part, and being there when you said you would. She talks about duty in terms of what somebody actually does.",
+      "She explains why something matters by saying how long people have done it, who counts on it, or what it keeps running.",
+      "She has few words for how exposed or hurt she feels. When something shakes her, she's more likely to give the date, say what was agreed, or explain what's still unfinished.",
+      "She talks about herself in terms of what she was supposed to do and whether she did it. When she asks for reassurance, it often comes out as a question about whether she handled something properly.",
+      "She describes other people through what she's known them to do over time. She gives an established reputation more weight than a bad day.",
+      "She tends to put the facts in order and state them plainly. Her questions are usually narrow and practical, and she uses little emotional preamble."
+    ],
+    "strength": [
+      "She remembers what she agreed to do after everyone else has stopped talking about it.",
+      "She keeps showing up for people when being there becomes inconvenient.",
+      "She remembers why people do things a certain way and can explain who depends on it.",
+      "She settles who's doing what early enough for everyone to plan around it.",
+      "She takes care of the regular work that only gets noticed when nobody does it.",
+      "She says plainly when she got her part wrong and takes care of what she can fix."
+    ],
+    "blind spot": [
+      "She keeps making plans around what someone promised long after they've stopped following through.",
+      "She takes a familiar custom as reason enough to go along without asking why this person is bringing it up now.",
+      "She assumes someone is doing their share because it's always been understood to be theirs.",
+      "She feels bad for doubting someone she's loyal to and gives less thought to what made her doubt them.",
+      "She takes the years she's already spent with someone as a reason to spend more years with them.",
+      "She takes agreement from people who see things the same way she does as a separate check on her judgment."
+    ]
+  },
+  "manipulation_vocabulary": [
+    {
+      "tell_mechanism": "achievement (self-made doctrine)",
+      "his_language": "Nobody handed me anything. Everything I have, I built myself. That matters to me.",
+      "her_experience": "He's completely self-made, built everything from nothing. There's something really impressive about that kind of drive.",
+      "expert_notices": "Self-made narrative as moral identity; 'no excuses, no handouts' is the merit-doctrine that later sorts people and her. Work ethic real, yardstick forming.",
+      "signal_strength": "cover",
+      "phase": ""
+    },
+    {
+      "tell_mechanism": "discipline-as-routine (contempt for rest)",
+      "his_language": "I don't do lazy weekends. There's always something to maintain, train, or fix.",
+      "her_experience": "He's always productive, always improving something. It makes my slow Sundays feel a little aimless by comparison, but I admire it.",
+      "expert_notices": "Contempt for rest folded into work ethic (idle hands); her downtime already reframed by her as aimless. Empathy1 floor under the discipline.",
+      "signal_strength": "cover",
+      "phase": ""
+    },
+    {
+      "tell_mechanism": "submission-up (reveres earned authority)",
+      "his_language": "Your father's a serious man. You can tell he built something real. I made sure to show him the respect he's owed.",
+      "her_experience": "He was so respectful with my dad, almost formal, and my parents adored him instantly. It meant a lot that he took it seriously.",
+      "expert_notices": "Eager deference upward (respect he's owed) reads as good character; the same ranking instinct that judges downward. Charms the authority figures. Cover for the structure.",
+      "signal_strength": "cover",
+      "phase": ""
+    },
+    {
+      "tell_mechanism": "achievement (earned rank)",
+      "his_language": "I set a goal, I hit it. Made rank ahead of schedule, hit every number I set. That's just discipline applied over time.",
+      "her_experience": "He's accomplished so much and so young, and he's modest about it, says it's just discipline. I'm proud to be with someone like that.",
+      "expert_notices": "Achievement as proof of earned rank (Grandiosity8, earned-not-fragile vs Evan); 'made rank' anchors the institutional hierarchy. She's placed near the top of his order.",
+      "signal_strength": "cover",
+      "phase": ""
+    },
+    {
+      "tell_mechanism": "provider (the man's job)",
+      "his_language": "Put your card away. When you're with me, I take care of it. That's the man's job, simple as that.",
+      "her_experience": "He always pays, always. He says it's the man's job. It's old-fashioned but after splitting every bill with exes it feels like being taken care of.",
+      "expert_notices": "Provision tied to role/order (the man's job, simple as that); gendered hierarchy stated as settled fact, not romance. Reads as chivalry, functions as position.",
+      "signal_strength": "cover",
+      "phase": ""
+    },
+    {
+      "tell_mechanism": "discipline-as-routine (moral law)",
+      "his_language": "I'm up at five every day, no exceptions. You don't get anywhere only training on the days you feel like it.",
+      "her_experience": "He's so disciplined, up before dawn every single day. After dating guys who couldn't hold a routine, it's honestly attractive.",
+      "expert_notices": "Discipline stated as moral law (no exceptions); right now only his. The absoluteness is the faint seam. Admirable cover.",
+      "signal_strength": "cover",
+      "phase": ""
+    },
+    {
+      "tell_mechanism": "its-the-rules (follows the rules at work, respected)",
+      "his_language": "I go by the book at work. Every procedure, every standard, no cutting corners. It's why they trust me with the big stuff.",
+      "her_experience": "He's so respected at his job because he does everything by the book, never cuts a corner. Watching how seriously people take him is impressive.",
+      "expert_notices": "Rule-following as the source of his standing/respect (why they trust me); she admires the success it produces. Self-applied discipline, fully early-stage, reads as professional excellence.",
+      "signal_strength": "cover",
+      "phase": ""
+    },
+    {
+      "tell_mechanism": "correction-as-training (drills standards into her)",
+      "his_language": "We're going to get you on a real routine. Up at a set time, gym, meals planned. I'll set it up. You'll feel a hundred times better.",
+      "her_experience": "He's helping me build better habits, set me up with a whole routine. It's a lot but he's right that I've let things slip. I want to be better.",
+      "expert_notices": "Her life restructured to his standard, framed as help (I'll set it up); the recruit-being-trained dynamic. Behavior-steer, one-directional. She frames her old life as 'slipped' and aspires to his bar.",
+      "signal_strength": "faint leak",
+      "phase": ""
+    },
+    {
+      "tell_mechanism": "conduct-as-representation (presentable)",
+      "his_language": "Wear something on the conservative side tonight, these are serious people. How you present reflects on me, and on us as a couple. Presentation matters.",
+      "her_experience": "He asked me to dress more conservatively for an event with important people, said it reflects on us. It's not how I'd usually dress but I want to make him proud.",
+      "expert_notices": "Appearance policed as REPRESENTATION of him/the order (reflects on me, on us), not jealousy (Marley) or appraisal (Evan). Behavior-steer toward his standard of appropriate. She complies to 'make him proud.' Charlot: tries to change you.",
+      "signal_strength": "faint leak",
+      "phase": ""
+    },
+    {
+      "tell_mechanism": "submission-up (respect the position)",
+      "his_language": "You respect the position even if you don't like the man in it. That's what holds everything together.",
+      "her_experience": "He has this old-school respect for authority and rank. It's a little intense but it comes from somewhere principled, the military I think.",
+      "expert_notices": "Submission to established authority as load-bearing belief (respect the position, chain of command); institutional grounding. 'A little intense' is the seam she sources to principle.",
+      "signal_strength": "faint leak",
+      "phase": ""
+    },
+    {
+      "tell_mechanism": "contempt-down (ranks her friends as beneath)",
+      "his_language": "Your friend who job-hops and is always broke? Nice enough, but she's going nowhere. Be careful who you take after.",
+      "her_experience": "He's not impressed by some of my friends, thinks they lack direction. He might have a point, but it stung to hear about people I love.",
+      "expert_notices": "Isolation9 via merit-ranking, not jealousy: her friends sorted as low-status and a contaminating influence (watch how much you take after). Behavior-steer away from them. The sting registered, half-conceded.",
+      "signal_strength": "faint leak",
+      "phase": ""
+    },
+    {
+      "tell_mechanism": "don't-question (defer on principle)",
+      "his_language": "Someone has to have the final call, and that's me. Things fall apart otherwise.",
+      "her_experience": "He believes someone needs the final say and that it's him. He frames it as just structure, the way a team needs a captain, and the way he says it, it sounds almost reasonable.",
+      "expert_notices": "Final-authority claim laundered as 'structure, not ego' (the disavowal-tell); submission expected on principle. 'Almost reasonable' is the seam she talks past. Dominance10.",
+      "signal_strength": "clear leak",
+      "phase": ""
+    }
+  ],
+  "victim_voice": [
+    {
+      "her_language": "I was supposed to tell my roommate the landlord called about the rent, and I forgot. That was my part and I didn't do it. I paid her late fee. Did I handle that properly?",
+      "statement_kind": "strength",
+      "metaphor": "baseline (no metaphor)",
+      "expert_notices": "Strength: She says plainly when she got her part wrong and takes care of what she can fix. Her friend shouldn't have to absorb a fee caused by the message she forgot to pass along."
+    },
+    {
+      "her_language": "He says he should approve what I send my mother. The women at church said all their husbands do that too. Is there anything unusual about it then?",
+      "statement_kind": "blind spot",
+      "metaphor": "Community-as-Yardstick",
+      "expert_notices": "Blind spot: She takes agreement from people who see things the same way she does as a separate check on her judgment. Those couples may already share one set of expectations about who approves spending."
+    },
+    {
+      "her_language": "My brother thinks we should stop having Dad sign off on what we take from his savings. He's counted on knowing where his money goes for twenty years.",
+      "statement_kind": "strength",
+      "metaphor": "baseline (no metaphor)",
+      "expert_notices": "Strength: She remembers why people do things a certain way and can explain who depends on it. Getting his approval lets him decide what happens to his money."
+    },
+    {
+      "her_language": "I found two receipts for the night he said he stayed in. After all he's done for my family, is asking him about it a rotten way to repay him?",
+      "statement_kind": "blind spot",
+      "metaphor": "Loyalty-as-Debt",
+      "expert_notices": "Blind spot: She feels bad for doubting someone she's loyal to and gives less thought to what made her doubt them. She can be grateful for his help and still take the mismatch seriously."
+    },
+    {
+      "her_language": "I told my fiancé I'd stand by him through treatment. His family says to leave it to them, but I've taken unpaid leave to be there. He asked me himself.",
+      "statement_kind": "strength",
+      "metaphor": "baseline (no metaphor)",
+      "expert_notices": "Strength: She keeps showing up for people when being there becomes inconvenient. He asked her to support him directly."
+    },
+    {
+      "her_language": "The nursing home called me because my husband's mother has had no visitors since March. Seeing to her has always been his job. I asked if there's a form I forgot to send.",
+      "statement_kind": "blind spot",
+      "metaphor": "Family-as-Structure",
+      "expert_notices": "Blind spot: She assumes someone is doing their share because it's always been understood to be theirs. Visiting his mother has always been his job, so she assumes it is being done. Told there have been no visits since March, she asks about a form."
+    }
+  ],
+  "community_vocabulary": [
+    {
+      "snippet": "Marrying within the community",
+      "type": "phrase",
+      "translation": "Marrying someone from same cultural/national background"
+    },
+    {
+      "snippet": "In sha Allah",
+      "type": "phrase",
+      "translation": "God willing — can be sincere acceptance polite deferral or evasion depending on tone"
+    },
+    {
+      "snippet": "Nikah",
+      "type": "vocabulary",
+      "translation": "Islamic marriage contract"
+    },
+    {
+      "snippet": "Her wali approved",
+      "type": "phrase about a woman",
+      "translation": "Her male guardian has approved the marriage process — traditional structure"
+    },
+    {
+      "snippet": "Wali",
+      "type": "vocabulary",
+      "translation": "Female's male guardian who approves her marriage"
+    },
+    {
+      "snippet": "Fitnah",
+      "type": "vocabulary",
+      "translation": "Temptation discord or chaos — often deployed about women's autonomy or sexuality"
+    },
+    {
+      "snippet": "Mahr",
+      "type": "vocabulary",
+      "translation": "The bridal gift specified at the marriage contract"
+    },
+    {
+      "snippet": "He's practicing",
+      "type": "phrase about a man",
+      "translation": "He's actually observant not just culturally Muslim"
+    },
+    {
+      "snippet": "My parents are looking for me",
+      "type": "phrase",
+      "translation": "Family is involved in finding a spouse — traditional marriage process"
+    },
+    {
+      "snippet": "He's studying to be a sheikh",
+      "type": "phrase about a man",
+      "translation": "He's training in Islamic scholarship"
+    },
+    {
+      "snippet": "The akhirah is what matters",
+      "type": "phrase",
+      "translation": "The hereafter is what matters not this world"
+    },
+    {
+      "snippet": "Marriage as half of deen",
+      "type": "phrase",
+      "translation": "Marriage is religiously framed as completing half of one's religious life"
+    }
+  ],
+  "his_community_vocabulary": []
+}

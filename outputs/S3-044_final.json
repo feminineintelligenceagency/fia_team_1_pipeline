@@ -1,0 +1,576 @@
+{
+  "scenario_id": "S3-044",
+  "player_type": "Avoidant Alex",
+  "cast_type_internal": "Avoidant Alex",
+  "victim_type": "Achiever",
+  "setting": "romantic",
+  "pairing": "",
+  "scenario": {
+    "scenario_id": "S3-044",
+    "architecture_name": "Eli is making himself the gateway to her career opening while praising her for needing little from him.",
+    "culture": "Wellness-Spiritual",
+    "demographics": "35-44, Hispanic/Latino, Middle class, US-born, Heterosexual/straight, Cisgender, Unaffiliated (atheist/agnostic/nothing in particular), Monogamous",
+    "cultural_context": "Wellness-Spiritual",
+    "geographic_setting": "Sedona, Arizona wellness community",
+    "core_behaviors": [
+      "offers access to a career gatekeeper",
+      "takes over parts of her proposal",
+      "uses wellness language to steer her work",
+      "praises her for not needing much contact while creating career debt"
+    ],
+    "satellite_signals": "The age gap, his retreat-center connections, and his standing as a breathwork coach give him social access she wants for a role she has worked toward.",
+    "dismissible_red_flags": "Each move can look like mentorship, practical help, or normal networking in their wellness circle. His praise sounds supportive, and she keeps enough control of the proposal that the help does not yet look like a trap.",
+    "scenario_text": "I (39F, Latina) manage a yoga studio in Sedona, and I’ve been dating Eli (49M, white), a breathwork coach who contracts with retreats, for two months. Neither of us is religious, but our circle is the wellness world here.\n\nOn Monday, the coordinator for a retreat center emailed me that the program director wants proposals by Friday for a paid corporate wellness lead role. I’ve been working toward something like this since January and had a 14-page plan ready. Eli teaches there twice a month and knows the director. He offered to put my proposal in front of him and then asked me to send him the file because he said the center likes a softer tone.\n\nBy Tuesday night he had changed the order, added a page about my story, and cut two of my metrics. I told him I needed the results section to stay because I’ll be the one answering questions if I get the interview. He said, “Don’t make it a resume thing, keep it in alignment.” Alignment is how people here talk about work fitting your life, but numbers are how I prove I can do the job. I kept the metrics and accepted his intro paragraph.\n\nHe also offered to send it from his email because he already has the director’s attention. He said he loves that I can run with a chance without needing constant checking in from him. I took that as a compliment because I do keep a tight calendar and I know that can be a lot.\n\nTwo weeks ago he got me a free day pass at his coworking studio and introduced me to a woman who books Joshua Tree retreats. Joshua Tree is a desert town people around here use for wellness trips. He told her I was someone he could see building a whole season with, even though we haven’t talked about what we are. I saved her card and followed up the same day.\n\nI’m proud he thinks my work is worth putting his name on, and I don’t want to waste an opening by being stiff about process. Do I let Eli send the proposal from his email tomorrow?"
+  },
+  "cast": {
+    "setting": "romantic",
+    "register": "Wellness-Spiritual",
+    "player": "Avoidant Alex",
+    "victim": "Achiever",
+    "relation": "",
+    "age_band": "35-44",
+    "race_ethnicity": "Hispanic/Latino",
+    "religion": "Unaffiliated (atheist/agnostic/nothing in particular)",
+    "social_class": "Middle class",
+    "nativity": "US-born",
+    "sexual_orientation": "Heterosexual/straight",
+    "gender_identity": "Cisgender",
+    "relationship_structure": "Monogamous",
+    "seed": "",
+    "n_cover": 7,
+    "n_faint": 4,
+    "n_clear": 1,
+    "player_vocab_source": "client",
+    "family": "Achiever",
+    "partner_gender": "man",
+    "how_long": "two months",
+    "power_gap": "",
+    "him_age_band": "45-54",
+    "him_race_ethnicity": "White",
+    "him_social_class": "Middle class",
+    "him_nativity": "US-born",
+    "his_register": "Wellness-Spiritual"
+  },
+  "snippets": [
+    {
+      "quote": "manage a yoga studio in Sedona",
+      "kind_of_signal": [
+        "Cultural/Demographic Information",
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Not Found"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "Sedona",
+      "reasoning": "This places her in the local wellness economy and shows why a retreat-center role matters to her. It also explains why Eli’s wellness connections would carry weight.",
+      "snippet_id": "S3-044-SN0001"
+    },
+    {
+      "quote": "Eli (49M, white), a breathwork coach",
+      "kind_of_signal": [
+        "Cultural/Demographic Information",
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Not Found"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [
+        "Age/Seniority Gap"
+      ],
+      "cultural_source": "breathwork coaching in wellness community",
+      "reasoning": "His age and role give him seniority in the same world she works in. The job fits the register and makes his advice seem relevant.",
+      "snippet_id": "S3-044-SN0002"
+    },
+    {
+      "quote": "the wellness world here",
+      "kind_of_signal": [
+        "Cultural/Demographic Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Not Found"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "wellness community practice",
+      "reasoning": "She states the shared social world plainly so a stranger can follow the references. This also makes his language about alignment sound normal rather than out of nowhere.",
+      "snippet_id": "S3-044-SN0003"
+    },
+    {
+      "quote": "had a 14-page plan ready",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Agency",
+        "Worth"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "none",
+      "reasoning": "She has already done serious work before he steps in. That makes his later revisions more significant than casual feedback.",
+      "snippet_id": "S3-044-SN0004"
+    },
+    {
+      "quote": "knows the director",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Fairness",
+        "Agency"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [
+        "Social Connections / Influence"
+      ],
+      "cultural_source": "none",
+      "reasoning": "He has access to the person deciding the opportunity. That makes her dependent on his channel if she accepts his help.",
+      "snippet_id": "S3-044-SN0005"
+    },
+    {
+      "quote": "offered to put my proposal in front of him",
+      "kind_of_signal": [
+        "Behavioral Red Flag",
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Control-high"
+      ],
+      "unmet_need": [
+        "Agency",
+        "Fairness"
+      ],
+      "possible_trauma": [
+        "Betrayal / Exploitation"
+      ],
+      "red_flags": [],
+      "abuse_moves": [
+        "Presenting as Authority/Mentor",
+        "Slow Power Transfer"
+      ],
+      "power_imbalances": [
+        "Social Connections / Influence"
+      ],
+      "cultural_source": "none",
+      "reasoning": "The offer is helpful on its face, but it makes him the pathway to a career gatekeeper. Early in dating, that creates leverage before trust is established.",
+      "snippet_id": "S3-044-SN0006"
+    },
+    {
+      "quote": "asked me to send him the file",
+      "kind_of_signal": [
+        "Behavioral Red Flag"
+      ],
+      "unes_traits": [
+        "Control-high"
+      ],
+      "unmet_need": [
+        "Agency",
+        "Autonomy"
+      ],
+      "possible_trauma": [
+        "Betrayal / Exploitation"
+      ],
+      "red_flags": [],
+      "abuse_moves": [
+        "Taking Over Tasks You Can Handle"
+      ],
+      "power_imbalances": [],
+      "cultural_source": "none",
+      "reasoning": "He moves from offering an introduction to holding the actual work product. It is easy to excuse as help, but it gives him control over something she can handle herself.",
+      "snippet_id": "S3-044-SN0007"
+    },
+    {
+      "quote": "the center likes a softer tone",
+      "kind_of_signal": [
+        "Loaded Language",
+        "Behavioral Red Flag"
+      ],
+      "unes_traits": [
+        "Superficiality-high",
+        "Control-high"
+      ],
+      "unmet_need": [
+        "Reality",
+        "Agency"
+      ],
+      "possible_trauma": [
+        "Betrayal / Exploitation"
+      ],
+      "red_flags": [
+        "Values appearance and status over real connection"
+      ],
+      "abuse_moves": [
+        "Presenting as Authority/Mentor"
+      ],
+      "power_imbalances": [
+        "Social Connections / Influence"
+      ],
+      "cultural_source": "none",
+      "reasoning": "He invokes insider knowledge to steer the proposal toward presentation rather than her results. The phrase makes his preference sound like the institution’s preference.",
+      "snippet_id": "S3-044-SN0008"
+    },
+    {
+      "quote": "changed the order, added a page about my story",
+      "kind_of_signal": [
+        "Behavioral Red Flag"
+      ],
+      "unes_traits": [
+        "Control-high",
+        "Superficiality-high"
+      ],
+      "unmet_need": [
+        "Agency",
+        "Reality"
+      ],
+      "possible_trauma": [
+        "Betrayal / Exploitation"
+      ],
+      "red_flags": [],
+      "abuse_moves": [
+        "Taking Over Tasks You Can Handle"
+      ],
+      "power_imbalances": [],
+      "cultural_source": "none",
+      "reasoning": "He revises the structure and adds personal framing without her asking for that level of control. The focus on her story shifts attention away from the plan she prepared.",
+      "snippet_id": "S3-044-SN0009"
+    },
+    {
+      "quote": "cut two of my metrics",
+      "kind_of_signal": [
+        "Behavioral Red Flag"
+      ],
+      "unes_traits": [
+        "Control-high",
+        "Superficiality-high"
+      ],
+      "unmet_need": [
+        "Worth",
+        "Reality"
+      ],
+      "possible_trauma": [
+        "Betrayal / Exploitation"
+      ],
+      "red_flags": [],
+      "abuse_moves": [
+        "Taking Over Tasks You Can Handle"
+      ],
+      "power_imbalances": [],
+      "cultural_source": "none",
+      "reasoning": "The metrics are how she proves competence for the role. Removing them makes his taste more important than the evidence she planned to present.",
+      "snippet_id": "S3-044-SN0010"
+    },
+    {
+      "quote": "I needed the results section to stay",
+      "kind_of_signal": [
+        "Internal Red Flag"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Agency",
+        "Worth"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "none",
+      "reasoning": "She does speak up clearly for the part of the proposal that matters. This shows competence, and it also shows that the disagreement is about real stakes.",
+      "snippet_id": "S3-044-SN0011"
+    },
+    {
+      "quote": "Don’t make it a resume thing, keep it in alignment.",
+      "kind_of_signal": [
+        "Loaded Language",
+        "Behavioral Red Flag"
+      ],
+      "unes_traits": [
+        "Control-high",
+        "Superficiality-high"
+      ],
+      "unmet_need": [
+        "Reality",
+        "Autonomy"
+      ],
+      "possible_trauma": [
+        "Emotional Neglect",
+        "Betrayal / Exploitation"
+      ],
+      "red_flags": [
+        "Acts as if they are more spiritually enlightened than others",
+        "Gives you pop psychology language but no genuine support when your feelings are hurt"
+      ],
+      "abuse_moves": [
+        "Presenting as Authority/Mentor",
+        "Taking Over Tasks You Can Handle"
+      ],
+      "power_imbalances": [
+        "Guru / Mentor / Pastor / Spiritual Authority"
+      ],
+      "cultural_source": "Alignment",
+      "reasoning": "He uses wellness language to override her practical concern about answering for her own work. The wording makes her evidence-based approach sound less evolved.",
+      "snippet_id": "S3-044-SN0012"
+    },
+    {
+      "quote": "Alignment is how people here talk about work fitting your life",
+      "kind_of_signal": [
+        "Cultural/Demographic Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Reality"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "Alignment",
+      "reasoning": "She explains the term factually for outsiders. It shows how a normal community word can make his advice sound reasonable.",
+      "snippet_id": "S3-044-SN0013"
+    },
+    {
+      "quote": "I kept the metrics and accepted his intro paragraph",
+      "kind_of_signal": [
+        "Internal Red Flag"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Agency",
+        "Autonomy"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "none",
+      "reasoning": "She protects the strongest part of her proposal but gives him part of the framing. This is a normal compromise, yet it starts letting his judgment shape her work.",
+      "snippet_id": "S3-044-SN0014"
+    },
+    {
+      "quote": "offered to send it from his email",
+      "kind_of_signal": [
+        "Behavioral Red Flag",
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Control-high"
+      ],
+      "unmet_need": [
+        "Agency",
+        "Fairness"
+      ],
+      "possible_trauma": [
+        "Betrayal / Exploitation"
+      ],
+      "red_flags": [
+        "Pressures you or pushes boundaries"
+      ],
+      "abuse_moves": [
+        "Slow Power Transfer",
+        "Obligation and Debt"
+      ],
+      "power_imbalances": [
+        "Social Connections / Influence"
+      ],
+      "cultural_source": "none",
+      "reasoning": "Sending it from his account would make the opportunity pass through him. It looks like practical networking, but it also creates debt and reduces her direct contact.",
+      "snippet_id": "S3-044-SN0015"
+    },
+    {
+      "quote": "he already has the director’s attention",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Fairness",
+        "Agency"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [
+        "Social Connections / Influence"
+      ],
+      "cultural_source": "none",
+      "reasoning": "This explains why his offer is tempting. His existing access gives him influence over whether her work is seen.",
+      "snippet_id": "S3-044-SN0016"
+    },
+    {
+      "quote": "without needing constant checking in from him",
+      "kind_of_signal": [
+        "Loaded Language",
+        "Behavioral Red Flag"
+      ],
+      "unes_traits": [
+        "Attachment-low",
+        "Control-high"
+      ],
+      "unmet_need": [
+        "Connection",
+        "Autonomy"
+      ],
+      "possible_trauma": [
+        "Emotional Neglect"
+      ],
+      "red_flags": [
+        "Wants the benefits of a relationship without the commitment"
+      ],
+      "abuse_moves": [
+        "Putting You on a Pedestal",
+        "Strategic Charm and Mirroring"
+      ],
+      "power_imbalances": [],
+      "cultural_source": "none",
+      "reasoning": "The compliment rewards her for not asking much from him. It frames low need as the quality he values, which can make future requests feel like failure.",
+      "snippet_id": "S3-044-SN0017"
+    },
+    {
+      "quote": "got me a free day pass at his coworking studio",
+      "kind_of_signal": [
+        "Behavioral Red Flag",
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Control-high"
+      ],
+      "unmet_need": [
+        "Fairness",
+        "Agency"
+      ],
+      "possible_trauma": [
+        "Betrayal / Exploitation"
+      ],
+      "red_flags": [],
+      "abuse_moves": [
+        "Obligation and Debt",
+        "Love-bombing: Intense Experiences or Grand Gestures"
+      ],
+      "power_imbalances": [
+        "Emotional or Financial Debt"
+      ],
+      "cultural_source": "none",
+      "reasoning": "The pass is a small gift that gives her access through him. It is easy to see as generosity, but it adds another benefit tied to his world.",
+      "snippet_id": "S3-044-SN0018"
+    },
+    {
+      "quote": "introduced me to a woman who books Joshua Tree retreats",
+      "kind_of_signal": [
+        "Behavioral Red Flag",
+        "Cultural/Demographic Information",
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Control-high"
+      ],
+      "unmet_need": [
+        "Agency",
+        "Fairness"
+      ],
+      "possible_trauma": [
+        "Betrayal / Exploitation"
+      ],
+      "red_flags": [],
+      "abuse_moves": [
+        "Presenting as Authority/Mentor",
+        "Slow Power Transfer"
+      ],
+      "power_imbalances": [
+        "Social Connections / Influence"
+      ],
+      "cultural_source": "Joshua Tree",
+      "reasoning": "He opens another professional door in a recognizable wellness setting. The introduction builds his role as the person who can connect her to opportunities.",
+      "snippet_id": "S3-044-SN0019"
+    },
+    {
+      "quote": "building a whole season with, even though we haven’t talked about what we are",
+      "kind_of_signal": [
+        "Loaded Language",
+        "Behavioral Red Flag"
+      ],
+      "unes_traits": [
+        "Attachment-low",
+        "Inconsistency-high"
+      ],
+      "unmet_need": [
+        "Reality",
+        "Connection"
+      ],
+      "possible_trauma": [
+        "Emotional Neglect",
+        "Betrayal / Exploitation"
+      ],
+      "red_flags": [
+        "Wants the benefits of a relationship without the commitment",
+        "Is over- or under-committed for the time you have spent together"
+      ],
+      "abuse_moves": [
+        "Love-bombing: Future Faking",
+        "Love-bombing: Fast-Forwarding Intimacy"
+      ],
+      "power_imbalances": [],
+      "cultural_source": "none",
+      "reasoning": "He speaks in future terms about work while the relationship itself remains undefined. The promise feels flattering, but it gives speed without clarity.",
+      "snippet_id": "S3-044-SN0020"
+    }
+  ],
+  "zone": "Snare",
+  "presentation": "none",
+  "prompt_version": "v5",
+  "model": "gpt-5.5",
+  "validation_warnings": [],
+  "repetition_warnings": []
+}

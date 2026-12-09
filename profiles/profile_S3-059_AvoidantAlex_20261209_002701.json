@@ -1,0 +1,276 @@
+{
+  "scenario_metadata": {
+    "scenario_id": "S3-059",
+    "setting": "romantic",
+    "target_register": "Recovery / 12-Step",
+    "player_type": "Avoidant Alex",
+    "victim_type": "Leader",
+    "pairing": "",
+    "vocabulary_source": "client"
+  },
+  "primary_metaphors": [
+    "Warmth-as-Rationed-Resource",
+    "Independence-as-Survival",
+    "Commitment-as-Trap",
+    "Self-Work-as-Indefinite-Deferral",
+    "Intimacy-as-Engulfment",
+    "Distance-as-the-Cure-for-Closeness"
+  ],
+  "player_canon_metaphors": [
+    {
+      "metaphor": "Intimacy-as-Engulfment",
+      "lakoff": "INTIMACY IS ENGULFMENT",
+      "description": "Conceptualizes closeness as something that swallows, smothers, traps, or drowns them - getting too close feels like being consumed or losing themselves. Intimacy is framed as a threat to their boundaries rather than as connection."
+    },
+    {
+      "metaphor": "Independence-as-Survival",
+      "lakoff": "AUTONOMY IS A TERRITORY ONE MUST HOLD",
+      "description": "Conceptualizes self-sufficiency and distance as essential to their wellbeing - they need their freedom, can't be tied down, have to maintain independence, are a lone wolf. Autonomy is framed as a survival requirement rather than as one value to be balanced with connection."
+    },
+    {
+      "metaphor": "Commitment-as-Trap",
+      "lakoff": "COMMITMENT IS A TRAP",
+      "description": "Conceptualizes definition, labels, and future plans as a snare closing around them - putting a label on it feels like being caught, commitment feels like a cage, planning ahead feels like being locked in. Relational definition is framed as entrapment."
+    },
+    {
+      "metaphor": "Warmth-as-Rationed-Resource",
+      "lakoff": "AFFECTION IS A RATIONED SUPPLY",
+      "description": "Conceptualizes their affection and availability as a limited supply they dispense on their own terms - they give what they can, show up when they're able, have only so much to give. Warmth is framed as something they meter out rather than as the natural flow of connection."
+    },
+    {
+      "metaphor": "Distance-as-the-Cure-for-Closeness",
+      "lakoff": "WITHDRAWAL IS CONVALESCENCE",
+      "description": "Conceptualizes withdrawal as the necessary correction after intimacy - after closeness they need to pull back, recover, get space to recalibrate. Retreat is framed as the natural and needed response to having been close rather than as abandonment."
+    },
+    {
+      "metaphor": "Self-Work-as-Indefinite-Deferral",
+      "lakoff": "READINESS IS A RECEDING DESTINATION",
+      "description": "Conceptualizes their unavailability as a temporary state pending personal growth that never completes - they need to work on themselves first, aren't ready yet, have healing to do before they can commit. Growth language is framed as the reason for ongoing unavailability rather than as a real path to"
+    }
+  ],
+  "victim_voice_principles": {
+    "voice principle": [
+      "She uses words about deciding, getting things done, and who's responsible. When she explains a problem, she usually gets to the decision that needs making.",
+      "She rarely asks someone to take over for her. When she wants reassurance, she's more likely to ask how a decision came across than to say she needs someone in her corner.",
+      "When she's angry, she gets specific about what was decided, who did what, and where she thinks it went wrong. The strength of the feeling comes through in how hard she presses the point.",
+      "She describes herself through what she decided and what she took responsibility for. She uses I readily when she's explaining who made the call, including when it went badly.",
+      "She talks about people in terms of what she can count on them to do. When she wants people to get behind a plan, she makes it easy to see where they'd fit and why their part matters.",
+      "She tends to give her conclusion early and fill in the reasons as she goes. Her follow-up questions lean toward who can do what and when a decision has to be made."
+    ],
+    "strength": [
+      "She can tell a group what needs deciding before everyone gets lost in the details.",
+      "She'll make the call when waiting for certainty would leave everyone stuck.",
+      "She gets people behind a plan by showing them what their own part would accomplish.",
+      "She notices when everyone is counting on a piece of work that nobody has agreed to do.",
+      "She keeps people working toward what they agreed to do when the first approach falls through.",
+      "She tells people when a decision was hers and stays to sort out what went wrong."
+    ],
+    "blind spot": [
+      "She gives someone credit for taking work off her hands and gives less thought to how much they now get to decide.",
+      "She looks for what's getting in the group's way and takes for granted that the person helping her lead is working toward the same thing.",
+      "She explains away things that surprise her about someone once she's sure she knows what they're like.",
+      "She assumes someone people listen to has already shown they know what they're doing.",
+      "She takes the person who answers for a decision to be the person who made it.",
+      "She gives someone credit for saying something straight and lets the put-down pass as part of getting to the point."
+    ]
+  },
+  "manipulation_vocabulary": [
+    {
+      "tell_mechanism": "guardedness-as-depth",
+      "his_language": "I'm private with my feelings.",
+      "her_experience": "He seems deep and guarded, like opening up would really mean something.",
+      "expert_notices": "Privacy becomes emotional withholding that makes scraps feel precious.",
+      "signal_strength": "cover",
+      "phase": "self-advertisement"
+    },
+    {
+      "tell_mechanism": "independence reframed as ideal",
+      "his_language": "I like a girl who has her own full life going on.",
+      "her_experience": "He loves that I am successful and busy, he doesn't want a co-dependent mess.",
+      "expert_notices": "He is looking for a target he can place on a shelf and access only when it is convenient for him.",
+      "signal_strength": "cover",
+      "phase": "target-search"
+    },
+    {
+      "tell_mechanism": "commitment-as-trap",
+      "his_language": "I like you. I just don't like feeling trapped.",
+      "her_experience": "He warns me that my love could become a cage, so I walk on eggshells around any question that sounds like commitment.",
+      "expert_notices": "Two sentences sit side by side: liking her, and not liking 'feeling trapped'. Nobody is named as doing the trapping, but she is the only candidate, so any request that sounds like commitment is labelled a cage in advance.",
+      "signal_strength": "faint leak",
+      "phase": "honeymoon-wooing"
+    },
+    {
+      "tell_mechanism": "anti-planning charm",
+      "his_language": "I'm not a big future-talker.",
+      "her_experience": "It sounds humble and real, not like empty promises.",
+      "expert_notices": "He is warning that the future will remain unavailable.",
+      "signal_strength": "faint leak",
+      "phase": "self-advertisement"
+    },
+    {
+      "tell_mechanism": "control through access",
+      "his_language": "I'm here when I'm here. That's the best I can promise right now.",
+      "her_experience": "He offers his presence as a gift with no guarantee, so I'm grateful for scraps and terrified of asking for a meal.",
+      "expert_notices": "'I'm here when I'm here' is circular: his presence follows his own schedule and nothing else. Calling that 'the best I can promise' dresses a refusal to promise as an honest offer, and 'right now' hints it may improve.",
+      "signal_strength": "faint leak",
+      "phase": "honeymoon-wooing"
+    },
+    {
+      "tell_mechanism": "the someday-version",
+      "his_language": "Once I finish this work on myself, I'll be all in. Just give me time.",
+      "her_experience": "He promises a future version of himself who will stay, so I wait for a man who never arrives while loving the one who keeps leaving.",
+      "expert_notices": "'Once I finish this work on myself' sets a condition only he can judge complete, and 'all in' is the prize at the end of it. 'Just give me time' makes waiting her contribution, with no date attached.",
+      "signal_strength": "faint leak",
+      "phase": "honeymoon-wooing"
+    },
+    {
+      "tell_mechanism": "reliance-as-burden",
+      "his_language": "I want a partner who doesn't make her happiness my responsibility.",
+      "her_experience": "He wants two whole healthy individuals who choose to be together, not codependency.",
+      "expert_notices": "He is absolving himself of any obligation to provide comfort or care when she is hurting.",
+      "signal_strength": "clear leak",
+      "phase": "target-search"
+    },
+    {
+      "tell_mechanism": "withdrawal-as-self-care",
+      "his_language": "I protect my peace pretty fiercely.",
+      "her_experience": "He sounds grounded, like he knows his limits.",
+      "expert_notices": "Protecting peace may mean avoiding conflict, repair, and commitment.",
+      "signal_strength": "faint leak",
+      "phase": "self-advertisement"
+    },
+    {
+      "tell_mechanism": "freedom-as-survival",
+      "his_language": "I like being with you without feeling tied down.",
+      "her_experience": "He makes freedom sound like desire, but I feel strangely unchosen.",
+      "expert_notices": "'Tied down' is the image for commitment, and 'without' makes its absence the condition of his enjoyment. He likes being with her as long as being with her binds him to nothing.",
+      "signal_strength": "faint leak",
+      "phase": "honeymoon-wooing"
+    },
+    {
+      "tell_mechanism": "anti-label charm",
+      "his_language": "Let's just see where this goes without all the pressure of a label.",
+      "her_experience": "He says labels would weigh us down, so I've stopped asking what we are, but the uncertainty leaves me hollow.",
+      "expert_notices": "'Pressure of a label' makes the word for the relationship the burden, and 'see where this goes' sounds open while committing him to nothing. Asking what they are now counts as applying pressure.",
+      "signal_strength": "faint leak",
+      "phase": "honeymoon-wooing"
+    },
+    {
+      "tell_mechanism": "flight-as-freedom",
+      "his_language": "Sometimes I need to disappear into my own life for a bit.",
+      "her_experience": "He says it lightly, but I feel the ground shift under what we're.",
+      "expert_notices": "'My own life' is described as a place apart from her that he disappears into. 'Need' makes it a requirement and 'for a bit' leaves it open-ended; the relationship is placed outside his own life.",
+      "signal_strength": "faint leak",
+      "phase": "honeymoon-wooing"
+    },
+    {
+      "tell_mechanism": "prior-warning-as-alibi",
+      "his_language": "You knew I was like this. I told you from the start.",
+      "her_experience": "He pre-forgives his future absence by calling it honesty, so when he leaves I blame myself for staying instead of him for withdrawing.",
+      "expert_notices": "'You knew' and 'I told you' turn his early disclosure into her agreement. The topic shifts from what he is doing now to what she accepted then, so a complaint becomes her going back on a deal.",
+      "signal_strength": "faint leak",
+      "phase": "honeymoon-wooing"
+    }
+  ],
+  "victim_voice": [
+    {
+      "her_language": "When his brother backed out of helping us move, my boyfriend wanted to ask the landlord for another month. I had him call movers for quotes instead. We said Friday and we'll be out Friday.",
+      "statement_kind": "strength",
+      "metaphor": "baseline (no metaphor)",
+      "expert_notices": "Strength: She keeps people working toward what they agreed to do when the first approach falls through. Losing their volunteer changes how they move, while the date they have to leave stays the same."
+    },
+    {
+      "her_language": "My boyfriend laughed when I said I was taking the promotion. I size people up for a living and I had him figured out in a week. That was a joke that came out wrong.",
+      "statement_kind": "blind spot",
+      "metaphor": "Judgment-as-Sight",
+      "expert_notices": "Blind spot: She trusts her own read of a person over what he just did, because sizing people up is something she's good at. His reaction to this particular promotion may tell her something his past support can't settle."
+    },
+    {
+      "her_language": "My fiancé and his mom were already down to caterers and guest lists. I said none of it matters until he and I decide which city we're living in. His mom thinks I was rude.",
+      "statement_kind": "strength",
+      "metaphor": "baseline (no metaphor)",
+      "expert_notices": "Strength: She can tell a group what needs deciding before everyone gets lost in the details. The planning had skipped the decision everything else depends on. She said so, at the price of his mother thinking her rude."
+    },
+    {
+      "her_language": "My husband told my sister she'd never be welcome in our house. I read people well, it's half my job, and he's not a cruel man. Something she said must have set him off.",
+      "statement_kind": "blind spot",
+      "metaphor": "Judgment-as-Sight",
+      "expert_notices": "Blind spot: She trusts her own read of a person over what he just did, because sizing people up is something she's good at. What he just said has consequences regardless of his past record."
+    },
+    {
+      "her_language": "I told the committee to go ahead without my sister's signature. That's on me. I'm calling the people who already paid to offer their money back.",
+      "statement_kind": "strength",
+      "metaphor": "baseline (no metaphor)",
+      "expert_notices": "Strength: She tells people when a decision was hers and stays to sort out what went wrong. The others acted on a plan she said could proceed."
+    },
+    {
+      "her_language": "Everyone at dinner waited for my boyfriend to tell them what to invest in. People don't listen to me like that unless I've delivered. I asked him what to do with my savings.",
+      "statement_kind": "blind spot",
+      "metaphor": "Influence-as-Capital",
+      "expert_notices": "Blind spot: She figures a man other people follow got there the way she did, by getting results. They might be following his confidence or each other, without knowing how well his advice has worked."
+    }
+  ],
+  "community_vocabulary": [
+    {
+      "snippet": "It works if you work it",
+      "type": "phrase",
+      "translation": "Core AA slogan about active program work"
+    },
+    {
+      "snippet": "Are you a double-winner?",
+      "type": "question",
+      "translation": "He's asking whether you're in both AA and another 12-step (often Al-Anon for partners of alcoholics)"
+    },
+    {
+      "snippet": "You should go to Al-Anon",
+      "type": "phrase",
+      "translation": "Sometimes genuine support — sometimes deflection that frames your response to his behavior as your problem"
+    },
+    {
+      "snippet": "Restless irritable and discontented",
+      "type": "phrase",
+      "translation": "Big Book description of pre-recovery state"
+    },
+    {
+      "snippet": "He sponsors me",
+      "type": "phrase",
+      "translation": "Direct sponsor relationship"
+    },
+    {
+      "snippet": "God as I understand him",
+      "type": "phrase",
+      "translation": "Specific program language for individualized spiritual conception"
+    },
+    {
+      "snippet": "She was a normie",
+      "type": "phrase about ex",
+      "translation": "Non-alcoholic — sometimes neutral sometimes pejorative"
+    },
+    {
+      "snippet": "You need to do your own work",
+      "type": "phrase",
+      "translation": "He's refusing to address what you raised and pointing you to program work"
+    },
+    {
+      "snippet": "You need to detach with love",
+      "type": "phrase",
+      "translation": "Telling you to disengage from concern about his behavior"
+    },
+    {
+      "snippet": "I need to call my sponsor",
+      "type": "phrase",
+      "translation": "Sometimes legitimate need sometimes used to exit conversations"
+    },
+    {
+      "snippet": "What's your relationship with alcohol?",
+      "type": "question",
+      "translation": "Softer probe for drinking patterns"
+    },
+    {
+      "snippet": "HALT",
+      "type": "vocabulary",
+      "translation": "Hungry Angry Lonely Tired — relapse-warning acronym"
+    }
+  ],
+  "his_community_vocabulary": []
+}

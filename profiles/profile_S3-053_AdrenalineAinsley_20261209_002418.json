@@ -1,0 +1,213 @@
+{
+  "scenario_metadata": {
+    "scenario_id": "S3-053",
+    "setting": "romantic",
+    "target_register": "Latino Catholic / Mexican American",
+    "player_type": "Adrenaline Ainsley",
+    "victim_type": "Intellectual",
+    "pairing": "",
+    "vocabulary_source": "client"
+  },
+  "primary_metaphors": [
+    "The-High-as-a-Place-to-Get-To",
+    "Craving-as-External-Force"
+  ],
+  "player_canon_metaphors": [
+    {
+      "metaphor": "Ordinary-Life-as-Deadness",
+      "lakoff": "ORDINARY LIFE IS DEATH",
+      "description": "Conceptualizes calm, routine, and stability as a form of death or sleep - things are flat, dead, numb, gray, suffocating, not really living. The steady periods of a relationship are framed as deadness to be escaped rather than as peace."
+    },
+    {
+      "metaphor": "Intensity-as-the-Only-Real",
+      "lakoff": "REALITY IS A HEIGHT ON A SCALE",
+      "description": "Conceptualizes peak experiences as the only authentic reality and everything else as lesser or fake - the edge is where truth is, the high is real life, ordinary moments don't count. Intense states are framed as the real and calm states as the unreal."
+    },
+    {
+      "metaphor": "Craving-as-External-Force",
+      "lakoff": "CRAVING IS AN EXTERNAL FORCE",
+      "description": "Conceptualizes the pull toward the high - whether substance, risk, gambling, a new infatuation, or crisis - as a force that acts upon them rather than a choice they make. It pulls, grabs, drives, takes over, calls to them, positioning their will as the passive object."
+    },
+    {
+      "metaphor": "Steady-Love-as-Cage",
+      "lakoff": "STEADY LOVE IS A CAGE",
+      "description": "Conceptualizes the partner's reliability and the relationship's stability as a confinement that deadens them - they feel trapped, tied down, fenced in, domesticated, like they're losing themselves. The partner's steadiness is framed as the bars rather than the foundation."
+    },
+    {
+      "metaphor": "Relapse-as-Slip",
+      "lakoff": "RELAPSE IS AN ACCIDENTAL FALL",
+      "description": "Conceptualizes returning to the high - using, betting, the dangerous behavior, the affair, the crisis - as an accidental loss of footing rather than a series of decisions. They slipped, stumbled, fell back, slid, removing intention from the return."
+    },
+    {
+      "metaphor": "The-High-as-a-Place-to-Get-To",
+      "lakoff": "THE HIGH IS A PLACE",
+      "description": "Conceptualizes intensity as a destination one travels toward and ordinary life as the dull ground one has to leave to reach it - the rush is out there, one goes after it, chases it down, gets back out, has to find it. Aliveness is located somewhere other than here, so the present is structured as a "
+    }
+  ],
+  "victim_voice_principles": {
+    "voice principle": [
+      "She uses everyday words about what fits, what follows, what changed, and how somebody knows. She separates what she saw from what she worked out afterward.",
+      "She uses few words for wanting comfort or feeling exposed. When she's badly rattled, she's more likely to tell you which detail she keeps coming back to than how much it hurt.",
+      "She talks about herself through what she checked and why her conclusion made sense to her. When she second-guesses herself, she tends to go back over her reasoning.",
+      "She describes people by what they said, what they did, and how well the two line up. Broad judgments about someone interest her less than the reasoning behind them.",
+      "Her longer sentences tend to separate questions that got tangled together. She'll pin down when something happened, qualify what she can say for sure, or go back and correct a detail that changes the conclusion.",
+      "Her questions usually ask for the missing step. She wants to know how someone got from what they observed to what they're sure it means.",
+      "She sounds deliberate. She tends to say what she checked before acting and what she's waiting to find out before deciding."
+    ],
+    "strength": [
+      "She can separate questions people keep trying to answer all at once.",
+      "She asks how people know something even when everyone in the room already agrees on it.",
+      "She can find the detail that would tell her which of two explanations makes sense.",
+      "She'll give an answer she dislikes the same careful hearing she gives the one she hoped for.",
+      "She sticks with a hard question long enough to find the part nobody has explained yet.",
+      "She goes back over her own thinking until she can say which part she's sure of and which part she's guessing at.",
+      "She answers a feeling with a fact."
+    ],
+    "blind spot": [
+      "She treats what people do after she starts asking questions as more evidence of what they were doing all along.",
+      "She goes back over her reasoning when a conclusion feels off and gives less thought to whether the information she started with was any good.",
+      "She sets aside how uneasy she feels while she waits for a reason she can explain.",
+      "She takes a story whose details fit together as a story whose details are true.",
+      "She feels like she's gotten somewhere with a problem once she can explain it, even when nothing about it has changed.",
+      "She trusts what she made of something she saw for herself and gives less thought to how she came to see that particular part."
+    ]
+  },
+  "manipulation_vocabulary": [
+    {
+      "tell_mechanism": "extremes to feel alive (vivid, physical)",
+      "his_language": "There's a moment at the top of a big rapid where everything else just disappears and you're completely alive. I want to show you that.",
+      "her_experience": "He chases these intense experiences, cliff jumping, rafting, and describes them so vividly. He wants to share that feeling of being fully alive with me, and it's contagious.",
+      "expert_notices": "Intensity-as-the-Only-Real: extreme physical experiences (Sensation10) as the route to feeling alive; vivid, sensory, contagious. The need for escalating extremes is the dormant seam. She reads contagious passion for life. Residue (the chase that never satisfies) dormant.",
+      "signal_strength": "cover",
+      "phase": ""
+    },
+    {
+      "tell_mechanism": "us-vs-the-sleepwalkers",
+      "his_language": "I don't understand how people can just sit there. There's so much to see, to do. I want to do all of it. With you.",
+      "her_experience": "He's so hungry for life. I've been with people who just want to stay in, and this feels like a welcome change.",
+      "expert_notices": "He frames his restlessness as a virtue of aliveness. She feels swept up, not yet aware that 'doing' will need to be constant.",
+      "signal_strength": "cover",
+      "phase": ""
+    },
+    {
+      "tell_mechanism": "us-vs-the-sleepwalkers",
+      "his_language": "I can't imagine waking up next to someone who doesn't get it. Who just wants to lay there. That's not us, right?",
+      "her_experience": "He's already defining 'us' by what we're not. It makes me feel like we're on the same page about the kind of people we are.",
+      "expert_notices": "He uses a rhetorical question to bond her to a shared identity defined in opposition to a passive 'them.' She feels aligned, not yet aware this identity will be used to judge her future choices.",
+      "signal_strength": "cover",
+      "phase": ""
+    },
+    {
+      "tell_mechanism": "risk-as-romance",
+      "his_language": "I've never done this before. I'm a little nervous, actually. But I'm glad I'm doing it with you.",
+      "her_experience": "He admitted he was nervous, and it made him seem more real. It's sweet that he wants to try new, scary things with me.",
+      "expert_notices": "He frames shared vulnerability in a risky situation as bonding. She feels trusted and close, not yet aware that his 'nervousness' lowers her own guard.",
+      "signal_strength": "cover",
+      "phase": ""
+    },
+    {
+      "tell_mechanism": "escalation",
+      "his_language": "You should see your face right now. That's the look. I want to see it again and again.",
+      "her_experience": "He's watching my reaction like I'm the source of his fun. It's flattering, like my joy is a reward for him.",
+      "expert_notices": "He makes her emotional state a performance for his enjoyment. She feels like a muse, not yet aware she'll be pressured to perform 'the look' on demand.",
+      "signal_strength": "faint leak",
+      "phase": ""
+    },
+    {
+      "tell_mechanism": "escalation",
+      "his_language": "I know we're tired. But work tomorrow is just spreadsheets and emails. This right here, talking until 4 AM, this is the only part of the week that actually matters.",
+      "her_experience": "He made my job sound meaningless and this moment sound precious. I knew I'd regret it in the morning, but right then, it felt more real than anything waiting for me at my desk.",
+      "expert_notices": "He reframes her professional responsibilities as 'sleepwalking' and his chaos as authentic living. She accepts exhaustion as the price of a meaningful life, not yet aware her work will be cast as the enemy of their connection.",
+      "signal_strength": "faint leak",
+      "phase": ""
+    },
+    {
+      "tell_mechanism": "chasing the next high (escalation)",
+      "his_language": "Tonight's going to be bigger than last time, I've got something planned you won't believe. And this is nothing, we're just getting started.",
+      "her_experience": "Every experience with him promises to top the last one, and he keeps delivering things I never imagined. It's addictive, honestly. It just keeps getting bigger and I never want it to stop.",
+      "expert_notices": "Craving-as-External-Force / The-High-as-a-Place-to-Get-To: each experience escalating toward a bigger high (Sensation10); 'addictive' surfaces in her own mouth as a good thing. She reads endless excitement. Residue (escalation, eventual crisis-management) dormant.",
+      "signal_strength": "faint leak",
+      "phase": ""
+    },
+    {
+      "tell_mechanism": "intensity-as-aliveness",
+      "his_language": "I don't know what it is about tonight, but I just want to do something. Anything. If I sit still I'll miss it.",
+      "her_experience": "He looked at me like he was about to drag me into something. I love that he's so restless. It makes me feel like I'm the only one who can keep up with him.",
+      "expert_notices": "He outsources the cure for his restlessness to her. She feels vital and chosen, not yet aware she'll be expected to provide this cure on demand.",
+      "signal_strength": "faint leak",
+      "phase": ""
+    },
+    {
+      "tell_mechanism": "new obsession every week (Sensation8)",
+      "his_language": "Okay new plan, forget the old plan, I've found the thing, THE thing, we're doing aerial silks, I already booked us, trust me you're going to be obsessed. What? The pottery thing was last week. This is better.",
+      "her_experience": "Every week there's a brand-new passion I'm swept into, and it's exciting, but I've started feeling like I'm always waiting for the next thing. I can never quite catch my breath before it comes.",
+      "expert_notices": "Sensation8 'new obsession every week.' Targets hypervigilant (scanning/bracing) + overwhelmed (can't catch breath). Honeymoon: the novelty is fun, the exhaustion is faint.",
+      "signal_strength": "faint leak",
+      "phase": ""
+    },
+    {
+      "tell_mechanism": "the-next-high",
+      "his_language": "I had this whole idea for us. It's a surprise. But I need you to trust me on it.",
+      "her_experience": "He's always got a surprise. I trust him, though. He's never steered me wrong.",
+      "expert_notices": "He asks for undefined trust in exchange for a dopamine hit. She feels excitement, not yet aware her pattern of saying yes without information is being reinforced.",
+      "signal_strength": "faint leak",
+      "phase": ""
+    },
+    {
+      "tell_mechanism": "risk-as-romance",
+      "his_language": "I'm a little nervous. But that's the good kind, right? The kind that means you're about to do something worth remembering.",
+      "her_experience": "I was nervous, but the way he said it made the nervousness feel like part of the fun, not a warning. I wanted to be brave with him.",
+      "expert_notices": "He re-labels her anxiety as a positive signal, overriding her body's natural warning system. She feels brave, not yet aware her risk assessment is being bypassed.",
+      "signal_strength": "faint leak",
+      "phase": ""
+    },
+    {
+      "tell_mechanism": "escalation",
+      "his_language": "That was amazing. But let's not stop here. I can feel the night still has more for us.",
+      "her_experience": "He can't even let a good thing land before he's moving on. I feel like I have to hold on tight.",
+      "expert_notices": "He immediately replaces a positive experience with the promise of a superior continuation. She feels the thrill, not yet aware the present moment is never enough for him.",
+      "signal_strength": "faint leak",
+      "phase": ""
+    }
+  ],
+  "victim_voice": [
+    {
+      "her_language": "My mentor told me why I didn't get the promotion: I've never managed a budget and the other candidate has. I wanted that job badly, but I checked, and she's right.",
+      "statement_kind": "strength",
+      "metaphor": "baseline (no metaphor)",
+      "expert_notices": "Strength: She'll give an answer she dislikes the same careful hearing she gives the one she hoped for. She wanted the job and checked the reason she was given anyway. It held up, and she says so."
+    },
+    {
+      "her_language": "My sister keeps asking whether Dad meant to upset me. That's one question. The other is whether he gets to tell the whole family what I earn.",
+      "statement_kind": "strength",
+      "metaphor": "baseline (no metaphor)",
+      "expert_notices": "Strength: She can separate questions people keep trying to answer all at once. She can object to the disclosure regardless of his intent."
+    },
+    {
+      "her_language": "Everyone says our manager pushed my coworker out because she reported him. Before I sign my name, who actually saw him make the decision?",
+      "statement_kind": "strength",
+      "metaphor": "baseline (no metaphor)",
+      "expert_notices": "Strength: She asks how people know something even when everyone in the room already agrees on it. It matters whether they have direct information before she attests to it."
+    },
+    {
+      "her_language": "My boss explained twice why they gave the job to someone else. All the reasons are from after the decision. What am I missing about how they picked him?",
+      "statement_kind": "strength",
+      "metaphor": "baseline (no metaphor)",
+      "expert_notices": "Strength: She sticks with a hard question long enough to find the part nobody has explained yet. Later developments can't have been part of the original decision."
+    },
+    {
+      "her_language": "My whole family's decided my cousin's fiancé is after her money. I asked what anyone's actually seen him do. So far it's that he drives an old car.",
+      "statement_kind": "strength",
+      "metaphor": "baseline (no metaphor)",
+      "expert_notices": "Strength: She asks how people know something even when everyone in the room already agrees on it. The whole family agrees, and she asks what anyone has actually observed. The only evidence turns out to be his car."
+    },
+    {
+      "her_language": "My boss says my fee is gone because the client canceled. That makes sense for next month. What's the explanation for March, when the client had already paid in full?",
+      "statement_kind": "strength",
+      "metaphor": "baseline (no metaphor)",
+      "expert_notices": "Strength: She sticks with a hard question long enough to find the part nobody has explained yet. Work the client already paid for needs a separate explanation."
+    }
+  ],
+  "community_vocabulary": [],
+  "his_community_vocabulary": []
+}

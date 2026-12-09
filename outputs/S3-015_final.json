@@ -1,0 +1,612 @@
+{
+  "scenario_id": "S3-015",
+  "player_type": "No player (Mismatch)",
+  "cast_type_internal": "Neglectful Nico",
+  "victim_type": "Peacemaker",
+  "setting": "romantic",
+  "pairing": "",
+  "scenario": {
+    "scenario_id": "S3-015",
+    "architecture_name": "Evan is not pulling her closer; he is honest but less invested than she is.",
+    "culture": "Bay Area Rationalist / EA",
+    "demographics": "25-34, White, Middle class, US-born, Heterosexual/straight, Cisgender, Unaffiliated, Monogamous",
+    "cultural_context": "Bay Area Rationalist / EA",
+    "geographic_setting": "Oakland and Berkeley, urban Bay Area social and tech nonprofit circles",
+    "core_behaviors": [
+      "States uncertainty about six-month plans in public",
+      "Apologizes for the setting but does not raise her hopes",
+      "Treats family events as more serious than he wants",
+      "Keeps plans to a one-week horizon"
+    ],
+    "satellite_signals": "The earning and status gap between her nonprofit job and his AI safety role sits inside a Berkeley rationalist/EA social circle where technical phrasing can soften emotionally blunt answers.",
+    "dismissible_red_flags": "His answer is embarrassing, but it is also honest and he apologizes for the public wording. His reluctance around family events and short-term planning can pass as caution, especially in a community that values calibrated uncertainty.",
+    "scenario_text": "I (29F, white) have been dating Evan (31M, white) for eight months. I’m an operations coordinator at a housing nonprofit in Oakland, and he’s a machine learning engineer at a small AI safety company in Berkeley. We’re both in the effective altruism/rationalist crowd, meaning a lot of our social stuff is people talking about donations, AI, and decision-making.\n\nLast weekend we went to a small dinner at a friend’s group house in Berkeley. At the table, someone asked if Evan and I were going to the summer retreat together, since signups close soon. I said I wanted to, if we could make the dates work. Evan said, “My priors are low on us making six-month plans.” Priors are basically people’s starting guesses about what is likely.\n\nEveryone got quiet for a second. I said okay, fair, we hadn’t actually sat down with the dates yet, and asked the host a question about signups. I didn’t want the whole table managing our conversation. I also know Evan tries hard not to imply more certainty than he has, and in this group people can be very literal about that.\n\nAfter dinner I told him it was embarrassing to find out his answer at the same time as everyone else. I said I can handle a cautious answer, but I need to hear it privately first. He said, “I shouldn’t have put it that way at dinner.” Then he said he likes seeing me, but he doesn’t know if he can promise the kind of future planning I seem to want. He was calm and didn’t argue.\n\nA couple weeks ago I invited him to my sister’s birthday brunch, and he said family things felt more serious than he was ready for, so I went by myself. I told my sister he had a work deadline, which was also true, just not the whole reason. He also usually makes plans one week at a time. I’ve been treating that as him being careful, not careless.\n\nI care about steady plans. I don’t need a proposal or anything, but I don’t want to keep making room for someone who may only want the next Saturday.\n\nShould I sign up for the summer retreat by myself?"
+  },
+  "cast": {
+    "setting": "romantic",
+    "register": "Bay Area Rationalist / EA",
+    "player": "Neglectful Nico",
+    "victim": "Peacemaker",
+    "relation": "",
+    "age_band": "25-34",
+    "race_ethnicity": "White",
+    "religion": "Unaffiliated (atheist/agnostic/nothing in particular)",
+    "social_class": "Middle class",
+    "nativity": "US-born",
+    "sexual_orientation": "Heterosexual/straight",
+    "gender_identity": "Cisgender",
+    "relationship_structure": "Monogamous",
+    "seed": "",
+    "n_cover": 7,
+    "n_faint": 5,
+    "n_clear": 0,
+    "player_vocab_source": "client",
+    "family": "Peacemaker",
+    "partner_gender": "man",
+    "how_long": "eight months",
+    "power_gap": "",
+    "him_age_band": "25-34",
+    "him_race_ethnicity": "White",
+    "him_social_class": "Middle class",
+    "him_nativity": "US-born",
+    "his_register": "Bay Area Rationalist / EA"
+  },
+  "snippets": [
+    {
+      "quote": "29F, white",
+      "kind_of_signal": [
+        "Cultural/Demographic Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Not Found"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "sampled person demographics",
+      "reasoning": "This places her age, sex, and race in the ordinary advice-forum format. It also establishes that this is an early adult relationship rather than a marriage or long-term family situation.",
+      "snippet_id": "S3-015-SN0001"
+    },
+    {
+      "quote": "operations coordinator at a housing nonprofit in Oakland",
+      "kind_of_signal": [
+        "Cultural/Demographic Information",
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Not Found"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [
+        "Class / Wealth Status"
+      ],
+      "cultural_source": "Bay Area nonprofit work",
+      "reasoning": "Her job and city put her in a Bay Area middle-class nonprofit world. Compared with his tech role, it also shows a likely income and status difference.",
+      "snippet_id": "S3-015-SN0002"
+    },
+    {
+      "quote": "machine learning engineer at a small AI safety company in Berkeley",
+      "kind_of_signal": [
+        "Cultural/Demographic Information",
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Not Found"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [
+        "Class / Wealth Status",
+        "Tech Knowledge / Access"
+      ],
+      "cultural_source": "Berkeley",
+      "reasoning": "His job fits the rationalist/EA register and gives him more technical status in their shared circle. It matters because the dinner conversation happens in a world where his way of speaking can sound normal.",
+      "snippet_id": "S3-015-SN0003"
+    },
+    {
+      "quote": "effective altruism/rationalist crowd",
+      "kind_of_signal": [
+        "Cultural/Demographic Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Not Found"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [
+        "Social Connections / Influence"
+      ],
+      "cultural_source": "Bay Area Rationalist / EA community",
+      "reasoning": "This names the community shaping their social life. It explains why a relationship question comes up around retreats, probability language, and group-house dinners.",
+      "snippet_id": "S3-015-SN0004"
+    },
+    {
+      "quote": "talking about donations, AI, and decision-making",
+      "kind_of_signal": [
+        "Cultural/Demographic Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Not Found"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "effective altruism and rationalist discussion topics",
+      "reasoning": "These are ordinary topics in this register, not decorative details. They help a reader understand the kind of room they were in when he answered so bluntly.",
+      "snippet_id": "S3-015-SN0005"
+    },
+    {
+      "quote": "small dinner at a friend’s group house in Berkeley",
+      "kind_of_signal": [
+        "Cultural/Demographic Information",
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Connection"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [
+        "Social Connections / Influence"
+      ],
+      "cultural_source": "Berkeley",
+      "reasoning": "The dinner is public enough for embarrassment but casual enough that his answer can be dismissed as awkward. The group-house setting also marks the local rationalist social world.",
+      "snippet_id": "S3-015-SN0006"
+    },
+    {
+      "quote": "summer retreat together",
+      "kind_of_signal": [
+        "Cultural/Demographic Information",
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Connection"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [
+        "Social Connections / Influence"
+      ],
+      "cultural_source": "community retreat practice",
+      "reasoning": "The retreat is a normal community event, but attending together would signal future planning. It becomes the concrete decision she has to make.",
+      "snippet_id": "S3-015-SN0007"
+    },
+    {
+      "quote": "I wanted to, if we could make the dates work",
+      "kind_of_signal": [
+        "Internal Red Flag"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Connection",
+        "Safety"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "none",
+      "reasoning": "She states interest while leaving room for logistics and his preference. The gap is that she is thinking like they are coordinating, while he is not sure they should plan that far ahead.",
+      "snippet_id": "S3-015-SN0008"
+    },
+    {
+      "quote": "My priors are low on us making six-month plans",
+      "kind_of_signal": [
+        "Behavioral Red Flag",
+        "Loaded Language",
+        "Cultural/Demographic Information"
+      ],
+      "unes_traits": [
+        "Attachment-low",
+        "Empathy-low"
+      ],
+      "unmet_need": [
+        "Connection",
+        "Worth",
+        "Safety"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [
+        "Communicates in ways that don't fit the situation",
+        "Seems uninterested in you"
+      ],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "My priors are...",
+      "reasoning": "This is not a game, but it is a painful public answer to a relationship question. The probability language lets him be precise while missing the social meaning of saying it at the table.",
+      "snippet_id": "S3-015-SN0009"
+    },
+    {
+      "quote": "people’s starting guesses about what is likely",
+      "kind_of_signal": [
+        "Cultural/Demographic Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Reality"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "My priors are...",
+      "reasoning": "Her explanation lets an outside reader understand the jargon without explaining what it signals about him. It keeps the post grounded in her community’s normal vocabulary.",
+      "snippet_id": "S3-015-SN0010"
+    },
+    {
+      "quote": "Everyone got quiet for a second",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Worth",
+        "Connection"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [
+        "Social Connections / Influence"
+      ],
+      "cultural_source": "none",
+      "reasoning": "The social cost lands on her in front of people they both know. It is mild, but it matters because the hurt is public rather than private.",
+      "snippet_id": "S3-015-SN0011"
+    },
+    {
+      "quote": "I didn’t want the whole table managing our conversation",
+      "kind_of_signal": [
+        "Internal Red Flag",
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Autonomy",
+        "Worth"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [
+        "Social Connections / Influence"
+      ],
+      "cultural_source": "none",
+      "reasoning": "She smooths the room to keep the private issue from becoming a group discussion. That is competent in the moment, but it leaves her carrying the discomfort.",
+      "snippet_id": "S3-015-SN0012"
+    },
+    {
+      "quote": "Evan tries hard not to imply more certainty than he has",
+      "kind_of_signal": [
+        "Internal Red Flag"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Connection",
+        "Safety"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "none",
+      "reasoning": "She gives the most charitable reason for his wording. This fits a peacemaker voice because she is trying to preserve a fair account even while upset.",
+      "snippet_id": "S3-015-SN0013"
+    },
+    {
+      "quote": "people can be very literal about that",
+      "kind_of_signal": [
+        "Cultural/Demographic Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Connection"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "rationalist literalness around uncertainty",
+      "reasoning": "This cultural note explains why his answer could seem ordinary in the room. It also helps show why she has been able to explain away the emotional flatness.",
+      "snippet_id": "S3-015-SN0014"
+    },
+    {
+      "quote": "it was embarrassing to find out his answer",
+      "kind_of_signal": [
+        "Internal Red Flag"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Worth",
+        "Safety"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "none",
+      "reasoning": "She names the actual problem to him rather than staying silent. The signal is that the information itself was not new planning logistics, but a mismatch revealed in public.",
+      "snippet_id": "S3-015-SN0015"
+    },
+    {
+      "quote": "I need to hear it privately first",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Autonomy",
+        "Worth"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "none",
+      "reasoning": "She makes a clear, reasonable request after the dinner. This is a counterweight to any reading that she is simply avoiding conflict.",
+      "snippet_id": "S3-015-SN0016"
+    },
+    {
+      "quote": "I shouldn’t have put it that way at dinner",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Worth"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "none",
+      "reasoning": "Counter-signal: he acknowledges the public wording without blaming her for being hurt. In a mismatch, this matters because he lowers harm rather than using the moment to gain leverage.",
+      "snippet_id": "S3-015-SN0017"
+    },
+    {
+      "quote": "he doesn’t know if he can promise",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Connection",
+        "Safety"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "none",
+      "reasoning": "Counter-signal: he is honest that he cannot offer what she wants. It hurts her, but it does not raise her hopes or keep her attached with false certainty.",
+      "snippet_id": "S3-015-SN0018"
+    },
+    {
+      "quote": "family things felt more serious than he was ready for",
+      "kind_of_signal": [
+        "Behavioral Red Flag"
+      ],
+      "unes_traits": [
+        "Attachment-low"
+      ],
+      "unmet_need": [
+        "Connection",
+        "Safety"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [
+        "Is over- or under-committed for the time you have spent together",
+        "Wants the benefits of a relationship without the commitment"
+      ],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "none",
+      "reasoning": "At eight months, refusing a family brunch shows he is keeping the relationship limited. It is not cruel or coercive, but it tells her where his investment is.",
+      "snippet_id": "S3-015-SN0019"
+    },
+    {
+      "quote": "I went by myself",
+      "kind_of_signal": [
+        "Internal Red Flag"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Connection"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "none",
+      "reasoning": "The cost here is disappointment and wasted hope, not danger. She adapts to his lower level of involvement and handles the family event alone.",
+      "snippet_id": "S3-015-SN0020"
+    },
+    {
+      "quote": "work deadline, which was also true",
+      "kind_of_signal": [
+        "Internal Red Flag"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Reality",
+        "Connection"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "none",
+      "reasoning": "She gives a softened version to her sister because part of it is true. This shows her effort to keep everyone okay, even when the fuller truth would clarify the mismatch.",
+      "snippet_id": "S3-015-SN0021"
+    },
+    {
+      "quote": "makes plans one week at a time",
+      "kind_of_signal": [
+        "Behavioral Red Flag"
+      ],
+      "unes_traits": [
+        "Attachment-low"
+      ],
+      "unmet_need": [
+        "Safety",
+        "Connection"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [
+        "Is unreliable or hard to pin down",
+        "Seems uninterested in you"
+      ],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "none",
+      "reasoning": "Short-term planning is not abusive, but it does not meet her need for steadiness. In this relationship it points to him staying only lightly attached.",
+      "snippet_id": "S3-015-SN0022"
+    },
+    {
+      "quote": "I’ve been treating that as him being careful",
+      "kind_of_signal": [
+        "Internal Red Flag"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Reality",
+        "Safety"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "none",
+      "reasoning": "She frames his distance in the kindest possible terms. That is understandable, but it keeps her hoping when his behavior has already answered part of the question.",
+      "snippet_id": "S3-015-SN0023"
+    },
+    {
+      "quote": "sign up for the summer retreat by myself",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Agency",
+        "Connection"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "community retreat practice",
+      "reasoning": "The final decision is concrete and hers to make. It shows the practical consequence of the mismatch: whether to stop organizing her plans around his uncertainty.",
+      "snippet_id": "S3-015-SN0024"
+    }
+  ],
+  "zone": "Mismatch",
+  "presentation": "none",
+  "prompt_version": "v5",
+  "model": "gpt-5.5",
+  "validation_warnings": [],
+  "repetition_warnings": []
+}

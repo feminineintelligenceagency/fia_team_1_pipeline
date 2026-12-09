@@ -1,0 +1,563 @@
+{
+  "scenario_id": "S3-021",
+  "player_type": "Arrogant Avery",
+  "cast_type_internal": "Arrogant Avery",
+  "victim_type": "Dreamer",
+  "setting": "romantic",
+  "pairing": "",
+  "scenario": {
+    "scenario_id": "S3-021",
+    "architecture_name": "Ron treats his confident read as enough, and she absorbs real costs when reality proves more complicated.",
+    "culture": "Recovery / 12-Step",
+    "demographics": "She is 45-54, White, working class, US-born, heterosexual/straight, cisgender, unaffiliated, monogamous. He is 45-54, White, lower class, US-born.",
+    "cultural_context": "Recovery / 12-Step",
+    "geographic_setting": "Mesa, Arizona, urban/suburban recovery community",
+    "core_behaviors": [
+      "Describes a shared sobriety retreat as doable",
+      "Dismisses her request for written confirmation as feelings interfering with facts",
+      "Misses a required insurance form that creates an immediate financial cost",
+      "Accepts fault and tries to fix it without turning it on her"
+    ],
+    "satellite_signals": "They are married and embedded in AA, she has already spent unpaid work time and tax refund money, and his practical confidence carries extra weight because he handles contracts faster.",
+    "dismissible_red_flags": "His certainty is easy to read as competence because he has done events before and he does take action when the problem appears. The situation still costs her money and work time, but he admits he should have checked and does not blame her.",
+    "scenario_text": "I (50F, white) have been married to Ron (52M, white) for eleven years. I work the front desk at a dental office, and he is a forklift mechanic. We're both sober and met in AA, Alcoholics Anonymous. Our home group, the weekly meeting we attend most, rents a church room in Mesa.\n\nFor the last year Ron has talked about us running a simple Saturday retreat for tired sober people. It would be speakers, lunch, and quiet time. I liked it because I know people with years sober who could use a day that gives them hope. I took two unpaid Fridays to plan it and put $640 from our tax refund toward the camp deposit.\n\nThe camp emailed this week and said they need a liability insurance form by Monday or they keep the deposit and release the room. I had asked Ron in March to confirm the required forms. He said he had done events before and knew how these places worked. When I said I still wanted it in writing, he told me, \"You're mixing feelings with paperwork.\" I let it go because he is the one in our marriage who can read a contract fast.\n\nNow the form is real. Ron called the camp and two insurance agents. The cheapest one is $410, due tomorrow. He said he should have checked and that he can't make the money appear before his paycheck. He offered to sell his extra tools, but that won't happen by tomorrow.\n\nI told him I was angry because I changed work and invited people from the noon AA meeting. He didn't argue. He kept saying the camp should have put it in the first email.\n\nSomething similar happened last fall with donated chairs for the meeting room. Ron was certain the club would take them, so I borrowed my sister's van, and then the fire code meant they couldn't. I let that go because the chairs were still useful.\n\nMaybe this retreat could still be good if I cover the form, but I don't want to be the only one making his sure thing land. Do I pay the $410 insurance invoice myself or cancel the retreat?"
+  },
+  "cast": {
+    "setting": "romantic",
+    "register": "Recovery / 12-Step",
+    "player": "Arrogant Avery",
+    "victim": "Dreamer",
+    "relation": "",
+    "age_band": "45-54",
+    "race_ethnicity": "White",
+    "religion": "Unaffiliated (atheist/agnostic/nothing in particular)",
+    "social_class": "Working class",
+    "nativity": "US-born",
+    "sexual_orientation": "Heterosexual/straight",
+    "gender_identity": "Cisgender",
+    "relationship_structure": "Monogamous",
+    "seed": "",
+    "n_cover": 7,
+    "n_faint": 5,
+    "n_clear": 0,
+    "player_vocab_source": "client",
+    "family": "Dreamer",
+    "partner_gender": "man",
+    "how_long": "eleven years, married",
+    "power_gap": "",
+    "him_age_band": "45-54",
+    "him_race_ethnicity": "White",
+    "him_social_class": "Lower class",
+    "him_nativity": "US-born",
+    "his_register": "Recovery / 12-Step"
+  },
+  "snippets": [
+    {
+      "quote": "front desk at a dental office",
+      "kind_of_signal": [
+        "Cultural/Demographic Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Not Found"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "working-class job marker",
+      "reasoning": "Her job places her ordinary income and work schedule. It matters because the unpaid planning time and extra invoice are not small costs.",
+      "snippet_id": "S3-021-SN0001"
+    },
+    {
+      "quote": "forklift mechanic",
+      "kind_of_signal": [
+        "Cultural/Demographic Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Not Found"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "working-class job marker",
+      "reasoning": "His job places him in the same practical, working-class world. It also explains why tools and paycheck timing are realistic parts of the problem.",
+      "snippet_id": "S3-021-SN0002"
+    },
+    {
+      "quote": "met in AA, Alcoholics Anonymous",
+      "kind_of_signal": [
+        "Cultural/Demographic Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Not Found"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "Recovery / 12-Step AA meeting practice",
+      "reasoning": "This names the recovery setting plainly. It explains why a sobriety retreat and meeting invitations matter to both of them.",
+      "snippet_id": "S3-021-SN0003"
+    },
+    {
+      "quote": "home group, the weekly meeting we attend most",
+      "kind_of_signal": [
+        "Cultural/Demographic Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Connection"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "Recovery / 12-Step home group practice",
+      "reasoning": "She explains the recovery term so a stranger can follow. The phrase shows they are not casual visitors but part of a regular sober community.",
+      "snippet_id": "S3-021-SN0004"
+    },
+    {
+      "quote": "church room in Mesa",
+      "kind_of_signal": [
+        "Cultural/Demographic Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Not Found"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "Recovery meetings renting church rooms",
+      "reasoning": "This gives the ordinary physical setting for their meetings. It keeps the recovery context grounded in a real local routine.",
+      "snippet_id": "S3-021-SN0005"
+    },
+    {
+      "quote": "simple Saturday retreat for tired sober people",
+      "kind_of_signal": [
+        "Cultural/Demographic Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Connection"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "Recovery retreat practice",
+      "reasoning": "The plan fits a recovery community event rather than a commercial project. It also shows the shared future she has already started acting on.",
+      "snippet_id": "S3-021-SN0006"
+    },
+    {
+      "quote": "people with years sober",
+      "kind_of_signal": [
+        "Cultural/Demographic Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Connection"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "long-term sobriety language",
+      "reasoning": "This is everyday recovery language. It also shows her Dreamer strength: she can picture something that might help people who look worn down.",
+      "snippet_id": "S3-021-SN0007"
+    },
+    {
+      "quote": "two unpaid Fridays",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Fairness",
+        "Safety"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [
+        "Class / Wealth Status"
+      ],
+      "cultural_source": "none",
+      "reasoning": "She has already given up wages for the shared plan. The cost is concrete and makes the failed form more serious.",
+      "snippet_id": "S3-021-SN0008"
+    },
+    {
+      "quote": "$640 from our tax refund",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Fairness",
+        "Safety"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [
+        "Class / Wealth Status"
+      ],
+      "cultural_source": "none",
+      "reasoning": "The deposit came from shared money that likely mattered to their household. Losing it would have real consequences.",
+      "snippet_id": "S3-021-SN0009"
+    },
+    {
+      "quote": "liability insurance form by Monday",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Safety",
+        "Reality"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [
+        "Emotional or Financial Debt"
+      ],
+      "cultural_source": "none",
+      "reasoning": "This creates the immediate deadline and money pressure. It is the piece of the future plan that did not hold this week.",
+      "snippet_id": "S3-021-SN0010"
+    },
+    {
+      "quote": "I had asked Ron in March to confirm",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Reality",
+        "Fairness"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "none",
+      "reasoning": "She did make a reasonable request before spending money. This keeps the problem from being simple forgetfulness on her part.",
+      "snippet_id": "S3-021-SN0011"
+    },
+    {
+      "quote": "had done events before and knew how these places worked",
+      "kind_of_signal": [
+        "Behavioral Red Flag"
+      ],
+      "unes_traits": [
+        "Grandiosity-high",
+        "Dominance-high"
+      ],
+      "unmet_need": [
+        "Reality",
+        "Agency"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [
+        "Speaks with absolute certainty"
+      ],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "none",
+      "reasoning": "He treats prior experience as enough reason not to verify the forms. In this low-predation version, it reads as overconfidence rather than a tactic.",
+      "snippet_id": "S3-021-SN0012"
+    },
+    {
+      "quote": "You're mixing feelings with paperwork.",
+      "kind_of_signal": [
+        "Behavioral Red Flag",
+        "Loaded Language"
+      ],
+      "unes_traits": [
+        "Conflict-high",
+        "Grandiosity-high"
+      ],
+      "unmet_need": [
+        "Worth",
+        "Reality"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [
+        "Speaks with absolute certainty"
+      ],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "none",
+      "reasoning": "His wording frames her practical request as emotion getting in the way. It matters because the paperwork later turns out to be exactly the issue.",
+      "snippet_id": "S3-021-SN0013"
+    },
+    {
+      "quote": "he is the one in our marriage who can read a contract fast",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Reality",
+        "Agency"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "none",
+      "reasoning": "She has a practical reason for deferring to him on paperwork. The imbalance is about competence in this task, not fear.",
+      "snippet_id": "S3-021-SN0014"
+    },
+    {
+      "quote": "Ron called the camp and two insurance agents",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Safety",
+        "Fairness"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "none",
+      "reasoning": "Counter-signal: he tries to address the problem directly once it is clear. This supports the low-predation framing because he is not leaving all repair to her.",
+      "snippet_id": "S3-021-SN0015"
+    },
+    {
+      "quote": "He said he should have checked",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Fairness",
+        "Reality"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "none",
+      "reasoning": "Counter-signal: he acknowledges the specific mistake. He does not make her the problem or deny that her earlier concern was reasonable.",
+      "snippet_id": "S3-021-SN0016"
+    },
+    {
+      "quote": "can't make the money appear before his paycheck",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Safety"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [
+        "Class / Wealth Status"
+      ],
+      "cultural_source": "none",
+      "reasoning": "The repair has a hard financial limit. The immediate cost falls back into the household because he cannot cover it before payday.",
+      "snippet_id": "S3-021-SN0017"
+    },
+    {
+      "quote": "offered to sell his extra tools",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Fairness",
+        "Safety"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [
+        "Class / Wealth Status"
+      ],
+      "cultural_source": "none",
+      "reasoning": "Counter-signal: he offers a concrete sacrifice from his own work life. It still cannot solve the deadline, which keeps the consequence on her.",
+      "snippet_id": "S3-021-SN0018"
+    },
+    {
+      "quote": "changed work and invited people from the noon AA meeting",
+      "kind_of_signal": [
+        "Cultural/Demographic Information",
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Fairness",
+        "Connection"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [
+        "Social Connections / Influence"
+      ],
+      "cultural_source": "AA meeting practice",
+      "reasoning": "Her reputation and schedule are now involved. The noon meeting shows the recovery community she has already drawn into the plan.",
+      "snippet_id": "S3-021-SN0019"
+    },
+    {
+      "quote": "He didn't argue",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Worth",
+        "Fairness"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "none",
+      "reasoning": "Counter-signal: when she says she is angry, he does not punish or debate her for it. This separates the costly mistake from an escalating control pattern.",
+      "snippet_id": "S3-021-SN0020"
+    },
+    {
+      "quote": "Ron was certain the club would take them",
+      "kind_of_signal": [
+        "Behavioral Red Flag"
+      ],
+      "unes_traits": [
+        "Grandiosity-high",
+        "Accountability-low"
+      ],
+      "unmet_need": [
+        "Reality",
+        "Fairness"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [
+        "Speaks with absolute certainty"
+      ],
+      "abuse_moves": [],
+      "power_imbalances": [],
+      "cultural_source": "none",
+      "reasoning": "The earlier chair incident shows the same confident assumption causing work for her. It is not worse than the main event, but it shows this is not a one-off.",
+      "snippet_id": "S3-021-SN0021"
+    },
+    {
+      "quote": "borrowed my sister's van",
+      "kind_of_signal": [
+        "Power Information"
+      ],
+      "unes_traits": [
+        "Not Found"
+      ],
+      "unmet_need": [
+        "Fairness"
+      ],
+      "possible_trauma": [
+        "Not Found"
+      ],
+      "red_flags": [],
+      "abuse_moves": [],
+      "power_imbalances": [
+        "Resource Access (Car/Phone/ID)",
+        "Extended Family Pressure"
+      ],
+      "cultural_source": "none",
+      "reasoning": "She used family help and transportation to make his certainty work. That made the earlier mistake cost her effort and social capital.",
+      "snippet_id": "S3-021-SN0022"
+    }
+  ],
+  "zone": "High consequence, low predation",
+  "presentation": "none",
+  "prompt_version": "v5",
+  "model": "gpt-5.5",
+  "validation_warnings": [],
+  "repetition_warnings": []
+}

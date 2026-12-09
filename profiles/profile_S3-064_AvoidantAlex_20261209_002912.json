@@ -1,0 +1,147 @@
+{
+  "scenario_metadata": {
+    "scenario_id": "S3-064",
+    "setting": "romantic",
+    "target_register": "Recovery / 12-Step",
+    "player_type": "No player (Mismatch)",
+    "victim_type": "Leader",
+    "pairing": "",
+    "vocabulary_source": "client"
+  },
+  "primary_metaphors": [
+    "Distance-as-the-Cure-for-Closeness",
+    "Independence-as-Survival",
+    "Intimacy-as-Engulfment",
+    "Warmth-as-Rationed-Resource",
+    "Commitment-as-Trap"
+  ],
+  "player_canon_metaphors": [],
+  "victim_voice_principles": {
+    "voice principle": [
+      "She uses words about deciding, getting things done, and who's responsible. When she explains a problem, she usually gets to the decision that needs making.",
+      "She rarely asks someone to take over for her. When she wants reassurance, she's more likely to ask how a decision came across than to say she needs someone in her corner.",
+      "When she's angry, she gets specific about what was decided, who did what, and where she thinks it went wrong. The strength of the feeling comes through in how hard she presses the point.",
+      "She describes herself through what she decided and what she took responsibility for. She uses I readily when she's explaining who made the call, including when it went badly.",
+      "She talks about people in terms of what she can count on them to do. When she wants people to get behind a plan, she makes it easy to see where they'd fit and why their part matters.",
+      "She tends to give her conclusion early and fill in the reasons as she goes. Her follow-up questions lean toward who can do what and when a decision has to be made."
+    ],
+    "strength": [
+      "She can tell a group what needs deciding before everyone gets lost in the details.",
+      "She'll make the call when waiting for certainty would leave everyone stuck.",
+      "She gets people behind a plan by showing them what their own part would accomplish.",
+      "She notices when everyone is counting on a piece of work that nobody has agreed to do.",
+      "She keeps people working toward what they agreed to do when the first approach falls through.",
+      "She tells people when a decision was hers and stays to sort out what went wrong."
+    ],
+    "blind spot": [
+      "She gives someone credit for taking work off her hands and gives less thought to how much they now get to decide.",
+      "She looks for what's getting in the group's way and takes for granted that the person helping her lead is working toward the same thing.",
+      "She explains away things that surprise her about someone once she's sure she knows what they're like.",
+      "She assumes someone people listen to has already shown they know what they're doing.",
+      "She takes the person who answers for a decision to be the person who made it.",
+      "She gives someone credit for saying something straight and lets the put-down pass as part of getting to the point."
+    ]
+  },
+  "manipulation_vocabulary": [],
+  "victim_voice": [
+    {
+      "her_language": "My lease is up Friday and his answer about moving in together was still 'we'll see.' So I decided, and signed for a place I can pay for myself. He says I blindsided him.",
+      "statement_kind": "strength",
+      "metaphor": "baseline (no metaphor)",
+      "expert_notices": "Strength: She'll make the call when waiting for certainty would leave everyone stuck. She has a firm deadline and an affordable option."
+    },
+    {
+      "her_language": "My boyfriend says the seller walking away killed our chance to buy the shop. I called the owner about leasing it instead. We can still run the place.",
+      "statement_kind": "strength",
+      "metaphor": "baseline (no metaphor)",
+      "expert_notices": "Strength: She keeps people working toward what they agreed to do when the first approach falls through. Leasing could let them do the same work without buying it."
+    },
+    {
+      "her_language": "My friend said she'd be no use on the tenants' complaint and wanted out. I told her the upstairs neighbors only talk to her, and without their accounts we don't have a case.",
+      "statement_kind": "strength",
+      "metaphor": "baseline (no metaphor)",
+      "expert_notices": "Strength: She gets people behind a plan by showing them what their own part would accomplish. It gives her a manageable contribution that makes use of trust she has already built."
+    },
+    {
+      "her_language": "My husband said to wait and see if they'd renew both our contracts. The benefits enrollment closed that day. I signed myself up instead of leaving it to his guess.",
+      "statement_kind": "strength",
+      "metaphor": "baseline (no metaphor)",
+      "expert_notices": "Strength: She'll make the call when waiting for certainty would leave everyone stuck. She had a real opportunity to enroll and a firm deadline."
+    },
+    {
+      "her_language": "Dad says the house goes on the market this week. My brothers are picking agents. I stopped them and asked who could take him in. We need that decision first.",
+      "statement_kind": "strength",
+      "metaphor": "baseline (no metaphor)",
+      "expert_notices": "Strength: She can tell a group what needs deciding before everyone gets lost in the details. They need somewhere for Dad to live before acting on the sale."
+    },
+    {
+      "her_language": "My boss said the client would hear from us before we cut the service. Nobody had agreed to make the call. Who's responsible for telling them now?",
+      "statement_kind": "strength",
+      "metaphor": "baseline (no metaphor)",
+      "expert_notices": "Strength: She notices when everyone is counting on a piece of work that nobody has agreed to do. The client can’t act on information nobody has agreed to give them."
+    }
+  ],
+  "community_vocabulary": [
+    {
+      "snippet": "Where two or more are gathered",
+      "type": "phrase",
+      "translation": "Biblical reference often used in AA context for fellowship"
+    },
+    {
+      "snippet": "I'm sponsoring [number] guys",
+      "type": "phrase",
+      "translation": "He sponsors other men in program — service-work signal"
+    },
+    {
+      "snippet": "You're an alcoholic too — you should go to meetings",
+      "type": "phrase",
+      "translation": "He's diagnosing you with addiction to control your behavior or deflect from his"
+    },
+    {
+      "snippet": "I'm 30 days sober",
+      "type": "phrase",
+      "translation": "Recent sobriety — major early milestone"
+    },
+    {
+      "snippet": "Living amends",
+      "type": "phrase",
+      "translation": "Ongoing changed behavior as amends rather than verbal apology"
+    },
+    {
+      "snippet": "I'm working on it",
+      "type": "phrase",
+      "translation": "Vague program-work claim — watch whether actual work happens"
+    },
+    {
+      "snippet": "What's your higher power?",
+      "type": "question",
+      "translation": "Direct probe for your specific conception of God-as-you-understand"
+    },
+    {
+      "snippet": "I'm doing better than I was",
+      "type": "phrase",
+      "translation": "Comparative recovery framing — watch baseline"
+    },
+    {
+      "snippet": "One day at a time",
+      "type": "phrase",
+      "translation": "Core AA slogan"
+    },
+    {
+      "snippet": "I'm just white-knuckling it",
+      "type": "phrase",
+      "translation": "He's sober but not doing program work — fragile sobriety"
+    },
+    {
+      "snippet": "I need someone who's also doing their work",
+      "type": "phrase",
+      "translation": "He wants similarly recovery-engaged partner"
+    },
+    {
+      "snippet": "I'm in long-term recovery",
+      "type": "phrase",
+      "translation": "Significant sobriety duration"
+    }
+  ],
+  "his_community_vocabulary": []
+}

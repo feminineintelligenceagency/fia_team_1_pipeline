@@ -1,0 +1,276 @@
+{
+  "scenario_metadata": {
+    "scenario_id": "S3-070",
+    "setting": "romantic",
+    "target_register": "Polyamorous",
+    "player_type": "Blunt Bailey",
+    "victim_type": "Rebel",
+    "pairing": "",
+    "vocabulary_source": "client"
+  },
+  "primary_metaphors": [
+    "Attention-as-Single-Deep-Channel",
+    "Sensory-Input-as-Unfiltered",
+    "Detail-as-Prior-to-Gestalt",
+    "Communication-as-Literal-Exchange",
+    "Social-World-as-Foreign-System-to-Decode",
+    "Care-as-Action-Rather-Than-Display"
+  ],
+  "player_canon_metaphors": [
+    {
+      "metaphor": "Detail-as-Prior-to-Gestalt",
+      "lakoff": "A SITUATION IS A STRUCTURE ASSEMBLED FROM PARTS",
+      "description": "Conceptualizes the world as assembled from particulars rather than resolved from wholes - the specifics come first and the big picture is built up out of them, rather than a gist arriving first and details filling in afterward. This is weak central coherence experienced from the inside: the parts ar"
+    },
+    {
+      "metaphor": "Attention-as-Single-Deep-Channel",
+      "lakoff": "ATTENTION IS A TUNNEL",
+      "description": "Conceptualizes attention as one bright tunnel rather than a distributed floodlight - engagement means being fully inside a single channel of interest or activity, and being pulled out of it is costly and disorienting rather than a simple redirection. This is monotropism: a small number of interests "
+    },
+    {
+      "metaphor": "Social-World-as-Foreign-System-to-Decode",
+      "lakoff": "THE SOCIAL WORLD IS A FOREIGN LANGUAGE",
+      "description": "Conceptualizes social interaction as a foreign system whose rules must be consciously learned and applied rather than intuited in real time - reading a room, inferring subtext, and tracking unspoken expectation are effortful decoding tasks rather than automatic perception. The drive toward explicit "
+    },
+    {
+      "metaphor": "Sensory-Input-as-Unfiltered",
+      "lakoff": "SENSORY EXPERIENCE IS A DRAW ON A SCARCE SUPPLY OF ATTENTION",
+      "description": "Conceptualizes sensory and environmental input as arriving at full strength without a filter that turns down the irrelevant - sounds, textures, lights, and changes come in raw and loud rather than pre-attenuated into background. This grounds the need for predictability and routine in something physi"
+    },
+    {
+      "metaphor": "Communication-as-Literal-Exchange",
+      "lakoff": "COMMUNICATION IS AN EXCHANGE OF EXPLICIT OBJECTS",
+      "description": "Conceptualizes communication as the exchange of explicit literal content rather than as layered implication - meaning is what is actually said, and information not stated is genuinely not transmitted. This follows from the effortful, non-automatic decoding of subtext: the literal channel is the reli"
+    },
+    {
+      "metaphor": "Care-as-Action-Rather-Than-Display",
+      "lakoff": "LOVE IS WORK PERFORMED FOR A PARTNER",
+      "description": "Conceptualizes love as expressed through doing, fixing, sharing interests, and reliable practical support rather than through the conventional displays of affect, verbal affirmation, and emotional mirroring. The affective empathy is present internally but its expression does not take the expected so"
+    }
+  ],
+  "victim_voice_principles": {
+    "voice principle": [
+      "She uses challenging questions more than statements of feeling: who decided, why, and what it would have accomplished.",
+      "She has few warm or connective words. She rarely says she misses, needs or relies on anyone.",
+      "A strong feeling comes out as irritation, a dry remark, or an argument. She doesn't name hurt.",
+      "She reports what someone said to her and then what she said back or did next. The comeback or the action carries her opinion.",
+      "She talks about herself through what she decided and did on her own. She doesn't ask whether she was right.",
+      "Her attitude is in her wording. She is dry and pointed: \"apparently\", \"that's what they told me, anyway\", a question she already knows the answer to, or the exact thing she said back. She doesn't apologise or soften."
+    ],
+    "strength": [
+      "She wants to know who made the rule.",
+      "She notices who gets an exception.",
+      "She means it when she says people can do what they want.",
+      "She'll call someone out when everyone else lets it pass.",
+      "She'd rather solve a problem herself than be checked up on.",
+      "She'll keep arguing after she gets what she asked for."
+    ],
+    "blind spot": [
+      "She can hand over small decisions and still feel like each one was hers.",
+      "She questions everybody's version until it's his.",
+      "She hears concern as somebody deciding for her.",
+      "She gives someone extra credit for seeing things the way she does.",
+      "She trusts bluntness more than tact.",
+      "She admires a big risk and skips over who's taking it."
+    ]
+  },
+  "manipulation_vocabulary": [
+    {
+      "tell_mechanism": "needs-notice-for-changes",
+      "his_language": "I don't like it when you change plans the day before. It's not that I don't want to see your friends. I just can't rearrange my brain that fast.",
+      "her_experience": "He got really quiet when I asked if my sister could join our Saturday hike, and then gave me this whole explanation about brain rearranging. I was annoyed at first because it felt so inflexible. But he never said no, he just said he needed more notice. Still feels like a lot sometimes.",
+      "expert_notices": "SURFACE: rigid, controlling, resists spontaneity, resembles Domineering Devin. CAUSE: monotropic attention and weak central coherence; a change requires rebuilding the whole mental model, not just swapping one component. DISCRIMINATOR: he states his capacity limit as his own constraint, not her behavior being wrong, and he ultimately accommodates.",
+      "signal_strength": "not applicable (no predation)",
+      "phase": "relational"
+    },
+    {
+      "tell_mechanism": "verbal-shutdown",
+      "his_language": "I'm going to be quiet now. I'm not mad. I'm not leaving. I just can't talk anymore tonight. My words are gone.",
+      "her_experience": "He went silent in the middle of a conversation about our trip and I thought I'd done something wrong. He wasn't shutting me out. He was just out of battery. He sat next to me the whole time and held my hand. He wasn't going anywhere, he just couldn't make sentences.",
+      "expert_notices": "SURFACE: withdrawal, stonewalling, emotional shutdown, resembles Avoidant Alex or Neglectful Nico. CAUSE: sensory/cognitive overload; verbal processing fails while presence remains. DISCRIMINATOR: he stayed physically present, offered non-verbal contact, and pre-emptively clarified it wasn't about her, with no pattern of abandonment.",
+      "signal_strength": "not applicable (no predation)",
+      "phase": "relational"
+    },
+    {
+      "tell_mechanism": "social-recovery-day",
+      "his_language": "I'm not going to your thing on Saturday. I need the day alone. Not from you, just from people. You should still go. Bring me back one of those cookies you like.",
+      "her_experience": "He said he wasn't coming to my friend's birthday and I was hurt. But he wasn't rejecting me, he was rejecting the party. He wanted me to go, wanted me to bring him a cookie, and was completely fine with me going alone. He's not isolating me, he's just pacing his own social battery.",
+      "expert_notices": "SURFACE: withdrawing, unsupportive, doesn't prioritize her events, resembles Avoidant Alex. CAUSE: sensory/social load management; alone time is recovery, not avoidance of her. DISCRIMINATOR: zero objection to her going, genuine interest in her experience (cookie request), no guilt-tripping or extraction of caretaking for his absence.",
+      "signal_strength": "not applicable (no predation)",
+      "phase": "relational"
+    },
+    {
+      "tell_mechanism": "notices-errors-holds-back",
+      "his_language": "Your friend kept saying 'ironic' when she meant 'unlucky.' I didn't say anything because you told me not to. But it was bugging me the whole time.",
+      "her_experience": "He told me he'd been silently tracking my friend's grammar errors all night and I was mortified. But he didn't correct her. He did what I asked. He just wanted me to know he was trying. That's not controlling, that's him reporting on his own behavior like a log file.",
+      "expert_notices": "SURFACE: pedantic, judgmental, socially superior, resembles Arrogant Avery. CAUSE: detail orientation and pattern-noticing as baseline (weak central coherence), not evaluation of her friend's worth. DISCRIMINATOR: he followed the explicit rule not to correct, reported his compliance without resentment, and showed zero contempt.",
+      "signal_strength": "not applicable (no predation)",
+      "phase": "relational"
+    },
+    {
+      "tell_mechanism": "sustained interest (perseveration as draw)",
+      "his_language": "You said you loved that author, so I read all nine of her books and the biography. I wanted to be able to talk about it with you properly.",
+      "her_experience": "When something captures him he goes all the way in and stays there, and lately a lot of that focus has been my interests. He read nine books because I mentioned one author. The depth and the staying-power of his attention is unlike anyone I've dated.",
+      "expert_notices": "Attention-as-Single-Deep-Channel + Goal-Persistence9/perseveration: deep, sustained, lasting focus (on her interests here) as a genuine draw; the staying-power is real, not a love-bomb that evaporates. Same perseveration becomes the boundary-lock-on engine later. She reads unprecedented depth of attention.",
+      "signal_strength": "not applicable (no predation)",
+      "phase": ""
+    },
+    {
+      "tell_mechanism": "request-taken-literally",
+      "his_language": "You said you wanted to do the museum on your own this afternoon. So I'm not going to text or check on you, because you said you wanted to be alone.",
+      "her_experience": "I went out for a solo museum day and he didn't send a single text for six hours to see how I was doing or say he missed me. I felt completely forgotten, like out of sight, out of mind. But when I got home, he had cooked my favorite meal because he knew I'd be tired. He just took my boundary completely literally.",
+      "expert_notices": "SURFACE: indifferent, neglectful, lacks protective instinct, resembles Nico. CAUSE: literal communication combined with high trust (Trust8), respecting her explicit words without projecting insecurity. DISCRIMINATOR: total lack of jealousy or passive-aggression; his complete silence was a conscious act of respect for her stated need, followed by practical care upon her return.",
+      "signal_strength": "not applicable (no predation)",
+      "phase": "relational"
+    },
+    {
+      "tell_mechanism": "oversteps a line (boundary-violation-surface)",
+      "his_language": "I read the texts with your sister on your phone while you showered. It was just there and I wanted to know how it ended. Was that not okay?",
+      "her_experience": "He did something that crossed a line, read a private conversation, and the unnerving part was he genuinely didn't seem to register it as a violation until he saw my face. It wasn't sneaky, weirdly, he told me openly, but it still landed as a real overstep.",
+      "expert_notices": "Boundary-violation-SURFACE (DISCRIMINATOR 8 setup): crossing a clear line, which is heavily predator-coded. The non-predatory markers even here: he discloses it openly (no concealment, Deception0), genuinely didn't PERCEIVE the boundary (Social-World-as-Foreign-System), asks 'was that not okay?' The violation is real and lands as one. Resolution in the next row.",
+      "signal_strength": "not applicable (no predation)",
+      "phase": ""
+    },
+    {
+      "tell_mechanism": "silent-while-absorbed",
+      "his_language": "I'm not saying anything because I'm thinking about that moss we saw on our walk. I'm still here with you.",
+      "her_experience": "We were driving home and he didn't say a single word for an hour, just stared straight ahead. I felt this horrible, creeping anxiety that he was furious with me or pulling away. When we parked, I asked what was wrong and he just calmly said he was thinking about moss. He had no idea I was sitting there spiraling.",
+      "expert_notices": "SURFACE: silent treatment, emotional freezing, creates distance, resembles Alex's avoidance. CAUSE: monotropic absorption where an internal interest completely occupies his cognitive bandwidth. DISCRIMINATOR: there is no underlying anger, punishment, or withholding dynamic; he is entirely content, assumes they are safely sharing space, and answers her immediately when prompted.",
+      "signal_strength": "not applicable (no predation)",
+      "phase": "relational"
+    },
+    {
+      "tell_mechanism": "needs-visual-order",
+      "his_language": "The cabinets have to be shut all the way until they click. If they're left open it bothers me every time I walk past.",
+      "her_experience": "He followed me around the kitchen closing the cabinets I left open, telling me they block the 'pathway line' if they don't click shut. It felt so incredibly petty and controlling, like he was grading my housekeeping. But he does it because visual clutter and broken lines literally make his brain feel disorganized and anxious.",
+      "expert_notices": "SURFACE: nitpicky, micromanages her physical movements, resembles Devin's domestic control. CAUSE: detail-before-whole processing where small environmental anomalies disrupt his internal regulation. DISCRIMINATOR: he is apologetic about his sensitivity and does not yell or punish her; he simply fixes the visual environment himself to restore his own comfort.",
+      "signal_strength": "not applicable (no predation)",
+      "phase": "relational"
+    },
+    {
+      "tell_mechanism": "announces-instead-of-asking",
+      "his_language": "I invited Dave from work to have dinner with us, he's into the same database stuff I'm studying. He'll be here at six.",
+      "her_experience": "He just text-dumped me that his coworker was coming over for dinner in an hour because they both like databases. No asking if I was tired, no checking if we had enough food. It felt so incredibly entitled and self-centered. But when they got here, Bailey did all the cooking and cleaning himself, he just literally didn't realize dinner required an emotional consultation.",
+      "expert_notices": "SURFACE: inconsiderate, makes unilateral domestic decisions, resembles Devin's entitlement. CAUSE: social world processed via literal mechanics rather than implicit partnership protocols. DISCRIMINATOR: zero expectation that she should play hostess or clean up after his guest; when she explained why an hour's notice hurts her schedule, he immediately owned the mistake and felt deep shame.",
+      "signal_strength": "not applicable (no predation)",
+      "phase": "relational"
+    },
+    {
+      "tell_mechanism": "info-dump-as-sharing",
+      "his_language": "You asked why the sidewalk was cracking, so I looked it up, it's how the concrete was mixed. That's why it failed.",
+      "her_experience": "I asked a simple question about our cracked driveway and he talked at me for forty-five minutes straight about the chemistry of concrete. He didn't let me get a word in edgewise. I felt totally talked down to, like he just wanted to lecture me. But he looked so happy sharing it, like he was giving me a precious gift.",
+      "expert_notices": "SURFACE: patronizing, lectures her, self-absorbed monologuing, resembles Avery's arrogance. CAUSE: info-dumping as a primary autistic avenue for intimacy, sharing joy, and connecting via special interests. DISCRIMINATOR: there is no assumption that she is stupid or that he is superior; he is genuinely inviting her into his high-focus mental space as an act of trust.",
+      "signal_strength": "not applicable (no predation)",
+      "phase": "relational"
+    },
+    {
+      "tell_mechanism": "detailed-planning-as-care",
+      "his_language": "I booked the hotels and mapped the gas stops every two hours because that brand has clean bathrooms. We need to leave by six fifteen.",
+      "her_experience": "He planned our weekend road trip down to the exact minute and gas station brand, and got stressed when I wasn't in the car by six fifteen. I felt like I was being managed by a drill sergeant instead of going on a vacation. But he did it all because he knows dirty bathrooms make me anxious, he just went totally overboard mapping it.",
+      "expert_notices": "SURFACE: hyper-controlling, micro-manages her time, rigid schedule, resembles Devin's dominance. CAUSE: detail-before-whole processing combined with using predictability to manage travel anxiety. DISCRIMINATOR: the rigid structure is designed entirely around her known preferences and comfort, not an assertion of authority over her autonomy.",
+      "signal_strength": "not applicable (no predation)",
+      "phase": "relational"
+    }
+  ],
+  "victim_voice": [
+    {
+      "her_language": "My dad says I need his okay to take a job in another state. I'm thirty. Who exactly is asking him to sign off?",
+      "statement_kind": "strength",
+      "metaphor": "baseline (no metaphor)",
+      "expert_notices": "Strength: She wants to know who made the rule. She's an adult making her own employment decision and the employer isn't asking for his approval."
+    },
+    {
+      "her_language": "My boss called the new receptionist sweetheart in front of everybody. Nobody said a word, so I asked him if he'd learned her name yet.",
+      "statement_kind": "strength",
+      "metaphor": "baseline (no metaphor)",
+      "expert_notices": "Strength: She'll call someone out when everyone else lets it pass. He could readily address her by name, and nobody else challenged how he spoke to her."
+    },
+    {
+      "her_language": "My boyfriend says couples should be able to read each other's messages. I reached for his phone and suddenly he believes in privacy. How's that supposed to work?",
+      "statement_kind": "strength",
+      "metaphor": "baseline (no metaphor)",
+      "expert_notices": "Strength: She notices who gets an exception. His response shows a different standard as soon as his own messages are involved."
+    },
+    {
+      "her_language": "The gym dropped my boyfriend's cancellation fee, so he says we're good. I'm still asking why they charge it when the contract says they won't.",
+      "statement_kind": "strength",
+      "metaphor": "baseline (no metaphor)",
+      "expert_notices": "Strength: She'll keep arguing after she gets what she asked for. The contract gives her a concrete reason to challenge the practice after securing the exception."
+    },
+    {
+      "her_language": "My boyfriend's landlord reversed the rent increase after I showed him the lease. My boyfriend wants me to quit while we're ahead. So why did the neighbors upstairs just get the same letter?",
+      "statement_kind": "strength",
+      "metaphor": "baseline (no metaphor)",
+      "expert_notices": "Strength: She'll keep arguing after she gets what she asked for. The same notice is still going to tenants who may have the same agreement."
+    },
+    {
+      "her_language": "My boyfriend doesn't believe me when I say take the offer, since it means living apart. I wouldn't let him pick my job. Why would I get to pick his?",
+      "statement_kind": "strength",
+      "metaphor": "baseline (no metaphor)",
+      "expert_notices": "Strength: She means it when she says people can do what they want. She can make her own plans without trying to make his decision for him."
+    }
+  ],
+  "community_vocabulary": [
+    {
+      "snippet": "Jealousy is just information",
+      "type": "phrase",
+      "translation": "When you're upset about something he did he's telling you the problem is in your head not his behavior"
+    },
+    {
+      "snippet": "NRE",
+      "type": "vocabulary",
+      "translation": "New Relationship Energy — euphoric early-relationship phase in poly framework — obscure acronym"
+    },
+    {
+      "snippet": "This relationship is your growth edge",
+      "type": "phrase",
+      "translation": "He's framing your suffering as a developmental opportunity"
+    },
+    {
+      "snippet": "My primary",
+      "type": "vocabulary",
+      "translation": "He has an existing main partner — usually live-in or married"
+    },
+    {
+      "snippet": "We need to renegotiate our agreements",
+      "type": "phrase",
+      "translation": "He wants to change the rules — usually in his favor"
+    },
+    {
+      "snippet": "My primary and I are looking for a third",
+      "type": "phrase",
+      "translation": "Couple seeking a secondary together"
+    },
+    {
+      "snippet": "My comet",
+      "type": "phrase",
+      "translation": "Specific poly term for occasional long-distance partner — completely obscure"
+    },
+    {
+      "snippet": "That's outside our agreements",
+      "type": "phrase",
+      "translation": "Your concern is being dismissed because it wasn't in the rules"
+    },
+    {
+      "snippet": "I'm only seeing you right now",
+      "type": "phrase",
+      "translation": "Reassurance he's currently focused on you"
+    },
+    {
+      "snippet": "Compersion",
+      "type": "vocabulary",
+      "translation": "Joy at his partner's other relationships — obscure word to outsiders"
+    },
+    {
+      "snippet": "State-of-the-union conversation",
+      "type": "lifestyle marker",
+      "translation": "Scheduled relationship check-in"
+    },
+    {
+      "snippet": "That's mono-normativity",
+      "type": "phrase",
+      "translation": "Direct accusation that her expectations come from oppressive default — obscure framing"
+    }
+  ],
+  "his_community_vocabulary": []
+}
