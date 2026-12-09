@@ -227,3 +227,15 @@ Lauren, 9 Dec: Adrenaline Ainsley is always high consequence (addictive, impulsi
 ## 4w. Gambling the rent is high predation (9 Dec)
 
 Lauren, 9 Dec: gambling the rent money is high predation. S3-053 (Part 1) did exactly that while labelled High consequence, low predation, so it is set aside and rerun from `plans/rerun_9Dec2026.csv`. The Ainsley description now separates the two versions: non-predatory, the cost lands on Ainsley's own money, time and promises and Ainsley owns it; predatory, the addiction takes from her (her money or shared money such as rent, hiding it, guilt and blame to keep her covering). The low-predation zone rule and the checker say the same.
+
+## 4x. Back to early stage (9 Dec)
+
+Lauren, 9 Dec: the point of the set is early-stage posts, and Part 1 had lost it. Of the 18 posts, 9 were married, engaged, living together or two years in (the 6 Dec change had added long marriages to stop every post saying "seven weeks"), and all five Danger posts carried 14 to 23 abuse-move tags, a catalogue of abuse rather than a first sign.
+
+- `tools/make_list.py`: every couple has been together two weeks to six months (nine lengths). The plan files carry the new lengths; no couple, zone or gap changed.
+- Prompt, top: every post is early stage; not married, engaged or living together; each thing the player does has an innocent reading; in the Danger Zone the first one or two moves have just happened. The opening example no longer shows a marriage.
+- Danger Zone rule: one or two abuse moves, early and small; the validator allows at most 3 abuse-move tags and 6 Behavioral Red Flags.
+- Power gap: shown through ages, jobs and what happens, never stated as a fact ("the house and minivan are in his name").
+- Closing question: comes out of the main event, about the player or the relationship; money or a person she has to answer only when that is what the post is about.
+
+Part 1 should be run again in full with this version.

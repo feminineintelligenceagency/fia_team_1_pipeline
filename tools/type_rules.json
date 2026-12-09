@@ -389,18 +389,19 @@
  "zones": {
   "Danger Zone": {
    "meaning": "Something is already being used against her. A neg, a logical fallacy, a punishment, a rule, money or a friend taken: even one small move counts, because the move is what tells abuse from a setup. The player gains from it, she pays.",
-   "post_must": "At least one move from the abuse side of the list (not a snare move), inside a pattern she has seen before; at least one power gap that cuts against her; the cost or the fear is visible in what she does, not named. Each type is dangerous in its own way: the harm comes through this type's own mechanism (Drew through dependence, Charlie through the love bombing and the discard, Noel through need), never as a generic controlling partner.",
-   "post_must_not": "Make the player cartoonish; she still has a reason to stay that a reader can see.",
+   "post_must": "One or two moves from the abuse side of the list (not a snare move), early and small, each with an innocent reading a decent person could give; at most one earlier incident of the same kind; at least one power gap that cuts against her; the cost or the fear is visible in what she does, not named. Each type is dangerous in its own way: the harm comes through this type's own mechanism (Drew through dependence, Charlie through the love bombing and the discard, Noel through need), never as a generic controlling partner.",
+   "post_must_not": "Make the player cartoonish or pile up moves; she still has a reason to stay that a reader can see; the post is not yet a proven case of abuse.",
    "vocab_phase": [
     "relational",
     ""
    ],
    "min_abuse_moves": 1,
-   "max_abuse_moves": 99,
+   "max_abuse_moves": 3,
    "allow_trauma": true,
-   "max_brf": 99,
+   "max_brf": 6,
    "prediction": "gets worse without a change she makes",
-   "needs_non_snare_move": true
+   "needs_non_snare_move": true,
+   "_early_note": "Lauren 9 Dec 2026: the test set is early stage. Danger posts show the first one or two moves, not a catalogue."
   },
   "Snare": {
    "meaning": "The setup for later abuse, nothing used against her yet: love bombing, big gifts, texting all day, taking over tasks she can do, promising a future, giving her a phone or a car, making her need the player, cheering on a bad move of hers as if the player were on her side (Feeding the Weeds). It feels like being chosen. A predator's opening.",

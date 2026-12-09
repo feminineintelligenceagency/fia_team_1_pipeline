@@ -453,11 +453,14 @@ def build_user_message(cast, linguistic_profile_json, allowed_traits, profile_ha
     who_block = ""
     if (cast.get("power_gap") or "").strip():
         who_block += ("\nThere is a LARGE POWER GAP between them: " + cast["power_gap"].strip() + ". "
-                      "It must matter in the post: in what she can and cannot do, what she risks, who "
-                      "others side with. In the Danger Zone the player uses it against her. In a Snare the setup works "
-                      "through the gap: gifts she cannot return, help with money, papers or work, a world she "
-                      "can only enter through the player; on the surface it reads as generosity. In "
-                      "High consequence or Mismatch it still costs her, but the player does not use it against her. "
+                      "It shows through their ages, jobs and backgrounds in the opening line and through "
+                      "what happens: what she can and cannot do, what she risks, who others side with. "
+                      "Never state it as a fact or a list (whose name is on the house, who earns more, "
+                      "who holds the papers); she would not write that. In the Danger Zone the player's first "
+                      "small move lands where the gap gives them leverage. In a Snare the setup works "
+                      "through the gap: help with money, papers or work, a world she can only enter "
+                      "through the player; on the surface it reads as generosity. In High consequence or "
+                      "Mismatch it still costs her, but the player does not use it against her. "
                       "Tag it in power_imbalances with an exact FIA name.\n")
     if (cast.get("partner_gender") or "").strip().lower() == "woman":
         who_block += ("\nThe player in this post is a WOMAN: she and the poster are a lesbian couple. "
