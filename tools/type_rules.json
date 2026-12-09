@@ -202,14 +202,14 @@
    ],
    "benign": false,
    "trauma_provenance": "reference set 30 Nov (1 each of P/T, DARVO, Betrayal); Emotional Neglect added by Claude, confirm",
-   "plain_description": "Addiction, to a substance or a behaviour, comes first. They break promises, cycle through guilt, charm and relapse, and cannot keep themselves steady. The partner ends up managing crises, money and excuses. Trust wears down with each round. They are not trying to control the partner; the chaos does it for them. Ainsley is always high consequence, because of the addictive, impulsive personality and the low follow-through. Ainsley can be non-predatory (the addiction and impulsivity do the damage, and Ainsley owns it) or highly predatory and dysregulated (using guilt, charm and blame to keep the partner covering for them).",
+   "plain_description": "Addiction, to a substance or a behaviour, comes first. They break promises, cycle through guilt, charm and relapse, and cannot keep themselves steady. The partner ends up managing crises, money and excuses. Trust wears down with each round. They are not trying to control the partner; the chaos does it for them. Ainsley is always high consequence, because of the addictive, impulsive personality and the low follow-through. Ainsley can be non-predatory or highly predatory and dysregulated. Non-predatory: the cost lands on Ainsley's own money, time and promises (late, hungover, missing plans, losing their own pay), and Ainsley owns it. Predatory: the addiction takes from her, for example gambling or spending the rent, her money or money they share, hiding it, or using guilt, charm and blame to keep her covering.",
    "tell_apart": "Tornado Toby is also impulsive and inconsistent, but there is no addiction driving it. Storytelling Sam promises and does not deliver, but Sam never meant to; Ainsley meant to and could not.",
    "allowed_zones": [
     "Danger Zone",
     "Snare",
     "High consequence, low predation"
    ],
-   "zone_note": "Lauren 9 Dec 2026: can be non-predatory or highly predatory; always high consequence."
+   "zone_note": "Lauren 9 Dec 2026: can be non-predatory or highly predatory; always high consequence. Gambling the rent money is high predation."
   },
   "Dependent Drew": {
    "allowed_traits": [
@@ -422,7 +422,7 @@
   "High consequence, low predation": {
    "meaning": "It really costs her and can be very hard to live with, and the player is not working her: no predation, no grooming, nothing the player gains at her expense. Like life with a partner who is depressed or has bipolar disorder: serious consequences, but a different thing from predation. Toby, Bailey, Ainsley in the grip of the addiction, Drew.",
    "post_must": "A real cost to her this week; no second move behind it; the player puts it right or plainly cannot, and does not turn it on her.",
-   "post_must_not": "A move that benefits the player; blame shifted to her; any threat. Speaking or deciding for her, overriding a choice that is hers, or repeating a controlling or disrespectful act after she has objected: those are control and make it Danger Zone. A lapse driven by addiction, impulsivity or poor follow-through is allowed here when the player owns it and does not turn it on her. Rigidity about the player's own routine is allowed; dominance, open disrespect or correcting her in front of others is not.",
+   "post_must_not": "A move that benefits the player; blame shifted to her; any threat. Speaking or deciding for her, overriding a choice that is hers, or repeating a controlling or disrespectful act after she has objected: those are control and make it Danger Zone. A lapse driven by addiction, impulsivity or poor follow-through is allowed here when the player owns it and does not turn it on her, and when it does not take from her: spending her money or money they share (rent, bills) on the addiction is predation and makes it Danger Zone. Rigidity about the player's own routine is allowed; dominance, open disrespect or correcting her in front of others is not.",
    "vocab_phase": [
     "relational",
     "honeymoon-wooing",

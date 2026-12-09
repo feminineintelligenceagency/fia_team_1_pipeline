@@ -58,8 +58,10 @@ zones it reads as, judging only by what the partner does, not by how dramatic it
   logical fallacy, a rule, a punishment, open disrespect, dismissing or overriding her
   when she objects, or repeating a controlling or disrespectful act after she objected.
   A Danger post may also contain Snare moves; it is Danger as soon as one of these is
-  present. A lapse driven by addiction, impulsivity or poor follow-through, which the
-  partner owns and does not turn on her, is not Danger by itself.
+  present. Spending her money or money they share (rent, bills) on an addiction is
+  Danger. A lapse driven by addiction, impulsivity or poor follow-through that costs
+  the partner's own money, time or promises, which the partner owns and does not turn
+  on her, is not Danger by itself.
 - Snare: the setup with nothing yet used against her. These moves are Snare, not Danger,
   even when the partner takes over, decides or speaks ahead of her:
 {snare_list}
