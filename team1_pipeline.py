@@ -586,7 +586,7 @@ that fit the community.
 ============================================================
 WHO THIS TYPE IS (FIA's description, in Lauren's words)
 ============================================================
-{NO_PLAYER_BLOCK if no_player(cast) else (rule.get("plain_description", "") + chr(10) + "How to tell this type from the neighbours: " + rule.get("tell_apart", ""))}
+{NO_PLAYER_BLOCK if no_player(cast) else (rule.get("plain_description", "") + chr(10) + "How to tell this type from the neighbours: " + rule.get("tell_apart", "") + ((chr(10) + "What this type mainly leaves her feeling: " + rule["effect_on_her"]) if rule.get("effect_on_her") else ""))}
 
 ============================================================
 THE PLAYER'S ALLOWED TRAITS (the only unes_traits tags permitted on the player)
