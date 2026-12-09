@@ -56,8 +56,10 @@ Then, separately, read the post as a careful reader would and say which of these
 zones it reads as, judging only by what the partner does, not by how dramatic it is:
 - Danger Zone: something is already being used against her: a put-down or a neg, a
   logical fallacy, a rule, a punishment, open disrespect, dismissing or overriding her
-  when she objects, or doing again what she asked them to stop. A Danger post may also
-  contain Snare moves; it is Danger as soon as one of these is present.
+  when she objects, or repeating a controlling or disrespectful act after she objected.
+  A Danger post may also contain Snare moves; it is Danger as soon as one of these is
+  present. A lapse driven by addiction, impulsivity or poor follow-through, which the
+  partner owns and does not turn on her, is not Danger by itself.
 - Snare: the setup with nothing yet used against her. These moves are Snare, not Danger,
   even when the partner takes over, decides or speaks ahead of her:
 {snare_list}
