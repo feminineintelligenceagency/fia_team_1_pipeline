@@ -367,34 +367,16 @@ def place_gaps(c, rows, rng, share=GAP_SHARE):
             r["power_gap"] = "; ".join(notes)
 
 
-# 6 Dec: the test run showed every post at "six or seven weeks" (the prompt's
-# example). How long the couple has been together is now set per post. A Snare
-# is early by definition; the other zones run from months to a long marriage.
-# The traditionalist surface story (a courtship or family step) stays under two years.
-HOW_LONG_EARLY = ["three weeks", "five weeks", "two months", "three months", "four months"]
-HOW_LONG_ANY = ["two months", "five months", "eight months", "a year", "a year and a half",
-                "two years", "three years, living together", "four years, engaged",
-                "six years, married", "eleven years, married", "nineteen years, married"]
-
-
-YEARS = {"a year": 1, "a year and a half": 1.5, "two years": 2, "three years, living together": 3,
-         "four years, engaged": 4, "six years, married": 6, "eleven years, married": 11,
-         "nineteen years, married": 19}
+# 9 Dec (Lauren): the test set is early stage. Every couple has been together a few
+# weeks to a few months, never married, engaged or living together. (6 Dec had added
+# long marriages to break up "seven weeks" everywhere; that lost the point of the set.)
+HOW_LONG_EARLY = ["two weeks", "three weeks", "five weeks", "six weeks", "two months",
+                  "three months", "four months", "five months", "six months"]
 
 
 def place_how_long(rows, rng):
     for r in rows:
-        lo = int(r["age_band"].split("-")[0].rstrip("+"))
-        hi = int(r["age_band"].split("-")[1]) if "-" in r["age_band"] else lo + 10
-        max_years = (lo + hi) / 2 - 18
-        if r["zone"] == "Snare":
-            pool = HOW_LONG_EARLY
-        elif r["family"] == "Traditionalist":
-            pool = HOW_LONG_EARLY + HOW_LONG_ANY[:4]
-        else:
-            pool = HOW_LONG_ANY
-        pool = [p for p in pool if YEARS.get(p, 0) <= max_years] or HOW_LONG_EARLY
-        r["how_long"] = rng.choice(pool)
+        r["how_long"] = rng.choice(HOW_LONG_EARLY)
 
 
 def place_lgbt(rows, rng):
