@@ -239,3 +239,11 @@ Lauren, 9 Dec: the point of the set is early-stage posts, and Part 1 had lost it
 - Closing question: comes out of the main event, about the player or the relationship; money or a person she has to answer only when that is what the post is about.
 
 Part 1 should be run again in full with this version.
+
+## 4y. Danger means early and subtle: a neg, a fallacy (9 Dec)
+
+Lauren, 9 Dec: Danger Zone posts are early and subtle, like a neg or a logical fallacy; the point of the set. The zone rule had widened her examples to "a punishment, a rule, money or a friend taken", and Part 1's Danger posts used surveillance, isolation, economic abuse and threats.
+
+- `tools/fia_tags.json`: new `early_danger_moves`, 42 exact abuse-move names of that kind (logical fallacies, false choices, backhanded compliments, insults hidden as jokes, moving the goalposts, guilt-tripping, twisting what she said and the like). Drafted by Claude from Lauren's examples; edit freely.
+- Danger Zone rule: one or two of those moves, each with an innocent reading; threats, punishment, monitoring, cutting her off, taking her money, insults and rules about her clothes or work are later-stage and not in this set (`early_only`). The validator rejects any other abuse move in a Danger post; all five Part 1 Danger posts would now be rejected.
+- Consistency checker: Danger is described the same way, and every post is also read for "late stage or obvious" (married, engaged, living together, over a year, or already clear abuse); a yes is listed as a problem for a human look.
