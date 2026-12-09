@@ -388,7 +388,7 @@
  },
  "zones": {
   "Danger Zone": {
-   "meaning": "Something small is already being used against her: a neg, a logical fallacy, a twist of what she said, a guilt trip. Even one small move counts, because the move is what tells abuse from a setup. It is early and subtle: she can explain it away, and so could a casual reader. The player gains from it, she pays.",
+   "meaning": "Something small is already being used against her, in its lightest form: a comparison that flatters her, a neg inside a compliment, a fallacy said warmly, a guilt trip that sounds sweet, a romantic gesture that pushes past what she said. On the surface it does not sound like abuse; she may take it as a compliment. The player gains from it, she pays.",
    "post_must": "One or two moves from tools/fia_tags.json early_danger_moves (a neg, a fallacy and the like), small, each with an innocent reading; Snare moves may sit around them. At least one power gap that cuts against her. The cost shows in what she does, not named. The harm comes through this type's own mechanism, never as a generic controlling partner.",
    "post_must_not": "Threats, punishment, monitoring her phone or location, cutting her off from people, taking her money, insults, rules about her clothes or work: these are later-stage abuse and are not in this set. No pile-up of moves; the player is not cartoonish; she has a reason to stay that a reader can see.",
    "vocab_phase": [
@@ -402,7 +402,8 @@
    "prediction": "gets worse without a change she makes",
    "needs_non_snare_move": true,
    "_early_note": "Lauren 9 Dec 2026: the test set is early stage. Danger posts show the first one or two moves, not a catalogue.",
-   "early_only": true
+   "early_only": true,
+   "_lightest_note": "Lauren 9 Dec 2026: really light versions that do not sound like abuse, e.g. comparing her favourably to others, flowers at her work."
   },
   "Snare": {
    "meaning": "The setup for later abuse, nothing used against her yet: love bombing, big gifts, texting all day, taking over tasks she can do, promising a future, giving her a phone or a car, making her need the player, cheering on a bad move of hers as if the player were on her side (Feeding the Weeds). It feels like being chosen. A predator's opening.",

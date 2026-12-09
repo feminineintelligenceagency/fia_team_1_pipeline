@@ -54,9 +54,11 @@ read as consistent, it is consistent. If there are none, return an empty list.
 
 Then, separately, read the post as a careful reader would and say which of these four
 zones it reads as, judging only by what the partner does, not by how dramatic it is:
-- Danger Zone: something small is already being used against her: a neg, a logical
-  fallacy, twisting what she said, a guilt trip, dismissing or overriding her when she
-  objects, or repeating a controlling or disrespectful act after she objected.
+- Danger Zone: something small is already being used against her, often in a form that
+  sounds nice: a comparison that flatters her, a neg inside a compliment, a fallacy said
+  warmly, a sweet-sounding guilt trip, a romantic gesture that pushes past what she said,
+  dismissing or overriding her when she objects, or repeating a controlling or
+  disrespectful act after she objected.
   A Danger post may also contain Snare moves; it is Danger as soon as one of these is
   present. Spending her money or money they share (rent, bills) on an addiction is
   Danger. A lapse driven by addiction, impulsivity or poor follow-through that costs
@@ -72,8 +74,9 @@ zones it reads as, judging only by what the partner does, not by how dramatic it
 Separately, say whether the post is early and subtle, as this set requires: they have
 been together weeks to a few months, and a casual reader could still explain away what
 the partner does. Set "late_or_obvious" to true if they are married, engaged, living
-together or together over a year, or if the post already reads as clear abuse (threats,
-punishment, monitoring, cutting her off from people, taking her money, insults).
+together or together over a year, or if anything the partner does already sounds like
+abuse rather than a nice gesture or an ordinary remark (threats, punishment, monitoring,
+cutting her off from people, taking her money, insults, sexual pressure).
 
 Answer only with JSON:
 {"problems": [{"quote": "...", "problem": "..."}],

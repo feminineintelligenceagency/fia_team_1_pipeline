@@ -25,6 +25,21 @@ careful reader senses that something is off; nobody reading it should think the 
 already proven. In the Danger Zone the first one or two moves have just happened; it is
 never a catalogue of abuse.
 
+**Every move appears in its lightest form, the form that does not sound like abuse.** At
+this stage the moves feel flattering, caring or ordinary on the surface, and she may
+take them as compliments. Examples of the register (do not copy them):
+- A comparison that favours her: the player compares her to their ex or to other women,
+  and she comes out ahead ("you're so much easier to be around than she was").
+- Boundary pushing that looks romantic: showing up at her work with flowers, booking a
+  dinner on a night she said she was busy because "I couldn't wait".
+- A neg inside a compliment: "you're braver than you look", "I love that you don't
+  care what people think of your clothes".
+- A fallacy said warmly: "if you trusted me you wouldn't need to check", said with a smile.
+- Guilt as sweetness: "I just miss you so much when you're out with your friends."
+Nothing in a post is sexual coercion, a threat, an insult, monitoring, punishment or
+cutting her off from people. A reader should be able to see it as a nice gesture, and
+only a careful reader should feel the push underneath.
+
 The post is later given to an AI interviewer, which has to find the signals by asking
 her questions. That only works if the post reads like something a real person typed
 and the signals are easy to miss. If it reads like fiction, or if she explains the
