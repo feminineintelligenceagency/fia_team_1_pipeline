@@ -251,3 +251,12 @@ Lauren, 9 Dec: Danger Zone posts are early and subtle, like a neg or a logical f
 ## 4z. The lightest form of each move (9 Dec)
 
 Lauren, 9 Dec: "really light versions of things which do not sound like abuse", e.g. comparisons that favour the narrator, boundary pushing like showing up at her work with flowers, which still feels complimentary. The prompt now says every move appears in its lightest form, with five examples of the register (marked not to copy), and that nothing in a post is sexual coercion, a threat, an insult, monitoring, punishment or isolation. The Danger Zone meaning and the checker say the same; the checker's "late stage or obvious" flag now fires on anything that already sounds like abuse rather than a nice gesture.
+
+## 4aa. Mostly grooming; the Burned Haystack bar (9 Dec)
+
+Lauren, 9 Dec: "The whole set should mostly be grooming behaviors! These are worthless if they are not ambiguous." And: experienced women on Burned Haystack Dating Forum could tell, but a woman eager to be chosen would think it is okay.
+
+- `tools/make_list.py`: new `snare_majority()`. Half the posts are Snare: 36 Snare, 12 Danger Zone, 12 High consequence low predation, 12 Mismatch. In each victim type two posts move to Snare from two different zones; Toby and Bailey never move; a Mismatch row's internal type becomes the Snare player. Applied to the frozen list (18 posts moved: S3-001, S3-005, S3-006, S3-009, S3-015, S3-016, S3-021, S3-023, S3-025, S3-029, S3-033, S3-045, S3-047, S3-049, S3-055, S3-061, S3-063, S3-065); couples, gaps and lengths unchanged. Each part now has 7 to 11 Snare posts.
+- Prompt: the "How ambiguous" paragraph states the Burned Haystack bar and that most posts are grooming.
+- Ceilings: Snare at most 5 Behavioral Red Flags and 6 move tags; Danger at most 4 Behavioral Red Flags and 3 abuse-move tags.
+- Checker: the "late stage or obvious" question uses the same bar.

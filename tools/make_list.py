@@ -379,6 +379,55 @@ def place_how_long(rows, rng):
         r["how_long"] = rng.choice(HOW_LONG_EARLY)
 
 
+# 9 Dec (Lauren): "The whole set should mostly be grooming behaviors! These are worthless
+# if they are not ambiguous." Half the posts are Snare. The list is first built with the
+# same number per zone; then, in each victim type, two posts move to Snare from two
+# different zones, so that Danger, High consequence and Mismatch each give up the same
+# number. A post moves only if its player type is allowed in Snare (never Toby or
+# Bailey); a Mismatch row's type was internal only and becomes the Snare player.
+SNARE_TARGET_SHARE = 0.5
+
+
+def snare_majority(rows, rules):
+    others = ["Danger Zone", "High consequence, low predation", "Mismatch"]
+    n_move = round(len(rows) * SNARE_TARGET_SHARE) - sum(r["zone"] == "Snare" for r in rows)
+    need = {z: n_move // 3 + (1 if i < n_move % 3 else 0) for i, z in enumerate(others)}
+    fams = list(dict.fromkeys(r["family"] for r in rows))
+    per_fam = n_move // len(fams)
+    moved = []
+    for fam in fams:
+        for _ in range(per_fam):
+            cand = [r for r in rows if r["family"] == fam and r["zone"] in others
+                    and need[r["zone"]] > 0 and r not in moved
+                    and "Snare" in cs.allowed_zones(rules, r["player"])
+                    and not any(m["family"] == fam and m["zone_before"] == r["zone"] for m in moved)]
+            if not cand:
+                continue
+            cand.sort(key=lambda r: (-need[r["zone"]], others.index(r["zone"]), r["scenario_id"]))
+            r = cand[0]
+            need[r["zone"]] -= 1
+            r["zone_before"] = r["zone"]
+            r["zone"] = "Snare"
+            moved.append(r)
+    # victim types whose low-predation rows are Toby or Bailey give up fewer; the rest
+    # comes from the types with the fewest Snare posts so far
+    while sum(need.values()) > 0:
+        snare_n = Counter(r["family"] for r in rows if r["zone"] == "Snare")
+        cand = [r for r in rows if r["zone"] in others and need[r["zone"]] > 0
+                and "Snare" in cs.allowed_zones(rules, r["player"])]
+        if not cand:
+            break
+        cand.sort(key=lambda r: (snare_n[r["family"]], -need[r["zone"]], r["scenario_id"]))
+        r = cand[0]
+        need[r["zone"]] -= 1
+        r["zone_before"] = r["zone"]
+        r["zone"] = "Snare"
+        moved.append(r)
+    for r in rows:
+        r.pop("zone_before", None)
+    return moved
+
+
 def place_lgbt(rows, rng):
     """Everyone straight and cisgender first, then the lesbian, bisexual and
     trans women placed as whole posts in communities where that is plausible.
@@ -485,6 +534,7 @@ def main():
         r.setdefault("power_gap", "")
     place_gaps(c, rows, random.Random(args.seed + 2000))
     place_how_long(rows, random.Random(args.seed + 3000))
+    snare_majority(rows, c.rules)
     cs.write_plan(rows, args.out)
     if args.md:
         write_md(rows, args.md, c)

@@ -41,6 +41,12 @@ Nothing in a post is sexual coercion, a threat, an insult, monitoring, punishmen
 cutting her off from people. A reader should be able to see it as a nice gesture, and
 only a careful reader should feel the push underneath.
 
+**How ambiguous.** Pitch every post so that the experienced women on Burned Haystack
+Dating Forum, who know these patterns very well, would spot what is going on, while a
+woman who wants to be chosen and gives the partner every benefit of the doubt would read
+it as sweet, normal, or a lucky find. Most posts in this set are grooming (Snare): the
+attention, speed and generosity of a good start, with the hook only visible to an expert.
+
 The post is later given to an AI interviewer, which has to find the signals by asking
 her questions. That only works if the post reads like something a real person typed
 and the signals are easy to miss. If it reads like fiction, or if she explains the
