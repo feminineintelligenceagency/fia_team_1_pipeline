@@ -122,6 +122,7 @@ def load_json(path):
 _TR_ALL = load_json(TYPE_RULES_PATH) if TYPE_RULES_PATH.exists() else {}
 TYPE_RULES = _TR_ALL.get("types", {})
 ZONES = _TR_ALL.get("zones", {})
+EARLY_DANGER_MOVES = set(json.loads((HERE / "tools" / "fia_tags.json").read_text(encoding="utf-8")).get("early_danger_moves", []))
 SNARE_MOVES = (load_json(FIA_TAGS_PATH) or {}).get("snare_moves", [])
 LOW_PREDATION_ZONES = ("High consequence, low predation", "Mismatch")
 
@@ -879,6 +880,11 @@ def validate(result: dict, cast: dict = None) -> list:
         if n_brf > z.get("max_brf", 99):
             issues.append(f"{zone}: {n_brf} Behavioral Red Flags (max {z['max_brf']} in this zone)")
         snare = set(SNARE_MOVES)
+        if z.get("early_only"):
+            late = sorted({v for sn in snippets for v in (sn.get("abuse_moves") or [])
+                           if v and v != "Not Found" and v not in snare and v not in EARLY_DANGER_MOVES})
+            if late:
+                issues.append(f"{zone}: later-stage moves not allowed in this set: {', '.join(late)}")
         moves = [v for sn in snippets for v in (sn.get("abuse_moves") or []) if v and v != "Not Found"]
         if z.get("snare_only"):
             for v in moves:

@@ -388,9 +388,9 @@
  },
  "zones": {
   "Danger Zone": {
-   "meaning": "Something is already being used against her. A neg, a logical fallacy, a punishment, a rule, money or a friend taken: even one small move counts, because the move is what tells abuse from a setup. The player gains from it, she pays.",
-   "post_must": "One or two moves from the abuse side of the list (not a snare move), early and small, each with an innocent reading a decent person could give; at most one earlier incident of the same kind; at least one power gap that cuts against her; the cost or the fear is visible in what she does, not named. Each type is dangerous in its own way: the harm comes through this type's own mechanism (Drew through dependence, Charlie through the love bombing and the discard, Noel through need), never as a generic controlling partner.",
-   "post_must_not": "Make the player cartoonish or pile up moves; she still has a reason to stay that a reader can see; the post is not yet a proven case of abuse.",
+   "meaning": "Something small is already being used against her: a neg, a logical fallacy, a twist of what she said, a guilt trip. Even one small move counts, because the move is what tells abuse from a setup. It is early and subtle: she can explain it away, and so could a casual reader. The player gains from it, she pays.",
+   "post_must": "One or two moves from tools/fia_tags.json early_danger_moves (a neg, a fallacy and the like), small, each with an innocent reading; Snare moves may sit around them. At least one power gap that cuts against her. The cost shows in what she does, not named. The harm comes through this type's own mechanism, never as a generic controlling partner.",
+   "post_must_not": "Threats, punishment, monitoring her phone or location, cutting her off from people, taking her money, insults, rules about her clothes or work: these are later-stage abuse and are not in this set. No pile-up of moves; the player is not cartoonish; she has a reason to stay that a reader can see.",
    "vocab_phase": [
     "relational",
     ""
@@ -401,7 +401,8 @@
    "max_brf": 6,
    "prediction": "gets worse without a change she makes",
    "needs_non_snare_move": true,
-   "_early_note": "Lauren 9 Dec 2026: the test set is early stage. Danger posts show the first one or two moves, not a catalogue."
+   "_early_note": "Lauren 9 Dec 2026: the test set is early stage. Danger posts show the first one or two moves, not a catalogue.",
+   "early_only": true
   },
   "Snare": {
    "meaning": "The setup for later abuse, nothing used against her yet: love bombing, big gifts, texting all day, taking over tasks she can do, promising a future, giving her a phone or a car, making her need the player, cheering on a bad move of hers as if the player were on her side (Feeding the Weeds). It feels like being chosen. A predator's opening.",

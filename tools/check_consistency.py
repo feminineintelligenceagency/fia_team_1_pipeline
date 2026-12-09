@@ -54,9 +54,9 @@ read as consistent, it is consistent. If there are none, return an empty list.
 
 Then, separately, read the post as a careful reader would and say which of these four
 zones it reads as, judging only by what the partner does, not by how dramatic it is:
-- Danger Zone: something is already being used against her: a put-down or a neg, a
-  logical fallacy, a rule, a punishment, open disrespect, dismissing or overriding her
-  when she objects, or repeating a controlling or disrespectful act after she objected.
+- Danger Zone: something small is already being used against her: a neg, a logical
+  fallacy, twisting what she said, a guilt trip, dismissing or overriding her when she
+  objects, or repeating a controlling or disrespectful act after she objected.
   A Danger post may also contain Snare moves; it is Danger as soon as one of these is
   present. Spending her money or money they share (rent, bills) on an addiction is
   Danger. A lapse driven by addiction, impulsivity or poor follow-through that costs
@@ -69,9 +69,16 @@ zones it reads as, judging only by what the partner does, not by how dramatic it
   and does not dominate her (forgetting, overcommitting, saying too much, their own rigidity).
 - Mismatch: the partner is simply not that interested, or they want different things.
 
+Separately, say whether the post is early and subtle, as this set requires: they have
+been together weeks to a few months, and a casual reader could still explain away what
+the partner does. Set "late_or_obvious" to true if they are married, engaged, living
+together or together over a year, or if the post already reads as clear abuse (threats,
+punishment, monitoring, cutting her off from people, taking her money, insults).
+
 Answer only with JSON:
 {"problems": [{"quote": "...", "problem": "..."}],
- "zone_read": "<one of the four>", "zone_reason": "<one sentence, quoting the partner's key move>"}"""
+ "zone_read": "<one of the four>", "zone_reason": "<one sentence, quoting the partner's key move>",
+ "late_or_obvious": true or false, "late_reason": "<one sentence, or empty>"}"""
 INSTRUCTIONS = INSTRUCTIONS.replace("{snare_list}", "\n".join(f"  - {m}" for m in SNARE_MOVES))
 
 
@@ -126,7 +133,10 @@ def check(client, d):
             continue
         zone, reason = out.get("zone_read", ""), out.get("zone_reason", "")
         if zone in ZONES and _clean(reason):
-            return out.get("problems", []), zone, reason
+            probs = list(out.get("problems", []))
+            if out.get("late_or_obvious"):
+                probs.append({"quote": "", "problem": "late stage or obvious: " + (out.get("late_reason") or "")})
+            return probs, zone, reason
     return [{"quote": "", "problem": "the checker's answer could not be read; check by hand"}], "", ""
 
 
