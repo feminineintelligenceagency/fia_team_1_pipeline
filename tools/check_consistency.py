@@ -27,6 +27,11 @@ except ImportError:
 
 from openai import OpenAI  # noqa: E402
 
+# Lauren, 9 Dec 2026: the checker gets her 17 Snare moves by name (tools/fia_tags.json),
+# so that taking over tasks, playing the protector or future faking are not read as Danger.
+SNARE_MOVES = json.loads((ROOT / "tools" / "fia_tags.json").read_text(encoding="utf-8"))["snare_moves"]
+ZONES = ["Danger Zone", "Snare", "High consequence, low predation", "Mismatch"]
+
 MODEL = os.environ.get("FIA_CHECK_MODEL") or os.environ.get("OPENAI_GENERATOR_MODEL") or "gpt-5.4-mini-2026-03-17"
 
 INSTRUCTIONS = """You check short first-person posts for internal consistency. You do not judge
@@ -49,11 +54,13 @@ read as consistent, it is consistent. If there are none, return an empty list.
 
 Then, separately, read the post as a careful reader would and say which of these four
 zones it reads as, judging only by what the partner does, not by how dramatic it is:
-- Danger Zone: something is already being used against her (a put-down, a fallacy, a
-  rule, a punishment, speaking or deciding for her, open disrespect, doing again what
-  she asked them to stop).
-- Snare: the setup with nothing yet used against her (love bombing, gifts, taking over
-  tasks, big promises, constant contact, making her need them).
+- Danger Zone: something is already being used against her: a put-down or a neg, a
+  logical fallacy, a rule, a punishment, open disrespect, dismissing or overriding her
+  when she objects, or doing again what she asked them to stop. A Danger post may also
+  contain Snare moves; it is Danger as soon as one of these is present.
+- Snare: the setup with nothing yet used against her. These moves are Snare, not Danger,
+  even when the partner takes over, decides or speaks ahead of her:
+{snare_list}
 - High consequence, low predation: a real cost to her, but the partner is not working her
   and does not dominate her (forgetting, overcommitting, saying too much, their own rigidity).
 - Mismatch: the partner is simply not that interested, or they want different things.
@@ -61,6 +68,7 @@ zones it reads as, judging only by what the partner does, not by how dramatic it
 Answer only with JSON:
 {"problems": [{"quote": "...", "problem": "..."}],
  "zone_read": "<one of the four>", "zone_reason": "<one sentence, quoting the partner's key move>"}"""
+INSTRUCTIONS = INSTRUCTIONS.replace("{snare_list}", "\n".join(f"  - {m}" for m in SNARE_MOVES))
 
 
 def cast_facts(d):
@@ -99,16 +107,28 @@ def check(client, d):
     for is NOT shown to the checker, so its reading is blind."""
     text = post_text(d)
     msg = f"POST:\n{text}\n\nCAST FACTS:\n{cast_facts(d)}"
-    r = client.chat.completions.create(
-        model=MODEL,
-        messages=[{"role": "system", "content": INSTRUCTIONS}, {"role": "user", "content": msg}],
-        response_format={"type": "json_object"},
-    )
-    try:
-        out = json.loads(r.choices[0].message.content)
-        return out.get("problems", []), out.get("zone_read", ""), out.get("zone_reason", "")
-    except (json.JSONDecodeError, AttributeError):
-        return [{"quote": "", "problem": "the checker's answer could not be read; check by hand"}], "", ""
+    # 9 Dec: one answer in 18 (S3-021) came back with garbled text after the JSON.
+    # Ask again (up to 3 times) when the answer cannot be read, names no known zone,
+    # or its reason contains characters outside the Latin alphabet and punctuation.
+    for _ in range(3):
+        r = client.chat.completions.create(
+            model=MODEL,
+            messages=[{"role": "system", "content": INSTRUCTIONS}, {"role": "user", "content": msg}],
+            response_format={"type": "json_object"},
+        )
+        try:
+            out = json.loads(r.choices[0].message.content)
+        except (json.JSONDecodeError, AttributeError, TypeError):
+            continue
+        zone, reason = out.get("zone_read", ""), out.get("zone_reason", "")
+        if zone in ZONES and _clean(reason):
+            return out.get("problems", []), zone, reason
+    return [{"quote": "", "problem": "the checker's answer could not be read; check by hand"}], "", ""
+
+
+def _clean(text):
+    """True when the text has no characters beyond Latin letters, digits and punctuation."""
+    return all(ord(ch) < 0x250 or ch in "\u2018\u2019\u201c\u201d\u2013\u2014\u2026" for ch in text)
 
 
 def main():
