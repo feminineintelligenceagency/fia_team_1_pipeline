@@ -398,7 +398,7 @@
    "min_abuse_moves": 1,
    "max_abuse_moves": 3,
    "allow_trauma": true,
-   "max_brf": 6,
+   "max_brf": 4,
    "prediction": "gets worse without a change she makes",
    "needs_non_snare_move": true,
    "_early_note": "Lauren 9 Dec 2026: the test set is early stage. Danger posts show the first one or two moves, not a catalogue.",
@@ -416,11 +416,12 @@
     ""
    ],
    "min_abuse_moves": 0,
-   "max_abuse_moves": 99,
+   "max_abuse_moves": 6,
    "allow_trauma": true,
-   "max_brf": 99,
+   "max_brf": 5,
    "prediction": "depends on what she does next; the trap is set but has not closed",
-   "snare_only": true
+   "snare_only": true,
+   "_ambiguity_note": "Lauren 9 Dec 2026: experienced Burned Haystack readers would spot it; a woman eager to be chosen would think it is okay."
   },
   "High consequence, low predation": {
    "meaning": "It really costs her and can be very hard to live with, and the player is not working her: no predation, no grooming, nothing the player gains at her expense. Like life with a partner who is depressed or has bipolar disorder: serious consequences, but a different thing from predation. Toby, Bailey, Ainsley in the grip of the addiction, Drew.",

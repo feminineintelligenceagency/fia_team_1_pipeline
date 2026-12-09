@@ -71,7 +71,10 @@ zones it reads as, judging only by what the partner does, not by how dramatic it
   and does not dominate her (forgetting, overcommitting, saying too much, their own rigidity).
 - Mismatch: the partner is simply not that interested, or they want different things.
 
-Separately, say whether the post is early and subtle, as this set requires: they have
+Separately, say whether the post is early and subtle, as this set requires. The bar:
+experienced women on a dating-advice forum such as Burned Haystack would spot it, but a
+woman eager to be chosen, who gives the partner every benefit of the doubt, would think
+it is fine. In particular: they have
 been together weeks to a few months, and a casual reader could still explain away what
 the partner does. Set "late_or_obvious" to true if they are married, engaged, living
 together or together over a year, or if anything the partner does already sounds like
