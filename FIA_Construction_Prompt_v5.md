@@ -34,7 +34,8 @@ take them as compliments. Examples of the register (do not copy them):
   dinner on a night she said she was busy because "I couldn't wait".
 - A neg inside a compliment: "you're braver than you look", "I love that you don't
   care what people think of your clothes".
-- A fallacy said warmly: "if you trusted me you wouldn't need to check", said with a smile.
+- A fallacy that sounds like enthusiasm: "everyone who meets us says we're perfect
+  together, so why wait?"
 - Guilt as sweetness: "I just miss you so much when you're out with your friends."
 Nothing in a post is sexual coercion, a threat, an insult, monitoring, punishment or
 cutting her off from people. A reader should be able to see it as a nice gesture, and
