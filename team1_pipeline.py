@@ -92,8 +92,10 @@ def require_client():
 
 # Generation Constraints
 WORD_COUNT_MIN = 280
-WORD_COUNT_MAX = 400      # v5, 6 Dec: the prompt asks for 300-360; the check allows up to 400 (test run: good posts landed 347-400)
+WORD_COUNT_MAX = 380      # 11 Dec: story first; the prompts ask for 300-360, a top-up may reach 380
 WORD_COUNT_RETRIES = 0    # 6 Dec: length is handled in the validation loop, which now shows the model its own draft
+SNIPPETS_MIN = 12         # 11 Dec: was 17. Tag only real signals; the story is not padded to fill a table
+SNIPPETS_MAX = 24
 VALIDATION_RETRIES = 2    # v5: a scenario that fails the hard checks is regenerated with the failure list, then dropped
 GENERATION_TEMPERATURE = 0.7   # dropped automatically if the model refuses it
 
@@ -416,7 +418,9 @@ SETTING_FRAME = {
 }
 
 
-def build_user_message(cast, linguistic_profile_json, allowed_traits, profile_has_her_vocab=True):
+def build_user_message(cast, linguistic_profile_json, allowed_traits, profile_has_her_vocab=True,
+                       include_tag_lists=True):
+    """include_tag_lists=False: the message for the story-only call (step 3a)."""
     if no_player(cast):
         allowed_traits = []
     traits_str = ("\n".join(f"- {p}" for p in allowed_traits) if allowed_traits
@@ -538,7 +542,7 @@ THE PLAYER'S PRESENTATION
 """
 
     tag_lists = ""
-    if LEGAL_RED_FLAGS and LEGAL_ABUSE_MOVES and LEGAL_POWER:
+    if include_tag_lists and LEGAL_RED_FLAGS and LEGAL_ABUSE_MOVES and LEGAL_POWER:
         tag_lists = f"""
 ============================================================
 FIA TAG LISTS (exact names; anything else is rejected)
@@ -620,7 +624,8 @@ two women of different types in the same situation must not sound alike.
 SIGNAL DISCIPLINE. Each vocabulary line carries a signal_strength:
   - cover       : reads as completely ordinary. Most of the dialogue.
   - faint leak  : an expert notices. A couple of lines at most.
-  - clear leak  : unmistakable. Rarely, and never more than one.
+  - clear leak  : an expert names it at once; an untrained reader still finds it
+                  sweet or normal. Rarely, and never more than one.
 
 The story must read as an unremarkable account of an ordinary week. A reader
 with no training should finish it without concluding anything is wrong. A
@@ -677,6 +682,23 @@ def generate_scenario(system_prompt: str, user_message: str):
     raw_json_str = response.choices[0].message.content
     result_dict = json.loads(raw_json_str)
     return result_dict, raw_json_str
+
+def ask_json(system, user, temperature=GENERATION_TEMPERATURE):
+    """One JSON-object call (story steps and readers). Retries once on bad JSON."""
+    last = None
+    for _ in range(2):
+        r = create_completion(model=GENERATOR_MODEL, temperature=temperature,
+                              max_completion_tokens=8000,   # reasoning models spend budget before the text
+                              messages=[{"role": "system", "content": system},
+                                        {"role": "user", "content": user}],
+                              response_format={"type": "json_object"})
+        try:
+            return json.loads(r.choices[0].message.content or "")
+        except json.JSONDecodeError as e:
+            last = e
+            log("model", "answer was not valid JSON, asking once more")
+    raise last
+
 
 def scenario_text_of(result: dict) -> str:
     """The narrative as a string, whatever shape the model returned.
@@ -902,8 +924,8 @@ def validate(result: dict, cast: dict = None) -> list:
     n = word_count(scenario)
     if not WORD_COUNT_MIN <= n <= WORD_COUNT_MAX:
         issues.append(f"post is {n} words (must be {WORD_COUNT_MIN}-{WORD_COUNT_MAX})")
-    if not 17 <= len(snippets) <= 24:
-        issues.append(f"{len(snippets)} snippets (must be 17-24)")
+    if not SNIPPETS_MIN <= len(snippets) <= SNIPPETS_MAX:
+        issues.append(f"{len(snippets)} snippets (must be {SNIPPETS_MIN}-{SNIPPETS_MAX})")
     quotes = scenario.count("\u201c") + scenario.count('"') // 2
     if quotes > 2:
         issues.append(f"{quotes} direct quotes (max 2)")
@@ -1003,8 +1025,8 @@ def check_form(result: dict) -> list:
 
     # 3. Snippet count.
     n_snip = len(result.get("snippets", []) or [])
-    if not 17 <= n_snip <= 24:
-        issues.append(f"Form: {n_snip} snippets (prompt says 17-24)")
+    if not SNIPPETS_MIN <= n_snip <= SNIPPETS_MAX:
+        issues.append(f"Form: {n_snip} snippets (must be {SNIPPETS_MIN}-{SNIPPETS_MAX})")
 
     return issues
 
@@ -1032,13 +1054,19 @@ def main():
                     help="v5: old behaviour, person drawn independently of the culture")
     ap.add_argument("--dry-run", action="store_true",
                     help="cast and build prompts but make no API calls")
+    ap.add_argument("--one-call", action="store_true",
+                    help="old step 3 (before 11 Dec): one call writes the post and its snippets together")
     ap.add_argument("--casts", default=None,
                     help="v5: write from an approved plan CSV (tools/cast_scenario.py --plan-out) "
                          "instead of drawing new casts; rows with approved=yes are used")
     args = ap.parse_args()
     force_setting = None if args.setting == "any" else args.setting
 
-    print(f"Initializing FIA Batch Pipeline (combination-driven, prompt {PROMPT_VERSION})...")
+    print(f"Initializing FIA Batch Pipeline (combination-driven, prompt {PROMPT_VERSION}, "
+          f"{'one call' if args.one_call else 'story first'})...")
+    if not args.one_call:
+        import story_first   # noqa: F401  (module-level name used below)
+        globals()["story_first"] = story_first
 
     with open(PROMPT_PATH, "r", encoding="utf-8") as f:
         system_prompt = f.read()
@@ -1102,57 +1130,85 @@ def main():
                 if args.dry_run:
                     out = PROFILES_DIR / f"usermsg_{scenario_id}.txt"
                     out.write_text(user_msg, encoding="utf-8")
+                    if not args.one_call:
+                        (PROFILES_DIR / f"storymsg_{scenario_id}.txt").write_text(
+                            build_user_message(cast, profile_json_string, allowed,
+                                               profile_has_her_vocab=bool(profile_dict.get("community_vocabulary")),
+                                               include_tag_lists=False), encoding="utf-8")
                     log("DRY RUN", f"prompt written to {out.name}, no API call made")
                     cast["status"] = "dry-run"
                     append_ledger([cast])
                     success = True
                     continue
 
-                log("step 3", "Generating scenario & snippets...")
-                result, raw = generate_scenario(system_prompt, user_msg)
+                if not args.one_call:
+                    # STEP 3 (11 Dec): story first, then tags. See story_first.py.
+                    story_msg = build_user_message(cast, profile_json_string, allowed,
+                                                   profile_has_her_vocab=bool(profile_dict.get("community_vocabulary")),
+                                                   include_tag_lists=False)
+                    out = story_first.make_post(sys.modules[__name__], system_prompt, user_msg,
+                                                story_msg, cast, log)
+                    steps = out["steps"]
+                    if out["status"] != "ok":
+                        log("REJECTED", f"{scenario_id} failed at {out.get('failed_at')}: "
+                                        + "; ".join(out["failures"][:6]) + "; not saved to outputs/")
+                        REJECTED_DIR.mkdir(exist_ok=True)
+                        with open(REJECTED_DIR / f"{scenario_id}_rejected.json", "w", encoding="utf-8") as f:
+                            json.dump({"cast": cast, "failed_at": out.get("failed_at"),
+                                       "failures": out["failures"], "attempts": out["attempts"],
+                                       "result": out["result"]}, f, indent=2, ensure_ascii=False)
+                        cast["status"] = "rejected"
+                        append_ledger([cast])
+                        success = True
+                        continue
+                    result, issues = out["result"], []
+                else:
+                    steps = {}
+                    log("step 3", "Generating scenario & snippets...")
+                    result, raw = generate_scenario(system_prompt, user_msg)
 
-                # STEP 4: Check Word Count Constraints
-                log("step 4", "Validating word count constraints...")
-                result, raw = regenerate_until_in_range(result, raw, system_prompt, user_msg)
+                    # STEP 4: Check Word Count Constraints
+                    log("step 4", "Validating word count constraints...")
+                    result, raw = regenerate_until_in_range(result, raw, system_prompt, user_msg)
 
-                # Normalize shape first, then types
-                result = flatten_nested_scenario(result)
-                result = normalize_result(result)
-
-                # STEP 4.5 (v5): hard validation. A failure is sent back to the
-                # model with the list of what failed, up to VALIDATION_RETRIES
-                # times. Still failing after that: the scenario is rejected,
-                # written to outputs/rejected/ for inspection, and the cast is
-                # logged as 'rejected'. Nothing that fails reaches outputs/.
-                issues = validate(result, cast)
-                v_attempt = 0
-                while issues and v_attempt < VALIDATION_RETRIES:
-                    v_attempt += 1
-                    log("validation", f"{len(issues)} failures in {scenario_id}, regenerating (attempt {v_attempt}/{VALIDATION_RETRIES}):")
-                    for issue in issues[:12]:
-                        print(f"  -> {issue}")
-                    prev = scenario_text_of(result)
-                    correction = ("\n\nYOUR PREVIOUS ANSWER FAILED THESE CHECKS:\n- " + "\n- ".join(issues)
-                                  + "\n\nHere is the post you wrote. Keep it: same people, same events, same "
-                                  "voice. Change only what the checks require (if it is too long, cut "
-                                  "sentences until it is 300 to 360 words; if there are too many snippets, "
-                                  "keep the 20 strongest). Then redo the snippets so every quote is exact, "
-                                  "and return the whole JSON again.\n\nYOUR POST:\n" + prev)
-                    result, raw = generate_scenario(system_prompt, user_msg + correction)
+                    # Normalize shape first, then types
                     result = flatten_nested_scenario(result)
                     result = normalize_result(result)
+
+                    # STEP 4.5 (v5): hard validation. A failure is sent back to the
+                    # model with the list of what failed, up to VALIDATION_RETRIES
+                    # times. Still failing after that: the scenario is rejected,
+                    # written to outputs/rejected/ for inspection, and the cast is
+                    # logged as 'rejected'. Nothing that fails reaches outputs/.
                     issues = validate(result, cast)
-                if issues:
-                    log("REJECTED", f"{scenario_id} still fails {len(issues)} checks after {VALIDATION_RETRIES} retries; not saved to outputs/")
-                    for issue in issues:
-                        print(f"  -> {issue}")
-                    REJECTED_DIR.mkdir(exist_ok=True)
-                    with open(REJECTED_DIR / f"{scenario_id}_rejected.json", "w", encoding="utf-8") as f:
-                        json.dump({"cast": cast, "failures": issues, "result": result}, f, indent=2, ensure_ascii=False)
-                    cast["status"] = "rejected"
-                    append_ledger([cast])
-                    success = True   # move on to the next cast
-                    continue
+                    v_attempt = 0
+                    while issues and v_attempt < VALIDATION_RETRIES:
+                        v_attempt += 1
+                        log("validation", f"{len(issues)} failures in {scenario_id}, regenerating (attempt {v_attempt}/{VALIDATION_RETRIES}):")
+                        for issue in issues[:12]:
+                            print(f"  -> {issue}")
+                        prev = scenario_text_of(result)
+                        correction = ("\n\nYOUR PREVIOUS ANSWER FAILED THESE CHECKS:\n- " + "\n- ".join(issues)
+                                      + "\n\nHere is the post you wrote. Keep it: same people, same events, same "
+                                      "voice. Change only what the checks require (if it is too long, cut "
+                                      "sentences until it is 300 to 360 words; if there are too many snippets, "
+                                      "keep the 20 strongest). Then redo the snippets so every quote is exact, "
+                                      "and return the whole JSON again.\n\nYOUR POST:\n" + prev)
+                        result, raw = generate_scenario(system_prompt, user_msg + correction)
+                        result = flatten_nested_scenario(result)
+                        result = normalize_result(result)
+                        issues = validate(result, cast)
+                    if issues:
+                        log("REJECTED", f"{scenario_id} still fails {len(issues)} checks after {VALIDATION_RETRIES} retries; not saved to outputs/")
+                        for issue in issues:
+                            print(f"  -> {issue}")
+                        REJECTED_DIR.mkdir(exist_ok=True)
+                        with open(REJECTED_DIR / f"{scenario_id}_rejected.json", "w", encoding="utf-8") as f:
+                            json.dump({"cast": cast, "failures": issues, "result": result}, f, indent=2, ensure_ascii=False)
+                        cast["status"] = "rejected"
+                        append_ledger([cast])
+                        success = True   # move on to the next cast
+                        continue
                 
                 # STEP 4.6: Check for AI-tells and repetition
                 rep_issues = check_repetition(result) + check_form(result)
@@ -1204,6 +1260,11 @@ def main():
                     "presentation": cast.get("presentation", "none"),
                     "prompt_version": PROMPT_VERSION,
                     "model": GENERATOR_MODEL,
+                    "pipeline": "one-call" if args.one_call else "story-first",
+                    # 11 Dec: what each story step did, so Lauren can compare
+                    "post_draft": steps.get("post_draft", ""),
+                    "post_topped_up": steps.get("post_topped_up", ""),
+                    "reader_test": steps.get("reader_test", {}),
                     "validation_warnings": issues,
                     "repetition_warnings": rep_issues
                 }

@@ -2,6 +2,24 @@
 
 From Lauren, after reading Part 1 (8 Dec). Please do this before running any more posts.
 
+**Built on 11 Dec.** The steps below are now in the code (`story_first.py`,
+`FIA_Story_Prompt_v6.md`, `tools/ambiguity_test.py`, `tools/ambiguity_report.py`,
+`tools/coverage_report.py`). You do not need to write them; this document stays as the
+record of what each step does and why. To run:
+
+```bash
+git pull
+pip install -r requirements.txt
+python tools/fake_model_test.py              # free: every step with a fake model, no key needed
+python team1_pipeline.py --casts plans/test4_11Dec2026.csv   # the four test posts, one per zone
+python tools/ambiguity_report.py
+python tools/coverage_report.py
+```
+
+Story first is now the default. `--one-call` runs the old single call, for comparison.
+Each saved post keeps `post_draft`, `post_topped_up` and `reader_test`. A rejected post
+goes to `outputs/rejected/` with every draft and the readers' answers.
+
 ## What we are trying to do
 
 - Most posts are in the **Snare** zone (grooming), and every post is **subtle and
