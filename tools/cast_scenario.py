@@ -50,6 +50,7 @@ TRANSPOSED_VICTIMS = HERE / "transposed_victim_vocabulary.csv"
 SNIPPETS = REPO / "snippets.csv"
 CULTURE_PROFILES = HERE / "culture_profiles.csv"   # v5: the modal person per culture
 FAMILY_SURFACES = HERE / "family_surfaces.json"    # v5: one surface story per victim type
+STORY_KERNELS = HERE / "story_kernels.csv"         # 11 Dec: many kernels per type; each post draws its own
 PLAYER_FIT = HERE / "player_culture_fit.json"      # v5: player x culture weights, his tilt, how it shows
 
 SETTINGS = ["romantic", "workplace", "friendship"]
@@ -92,6 +93,8 @@ LEDGER_FIELDS = [
     "family", "casting_mode", "prompt_version", "model",
     "him_race_ethnicity", "him_nativity", "him_social_class", "him_age_band",
     "his_register", "zone", "presentation",
+    # 11 Dec: the story kernel each post was written from (tools/story_kernels.csv).
+    "kernel_id",
 ]
 
 
@@ -310,6 +313,22 @@ def load_family_surfaces():
     return {k: v for k, v in d.items() if not k.startswith("_")}
 
 
+def load_story_kernels():
+    """11 Dec (Lauren): one shared surface story per type made every post of a type
+    the same story (a family event, so: cake). tools/story_kernels.csv holds many
+    concrete situations per type; status 'cut' is never used. Returns
+    {family: [(kernel_id, kernel), ...]} in file order."""
+    if not STORY_KERNELS.exists():
+        return {}
+    out = {}
+    with open(STORY_KERNELS, encoding="utf-8-sig", newline="") as fh:
+        for r in csv.DictReader(fh):
+            fam, kid, text = ((r.get(k) or "").strip() for k in ("family", "kernel_id", "kernel"))
+            if fam and kid and text and (r.get("status") or "").strip().lower() != "cut":
+                out.setdefault(fam, []).append((kid, text))
+    return out
+
+
 # v5: how often, when his register is one a woman can belong to, she is drawn
 # from a different community anyway (Lauren, 4 Nov: 17-20 % of couples are
 # interracial; cross-community is a little wider than that).
@@ -469,6 +488,8 @@ class Caster:
         self.sampler = Sampler(seed=seed)
         self.culture_profiles = load_culture_profiles() if culture_first else {}
         self.surfaces = load_family_surfaces()
+        self.kernels = load_story_kernels()
+        self.kernel_uses = Counter(h.get("kernel_id", "") for h in self.history if h.get("kernel_id"))
         self.fit = load_player_fit()
         self.rules = load_type_rules()
         self.zone_uses = Counter()
@@ -661,6 +682,36 @@ class Caster:
             i += 1
         return chosen[:n]
 
+    def pick_kernel(self, family, setting="romantic"):
+        """The least-used kernel of this type (ledger plus this run), ties at random.
+        Kernels are written for dating; other settings keep the family surface.
+        Returns (kernel_id, kernel), or ("", "") if the type has none."""
+        opts = self.kernels.get(family or "", [])
+        if not opts or (setting or "romantic") != "romantic":
+            return "", ""
+        low = min(self.kernel_uses[k] for k, _ in opts)
+        kid, text = self.rng.choice([(k, t) for k, t in opts if self.kernel_uses[k] == low])
+        self.kernel_uses[kid] += 1
+        return kid, text
+
+    def kernel_for_plan_row(self, row):
+        """A plan row keeps a kernel_id it names (text re-read, so edits apply) and a
+        situation someone wrote by hand. A row with the old shared family surface, or
+        none, draws a kernel."""
+        family = (row.get("family") or row.get("victim") or "").strip()
+        kid = (row.get("kernel_id") or "").strip()
+        if kid:
+            text = dict(self.kernels.get(family, [])).get(kid)
+            if text:
+                self.kernel_uses[kid] += 1
+                return kid, text
+            return kid, (row.get("family_surface") or "").strip()
+        surface = (row.get("family_surface") or "").strip()
+        if surface and surface != (self.surfaces.get(family) or "").strip():
+            return "", surface
+        new_kid, text = self.pick_kernel(family, row.get("setting") or "romantic")
+        return (new_kid, text) if new_kid else ("", surface)
+
     def cast_from_plan(self, plan_row):
         """v5: take an approved row from a plan CSV and only draw the
         vocabulary lines for it. Everything a human approved stays as is."""
@@ -690,6 +741,7 @@ class Caster:
             "casting_mode": "from-plan",
         })
         self.recent_ids += [r["_id"] for r in plines] + [r["_id"] for r in vlines]
+        row["kernel_id"], row["family_surface"] = self.kernel_for_plan_row(row)
         return row, plines, vlines
 
     def cast_one(self, family=None):
@@ -748,6 +800,7 @@ class Caster:
             self.register_uses[his_register] += 1
         ids = [r["_id"] for r in plines] + [r["_id"] for r in vlines]
         self.recent_ids += ids
+        kernel_id, kernel = self.pick_kernel(family or victim, setting)
 
         row = {
             "scenario_id": sid,
@@ -769,7 +822,8 @@ class Caster:
                             + ("+culture-first" if self.culture_profiles else ""),
             "prompt_version": "", "model": "",
             # not ledger columns; carried to the user message
-            "family_surface": self.surfaces.get(family or victim, ""),
+            "family_surface": kernel or self.surfaces.get(family or victim, ""),
+            "kernel_id": kernel_id,
             "how_it_shows": how,
             "zone": zone,
             "presentation": "none",
@@ -785,7 +839,7 @@ PLAN_FIELDS = ["scenario_id", "family", "setting", "player", "victim", "register
                "power_gap", "how_long",
                "him_age_band", "him_race_ethnicity", "him_social_class", "him_nativity", "his_register",
                "zone", "presentation",
-               "family_surface", "approved", "lauren_note"]
+               "kernel_id", "family_surface", "approved", "lauren_note"]
 
 
 def write_plan(rows, path):

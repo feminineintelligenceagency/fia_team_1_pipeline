@@ -42,13 +42,31 @@ POST = ("I (38F, white) have been seeing Tom (40M, white) for about three weeks.
         "a lot and I know he means well, but I keep thinking about it at work and I am not sure "
         "what I would even say to him. Is three weeks too soon to give him a key to my mom's house?")
 
-CALLS = {"story": 0, "fix": 0, "topup": 0, "tag": 0, "untrained": 0, "expert": 0}
+CALLS = {"outline": 0, "kernel_in_brief": 0, "story": 0, "voice": 0, "fix": 0, "topup": 0, "tag": 0,
+         "untrained": 0, "expert": 0}
+
+OUTLINE = {"his_name": "Tom", "her_age": 38, "his_age": 40, "her_job": "home health aide",
+           "his_job": "electrician", "town": "Westerville",
+           "scene": "Saturday afternoon at her mom's house in Westerville, fixing the porch light.",
+           "beats": ["Saturday afternoon at her mom's house.", "He fixes the porch light.",
+                     "Over pie he offers to come every Saturday.", "In the car she says she wished he had asked.",
+                     "He wants a key by the weekend."],
+           "his_sign": "He makes a plan for her mother's house without asking her.",
+           "her_question": "Is three weeks too soon to give him a key to my mom's house?"}
 
 
 def answer(messages, schema):
     system = messages[0]["content"]
     user = messages[-1]["content"]
-    if system.startswith("You write one first-person post"):
+    if system.startswith("You plan one short first-person post"):
+        CALLS["outline"] += 1
+        CALLS["kernel_in_brief"] += "THE KERNEL" in user
+        return dict(OUTLINE)
+    if system.startswith("You adjust the wording of a finished forum post"):
+        CALLS["voice"] += 1
+        return {"post": user.split("THE POST:\n")[-1]}
+    if system.startswith("You write one first-person post") or \
+            system.startswith("You write a first-person post for a relationship-advice forum from a plan"):
         CALLS["story"] += 1
         # first draft breaks two form rules, to exercise step 3d
         return {"post": POST.replace("for about three weeks.", "for about three weeks; it's going well.")

@@ -520,10 +520,12 @@ def main():
                 him["him_nativity"] = person["nativity"] if same else other
                 him["his_register"] = his_reg
                 n += 1
+                kernel_id, kernel = c.pick_kernel(fam, "romantic")   # 11 Dec: each post its own kernel
                 row = {"scenario_id": f"S3-{n:03d}", "family": fam, "setting": "romantic",
                        "player": player, "victim": fam, "relation": cell["relation"],
                        "register": her_reg, "zone": zone, "presentation": "none",
-                       "family_surface": c.surfaces.get(fam, ""),
+                       "kernel_id": kernel_id,
+                       "family_surface": kernel or c.surfaces.get(fam, ""),
                        "approved": "", "lauren_note": note}
                 row.update(person)
                 row.update(him)

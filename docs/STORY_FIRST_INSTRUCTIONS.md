@@ -1,5 +1,30 @@
 # Story first, snippets second: the extra step (Team 3, 11 Dec 2026)
 
+## Update, 11 Dec evening: outline, then voice, then snippets
+
+The first four story-first posts (GitHub run 48827745615) were all rejected and, in
+Lauren's words, "very bad and almost unreadable": no sense of where you are, the same
+family-party story (with cake) for every Caregiver post, and a Conspiratorial Corey who
+did nothing Corey does. Lauren's direction:
+
+- The zone is not that important. Most posts are very early and ambivalent.
+- The player shows the first small signs of his type, not the late stage
+  (Corey: a little suspicion, not surveillance).
+- First a followable outline, then the language for the characters, then extra
+  snippets if there are not enough.
+- Set the scene first, so the reader knows where they are.
+
+What changed in the code:
+
+| Where | Change |
+|---|---|
+| `story_first.py` | Step 3a is three calls on a short brief (about 700 words, not the full profile): **outline** (scene first, 5 to 7 beats, his one small early sign, her question; picks his name, their jobs and the town, avoiding ones already used in the run), **plain** story from the outline, **voice** pass (his and her wording for their types, nothing bigger). Then 3d to 3e as before. |
+| `story_first.py` | Reader test: only "too obvious" sends a post back; the experts' zone is saved, not enforced. |
+| `tools/story_kernels.csv` | New: many concrete situations per type (drafts, Lauren to edit). Status `cut` is never used. |
+| `tools/cast_scenario.py`, `tools/make_list.py` | Each post draws the least-used kernel of its type; `kernel_id` is in plans and the ledger. A plan row that still has the old shared surface story draws a kernel when run; a hand-written situation is kept. |
+| `team1_pipeline.py` | The user message calls it "THE STORY KERNEL (this post's own situation)". |
+| `.github/workflows/four_test_posts.yml` | Runs on GitHub with `gpt-5.5`. |
+
 From Lauren, after reading Part 1 (8 Dec). Please do this before running any more posts.
 
 **Built on 11 Dec.** The steps below are now in the code (`story_first.py`,

@@ -500,7 +500,19 @@ Her type is not a label to state. It shows only in what she notices, what she
 excuses, and which of her strengths is being used against her."""
 
     surface_block = ""
-    if surface:
+    if surface and (cast.get("kernel_id") or "").strip():
+        # 11 Dec: each post has its own story kernel (tools/story_kernels.csv).
+        surface_block = f"""
+============================================================
+THE STORY KERNEL (this post's own situation, {cast['kernel_id'].strip()})
+============================================================
+{surface}
+
+This describes only the situation; what the player does in it is decided by
+THE ZONE below, and the player's type shows in how the player behaves inside it.
+Other posts in this family use other situations of the same kind.
+"""
+    elif surface:
         surface_block = f"""
 ============================================================
 THE SURFACE STORY (shared by every scenario in this family)
@@ -1147,7 +1159,8 @@ def main():
                                                    profile_has_her_vocab=bool(profile_dict.get("community_vocabulary")),
                                                    include_tag_lists=False)
                     out = story_first.make_post(sys.modules[__name__], system_prompt, user_msg,
-                                                story_msg, cast, log)
+                                                story_msg, cast, log,
+                                                player_lines=player_lines, victim_lines=victim_lines)
                     steps = out["steps"]
                     if out["status"] != "ok":
                         log("REJECTED", f"{scenario_id} failed at {out.get('failed_at')}: "
@@ -1262,6 +1275,10 @@ def main():
                     "model": GENERATOR_MODEL,
                     "pipeline": "one-call" if args.one_call else "story-first",
                     # 11 Dec: what each story step did, so Lauren can compare
+                    "kernel_id": cast.get("kernel_id", ""),
+                    "kernel": cast.get("family_surface", ""),
+                    "outline": steps.get("outline", {}),
+                    "post_plain": steps.get("post_plain", ""),
                     "post_draft": steps.get("post_draft", ""),
                     "post_topped_up": steps.get("post_topped_up", ""),
                     "reader_test": steps.get("reader_test", {}),
