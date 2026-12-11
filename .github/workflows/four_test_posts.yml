@@ -5,6 +5,9 @@
 # (posts, rejected drafts, run log, report) and the ledger are saved as the
 # "test4-outputs" artifact on the run's page.
 #
+# The story step (11 Dec night): premise, outline, post, editor check, then
+# tags, top-up and readers. See story_first.py.
+#
 # Needs the OpenAI key as a repository secret (Settings > Secrets and variables
 # > Actions), named OPENAI_API_KEY or LAURENS_SECRET_GOLDEN_SCENARIOS_KEY; the
 # first one found is used. Do not add preflight.py here: it prints part of the

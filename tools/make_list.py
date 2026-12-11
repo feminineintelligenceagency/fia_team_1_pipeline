@@ -521,9 +521,11 @@ def main():
                 him["his_register"] = his_reg
                 n += 1
                 kernel_id, kernel = c.pick_kernel(fam, "romantic")   # 11 Dec: each post its own kernel
+                premise_id, premise = c.pick_premise(player)        # 11 Dec evening: and its own premise
                 row = {"scenario_id": f"S3-{n:03d}", "family": fam, "setting": "romantic",
                        "player": player, "victim": fam, "relation": cell["relation"],
                        "register": her_reg, "zone": zone, "presentation": "none",
+                       "premise_id": premise_id, "premise": premise,
                        "kernel_id": kernel_id,
                        "family_surface": kernel or c.surfaces.get(fam, ""),
                        "approved": "", "lauren_note": note}

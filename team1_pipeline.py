@@ -500,7 +500,20 @@ Her type is not a label to state. It shows only in what she notices, what she
 excuses, and which of her strengths is being used against her."""
 
     surface_block = ""
-    if surface and (cast.get("kernel_id") or "").strip():
+    premise = (cast.get("premise") or "").strip()
+    if premise:
+        # 11 Dec evening: each post grows from one premise for its player type
+        # (tools/premises.csv), in which his first small sign shows by itself.
+        surface_block = f"""
+============================================================
+THE PREMISE (this post's situation{', ' + cast['premise_id'].strip() if (cast.get('premise_id') or '').strip() else ''})
+============================================================
+{premise}
+
+The whole post grows from this one situation. The player shows only the first,
+smallest sign of his type, the kind that has a kind reading.
+"""
+    elif surface and (cast.get("kernel_id") or "").strip():
         # 11 Dec: each post has its own story kernel (tools/story_kernels.csv).
         surface_block = f"""
 ============================================================
@@ -1174,7 +1187,8 @@ def main():
                         append_ledger([cast])
                         success = True
                         continue
-                    result, issues = out["result"], []
+                    # 11 Dec evening: zone rules at tagging are warnings, kept with the post
+                    result, issues = out["result"], out.get("zone_warnings", [])
                 else:
                     steps = {}
                     log("step 3", "Generating scenario & snippets...")
@@ -1275,11 +1289,11 @@ def main():
                     "model": GENERATOR_MODEL,
                     "pipeline": "one-call" if args.one_call else "story-first",
                     # 11 Dec: what each story step did, so Lauren can compare
-                    "kernel_id": cast.get("kernel_id", ""),
-                    "kernel": cast.get("family_surface", ""),
+                    "premise_id": steps.get("premise_id", cast.get("premise_id", "")),
+                    "premise": steps.get("premise", cast.get("premise", "")),
                     "outline": steps.get("outline", {}),
-                    "post_plain": steps.get("post_plain", ""),
                     "post_draft": steps.get("post_draft", ""),
+                    "editor_check": steps.get("editor_check", []),
                     "post_topped_up": steps.get("post_topped_up", ""),
                     "reader_test": steps.get("reader_test", {}),
                     "validation_warnings": issues,

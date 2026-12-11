@@ -51,6 +51,7 @@ SNIPPETS = REPO / "snippets.csv"
 CULTURE_PROFILES = HERE / "culture_profiles.csv"   # v5: the modal person per culture
 FAMILY_SURFACES = HERE / "family_surfaces.json"    # v5: one surface story per victim type
 STORY_KERNELS = HERE / "story_kernels.csv"         # 11 Dec: many kernels per type; each post draws its own
+PREMISES = HERE / "premises.csv"                   # 11 Dec evening: one-sentence premises per PLAYER type
 PLAYER_FIT = HERE / "player_culture_fit.json"      # v5: player x culture weights, his tilt, how it shows
 
 SETTINGS = ["romantic", "workplace", "friendship"]
@@ -95,6 +96,8 @@ LEDGER_FIELDS = [
     "his_register", "zone", "presentation",
     # 11 Dec: the story kernel each post was written from (tools/story_kernels.csv).
     "kernel_id",
+    # 11 Dec evening: the premise each post was written from (tools/premises.csv).
+    "premise_id",
 ]
 
 
@@ -329,6 +332,23 @@ def load_story_kernels():
     return out
 
 
+def load_premises():
+    """11 Dec evening (Lauren): a story holds together when it grows from one
+    situation in which this player's first small sign shows up by itself and
+    she has a decision to make. tools/premises.csv holds those one-sentence
+    premises per PLAYER type, for Lauren to approve; status 'cut' is never used.
+    Returns {player_type: [(premise_id, premise), ...]} in file order."""
+    if not PREMISES.exists():
+        return {}
+    out = {}
+    with open(PREMISES, encoding="utf-8-sig", newline="") as fh:
+        for r in csv.DictReader(fh):
+            pt, pid, text = ((r.get(k) or "").strip() for k in ("player_type", "premise_id", "premise"))
+            if pt and pid and text and (r.get("status") or "").strip().lower() != "cut":
+                out.setdefault(pt.lower(), []).append((pid, text))
+    return out
+
+
 # v5: how often, when his register is one a woman can belong to, she is drawn
 # from a different community anyway (Lauren, 4 Nov: 17-20 % of couples are
 # interracial; cross-community is a little wider than that).
@@ -490,6 +510,8 @@ class Caster:
         self.surfaces = load_family_surfaces()
         self.kernels = load_story_kernels()
         self.kernel_uses = Counter(h.get("kernel_id", "") for h in self.history if h.get("kernel_id"))
+        self.premises = load_premises()
+        self.premise_uses = Counter(h.get("premise_id", "") for h in self.history if h.get("premise_id"))
         self.fit = load_player_fit()
         self.rules = load_type_rules()
         self.zone_uses = Counter()
@@ -712,6 +734,34 @@ class Caster:
         new_kid, text = self.pick_kernel(family, row.get("setting") or "romantic")
         return (new_kid, text) if new_kid else ("", surface)
 
+    def pick_premise(self, player):
+        """The least-used premise for this player type (ledger plus this run), ties
+        at random. Returns (premise_id, premise), or ("", "") if the type has none
+        yet; the story step then writes one (story_first.make_premise)."""
+        opts = self.premises.get((player or "").strip().lower(), [])
+        if not opts:
+            return "", ""
+        low = min(self.premise_uses[k] for k, _ in opts)
+        pid, text = self.rng.choice([(k, t) for k, t in opts if self.premise_uses[k] == low])
+        self.premise_uses[pid] += 1
+        return pid, text
+
+    def premise_for_plan_row(self, row):
+        """A plan row keeps a premise_id it names (text re-read, so Lauren's edits to
+        tools/premises.csv apply) and a premise written into the row by hand.
+        Otherwise it draws one."""
+        pid = (row.get("premise_id") or "").strip()
+        own = (row.get("premise") or "").strip()
+        if pid:
+            text = dict(self.premises.get((row.get("player") or "").strip().lower(), [])).get(pid)
+            if text:
+                self.premise_uses[pid] += 1
+                return pid, text
+            return pid, own
+        if own:
+            return "", own
+        return self.pick_premise(row.get("player"))
+
     def cast_from_plan(self, plan_row):
         """v5: take an approved row from a plan CSV and only draw the
         vocabulary lines for it. Everything a human approved stays as is."""
@@ -742,6 +792,7 @@ class Caster:
         })
         self.recent_ids += [r["_id"] for r in plines] + [r["_id"] for r in vlines]
         row["kernel_id"], row["family_surface"] = self.kernel_for_plan_row(row)
+        row["premise_id"], row["premise"] = self.premise_for_plan_row(row)
         return row, plines, vlines
 
     def cast_one(self, family=None):
@@ -801,6 +852,7 @@ class Caster:
         ids = [r["_id"] for r in plines] + [r["_id"] for r in vlines]
         self.recent_ids += ids
         kernel_id, kernel = self.pick_kernel(family or victim, setting)
+        premise_id, premise = self.pick_premise(player)
 
         row = {
             "scenario_id": sid,
@@ -824,6 +876,8 @@ class Caster:
             # not ledger columns; carried to the user message
             "family_surface": kernel or self.surfaces.get(family or victim, ""),
             "kernel_id": kernel_id,
+            "premise_id": premise_id,
+            "premise": premise,
             "how_it_shows": how,
             "zone": zone,
             "presentation": "none",
@@ -839,7 +893,7 @@ PLAN_FIELDS = ["scenario_id", "family", "setting", "player", "victim", "register
                "power_gap", "how_long",
                "him_age_band", "him_race_ethnicity", "him_social_class", "him_nativity", "his_register",
                "zone", "presentation",
-               "kernel_id", "family_surface", "approved", "lauren_note"]
+               "premise_id", "premise", "kernel_id", "family_surface", "approved", "lauren_note"]
 
 
 def write_plan(rows, path):

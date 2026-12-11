@@ -1,6 +1,29 @@
 # Story first, snippets second: the extra step (Team 3, 11 Dec 2026)
 
-## Update, 11 Dec evening: outline, then voice, then snippets
+## Update, 11 Dec night: premise, outline, post, editor (replaces the section below)
+
+The outline, plain and voice run (GitHub run 48836886067) gave posts you could follow, but
+they were stiff and did not hold together. Lauren: "not very compelling", "hard to follow",
+"don't really set up adequate context", "what's up with the box?", "the question asked at the
+end doesn't make sense". We rewrote two posts by hand until they worked (examples/). What made
+them work was an order of building and a check at the end, not more rules. Every rule added
+earlier made the prose stiffer: "say where you are first" became a place at the start of every
+paragraph, "concrete details" became clock times and brand lists.
+
+| Step | What it does |
+|---|---|
+| premise | One sentence per post from `tools/premises.csv`, by PLAYER type: an ordinary situation where his first small sign shows up by itself and she has a decision to make. Drawn least-used first and shown in the plan for Lauren to approve. If a type has none yet, the model writes one (logged, saved as `premise_id: written by the model`). Drafts exist for Corey, Sam, Bailey and Ainsley. |
+| outline | A fixed order: setup (her job, how they met, why it matters to her, only facts the story uses), what he's been like, the thread (2 to 4 moments in the one situation), what he asks for, her dilemma (both sides), her question. Every other person introduced and needed; every setup fact used again. |
+| post | Written in her voice from the outline. The models are example posts (`examples/`: Tripp, Magda, Armando), never the one of the post's own player type, so it cannot copy the situation. Few rules: no new people or events, times of day not clock times, at most two named places or brands, race as she would say it, she never explains his sign. 300 to 350 words. |
+| editor | A separate call answers five questions as a stranger reading once: everyone introduced before they matter, every detail used, one story, the question follows from the last thing that happened, enough context. A failure is revised with the editor's notes (at most twice), then a new outline. |
+| tag | Unchanged, except the zone rules from `validate` (the lines that start with the zone's name, and the low-predation limits) are saved as `validation_warnings`, not failures. Asks for 12 to 20 snippets (the check allows 24): posts were rejected for 25 to 28. |
+| top up | Only if fewer than 12 snippets. It sharpens moments already there and never adds a person, object, place or event. |
+| readers | Unchanged: only "too obvious" sends a post back. |
+
+The final JSON keeps `premise_id`, `premise`, `outline`, `post_draft` and `editor_check` (each
+round's verdict). The plain and voice steps and their prompts are gone.
+
+## Update, 11 Dec evening: outline, then voice, then snippets (superseded)
 
 The first four story-first posts (GitHub run 48827745615) were all rejected and, in
 Lauren's words, "very bad and almost unreadable": no sense of where you are, the same

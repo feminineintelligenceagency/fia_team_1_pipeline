@@ -42,32 +42,48 @@ POST = ("I (38F, white) have been seeing Tom (40M, white) for about three weeks.
         "a lot and I know he means well, but I keep thinking about it at work and I am not sure "
         "what I would even say to him. Is three weeks too soon to give him a key to my mom's house?")
 
-CALLS = {"outline": 0, "kernel_in_brief": 0, "story": 0, "voice": 0, "fix": 0, "topup": 0, "tag": 0,
-         "untrained": 0, "expert": 0}
+CALLS = {"premise": 0, "outline": 0, "premise_in_brief": 0, "story": 0, "own_type_example_shown": 0,
+         "editor": 0, "revise": 0, "fix": 0, "topup": 0, "tag": 0, "untrained": 0, "expert": 0}
 
-OUTLINE = {"his_name": "Tom", "her_age": 38, "his_age": 40, "her_job": "home health aide",
+OUTLINE = {"his_name": "Tom", "her_age": 38, "his_age": 40, "her_race_as_she_says_it": "white",
+           "his_race_as_she_says_it": "white", "her_job": "home health aide",
            "his_job": "electrician", "town": "Westerville",
-           "scene": "Saturday afternoon at her mom's house in Westerville, fixing the porch light.",
-           "beats": ["Saturday afternoon at her mom's house.", "He fixes the porch light.",
-                     "Over pie he offers to come every Saturday.", "In the car she says she wished he had asked.",
-                     "He wants a key by the weekend."],
+           "setup": ["She is a home health aide who looks after her mom's house."],
+           "what_hes_been_like": "He texts every morning and night.",
+           "thread": ["He fixes the porch light.", "He offers to come every Saturday."],
            "his_sign": "He makes a plan for her mother's house without asking her.",
-           "her_question": "Is three weeks too soon to give him a key to my mom's house?"}
+           "kind_reading": "He wants to help.", "what_he_asks": "A key by the weekend.",
+           "her_dilemma": "She loves the help but was not asked.",
+           "question": "Is three weeks too soon to give him a key to my mom's house?", "other_people": []}
+
+EDITOR_FAIL = {q: {"ok": True, "problem": ""} for q in
+               ("introduced", "details_used", "one_story", "question_follows", "context")}
+EDITOR_FAIL["details_used"] = {"ok": False, "problem": "the new phone goes nowhere"}
+EDITOR_FAIL["fix"] = "Cut the phone."
+EDITOR_PASS = {q: {"ok": True, "problem": ""} for q in EDITOR_FAIL if q != "fix"}
 
 
 def answer(messages, schema):
     system = messages[0]["content"]
     user = messages[-1]["content"]
+    if system.startswith("You choose the situation for one short"):
+        CALLS["premise"] += 1
+        return {"premise": "A test premise."}
     if system.startswith("You plan one short first-person post"):
         CALLS["outline"] += 1
-        CALLS["kernel_in_brief"] += "THE KERNEL" in user
+        CALLS["premise_in_brief"] += "THE PREMISE" in user
         return dict(OUTLINE)
-    if system.startswith("You adjust the wording of a finished forum post"):
-        CALLS["voice"] += 1
-        return {"post": user.split("THE POST:\n")[-1]}
-    if system.startswith("You write one first-person post") or \
-            system.startswith("You write a first-person post for a relationship-advice forum from a plan"):
+    if system.startswith("You are the editor of a relationship-advice forum"):
+        CALLS["editor"] += 1
+        return dict(EDITOR_FAIL) if CALLS["editor"] == 1 else dict(EDITOR_PASS)   # exercises a revision
+    if system.startswith("Here is a forum post and an editor's notes"):
+        CALLS["revise"] += 1
+        return {"post": POST}
+    if system.startswith("You write a post for a relationship-advice forum from a plan"):
         CALLS["story"] += 1
+        # the example of the post's own player type must never be shown to the writer
+        CALLS["own_type_example_shown"] += ("HIS TYPE: Conspiratorial Corey" in user and "Magda" in system) or \
+                                           ("HIS TYPE: Storytelling Sam" in user and "Ernesto" in system)
         # first draft breaks two form rules, to exercise step 3d
         return {"post": POST.replace("for about three weeks.", "for about three weeks; it's going well.")
                 if CALLS["story"] == 1 else POST}
@@ -123,14 +139,18 @@ def main():
     sys.argv = ["team1_pipeline.py", "--casts", plan]
     P.main()
     print("\ncalls:", CALLS)
+    assert CALLS["own_type_example_shown"] == 0, "the writer saw the example of its own player type"
+    assert CALLS["premise_in_brief"] == CALLS["outline"], "an outline was planned without a premise"
     for f in sorted(P.OUTPUTS_DIR.rglob("*.json")):
         d = json.loads(f.read_text())
         if "attempts" in d:
             print(f"{f.relative_to(tmp)}: REJECTED at {d['failed_at']}: {d['failures'][:3]}")
         else:
             rt = d["reader_test"]
-            print(f"{f.relative_to(tmp)}: {d['pipeline']}, {len(d['snippets'])} snippets, "
-                  f"topped up: {bool(d['post_topped_up'])}, readers passed: {rt.get('passed')}")
+            print(f"{f.relative_to(tmp)}: {d['pipeline']}, premise {d.get('premise_id')}, "
+                  f"{len(d['snippets'])} snippets, editor rounds {len(d.get('editor_check') or [])}, "
+                  f"topped up: {bool(d['post_topped_up'])}, readers passed: {rt.get('passed')}, "
+                  f"zone warnings: {len(d.get('validation_warnings') or [])}")
     print("temporary files in", tmp)
 
 
