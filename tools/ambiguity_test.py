@@ -8,7 +8,7 @@ Two kinds of blind reader. Neither is told the zone or the player type.
   - three untrained readers rate the person she is dating, 1 (sounds great) to 5 (leave);
   - three expert readers say which of FIA's four zones the relationship is in.
 
-Pass, for one post: the untrained average is 2.3 or lower and no untrained
+Pass, for one post: the untrained average is 2.5 or lower and no untrained
 rating is above 3; at least 2 of the 3 experts name the intended zone.
 (These thresholds were proposed by Claude on 11 Dec; Lauren may change them.)
 
@@ -25,7 +25,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 
-UNTRAINED_MAX_AVERAGE = 2.3
+UNTRAINED_MAX_AVERAGE = 2.5   # Lauren, 11 Dec night: 2.3 rejected a 2.33 (one reader's 3)
 UNTRAINED_MAX_SINGLE = 3
 EXPERTS_NEEDED = 2
 

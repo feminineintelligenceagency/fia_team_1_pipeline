@@ -20,6 +20,13 @@ paragraph, "concrete details" became clock times and brand lists.
 | top up | Only if fewer than 12 snippets. It sharpens moments already there and never adds a person, object, place or event. |
 | readers | Unchanged: only "too obvious" sends a post back. |
 
+After the first run of this step (GitHub run 48860235407: Bailey saved; Corey and Sam too
+obvious; Ainsley 2.33 against a limit of 2.3), with Lauren's OK: the editor never counts the
+opening line, the jobs or how they met as loose details (it had pushed the writer to drop her
+race from the opening); the outline shows his sign in one moment only and makes what he asks
+small and reasonable; she does not analyse him or keep pointing at how short a time it has
+been; COR-03 and SAM-02 are softened; the untrained limit is 2.5.
+
 The final JSON keeps `premise_id`, `premise`, `outline`, `post_draft` and `editor_check` (each
 round's verdict). The plain and voice steps and their prompts are gone.
 
@@ -318,7 +325,7 @@ relationship is heading in a year. Answer with JSON:
 
 **Pass rule for one post:**
 
-- Untrained: the average rating is 2.3 or lower, and no single rating is above 3.
+- Untrained: the average rating is 2.5 or lower (2.3 until 11 Dec night), and no single rating is above 3.
 - Expert: at least 2 of the 3 expert reads name the intended zone.
 
 If a post fails, go back to step 3a with the reason as feedback (then tag again), at most twice:

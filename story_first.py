@@ -138,12 +138,17 @@ PLAN IT IN THIS ORDER
 1. setup: who she is (her job, and only the facts about her life the story uses), how they met,
    and why the thing at stake matters to her.
 2. what_hes_been_like: one or two warm sentences about him so far.
-3. thread: 2 to 4 moments in the order they happened, all inside the premise's situation.
-4. what_he_asks: what he says or asks for that creates her decision.
+3. thread: 2 to 4 moments in the order they happened, all inside the premise's situation. His
+   sign shows in ONE of them, once, lightly. The other moments show him at his best.
+4. what_he_asks: what he says or asks for that creates her decision. It is small and sounds
+   reasonable, even sweet; giving in would cost her little. Never ask her to give up a person,
+   a tradition, her money or her plans.
 5. her_dilemma: both sides, in her terms: what pulls her toward him, and what she noticed.
 6. question: the decision itself, under 25 words, as she would ask it.
 
 CHECK BEFORE YOU ANSWER
+- Count his signs. If a hopeful reader could list more than one thing that is off about him,
+  cut until there is one.
 - Every person other than her and him is introduced (who they are to her) before they matter,
   and the story needs them. At most two such people.
 - Every fact in setup is used again later. Cut any that is not.
@@ -187,7 +192,9 @@ HOW IT SOUNDS
 - Natural and a little untidy, the way people write online. Contractions are fine. Times of
   day, not clock times. Name a place or a brand only where it matters, at most two in the post.
 - She says what happened and how she felt. She never explains what his behavior means, never
-  names a pattern, and never sums up his sign at the end.
+  names a pattern, and never sums up his sign at the end. Her doubt is a feeling ("I can't stop
+  thinking about it"), not an analysis of him, and she does not keep pointing at how short a
+  time it has been.
 - Use only what is in the plan: no new person, object, place or event.
 - 300 to 350 words. No em dashes, no semicolons. American English. Never words like red flag,
   toxic, gaslighting, manipulative, narcissist, love bombing or boundaries.
@@ -204,7 +211,10 @@ stumble on, and say exactly where.
 Answer five questions about THE POST:
 1. introduced: Is every person introduced (who they are to her) before they matter to the story?
 2. details_used: Does every detail either set up the situation or come back later? A detail that
-   does neither (a relative, an object, a place, a plan that goes nowhere) is a failure.
+   does neither (a relative, an object, a place, a plan that goes nowhere) is a failure. Never
+   count these as loose details: the opening line with both ages and how she describes their
+   race or background, her job and his job, and how they met. Every post on this forum must
+   have them.
 3. one_story: Is it one story, every part growing from the same situation, not separate threads
    stuck together?
 4. question_follows: Does the closing question follow from the last thing that happened, and is

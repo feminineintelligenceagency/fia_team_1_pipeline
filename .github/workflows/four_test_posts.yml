@@ -7,6 +7,7 @@
 #
 # The story step (11 Dec night): premise, outline, post, editor check, then
 # tags, top-up and readers. See story_first.py.
+# 11 Dec night, second run: lighter sign, editor spares the opening, limit 2.5.
 #
 # Needs the OpenAI key as a repository secret (Settings > Secrets and variables
 # > Actions), named OPENAI_API_KEY or LAURENS_SECRET_GOLDEN_SCENARIOS_KEY; the
