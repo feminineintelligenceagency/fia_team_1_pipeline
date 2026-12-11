@@ -1,0 +1,72 @@
+# Four test posts, story first (one per zone), run on GitHub instead of a laptop.
+#
+# Steps: install requirements, free offline check (fake model), the four posts
+# in plans/test4_11Dec2026.csv, the ambiguity report. Everything in outputs/
+# (posts, rejected drafts, run log, report) and the ledger are saved as the
+# "test4-outputs" artifact on the run's page.
+#
+# Needs the repository secret OPENAI_API_KEY (Settings > Secrets and variables
+# > Actions). Do not add preflight.py here: it prints part of the key, and
+# GitHub only hides the whole key in the log.
+#
+# Starts when this file changes on the story-first branch. To run it again:
+# the run's page > "Re-run all jobs", or `gh run rerun <run id>`.
+
+name: Four test posts (story first)
+
+on:
+  push:
+    branches: [story-first-11Dec2026]
+    paths: [".github/workflows/four_test_posts.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: four-test-posts
+  cancel-in-progress: false
+
+jobs:
+  posts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install requirements
+        run: python -m pip install -r requirements.txt
+
+      - name: Offline check (fake model, no key, no cost)
+        run: python tools/fake_model_test.py
+
+      - name: Four test posts (one per zone)
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          # Model: leave unset for the pipeline default, or set e.g.
+          # OPENAI_GENERATOR_MODEL: gpt-5.5
+        run: |
+          if [ -z "$OPENAI_API_KEY" ]; then
+            echo "::error::The repository secret OPENAI_API_KEY is not set. Add it, then re-run this job."
+            exit 1
+          fi
+          set -o pipefail
+          python team1_pipeline.py --casts plans/test4_11Dec2026.csv 2>&1 | tee outputs/run_test4.log
+
+      - name: Ambiguity report
+        if: ${{ !cancelled() }}
+        run: python tools/ambiguity_report.py
+
+      - name: Save outputs
+        if: ${{ !cancelled() }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: test4-outputs
+          path: |
+            outputs/
+            tools/ledger.csv
+          retention-days: 30
