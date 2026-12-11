@@ -5,9 +5,10 @@
 # (posts, rejected drafts, run log, report) and the ledger are saved as the
 # "test4-outputs" artifact on the run's page.
 #
-# Needs the repository secret OPENAI_API_KEY (Settings > Secrets and variables
-# > Actions). Do not add preflight.py here: it prints part of the key, and
-# GitHub only hides the whole key in the log.
+# Needs the OpenAI key as a repository secret (Settings > Secrets and variables
+# > Actions), named OPENAI_API_KEY or LAURENS_SECRET_GOLDEN_SCENARIOS_KEY; the
+# first one found is used. Do not add preflight.py here: it prints part of the
+# key, and GitHub only hides the whole key in the log.
 #
 # Starts when this file changes on the story-first branch. To run it again:
 # the run's page > "Re-run all jobs", or `gh run rerun <run id>`.
@@ -46,12 +47,12 @@ jobs:
 
       - name: Four test posts (one per zone)
         env:
-          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY || secrets.LAURENS_SECRET_GOLDEN_SCENARIOS_KEY }}
           # Model: leave unset for the pipeline default, or set e.g.
           # OPENAI_GENERATOR_MODEL: gpt-5.5
         run: |
           if [ -z "$OPENAI_API_KEY" ]; then
-            echo "::error::The repository secret OPENAI_API_KEY is not set. Add it, then re-run this job."
+            echo "::error::No OpenAI key secret found (OPENAI_API_KEY or LAURENS_SECRET_GOLDEN_SCENARIOS_KEY). Add one, then re-run this job."
             exit 1
           fi
           set -o pipefail
