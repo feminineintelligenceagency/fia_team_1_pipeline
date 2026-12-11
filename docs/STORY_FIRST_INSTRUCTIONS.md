@@ -2,6 +2,17 @@
 
 From Lauren, after reading Part 1 (8 Dec). Please do this before running any more posts.
 
+## What we are trying to do
+
+- Most posts are in the **Snare** zone (grooming), and every post is **subtle and
+  ambiguous**: an untrained reader thinks it is fine; an experienced reader sees the
+  pattern.
+- This last change is about **smoothing out the stories** so they read like real
+  stories and are easy to follow.
+- First form the story itself. Then, only if it does not have enough snippets, add a
+  few at the end, inside moments already in it. The story comes first; the snippets
+  never drive it.
+
 ## Why
 
 Right now one call writes the post and its 17 to 24 snippets at the same time. To
@@ -15,9 +26,9 @@ The fix is to split the one call into steps:
 | Step | What it does | Model call |
 |---|---|---|
 | 3a Write | Writes the post as a story a person can follow. No snippets. | new |
-| 3b Enrich | Works more signals into moments already in the story. | new |
-| 3c Length | Trims if the post is outside 280 to 380 words. | new, only when needed |
-| 3d Tag | Tags the finished post. The post is not changed. | the existing call, with one extra block |
+| 3b Tag | Tags the finished post. The post is not changed. | the existing call, with one extra block |
+| 3c Top up | Only if there are fewer than 12 snippets: adds a few signals inside moments already in the story, then tags again. | new, only when needed |
+| 3d Length | Trims if a top-up pushes the post past 380 words. | new, only when needed |
 | 3e Reader test | Untrained and expert readers check it is ambiguous enough. | new |
 
 Steps 1 and 2 (casting, profile, allowed traits) and steps 5 and 6 (saving, ledger)
@@ -132,44 +143,7 @@ def write_story(story_msg, feedback=""):
     return out["post"].strip()
 ```
 
-## Step 3b: work in more signals
-
-Lauren's method: keep the story, then add signals inside moments that are already in
-it. System prompt for this call:
-
-```text
-Here is a forum post and the cast it was written from. Keep the same event, people,
-order and voice. Work more signals into moments that are already in the story, so that
-a trained reader finds about 18 to 24 small signals in all: what the player said and
-how, how other people reacted, a small detail of a gesture, a named place that shows
-class, how she explained it to herself or to someone else. Never add a new event, a
-new storyline, or a fact that does nothing in the story. Every addition must still
-read as ordinary or nice to an untrained reader. Keep 300 to 380 words. Do not use
-any of the player-type first names. Answer with JSON: {"post": "<the post>"}
-```
-
-As an example of what it does, these were the additions to the Tripp post: "He
-remembered my mother's name after hearing it once", "the one I keep telling you
-about", "that his ex made everything a negotiation", "It was exactly my size", "One
-of the women at dinner said he must be serious about me", "My sister thinks I've hit
-the jackpot", "before it's gone". You can paste them into the prompt as examples.
-
-```python
-def enrich_story(post, story_msg):
-    return ask_json(ENRICH_PROMPT, "THE CAST:\n" + story_msg + "\n\nTHE POST:\n" + post,
-                    temperature=0.5)["post"].strip()
-```
-
-## Step 3c: length
-
-If the enriched post is outside 280 to 380 words, ask once: "Cut (or add) sentences
-until it is 300 to 360 words. Same event, same signals where possible. Answer with
-JSON: {"post": ...}". Do not regenerate from scratch.
-
-Also check here that no word of the post is one of `PLAYER_NAMES`. If one is, ask for
-the name to be changed.
-
-## Step 3d: tag the finished post
+## Step 3b: tag the finished post
 
 Use the existing `generate_scenario(system_prompt, user_msg + block)` call (the v5
 prompt, the full user message with the tag lists), adding this block:
@@ -197,6 +171,44 @@ Two settings change:
   and Danger Zone. The ceilings added on 9 Dec counted tags, which says nothing about
   how a post reads; the reader test in 3e replaces them. Keep `early_only` and the
   `early_danger_moves` list for the Danger Zone.
+
+## Step 3c: top up, only if needed
+
+Only when step 3b found fewer than 12 snippets. A good story needs little or none of
+this. Keep the story, add a few signals inside moments already in it, then run step 3b
+again. System prompt for this call:
+
+```text
+Here is a forum post and the cast it was written from. Keep the same event, people,
+order and voice. Work more signals into moments that are already in the story, adding only a few
+small signals: what the player said and
+how, how other people reacted, a small detail of a gesture, a named place that shows
+class, how she explained it to herself or to someone else. Never add a new event, a
+new storyline, or a fact that does nothing in the story. Every addition must still
+read as ordinary or nice to an untrained reader. Keep 300 to 380 words. Do not use
+any of the player-type first names. Answer with JSON: {"post": "<the post>"}
+```
+
+As an example of what it does, these were the additions to the Tripp post: "He
+remembered my mother's name after hearing it once", "the one I keep telling you
+about", "that his ex made everything a negotiation", "It was exactly my size", "One
+of the women at dinner said he must be serious about me", "My sister thinks I've hit
+the jackpot", "before it's gone". You can paste them into the prompt as examples.
+
+```python
+def top_up_story(post, story_msg):
+    return ask_json(TOP_UP_PROMPT, "THE CAST:\n" + story_msg + "\n\nTHE POST:\n" + post,
+                    temperature=0.5)["post"].strip()
+```
+
+## Step 3d: length
+
+If the post is outside 280 to 380 words (after writing or after a top-up), ask once: "Cut (or add) sentences
+until it is 300 to 360 words. Same event, same signals where possible. Answer with
+JSON: {"post": ...}". Do not regenerate from scratch.
+
+Also check here that no word of the post is one of `PLAYER_NAMES`. If one is, ask for
+the name to be changed.
 
 ## Step 3e: the reader test (ambiguity)
 
@@ -243,7 +255,7 @@ relationship is heading in a year. Answer with JSON:
 - Untrained: the average rating is 2.3 or lower, and no single rating is above 3.
 - Expert: at least 2 of the 3 expert reads name the intended zone.
 
-If a post fails, go back to step 3a with the reason as feedback, at most twice:
+If a post fails, go back to step 3a with the reason as feedback (then tag again), at most twice:
 
 - untrained too worried: "Too obvious. Untrained readers said: <their 'why' lines>. Keep
   the event and the zone, and make each move lighter, so it reads as nice or ordinary."
@@ -262,7 +274,7 @@ within 0.5 of each other. If one zone stands out, say so at the top of the repor
 
 ## What to keep in the final JSON
 
-Add `post_draft` (3a), `post_enriched` (3b) and `reader_test` (3e), so Lauren can see
+Add `post_draft` (3a), `post_topped_up` (3c, if it ran) and `reader_test` (3e), so Lauren can see
 what each step did. `scenario_text` stays the final post.
 
 ## Test, then run
