@@ -1,5 +1,23 @@
 # Story first, snippets second: the extra step (Team 3, 11 Dec 2026)
 
+## Update, 11 Dec night: run it on Claude (Lauren's subscription), not OpenAI
+
+The OpenAI runs cost real money for every draft, rejected or not. The same algorithm
+now runs on Claude through Claude Code, on Lauren's Claude subscription:
+
+- `claude_backend.py`: with `FIA_BACKEND=claude`, every model call (premise, outline, post,
+  editor, tags, top-up, readers) is one Claude Code turn with the pipeline's own prompt.
+  Nothing else in the algorithm changes. `FIA_CLAUDE_MODEL` picks the model (default opus).
+- `.github/workflows/claude_posts.yml`: the GitHub run. It needs one secret,
+  `CLAUDE_CODE_OAUTH_TOKEN`, which Lauren makes herself with `claude setup-token`.
+  Runs count against her plan's usage limits; there is no per-use bill.
+- The OpenAI workflow (`four_test_posts.yml`) is unchanged and only runs if that file is edited.
+
+First hand run on Claude (11 Dec night, in a Claude session): Corey passed the readers
+(2, 2, 2) once Gary had ONE sign (the questions before her trip) and his ask cost her
+nothing. Sam (29F, 58M) failed every version (4s), and readers named the 29-year gap.
+Saved in `~/Claude/fia_scenarios/outputs/run5_claude_11Dec2026/`.
+
 ## Update, 11 Dec night: premise, outline, post, editor (replaces the section below)
 
 The outline, plain and voice run (GitHub run 48836886067) gave posts you could follow, but

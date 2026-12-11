@@ -73,6 +73,8 @@ OPENAI_API_KEY = os.environ.get("OPENAI_API_KEY")
 # (OPENAI_CLASSIFIER_MODEL is gone with the classifier stage.)
 # `or` not a get() default: an empty value in .env must fall back, not override.
 GENERATOR_MODEL = os.environ.get("OPENAI_GENERATOR_MODEL") or "gpt-5.4-mini-2026-03-17"
+if os.environ.get("FIA_BACKEND") == "claude":      # recorded in each output as "model"
+    GENERATOR_MODEL = "claude-code:" + (os.environ.get("FIA_CLAUDE_MODEL") or "opus")
 
 # Built lazily so --dry-run (cast + prompt assembly, no API calls) works
 # without a key. Anything that actually calls the API goes through
@@ -670,6 +672,9 @@ _SUPPORTS_TEMPERATURE = True
 def create_completion(**kwargs):
     """chat.completions.create, dropping temperature if the model rejects it."""
     global _SUPPORTS_TEMPERATURE
+    if os.environ.get("FIA_BACKEND") == "claude":   # Claude on Lauren's subscription, see claude_backend.py
+        import claude_backend
+        return claude_backend.complete(**kwargs)
     if not _SUPPORTS_TEMPERATURE:
         kwargs.pop("temperature", None)
     try:
