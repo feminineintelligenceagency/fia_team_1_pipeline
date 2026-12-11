@@ -55,8 +55,19 @@ jobs:
             echo "::error::No OpenAI key secret found (OPENAI_API_KEY or LAURENS_SECRET_GOLDEN_SCENARIOS_KEY). Add one, then re-run this job."
             exit 1
           fi
+          # A pasted key can carry invisible characters (spaces, line breaks,
+          # U+2028). OpenAI keys only use letters, digits, - and _, so keep
+          # just those, and hide the cleaned value in the log as well.
+          OPENAI_API_KEY="$(python -c 'import os, re; print(re.sub(r"[^A-Za-z0-9_-]", "", os.environ["OPENAI_API_KEY"]), end="")')"
+          echo "::add-mask::$OPENAI_API_KEY"
+          export OPENAI_API_KEY
           set -o pipefail
           python team1_pipeline.py --casts plans/test4_11Dec2026.csv 2>&1 | tee outputs/run_test4.log
+          # The pipeline exits 0 even when a post dies; make that visible.
+          if grep -q "\[FATAL ERROR\]" outputs/run_test4.log; then
+            echo "::error::At least one post hit a fatal error; see [FATAL ERROR] lines above."
+            exit 1
+          fi
 
       - name: Ambiguity report
         if: ${{ !cancelled() }}
