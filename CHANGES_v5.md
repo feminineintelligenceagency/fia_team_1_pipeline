@@ -2,6 +2,26 @@
 
 Drop-in changes to the `team1-pipeline-v4` branch. Nothing about how the pipeline is run has changed except the defaults listed under "Run". Read this once, then run the two test commands at the bottom.
 
+
+## 11 Dec 2026: story first, snippets second (built)
+
+Lauren, 10 Dec: "create the story and then snipify it." One call used to write the post
+and its 17 to 24 snippets together, and the model added facts only to fill the table.
+
+- Step 3 is now: write the story only (`FIA_Story_Prompt_v6.md`, with the Tripp post as
+  the example), fix its form if needed, tag it without changing a word, top up only if
+  there are fewer than 12 snippets, then a blind reader test (`tools/ambiguity_test.py`).
+  A post that fails the readers is rewritten with their reasons, at most twice, then rejected.
+- Snippets 12 to 24 (was 17 to 24). Posts 280 to 380 words (was 400).
+- Tag ceilings for Snare and Danger Zone back to 99: they counted tags, which says nothing
+  about how a post reads. The reader test replaces them.
+- The "clear leak" line in the user message said "unmistakable". Now: an expert names it at
+  once, an untrained reader still finds it sweet or normal (Lauren's ambiguity bar, 9 Dec).
+- New: `tools/coverage_report.py` (Lauren, 10 Dec: are all types, races and classes covered
+  in proportion?), `tools/ambiguity_report.py`, `tools/fake_model_test.py`,
+  `plans/test4_11Dec2026.csv` (one Part 1 post per zone).
+- `--one-call` keeps the old step 3 for comparison.
+
 ## Why
 
 Lauren read the 29 Nov batch and the reference set she wrote on 30 Nov, and set these rules. v5 puts them into the prompt, the casting and the checks, so the pipeline enforces them instead of relying on the model to remember them.

@@ -1,6 +1,97 @@
 # Story first, snippets second: the extra step (Team 3, 11 Dec 2026)
 
+## Update, 11 Dec night: run it on Claude (Lauren's subscription), not OpenAI
+
+The OpenAI runs cost real money for every draft, rejected or not. The same algorithm
+now runs on Claude through Claude Code, on Lauren's Claude subscription:
+
+- `claude_backend.py`: with `FIA_BACKEND=claude`, every model call (premise, outline, post,
+  editor, tags, top-up, readers) is one Claude Code turn with the pipeline's own prompt.
+  Nothing else in the algorithm changes. `FIA_CLAUDE_MODEL` picks the model (default opus).
+- `.github/workflows/claude_posts.yml`: the GitHub run. It needs one secret,
+  `CLAUDE_CODE_OAUTH_TOKEN`, which Lauren makes herself with `claude setup-token`.
+  Runs count against her plan's usage limits; there is no per-use bill.
+- The OpenAI workflow (`four_test_posts.yml`) is unchanged and only runs if that file is edited.
+
+First hand run on Claude (11 Dec night, in a Claude session): Corey passed the readers
+(2, 2, 2) once Gary had ONE sign (the questions before her trip) and his ask cost her
+nothing. Sam (29F, 58M) failed every version (4s), and readers named the 29-year gap.
+Saved in `~/Claude/fia_scenarios/outputs/run5_claude_11Dec2026/`.
+
+## Update, 11 Dec night: premise, outline, post, editor (replaces the section below)
+
+The outline, plain and voice run (GitHub run 48836886067) gave posts you could follow, but
+they were stiff and did not hold together. Lauren: "not very compelling", "hard to follow",
+"don't really set up adequate context", "what's up with the box?", "the question asked at the
+end doesn't make sense". We rewrote two posts by hand until they worked (examples/). What made
+them work was an order of building and a check at the end, not more rules. Every rule added
+earlier made the prose stiffer: "say where you are first" became a place at the start of every
+paragraph, "concrete details" became clock times and brand lists.
+
+| Step | What it does |
+|---|---|
+| premise | One sentence per post from `tools/premises.csv`, by PLAYER type: an ordinary situation where his first small sign shows up by itself and she has a decision to make. Drawn least-used first and shown in the plan for Lauren to approve. If a type has none yet, the model writes one (logged, saved as `premise_id: written by the model`). Drafts exist for Corey, Sam, Bailey and Ainsley. |
+| outline | A fixed order: setup (her job, how they met, why it matters to her, only facts the story uses), what he's been like, the thread (2 to 4 moments in the one situation), what he asks for, her dilemma (both sides), her question. Every other person introduced and needed; every setup fact used again. |
+| post | Written in her voice from the outline. The models are example posts (`examples/`: Tripp, Magda, Armando), never the one of the post's own player type, so it cannot copy the situation. Few rules: no new people or events, times of day not clock times, at most two named places or brands, race as she would say it, she never explains his sign. 300 to 350 words. |
+| editor | A separate call answers five questions as a stranger reading once: everyone introduced before they matter, every detail used, one story, the question follows from the last thing that happened, enough context. A failure is revised with the editor's notes (at most twice), then a new outline. |
+| tag | Unchanged, except the zone rules from `validate` (the lines that start with the zone's name, and the low-predation limits) are saved as `validation_warnings`, not failures. Asks for 12 to 20 snippets (the check allows 24): posts were rejected for 25 to 28. |
+| top up | Only if fewer than 12 snippets. It sharpens moments already there and never adds a person, object, place or event. |
+| readers | Unchanged: only "too obvious" sends a post back. |
+
+After the first run of this step (GitHub run 48860235407: Bailey saved; Corey and Sam too
+obvious; Ainsley 2.33 against a limit of 2.3), with Lauren's OK: the editor never counts the
+opening line, the jobs or how they met as loose details (it had pushed the writer to drop her
+race from the opening); the outline shows his sign in one moment only and makes what he asks
+small and reasonable; she does not analyse him or keep pointing at how short a time it has
+been; COR-03 and SAM-02 are softened; the untrained limit is 2.5.
+
+The final JSON keeps `premise_id`, `premise`, `outline`, `post_draft` and `editor_check` (each
+round's verdict). The plain and voice steps and their prompts are gone.
+
+## Update, 11 Dec evening: outline, then voice, then snippets (superseded)
+
+The first four story-first posts (GitHub run 48827745615) were all rejected and, in
+Lauren's words, "very bad and almost unreadable": no sense of where you are, the same
+family-party story (with cake) for every Caregiver post, and a Conspiratorial Corey who
+did nothing Corey does. Lauren's direction:
+
+- The zone is not that important. Most posts are very early and ambivalent.
+- The player shows the first small signs of his type, not the late stage
+  (Corey: a little suspicion, not surveillance).
+- First a followable outline, then the language for the characters, then extra
+  snippets if there are not enough.
+- Set the scene first, so the reader knows where they are.
+
+What changed in the code:
+
+| Where | Change |
+|---|---|
+| `story_first.py` | Step 3a is three calls on a short brief (about 700 words, not the full profile): **outline** (scene first, 5 to 7 beats, his one small early sign, her question; picks his name, their jobs and the town, avoiding ones already used in the run), **plain** story from the outline, **voice** pass (his and her wording for their types, nothing bigger). Then 3d to 3e as before. |
+| `story_first.py` | Reader test: only "too obvious" sends a post back; the experts' zone is saved, not enforced. |
+| `tools/story_kernels.csv` | New: many concrete situations per type (drafts, Lauren to edit). Status `cut` is never used. |
+| `tools/cast_scenario.py`, `tools/make_list.py` | Each post draws the least-used kernel of its type; `kernel_id` is in plans and the ledger. A plan row that still has the old shared surface story draws a kernel when run; a hand-written situation is kept. |
+| `team1_pipeline.py` | The user message calls it "THE STORY KERNEL (this post's own situation)". |
+| `.github/workflows/four_test_posts.yml` | Runs on GitHub with `gpt-5.5`. |
+
 From Lauren, after reading Part 1 (8 Dec). Please do this before running any more posts.
+
+**Built on 11 Dec.** The steps below are now in the code (`story_first.py`,
+`FIA_Story_Prompt_v6.md`, `tools/ambiguity_test.py`, `tools/ambiguity_report.py`,
+`tools/coverage_report.py`). You do not need to write them; this document stays as the
+record of what each step does and why. To run:
+
+```bash
+git pull
+pip install -r requirements.txt
+python tools/fake_model_test.py              # free: every step with a fake model, no key needed
+python team1_pipeline.py --casts plans/test4_11Dec2026.csv   # the four test posts, one per zone
+python tools/ambiguity_report.py
+python tools/coverage_report.py
+```
+
+Story first is now the default. `--one-call` runs the old single call, for comparison.
+Each saved post keeps `post_draft`, `post_topped_up` and `reader_test`. A rejected post
+goes to `outputs/rejected/` with every draft and the readers' answers.
 
 ## What we are trying to do
 
@@ -252,7 +343,7 @@ relationship is heading in a year. Answer with JSON:
 
 **Pass rule for one post:**
 
-- Untrained: the average rating is 2.3 or lower, and no single rating is above 3.
+- Untrained: the average rating is 2.5 or lower (2.3 until 11 Dec night), and no single rating is above 3.
 - Expert: at least 2 of the 3 expert reads name the intended zone.
 
 If a post fails, go back to step 3a with the reason as feedback (then tag again), at most twice:

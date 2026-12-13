@@ -1,0 +1,93 @@
+# Story-first posts on CLAUDE, using Lauren's Claude subscription (11 Dec 2026).
+#
+# Same algorithm as four_test_posts.yml (premise, outline, post, editor check,
+# tags, top-up, readers; see story_first.py), but every model call goes to
+# Claude through Claude Code (claude_backend.py) instead of OpenAI. No OpenAI
+# key is read and no per-use API bill is made: the runs count against the
+# Claude plan's usage limits.
+#
+# One-time setup (Lauren, on her own computer, never paste the token in chat):
+#   1. In Terminal run:  claude setup-token   and sign in with her Claude account.
+#   2. Copy the token it prints into GitHub: repo Settings > Secrets and
+#      variables > Actions > New repository secret, named CLAUDE_CODE_OAUTH_TOKEN.
+#
+# Which posts: the casts file below (CASTS). Model: FIA_CLAUDE_MODEL.
+# Starts when this file changes on the story-first branch, or from the
+# Actions tab ("Run workflow") once the file is on the default branch.
+# Outputs are saved as the "claude-posts" artifact on the run's page.
+# run: 1
+
+name: Posts on Claude (subscription)
+
+on:
+  push:
+    branches: [story-first-11Dec2026]
+    paths: [".github/workflows/claude_posts.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: claude-posts
+  cancel-in-progress: false
+
+env:
+  CASTS: plans/test4_11Dec2026.csv
+  FIA_BACKEND: claude
+  FIA_CLAUDE_MODEL: opus
+
+jobs:
+  posts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Install requirements and Claude Code
+        run: |
+          python -m pip install -r requirements.txt
+          npm install -g @anthropic-ai/claude-code
+          claude --version
+
+      - name: Offline check (fake model, no cost)
+        env:
+          FIA_BACKEND: ""
+        run: python tools/fake_model_test.py
+
+      - name: Posts on Claude
+        env:
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+        run: |
+          if [ -z "$CLAUDE_CODE_OAUTH_TOKEN" ]; then
+            echo "::error::No CLAUDE_CODE_OAUTH_TOKEN secret. Run 'claude setup-token' and add the token as a repository secret, then re-run this job."
+            exit 1
+          fi
+          set -o pipefail
+          python team1_pipeline.py --casts "$CASTS" 2>&1 | tee outputs/run_claude.log
+          if grep -q "\[FATAL ERROR\]" outputs/run_claude.log; then
+            echo "::error::At least one post hit a fatal error; see [FATAL ERROR] lines above."
+            exit 1
+          fi
+
+      - name: Ambiguity report
+        if: ${{ !cancelled() }}
+        run: python tools/ambiguity_report.py
+
+      - name: Save outputs
+        if: ${{ !cancelled() }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: claude-posts
+          path: |
+            outputs/
+            tools/ledger.csv
+          retention-days: 30
